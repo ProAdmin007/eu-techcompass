@@ -46,6 +46,7 @@ PAGES = [
     ("sources.html", "0.6"),
     ("about.html", "0.5"),
     ("firewall-example.html", "0.8"),
+    ("updates.html", "0.5"),
 ]
 # Topic guides ("European alternatives to ..."): editorial text per language in guide-*.html, with a comparison
 # table generated from data/companies.json. The list and the companies per guide are in data/guides.json.
@@ -54,6 +55,42 @@ GUIDE_FILES = [g["file"] for g in GUIDES]
 PAGES += [(f, "0.8") for f in GUIDE_FILES]
 # The main navigation is the "nav" map in i18n/en/ui.json; pages not in it are linked from content and footer.
 EXTRA_PAGES = ["404.html"]  # English only: GitHub Pages serves the root 404.html for every missing URL.
+
+# "Last updated" dates. A page's date changes only when the content of its <main> changes (not when a
+# CSS/JS version or the header/footer changes). data/page-dates.json stores a short hash and the date per page;
+# the build updates it. data/updates.json feeds the "What's new" page (updates.html).
+DATES_FILE = "data/page-dates.json"
+UPDATES_FILE = "data/updates.json"
+MONTHS = {
+    "en": "January February March April May June July August September October November December",
+    "de": "Januar Februar März April Mai Juni Juli August September Oktober November Dezember",
+    "fr": "janvier février mars avril mai juin juillet août septembre octobre novembre décembre",
+    "es": "enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre",
+    "it": "gennaio febbraio marzo aprile maggio giugno luglio agosto settembre ottobre novembre dicembre",
+    "pl": "stycznia lutego marca kwietnia maja czerwca lipca sierpnia września października listopada grudnia",
+    "nl": "januari februari maart april mei juni juli augustus september oktober november december",
+}
+
+
+def content_hash(text: str) -> str:
+    """Fingerprint of the page content: <main> without ads, cache-busting versions and whitespace differences."""
+    m = re.search(r"<main\b.*?</main>", text, flags=re.S)
+    body = m.group(0) if m else text
+    body = re.sub(r"<!-- BEGIN:ads -->.*?<!-- END:ads -->\n?", "", body, flags=re.S)
+    body = body.replace('<div class="ad-wrap">', "").replace("</div><!-- /ad-wrap -->", "")
+    body = re.sub(r"\?v=[0-9a-f]+", "", body)
+    body = re.sub(r"\s+", " ", body).strip()
+    return hashlib.sha256(body.encode("utf-8")).hexdigest()[:16]
+
+
+def format_date(iso: str, lang: str) -> str:
+    y, m, d = (int(x) for x in iso.split("-"))
+    month = MONTHS.get(lang, MONTHS["en"]).split()[m - 1]
+    if lang == "de":
+        return f"{d}. {month} {y}"
+    if lang == "es":
+        return f"{d} de {month} de {y}"
+    return f"{d} {month} {y}"
 
 # Code, native name, HTML lang / hreflang, Open Graph locale. English must stay first (the default).
 LANGUAGES = [
@@ -241,6 +278,14 @@ def header(file: str, lang: str, prefix: str, ui: dict, langs: list[tuple]) -> s
 </header>"""
 
 
+def page_meta(ui: dict, lang: str, updated: str) -> str:
+    """Small strip above the footer: when this page was last updated, and a link to the list of changes."""
+    t = ui["footer"]
+    return (f'<div class="page-meta"><div class="container"><p>{esc(t["lastUpdated"])} '
+            f'<time datetime="{updated}">{esc(format_date(updated, lang))}</time>'
+            f'<span aria-hidden="true"> · </span><a href="updates.html">{esc(t["whatsNew"])}</a></p></div></div>\n')
+
+
 def footer(ui: dict, kofi: str = "", ads: bool = False) -> str:
     t = ui["footer"]
     note = f"\n      <p>{esc(t['translationNote'])}</p>" if t.get("translationNote") else ""
@@ -281,6 +326,7 @@ def footer(ui: dict, kofi: str = "", ads: bool = False) -> str:
         <ul>
           <li><a href="about.html">{esc(t['about'])}</a></li>
           <li><a href="sources.html">{esc(t['sources'])}</a></li>
+          <li><a href="updates.html">{esc(t['whatsNew'])}</a></li>
           <li><a href="about.html#corrections">{esc(t['corrections'])}</a></li>
           <li><a href="about.html#privacy">{esc(t['privacy'])}</a></li>{consent}
         </ul>
@@ -520,6 +566,18 @@ def render_guide_cards(seo: dict, lang: str, exclude: str = "") -> str:
     return '<div class="grid grid-3">\n' + "\n".join(cards) + "\n</div>"
 
 
+def render_updates(updates: list[dict], lang: str) -> str:
+    """The "What's new" list, newest first. Text per language, English when a translation is missing.
+    Entry text may contain links (written relative to the site root, like other page links)."""
+    out = []
+    for u in sorted(updates, key=lambda x: x["date"], reverse=True):
+        title = u["title"].get(lang) or u["title"]["en"]
+        body = u["text"].get(lang) or u["text"]["en"]
+        out.append(f'<li class="update"><time datetime="{u["date"]}">{esc(format_date(u["date"], lang))}</time>'
+                   f'<h2>{esc(title)}</h2><p>{body}</p></li>')
+    return '<ol class="updates">\n' + "\n".join(out) + "\n</ol>"
+
+
 def render_watchlist(items: list[dict], ui: dict, lang: str) -> str:
     W = ui["watchlist"]
     C = ui["countries"]
@@ -640,7 +698,7 @@ def apply_seo(text: str, file: str, lang: str, seo: dict, rel: str) -> tuple[str
 
 
 def structured_data(text: str, file: str, lang: str, title: str, desc: str, site_url: str, ui: dict,
-                    langs: list[tuple], dataset: dict | None) -> str:
+                    langs: list[tuple], dataset: dict | None, updated: str = "") -> str:
     """schema.org JSON-LD (WebSite, WebPage, BreadcrumbList and, for the database, Dataset).
     A JSON-LD block is data, not script: the strict Content Security Policy does not apply to it."""
     hl = next(h for c, _, h, _ in LANGUAGES if c == lang)
@@ -658,6 +716,8 @@ def structured_data(text: str, file: str, lang: str, title: str, desc: str, site
     page = {"@type": "WebPage", "@id": url + "#webpage", "url": url, "name": title, "description": desc,
             "inLanguage": hl, "isPartOf": {"@id": site_url + "#website"}, "publisher": org_id,
             "license": "https://creativecommons.org/licenses/by/4.0/"}
+    if updated:
+        page["dateModified"] = updated
     graph = [org, website, page]
     if file != "index.html":
         trail = [(ui["nav"]["index.html"], home)]
@@ -740,7 +800,7 @@ def apply_site_url(text: str, file: str, lang: str, site_url: str, langs: list[t
     return text
 
 
-def sitemap(site_url: str, langs: list[tuple]) -> str:
+def sitemap(site_url: str, langs: list[tuple], dates: dict) -> str:
     today = date.today().isoformat()
     urls = []
     for f, prio in PAGES:
@@ -750,7 +810,8 @@ def sitemap(site_url: str, langs: list[tuple]) -> str:
         for code, *_ in langs:
             if not exists(code, f):
                 continue
-            urls.append(f"  <url>\n    <loc>{page_url(site_url, code, f)}</loc>\n    <lastmod>{today}</lastmod>\n    <priority>{prio}</priority>{alts}\n  </url>")
+            lastmod = (dates.get(page_path(code, f)) or {}).get("date", today)
+            urls.append(f"  <url>\n    <loc>{page_url(site_url, code, f)}</loc>\n    <lastmod>{lastmod}</lastmod>\n    <priority>{prio}</priority>{alts}\n  </url>")
     return ('<?xml version="1.0" encoding="UTF-8"?>\n'
             '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'
             + "\n".join(urls) + "\n</urlset>\n")
@@ -1030,6 +1091,10 @@ def main() -> int:
                 errors.append(f"data/guides.json: {g['file']} lists unknown company id '{i}'")
     ORG = {"email": config.get("contactEmail", ""), "sameAs": [repo_url] if repo_url.startswith("https://github.com/") and repo_url != "https://github.com/" else []}
 
+    dates: dict = load_json(DATES_FILE, required=False) or {}
+    today = date.today().isoformat()
+    updates = (load_json(UPDATES_FILE) or {}).get("updates", [])
+
     outputs: dict[str, str] = {}
     for lang, *_ in langs:
         ui = ui_en if lang == DEFAULT_LANG else load_ui(lang, ui_en)
@@ -1053,7 +1118,6 @@ def main() -> int:
             text = re.sub(r'(<meta http-equiv="Content-Security-Policy" content=")[^"]*(")', lambda m: m.group(1) + csp + m.group(2), text)
             text = localise_paths(text, lang, prefix)
             text = replace_block(text, "header", header(f, lang, prefix, ui, langs), rel)
-            text = replace_block(text, "footer", footer(ui, config.get("kofi", ""), bool(ads_cfg.get("enabled") and adsense_client)), rel)
             text = apply_third_party(text, prefix, ui, config, f)
             text = number_citations(text, ui["citeLabel"])
             if f == "alternatives.html":
@@ -1062,6 +1126,8 @@ def main() -> int:
                 text = replace_block(text, "watchlist", render_watchlist(watchlist, ui, lang), rel)
             if f == "sources.html":
                 text = replace_block(text, "sources", render_sources(sources, ui, lang), rel)
+            if f == "updates.html":
+                text = replace_block(text, "updates", render_updates(updates, lang), rel)
             if f == "alternatives.html" and "<!-- BEGIN:guides -->" in text:
                 text = replace_block(text, "guides", render_guide_cards(seo, lang), rel)
             if f in GUIDE_FILES:
@@ -1069,6 +1135,15 @@ def main() -> int:
                 text = replace_block(text, "guide-more", render_guide_cards(seo, lang, exclude=f), rel)
             text = re.sub(r"<!-- COUNT:companies -->\d*<!-- /COUNT -->", f"<!-- COUNT:companies -->{len(companies)}<!-- /COUNT -->", text)
             text = re.sub(r"<!-- COUNT:sources -->\d*<!-- /COUNT -->", f"<!-- COUNT:sources -->{len(sources)}<!-- /COUNT -->", text)
+            # Last updated: keep the stored date while the page content is unchanged.
+            updated = ""
+            if f not in EXTRA_PAGES:
+                h = content_hash(text)
+                if (dates.get(rel) or {}).get("hash") != h:
+                    dates[rel] = {"hash": h, "date": today}
+                updated = dates[rel]["date"]
+            ftr = footer(ui, config.get("kofi", ""), bool(ads_cfg.get("enabled") and adsense_client))
+            text = replace_block(text, "footer", (page_meta(ui, lang, updated) if updated else "") + ftr, rel)
             if f == "404.html":
                 base_path = "/" + site_url.split("://", 1)[-1].split("/", 1)[-1] if "/" in site_url.split("://", 1)[-1] else "/"
                 text = re.sub(r'<base href="[^"]*">', f'<base href="{base_path}">', text)
@@ -1077,7 +1152,7 @@ def main() -> int:
                 text = apply_adsense(text, adsense_client)
                 text, title, desc = apply_seo(text, f, lang, seo, rel)
                 text = structured_data(text, f, lang, title, desc, site_url, ui, langs,
-                                       (cdata or {}).get("meta") if f == "alternatives.html" else None)
+                                       (cdata or {}).get("meta") if f == "alternatives.html" else None, updated)
             text = re.sub(r'(<a class="repo-link" href=")[^"]*(")', lambda m: m.group(1) + repo_url + m.group(2), text)
             if lang != DEFAULT_LANG:
                 # Links to pages that are not translated (yet) go to the English page.
@@ -1103,7 +1178,9 @@ def main() -> int:
     for f, text in outputs.items():
         if (ROOT / f).read_text(encoding="utf-8") != text:
             stale.append(f)
-    gen = {"sitemap.xml": sitemap(site_url, langs), "robots.txt": robots(site_url)}
+    dates = {k: dates[k] for k in sorted(dates) if k in outputs}
+    gen = {"sitemap.xml": sitemap(site_url, langs, dates), "robots.txt": robots(site_url)}
+    gen[DATES_FILE] = json.dumps(dates, ensure_ascii=False, indent=1) + "\n"
     cmeta = (cdata or {}).get("meta") or {}
     gen["llms.txt"] = llms_txt(site_url, repo_url, companies, sources, cmeta, ui_en, seo, langs)
     gen["llms-full.txt"] = llms_full_txt(site_url, companies, watchlist, sources, cmeta, ui_en, langs)
@@ -1113,8 +1190,7 @@ def main() -> int:
         gen["ads.txt"] = ads_txt(adsense_client)
     for f, text in gen.items():
         existing = (ROOT / f).read_text(encoding="utf-8") if (ROOT / f).exists() else ""
-        # lastmod dates change daily; only compare the URLs for staleness.
-        if re.sub(r"<lastmod>.*?</lastmod>", "", existing) != re.sub(r"<lastmod>.*?</lastmod>", "", text):
+        if existing != text:
             stale.append(f)
 
     summary = (f"{len(langs)} languages ({', '.join(l[0] for l in langs)}), {len(companies)} companies, "

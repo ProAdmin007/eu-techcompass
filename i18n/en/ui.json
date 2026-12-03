@@ -39,7 +39,9 @@
     "disclaimer": "Information only — not legal or procurement advice.",
     "translationNote": "",
     "kofi": "Support this site on Ko-fi",
-    "cookieSettings": "Cookie settings"
+    "cookieSettings": "Cookie settings",
+    "lastUpdated": "Last updated:",
+    "whatsNew": "What's new"
   },
   "citeLabel": "Source {n}",
   "companies": {

@@ -1,0 +1,152 @@
+{
+  "_comment": "The 'What's new' page (updates.html). Newest entries are shown first. Each entry: date (YYYY-MM-DD), title and text per language code; English is used where a language is missing. Text may contain links relative to the site root, e.g. <a href=\"alternatives.html\">.",
+  "updates": [
+    {
+      "date": "2026-12-03",
+      "title": {
+        "en": "Twelve guides to European alternatives",
+        "de": "Zwölf Leitfäden zu europäischen Alternativen",
+        "fr": "Douze guides des alternatives européennes",
+        "es": "Doce guías de alternativas europeas",
+        "it": "Dodici guide alle alternative europee",
+        "pl": "Dwanaście poradników o europejskich alternatywach",
+        "nl": "Twaalf gidsen over Europese alternatieven"
+      },
+      "text": {
+        "en": "New guides to European alternatives for <a href=\"guide-microsoft-365.html\">Microsoft 365 and Google Workspace</a>, <a href=\"guide-teams-slack.html\">Teams and Slack</a>, <a href=\"guide-cloud-aws-azure.html\">AWS and Azure</a>, <a href=\"guide-endpoint-security.html\">endpoint security</a>, <a href=\"guide-firewalls.html\">firewalls</a>, <a href=\"guide-siem-soc.html\">SIEM and SOC</a>, <a href=\"guide-identity-pam.html\">identity and privileged access</a>, <a href=\"guide-vpn-remote-access.html\">VPN and remote access</a>, <a href=\"guide-email.html\">email</a>, <a href=\"guide-vmware.html\">VMware</a>, <a href=\"guide-backup.html\">backup</a> and <a href=\"guide-file-sharing.html\">file sharing</a>. Each guide explains what to compare, how the European options differ and how to switch, with a comparison table from the database. All guides are available in seven languages.",
+        "de": "Neue Leitfäden zu europäischen Alternativen für <a href=\"guide-microsoft-365.html\">Microsoft 365 und Google Workspace</a>, <a href=\"guide-teams-slack.html\">Teams und Slack</a>, <a href=\"guide-cloud-aws-azure.html\">AWS und Azure</a>, <a href=\"guide-endpoint-security.html\">Endpoint-Sicherheit</a>, <a href=\"guide-firewalls.html\">Firewalls</a>, <a href=\"guide-siem-soc.html\">SIEM und SOC</a>, <a href=\"guide-identity-pam.html\">Identitäts- und privilegierte Zugriffsverwaltung</a>, <a href=\"guide-vpn-remote-access.html\">VPN und Fernzugriff</a>, <a href=\"guide-email.html\">E-Mail</a>, <a href=\"guide-vmware.html\">VMware</a>, <a href=\"guide-backup.html\">Backup</a> und <a href=\"guide-file-sharing.html\">Dateiaustausch</a>. Jeder Leitfaden erklärt, worauf Sie beim Vergleich achten sollten, wie sich die europäischen Optionen unterscheiden und wie der Wechsel gelingt, mit einer Vergleichstabelle aus der Datenbank. Alle Leitfäden gibt es in sieben Sprachen.",
+        "fr": "Nouveaux guides des alternatives européennes pour <a href=\"guide-microsoft-365.html\">Microsoft 365 et Google Workspace</a>, <a href=\"guide-teams-slack.html\">Teams et Slack</a>, <a href=\"guide-cloud-aws-azure.html\">AWS et Azure</a>, <a href=\"guide-endpoint-security.html\">la sécurité des terminaux</a>, <a href=\"guide-firewalls.html\">les pare-feu</a>, <a href=\"guide-siem-soc.html\">le SIEM et le SOC</a>, <a href=\"guide-identity-pam.html\">la gestion des identités et des accès à privilèges</a>, <a href=\"guide-vpn-remote-access.html\">le VPN et l’accès à distance</a>, <a href=\"guide-email.html\">la messagerie</a>, <a href=\"guide-vmware.html\">VMware</a>, <a href=\"guide-backup.html\">la sauvegarde</a> et <a href=\"guide-file-sharing.html\">le partage de fichiers</a>. Chaque guide explique quoi comparer, en quoi les options européennes diffèrent et comment migrer, avec un tableau comparatif issu de la base de données. Tous les guides sont disponibles en sept langues.",
+        "es": "Nuevas guías de alternativas europeas para <a href=\"guide-microsoft-365.html\">Microsoft 365 y Google Workspace</a>, <a href=\"guide-teams-slack.html\">Teams y Slack</a>, <a href=\"guide-cloud-aws-azure.html\">AWS y Azure</a>, <a href=\"guide-endpoint-security.html\">seguridad de endpoints</a>, <a href=\"guide-firewalls.html\">cortafuegos</a>, <a href=\"guide-siem-soc.html\">SIEM y SOC</a>, <a href=\"guide-identity-pam.html\">gestión de identidades y accesos privilegiados</a>, <a href=\"guide-vpn-remote-access.html\">VPN y acceso remoto</a>, <a href=\"guide-email.html\">correo electrónico</a>, <a href=\"guide-vmware.html\">VMware</a>, <a href=\"guide-backup.html\">copias de seguridad</a> y <a href=\"guide-file-sharing.html\">intercambio de archivos</a>. Cada guía explica qué comparar, en qué se diferencian las opciones europeas y cómo realizar el cambio, con una tabla comparativa de la base de datos. Todas las guías están disponibles en siete idiomas.",
+        "it": "Nuove guide alle alternative europee per <a href=\"guide-microsoft-365.html\">Microsoft 365 e Google Workspace</a>, <a href=\"guide-teams-slack.html\">Teams e Slack</a>, <a href=\"guide-cloud-aws-azure.html\">AWS e Azure</a>, <a href=\"guide-endpoint-security.html\">sicurezza degli endpoint</a>, <a href=\"guide-firewalls.html\">firewall</a>, <a href=\"guide-siem-soc.html\">SIEM e SOC</a>, <a href=\"guide-identity-pam.html\">gestione delle identità e degli accessi privilegiati</a>, <a href=\"guide-vpn-remote-access.html\">VPN e accesso remoto</a>, <a href=\"guide-email.html\">posta elettronica</a>, <a href=\"guide-vmware.html\">VMware</a>, <a href=\"guide-backup.html\">backup</a> e <a href=\"guide-file-sharing.html\">condivisione di file</a>. Ogni guida spiega cosa confrontare, in cosa differiscono le opzioni europee e come effettuare il passaggio, con una tabella comparativa tratta dal database. Tutte le guide sono disponibili in sette lingue.",
+        "pl": "Nowe poradniki o europejskich alternatywach w obszarze: <a href=\"guide-microsoft-365.html\">Microsoft 365 i Google Workspace</a>, <a href=\"guide-teams-slack.html\">Teams i Slack</a>, <a href=\"guide-cloud-aws-azure.html\">AWS i Azure</a>, <a href=\"guide-endpoint-security.html\">ochrony punktów końcowych</a>, <a href=\"guide-firewalls.html\">zapór sieciowych</a>, <a href=\"guide-siem-soc.html\">SIEM i SOC</a>, <a href=\"guide-identity-pam.html\">zarządzania tożsamością i dostępem uprzywilejowanym</a>, <a href=\"guide-vpn-remote-access.html\">VPN i dostępu zdalnego</a>, <a href=\"guide-email.html\">poczty e-mail</a>, <a href=\"guide-vmware.html\">VMware</a>, <a href=\"guide-backup.html\">kopii zapasowych</a> oraz <a href=\"guide-file-sharing.html\">udostępniania plików</a>. Każdy poradnik wyjaśnia, co porównać, czym różnią się opcje europejskie i jak przeprowadzić zmianę, a tabela porównawcza pochodzi z bazy danych. Wszystkie poradniki są dostępne w siedmiu językach.",
+        "nl": "Nieuwe gidsen over Europese alternatieven voor <a href=\"guide-microsoft-365.html\">Microsoft 365 en Google Workspace</a>, <a href=\"guide-teams-slack.html\">Teams en Slack</a>, <a href=\"guide-cloud-aws-azure.html\">AWS en Azure</a>, <a href=\"guide-endpoint-security.html\">endpointbeveiliging</a>, <a href=\"guide-firewalls.html\">firewalls</a>, <a href=\"guide-siem-soc.html\">SIEM en SOC</a>, <a href=\"guide-identity-pam.html\">identiteits- en privileged-accessbeheer</a>, <a href=\"guide-vpn-remote-access.html\">VPN en toegang op afstand</a>, <a href=\"guide-email.html\">e-mail</a>, <a href=\"guide-vmware.html\">VMware</a>, <a href=\"guide-backup.html\">back-up</a> en <a href=\"guide-file-sharing.html\">bestandsdeling</a>. Elke gids legt uit wat u moet vergelijken, hoe de Europese opties verschillen en hoe u overstapt, met een vergelijkingstabel uit de database. Alle gidsen zijn beschikbaar in zeven talen."
+      }
+    },
+    {
+      "date": "2026-12-03",
+      "title": {
+        "en": "Sovereignty assessment: what to do with the outcome",
+        "de": "Souveränitätsbewertung: Was Sie mit dem Ergebnis tun",
+        "fr": "Évaluation de souveraineté : que faire du résultat",
+        "es": "Evaluación de soberanía: qué hacer con el resultado",
+        "it": "Valutazione della sovranità: cosa fare con il risultato",
+        "pl": "Ocena suwerenności: co zrobić z wynikiem",
+        "nl": "Soevereiniteitstoets: wat u met de uitkomst doet"
+      },
+      "text": {
+        "en": "The <a href=\"sovereignty.html\">technology sovereignty assessment</a> now explains what each outcome means in practice, shows four worked examples that you can check with the tool, and answers frequently asked questions, for example whether your answers are stored.",
+        "de": "Die <a href=\"sovereignty.html\">Bewertung der technologischen Souveränität</a> erklärt jetzt, was jedes Ergebnis in der Praxis bedeutet, zeigt vier durchgerechnete Beispiele, die Sie mit dem Werkzeug nachprüfen können, und beantwortet häufige Fragen, etwa ob Ihre Antworten gespeichert werden.",
+        "fr": "L’<a href=\"sovereignty.html\">évaluation de la souveraineté technologique</a> explique désormais ce que chaque résultat signifie en pratique, présente quatre exemples détaillés que vous pouvez vérifier avec l’outil et répond aux questions fréquentes, par exemple si vos réponses sont enregistrées.",
+        "es": "La <a href=\"sovereignty.html\">evaluación de soberanía tecnológica</a> explica ahora qué significa cada resultado en la práctica, muestra cuatro ejemplos resueltos que puede comprobar con la herramienta y responde a preguntas frecuentes, por ejemplo si se almacenan sus respuestas.",
+        "it": "La <a href=\"sovereignty.html\">valutazione della sovranità tecnologica</a> ora spiega cosa significa in pratica ogni risultato, mostra quattro esempi svolti che potete verificare con lo strumento e risponde alle domande frequenti, ad esempio se le vostre risposte vengono salvate.",
+        "pl": "<a href=\"sovereignty.html\">Ocena suwerenności technologicznej</a> wyjaśnia teraz, co każdy wynik oznacza w praktyce, pokazuje cztery przykłady, które można sprawdzić za pomocą narzędzia, i odpowiada na częste pytania, na przykład czy Twoje odpowiedzi są zapisywane.",
+        "nl": "De <a href=\"sovereignty.html\">toets technologische soevereiniteit</a> legt nu uit wat elke uitkomst in de praktijk betekent, laat vier uitgewerkte voorbeelden zien die u met de tool kunt controleren en beantwoordt veelgestelde vragen, bijvoorbeeld of uw antwoorden worden opgeslagen."
+      }
+    },
+    {
+      "date": "2026-11-21",
+      "title": {
+        "en": "Privacy statement updated",
+        "de": "Datenschutzerklärung aktualisiert",
+        "fr": "Déclaration de confidentialité mise à jour",
+        "es": "Declaración de privacidad actualizada",
+        "it": "Informativa sulla privacy aggiornata",
+        "pl": "Zaktualizowana polityka prywatności",
+        "nl": "Privacyverklaring bijgewerkt"
+      },
+      "text": {
+        "en": "The <a href=\"about.html#privacy\">privacy statement</a> now describes how the website is protected against attacks, and that the request log needed for this is kept only in memory and deleted within an hour.",
+        "de": "Die <a href=\"about.html#privacy\">Datenschutzerklärung</a> beschreibt jetzt, wie die Website vor Angriffen geschützt wird und dass das dafür nötige Anfrageprotokoll nur im Arbeitsspeicher gehalten und innerhalb einer Stunde gelöscht wird.",
+        "fr": "La <a href=\"about.html#privacy\">déclaration de confidentialité</a> décrit désormais comment le site est protégé contre les attaques, et précise que le journal des requêtes nécessaire à cette protection est conservé uniquement en mémoire et supprimé en moins d’une heure.",
+        "es": "La <a href=\"about.html#privacy\">declaración de privacidad</a> describe ahora cómo se protege el sitio frente a ataques, y que el registro de solicitudes necesario para ello solo se guarda en memoria y se elimina en menos de una hora.",
+        "it": "L’<a href=\"about.html#privacy\">informativa sulla privacy</a> ora descrive come il sito è protetto dagli attacchi e precisa che il registro delle richieste necessario a questo scopo è conservato solo in memoria e cancellato entro un’ora.",
+        "pl": "<a href=\"about.html#privacy\">Polityka prywatności</a> opisuje teraz, jak strona jest chroniona przed atakami, oraz że potrzebny do tego dziennik żądań jest przechowywany wyłącznie w pamięci i usuwany w ciągu godziny.",
+        "nl": "De <a href=\"about.html#privacy\">privacyverklaring</a> beschrijft nu hoe de website tegen aanvallen wordt beschermd, en dat het verzoekenlogboek dat daarvoor nodig is alleen in het geheugen wordt bewaard en binnen een uur wordt verwijderd."
+      }
+    },
+    {
+      "date": "2026-11-19",
+      "title": {
+        "en": "New address and checked sources",
+        "de": "Neue Adresse und geprüfte Quellen",
+        "fr": "Nouvelle adresse et sources vérifiées",
+        "es": "Nueva dirección y fuentes revisadas",
+        "it": "Nuovo indirizzo e fonti verificate",
+        "pl": "Nowy adres i sprawdzone źródła",
+        "nl": "Nieuw adres en gecontroleerde bronnen"
+      },
+      "text": {
+        "en": "The website moved to its own domain, eu-techcompass.eu, hosted by OVHcloud in France. We checked every <a href=\"sources.html\">source</a> link and replaced the ones that had moved or disappeared. We also added a plain-text summary of the site for AI assistants and answer engines.",
+        "de": "Die Website ist auf eine eigene Domain umgezogen, eu-techcompass.eu, gehostet bei OVHcloud in Frankreich. Wir haben jeden Link zu einer <a href=\"sources.html\">Quelle</a> geprüft und verschobene oder verschwundene Links ersetzt. Außerdem gibt es jetzt eine Textzusammenfassung der Website für KI-Assistenten und Antwortmaschinen.",
+        "fr": "Le site a déménagé vers son propre domaine, eu-techcompass.eu, hébergé par OVHcloud en France. Nous avons vérifié chaque lien vers une <a href=\"sources.html\">source</a> et remplacé ceux qui avaient changé d’adresse ou disparu. Nous avons aussi ajouté un résumé du site en texte brut pour les assistants d’IA et les moteurs de réponse.",
+        "es": "El sitio se ha trasladado a su propio dominio, eu-techcompass.eu, alojado por OVHcloud en Francia. Hemos revisado cada enlace a una <a href=\"sources.html\">fuente</a> y sustituido los que habían cambiado o desaparecido. También hemos añadido un resumen del sitio en texto plano para asistentes de IA y motores de respuesta.",
+        "it": "Il sito si è trasferito su un proprio dominio, eu-techcompass.eu, ospitato da OVHcloud in Francia. Abbiamo verificato ogni link alle <a href=\"sources.html\">fonti</a> e sostituito quelli spostati o scomparsi. Abbiamo anche aggiunto un riepilogo del sito in testo semplice per gli assistenti di IA e i motori di risposta.",
+        "pl": "Strona przeniosła się do własnej domeny eu-techcompass.eu, hostowanej przez OVHcloud we Francji. Sprawdziliśmy każdy link do <a href=\"sources.html\">źródeł</a> i zastąpiliśmy te, które zostały przeniesione lub zniknęły. Dodaliśmy też tekstowe podsumowanie strony dla asystentów AI i wyszukiwarek odpowiedzi.",
+        "nl": "De website is verhuisd naar een eigen domein, eu-techcompass.eu, gehost door OVHcloud in Frankrijk. We hebben elke link naar een <a href=\"sources.html\">bron</a> gecontroleerd en verplaatste of verdwenen links vervangen. Ook is er nu een samenvatting van de site in platte tekst voor AI-assistenten en antwoordmachines."
+      }
+    },
+    {
+      "date": "2026-11-18",
+      "title": {
+        "en": "Dutch version and a new name",
+        "de": "Niederländische Version und ein neuer Name",
+        "fr": "Version néerlandaise et nouveau nom",
+        "es": "Versión en neerlandés y un nuevo nombre",
+        "it": "Versione olandese e un nuovo nome",
+        "pl": "Wersja niderlandzka i nowa nazwa",
+        "nl": "Nederlandse versie en een nieuwe naam"
+      },
+      "text": {
+        "en": "The website is now also available in Dutch, and has a new name: EU Tech Compass, with the slogan “Choose European Tech”.",
+        "de": "Die Website gibt es jetzt auch auf Niederländisch, und sie hat einen neuen Namen: EU Tech Compass, mit dem Slogan „Choose European Tech“.",
+        "fr": "Le site est désormais aussi disponible en néerlandais et porte un nouveau nom : EU Tech Compass, avec le slogan « Choose European Tech ».",
+        "es": "El sitio ya está disponible también en neerlandés y tiene un nuevo nombre: EU Tech Compass, con el lema «Choose European Tech».",
+        "it": "Il sito è ora disponibile anche in olandese e ha un nuovo nome: EU Tech Compass, con lo slogan «Choose European Tech».",
+        "pl": "Strona jest teraz dostępna także po niderlandzku i ma nową nazwę: EU Tech Compass, z hasłem „Choose European Tech”.",
+        "nl": "De website is nu ook in het Nederlands beschikbaar en heeft een nieuwe naam: EU Tech Compass, met de slogan ‘Choose European Tech’."
+      }
+    },
+    {
+      "date": "2026-11-13",
+      "title": {
+        "en": "Worked example: how much of your money comes back to Europe?",
+        "de": "Rechenbeispiel: Wie viel Ihres Geldes fließt nach Europa zurück?",
+        "fr": "Exemple chiffré : quelle part de votre argent revient en Europe \u0001",
+        "es": "Ejemplo práctico: ¿cuánto de su dinero vuelve a Europa?",
+        "it": "Esempio pratico: quanta parte del vostro denaro torna in Europa?",
+        "pl": "Przykład liczbowy: ile Twoich pieniędzy wraca do Europy?",
+        "nl": "Rekenvoorbeeld: hoeveel van uw geld komt terug in Europa?"
+      },
+      "text": {
+        "en": "A <a href=\"firewall-example.html\">worked example</a> compares secunet and Fortinet on their published annual figures: salaries, taxes, development and profit, plus the five-year cost of ownership and the dependency risks.",
+        "de": "Ein <a href=\"firewall-example.html\">Rechenbeispiel</a> vergleicht secunet und Fortinet anhand ihrer veröffentlichten Jahreszahlen: Gehälter, Steuern, Entwicklung und Gewinn, dazu die Gesamtkosten über fünf Jahre und die Abhängigkeitsrisiken.",
+        "fr": "Un <a href=\"firewall-example.html\">exemple chiffré</a> compare secunet et Fortinet à partir de leurs comptes annuels publiés : salaires, impôts, développement et bénéfices, ainsi que le coût total sur cinq ans et les risques de dépendance.",
+        "es": "Un <a href=\"firewall-example.html\">ejemplo práctico</a> compara secunet y Fortinet a partir de sus cuentas anuales publicadas: salarios, impuestos, desarrollo y beneficios, además del coste total a cinco años y los riesgos de dependencia.",
+        "it": "Un <a href=\"firewall-example.html\">esempio pratico</a> confronta secunet e Fortinet sulla base dei bilanci pubblicati: stipendi, imposte, sviluppo e utili, oltre al costo totale su cinque anni e ai rischi di dipendenza.",
+        "pl": "<a href=\"firewall-example.html\">Przykład liczbowy</a> porównuje secunet i Fortinet na podstawie opublikowanych sprawozdań rocznych: wynagrodzenia, podatki, rozwój i zysk, a także całkowity koszt w ciągu pięciu lat i ryzyko uzależnienia.",
+        "nl": "Een <a href=\"firewall-example.html\">rekenvoorbeeld</a> vergelijkt secunet en Fortinet op basis van hun gepubliceerde jaarcijfers: salarissen, belastingen, ontwikkeling en winst, plus de totale kosten over vijf jaar en de afhankelijkheidsrisico’s."
+      }
+    },
+    {
+      "date": "2026-11-12",
+      "title": {
+        "en": "Launch in six languages",
+        "de": "Start in sechs Sprachen",
+        "fr": "Lancement en six langues",
+        "es": "Lanzamiento en seis idiomas",
+        "it": "Lancio in sei lingue",
+        "pl": "Start w sześciu językach",
+        "nl": "Lancering in zes talen"
+      },
+      "text": {
+        "en": "First version of the website, in English, German, French, Spanish, Italian and Polish. It explains <a href=\"why-europe.html\">why European IT procurement matters</a> and contains the <a href=\"alternatives.html\">database of European alternatives</a>, the <a href=\"procurement.html#checklist\">procurement checklist</a>, the <a href=\"sovereignty.html\">sovereignty assessment</a> and the <a href=\"sources.html\">sources</a> behind every claim. How we work is described in the <a href=\"about.html#methodology\">methodology</a>.",
+        "de": "Erste Version der Website, auf Englisch, Deutsch, Französisch, Spanisch, Italienisch und Polnisch. Sie erklärt, <a href=\"why-europe.html\">warum europäische IT-Beschaffung zählt</a>, und enthält die <a href=\"alternatives.html\">Datenbank europäischer Alternativen</a>, die <a href=\"procurement.html#checklist\">Beschaffungs-Checkliste</a>, die <a href=\"sovereignty.html\">Souveränitätsbewertung</a> und die <a href=\"sources.html\">Quellen</a> hinter jeder Aussage. Wie wir arbeiten, beschreibt die <a href=\"about.html#methodology\">Methodik</a>.",
+        "fr": "Première version du site, en anglais, allemand, français, espagnol, italien et polonais. Elle explique <a href=\"why-europe.html\">pourquoi les achats informatiques européens comptent</a> et contient la <a href=\"alternatives.html\">base de données des alternatives européennes</a>, la <a href=\"procurement.html#checklist\">liste de contrôle pour les achats</a>, l’<a href=\"sovereignty.html\">évaluation de souveraineté</a> et les <a href=\"sources.html\">sources</a> de chaque affirmation. Notre façon de travailler est décrite dans la <a href=\"about.html#methodology\">méthodologie</a>.",
+        "es": "Primera versión del sitio, en inglés, alemán, francés, español, italiano y polaco. Explica <a href=\"why-europe.html\">por qué importa la contratación europea de TI</a> e incluye la <a href=\"alternatives.html\">base de datos de alternativas europeas</a>, la <a href=\"procurement.html#checklist\">lista de verificación de contratación</a>, la <a href=\"sovereignty.html\">evaluación de soberanía</a> y las <a href=\"sources.html\">fuentes</a> de cada afirmación. Nuestra forma de trabajar se describe en la <a href=\"about.html#methodology\">metodología</a>.",
+        "it": "Prima versione del sito, in inglese, tedesco, francese, spagnolo, italiano e polacco. Spiega <a href=\"why-europe.html\">perché gli acquisti IT europei contano</a> e contiene il <a href=\"alternatives.html\">database delle alternative europee</a>, la <a href=\"procurement.html#checklist\">checklist per gli acquisti</a>, la <a href=\"sovereignty.html\">valutazione della sovranità</a> e le <a href=\"sources.html\">fonti</a> di ogni affermazione. Il nostro modo di lavorare è descritto nella <a href=\"about.html#methodology\">metodologia</a>.",
+        "pl": "Pierwsza wersja strony, po angielsku, niemiecku, francusku, hiszpańsku, włosku i polsku. Wyjaśnia, <a href=\"why-europe.html\">dlaczego europejskie zakupy IT mają znaczenie</a>, i zawiera <a href=\"alternatives.html\">bazę europejskich alternatyw</a>, <a href=\"procurement.html#checklist\">listę kontrolną zakupów</a>, <a href=\"sovereignty.html\">ocenę suwerenności</a> oraz <a href=\"sources.html\">źródła</a> każdego twierdzenia. Sposób naszej pracy opisuje <a href=\"about.html#methodology\">metodologia</a>.",
+        "nl": "Eerste versie van de website, in het Engels, Duits, Frans, Spaans, Italiaans en Pools. Ze legt uit <a href=\"why-europe.html\">waarom Europese IT-inkoop ertoe doet</a> en bevat de <a href=\"alternatives.html\">database met Europese alternatieven</a>, de <a href=\"procurement.html#checklist\">inkoopchecklist</a>, de <a href=\"sovereignty.html\">soevereiniteitstoets</a> en de <a href=\"sources.html\">bronnen</a> achter elke bewering. Hoe we werken staat in de <a href=\"about.html#methodology\">methodologie</a>."
+      }
+    }
+  ]
+}

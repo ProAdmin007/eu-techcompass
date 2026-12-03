@@ -53,6 +53,11 @@ No translations are needed: company data is shown in English on every language v
 - Cite sources with `[[source-id]]`; the build turns it into a numbered link. New sources go in `data/sources.json`.
 - Make the same change in `de/`, `fr/`, `es/`, `it/` and `pl/` when you can. Until then the translated page simply shows the older text; `python tools/build.py` warns when ids, form values or citations no longer match the English page.
 
+## "Last updated" and "What's new"
+
+- Every page shows when it was last updated. The build sets the date itself: when the content of a page's `<main>` changes, it records today's date in `data/page-dates.json` (commit that file with the page). Changes to the header, footer or CSS/JS do not count. The same date is used for `dateModified` in the structured data and for `<lastmod>` in the sitemap.
+- For a change worth announcing (a new guide or tool, a larger correction), add an entry at the top of `data/updates.json`: date, title and text per language (English is used where a language is missing). It appears on the "What's new" page (`updates.html`).
+
 ## Translations
 
 The company database, watchlist and source summaries are **English only** — nothing to translate there.

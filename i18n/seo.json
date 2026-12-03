@@ -96,6 +96,10 @@
       "title": "European Alternatives to Dropbox and OneDrive",
       "description": "European alternatives to Dropbox, OneDrive, SharePoint and Google Drive: self-hosted, end-to-end encrypted and hosted file sharing compared, with migration tips.",
       "summary": "Self-hosted file sync, end-to-end encrypted sharing and encryption for any cloud storage."
+    },
+    "updates.html": {
+      "title": "What's New: Guides, Tools and Corrections",
+      "description": "A dated list of changes to EU Tech Compass: new guides to European alternatives, tool improvements, database updates, source checks and corrections."
     }
   },
   "de": {
@@ -194,6 +198,10 @@
       "title": "Europäische Alternativen zu Dropbox & OneDrive",
       "description": "Europäische Alternativen zu Dropbox, OneDrive, SharePoint und Google Drive: selbst betrieben, verschlüsselt oder gehostet, mit Migrationstipps.",
       "summary": "Selbst betriebene Dateisynchronisierung, Ende-zu-Ende-verschlüsseltes Teilen und Verschlüsselung für jeden Cloud-Speicher."
+    },
+    "updates.html": {
+      "title": "Neuigkeiten: Leitfäden, Werkzeuge, Korrekturen",
+      "description": "Datierte Liste der Änderungen an EU Tech Compass: neue Leitfäden zu europäischen Alternativen, verbesserte Werkzeuge, Datenbank-Updates und Korrekturen."
     }
   },
   "fr": {
@@ -292,6 +300,10 @@
       "title": "Alternatives européennes à Dropbox et OneDrive",
       "description": "Alternatives européennes à Dropbox, OneDrive, SharePoint et Google Drive : partage de fichiers auto-hébergé, chiffré de bout en bout ou hébergé, comparé.",
       "summary": "Synchronisation de fichiers auto-hébergée, partage chiffré de bout en bout et chiffrement pour tout stockage cloud."
+    },
+    "updates.html": {
+      "title": "Nouveautés : guides, outils et corrections",
+      "description": "Liste datée des changements sur EU Tech Compass : nouveaux guides des alternatives européennes, outils améliorés, mises à jour de la base et corrections."
     }
   },
   "es": {
@@ -390,6 +402,10 @@
       "title": "Alternativas europeas a Dropbox y OneDrive",
       "description": "Alternativas europeas a Dropbox, OneDrive, SharePoint y Google Drive: soluciones autoalojadas, con cifrado de extremo a extremo y alojadas, y cómo migrar.",
       "summary": "Sincronización de archivos autoalojada, uso compartido cifrado de extremo a extremo y cifrado para cualquier almacenamiento en la nube."
+    },
+    "updates.html": {
+      "title": "Novedades: guías, herramientas y correcciones",
+      "description": "Lista fechada de los cambios en EU Tech Compass: nuevas guías de alternativas europeas, mejoras de herramientas, actualizaciones de la base y correcciones."
     }
   },
   "it": {
@@ -488,6 +504,10 @@
       "title": "Alternative europee a Dropbox e OneDrive",
       "description": "Alternative europee a Dropbox, OneDrive, SharePoint e Google Drive: condivisione file in self-hosting, cifrata end-to-end e in hosting, con consigli.",
       "summary": "Sincronizzazione dei file in self-hosting, condivisione cifrata end-to-end e cifratura per qualsiasi storage cloud."
+    },
+    "updates.html": {
+      "title": "Novità: guide, strumenti e correzioni",
+      "description": "Elenco datato delle modifiche a EU Tech Compass: nuove guide alle alternative europee, strumenti migliorati, aggiornamenti del database e correzioni."
     }
   },
   "pl": {
@@ -586,6 +606,10 @@
       "title": "Europejskie alternatywy dla Dropbox i OneDrive",
       "description": "Europejskie alternatywy dla Dropbox, OneDrive, SharePoint i Google Drive: porównanie rozwiązań do samodzielnego hostingu, szyfrowanych E2E i hostowanych.",
       "summary": "Samodzielnie hostowana synchronizacja plików, udostępnianie szyfrowane end-to-end i szyfrowanie dowolnej przestrzeni w chmurze."
+    },
+    "updates.html": {
+      "title": "Co nowego: poradniki, narzędzia, poprawki",
+      "description": "Datowana lista zmian w EU Tech Compass: nowe poradniki o europejskich alternatywach, ulepszone narzędzia, aktualizacje bazy danych i poprawki."
     }
   },
   "nl": {
@@ -684,6 +708,10 @@
       "title": "Europese alternatieven voor Dropbox en OneDrive",
       "description": "Europese alternatieven voor Dropbox, OneDrive, SharePoint en Google Drive: zelf gehost, end-to-end versleuteld en gehost delen vergeleken, met migratietips.",
       "summary": "Zelf gehoste bestandssynchronisatie, end-to-end versleuteld delen en versleuteling voor elke cloudopslag."
+    },
+    "updates.html": {
+      "title": "Wat is er nieuw: gidsen, tools en correcties",
+      "description": "Gedateerde lijst van wijzigingen op EU Tech Compass: nieuwe gidsen over Europese alternatieven, verbeterde tools, database-updates en correcties."
     }
   }
 }

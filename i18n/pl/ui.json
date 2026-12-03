@@ -39,7 +39,9 @@
     "disclaimer": "Wyłącznie informacja — nie stanowi porady prawnej ani porady w zakresie zamówień.",
     "translationNote": "Tłumaczenie z języka angielskiego. W razie wątpliwości rozstrzygająca jest wersja angielska.",
     "kofi": "Wesprzyj ten serwis na Ko-fi",
-    "cookieSettings": "Ustawienia plików cookie"
+    "cookieSettings": "Ustawienia plików cookie",
+    "lastUpdated": "Ostatnia aktualizacja:",
+    "whatsNew": "Co nowego"
   },
   "citeLabel": "Źródło {n}",
   "companies": {

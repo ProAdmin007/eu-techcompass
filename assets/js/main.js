@@ -402,7 +402,7 @@ var LANG_KEY = 'every-it-euro-lang';
    * The filterable company list is left alone so filtering never makes cards fade.
    */
   var REVEAL = 'main .section-head, main .card, main .dep-step, main .table-wrap, main .callout, main .pull-quote, ' +
-    'main .flow-node, main .flow-fan, main .reg-box, main details, main .checklist-group';
+    'main .flow-node, main .flow-fan, main .reg-box, main details, main .checklist-group, main .update';
   function initReveal() {
     if (!('IntersectionObserver' in window)) return;
     if (REDUCED) return;

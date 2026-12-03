@@ -536,6 +536,21 @@ noscript .callout, .noscript { display: block; }
 .anchor-target { scroll-margin-top: 90px; }
 section[id], h2[id], h3[id] { scroll-margin-top: 90px; }
 
+/* ---------- Last updated strip and "What's new" timeline ---------- */
+.page-meta { background: var(--bg-alt); border-top: 1px solid var(--border); padding: .9rem 0; font-size: .88rem; color: var(--text-muted); }
+.page-meta p { margin: 0; }
+.updates { list-style: none; padding: 0; margin: 0; position: relative; }
+.updates::before { content: ""; position: absolute; left: 7px; top: .5rem; bottom: .5rem; width: 2px; background: linear-gradient(var(--eu-yellow), var(--border) 30%); }
+.update { position: relative; padding: 0 0 2.25rem 2.4rem; }
+.update:last-child { padding-bottom: 0; }
+.update::before {
+  content: ""; position: absolute; left: 0; top: .2rem; width: 16px; height: 16px; border-radius: 50%;
+  background: var(--eu-yellow); box-shadow: 0 0 0 4px var(--bg), 0 0 0 5px var(--border);
+}
+.update time { font-size: .85rem; font-weight: 700; letter-spacing: .02em; color: var(--accent); }
+.update h2 { font-size: 1.3rem; margin: .25rem 0 .5rem; }
+.update p { margin: 0; }
+
 /* ---------- Footer ---------- */
 .site-footer { background: var(--navy); color: #c3cbe0; padding: 3rem 0 2rem; font-size: .95rem; }
 .site-footer a { color: #e8ecf6; }
