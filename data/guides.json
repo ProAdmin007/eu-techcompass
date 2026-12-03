@@ -1,0 +1,17 @@
+{
+  "_comment": "Topic guides (guide-*.html). Each page has its own editorial text per language; the comparison table is generated from data/companies.json using the ids below, in this order. The order of the list is the order of the guide overview on alternatives.html.",
+  "guides": [
+    {"file": "guide-microsoft-365.html", "companies": ["opendesk", "la-suite-numerique", "nextcloud", "collabora-productivity", "the-document-foundation", "infomaniak", "mailbox-org", "open-xchange", "grommunio", "xwiki-cryptpad", "proton"]},
+    {"file": "guide-teams-slack.html", "companies": ["element", "wire", "threema", "olvid", "stackfield", "pexip", "nextcloud", "la-suite-numerique", "infomaniak"]},
+    {"file": "guide-cloud-aws-azure.html", "companies": ["ovhcloud", "scaleway", "ionos", "stackit", "t-cloud-public", "3ds-outscale", "hetzner", "upcloud", "exoscale", "cleura", "elastx", "aruba", "plusserver", "infomaniak", "clever-cloud", "cubbit"]},
+    {"file": "guide-endpoint-security.html", "companies": ["eset", "bitdefender", "withsecure", "harfanglab", "g-data", "stormshield", "sophos", "acronis", "securepoint", "drivelock"]},
+    {"file": "guide-firewalls.html", "companies": ["opnsense-deciso", "stormshield", "clavister", "rohde-schwarz-networks-cybersecurity", "genua", "securepoint", "sophos", "siemens-industrial-security"]},
+    {"file": "guide-siem-soc.html", "companies": ["sekoia-io", "guardsix", "elastic", "wazuh", "gatewatcher", "exeon-analytics", "darktrace", "stamus-networks", "orange-cyberdefense", "airbus-protect"]},
+    {"file": "guide-identity-pam.html", "companies": ["univention", "nevis-security", "airlock-ergon", "signicat", "wallix", "fudo-security", "ssh-communications-security", "eviden-atos", "yubico", "nitrokey", "thales-cybersecurity"]},
+    {"file": "guide-vpn-remote-access.html", "companies": ["ncp-engineering", "netbird", "clavister", "genua", "opnsense-deciso", "wallix", "teamviewer", "anydesk"]},
+    {"file": "guide-email.html", "companies": ["proton", "tuta", "mailbox-org", "posteo", "infomaniak", "open-xchange", "grommunio", "nospamproxy", "retarus"]},
+    {"file": "guide-vmware.html", "companies": ["proxmox", "vates", "canonical", "suse", "kubermatic", "ovhcloud", "plusserver"]},
+    {"file": "guide-backup.html", "companies": ["bareos", "sep", "acronis", "proxmox", "vates", "cubbit", "securepoint"]},
+    {"file": "guide-file-sharing.html", "companies": ["nextcloud", "opencloud", "tresorit", "cryptomator", "infomaniak", "proton", "xwiki-cryptpad"]}
+  ]
+}

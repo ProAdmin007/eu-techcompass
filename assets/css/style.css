@@ -348,6 +348,13 @@ abbr[title] { text-decoration: underline dotted; cursor: help; }
 
 /* ---------- Dependency map (jurisdiction) ---------- */
 .dep-map { display: grid; gap: .75rem; grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); counter-reset: dep; }
+.grid-2x2 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+.dep-map-3 { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
+.guide-table { min-width: 940px; }
+.guide-table td:nth-child(4) { min-width: 15rem; }
+.guide-table td:nth-child(n+5) { white-space: nowrap; }
+.guide-table .class-badge { display: inline-block; line-height: 1.35; }
+.table-wrap + .note { margin-top: .75rem; }
 .dep-step { position: relative; padding: 1rem 1rem 1rem 3rem; border-radius: var(--radius-sm); background: var(--surface); border: 1px solid var(--border); }
 .dep-step::before {
   counter-increment: dep; content: counter(dep); position: absolute; left: .9rem; top: 1rem;
@@ -540,6 +547,41 @@ section[id], h2[id], h3[id] { scroll-margin-top: 90px; }
 .footer-brand { display: flex; gap: .6rem; align-items: center; color: #fff; font-weight: 750; margin-bottom: .75rem; }
 .footer-brand svg { width: 30px; height: 30px; }
 
+/* ---------- Motion (only when the visitor has not asked for reduced motion) ---------- */
+.site-header { transition: box-shadow .25s ease; }
+.site-header.is-scrolled { box-shadow: 0 4px 18px rgba(11, 21, 48, .08); }
+a.card { transition: border-color .2s, transform .2s, box-shadow .2s; }
+a.card:hover { box-shadow: 0 2px 4px rgba(11, 21, 48, .06), 0 12px 28px rgba(11, 21, 48, .1); }
+.toc a { transition: background-color .2s, border-color .2s, transform .2s; }
+@media (prefers-reduced-motion: no-preference) {
+  /* Hero text rises in on page load, one line after the other. */
+  .hero .container > *, .page-hero .container > * { animation: rise .75s cubic-bezier(.2, .7, .2, 1) both; }
+  .hero .container > :nth-child(2), .page-hero .container > :nth-child(2) { animation-delay: .08s; }
+  .hero .container > :nth-child(3), .page-hero .container > :nth-child(3) { animation-delay: .16s; }
+  .hero .container > :nth-child(4), .page-hero .container > :nth-child(4) { animation-delay: .24s; }
+  .hero .container > :nth-child(n+5), .page-hero .container > :nth-child(n+5) { animation-delay: .32s; }
+  @keyframes rise { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: none; } }
+
+  /* The ring of stars turns very slowly; the inner rings turn the other way and the stars twinkle. */
+  .hero-ring { animation: ring-in 1.4s ease-out both; }
+  .hero-ring g { transform-box: fill-box; transform-origin: center; }
+  .hero-ring g:last-of-type { animation: spin 160s linear infinite; }
+  .hero-ring g:first-of-type { animation: spin 220s linear infinite reverse; }
+  .hero-ring g:last-of-type circle { animation: twinkle 4.8s ease-in-out infinite; }
+  .hero-ring g:last-of-type circle:nth-child(3n+2) { animation-delay: 1.6s; }
+  .hero-ring g:last-of-type circle:nth-child(3n) { animation-delay: 3.2s; }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  @keyframes twinkle { 0%, 100% { opacity: 1; } 50% { opacity: .45; } }
+  @keyframes ring-in { from { opacity: 0; } }
+
+  /* Content fades up as it scrolls into view (classes set by main.js, so without JS nothing is hidden). */
+  .reveal { opacity: 0; transform: translateY(18px); transition: opacity .6s ease, transform .6s cubic-bezier(.2, .7, .2, 1); transition-delay: var(--reveal-delay, 0s); }
+  .reveal.is-visible { opacity: 1; transform: none; }
+
+  .toc a:hover { transform: translateY(-1px); }
+  .btn-primary:hover, .btn-secondary:hover { transform: translateY(-1px); }
+}
+
 /* ---------- Reduced motion ---------- */
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
@@ -552,6 +594,7 @@ section[id], h2[id], h3[id] { scroll-margin-top: 90px; }
   body { font-size: 11pt; color: #000; background: #fff; }
   .site-header, .site-footer, .skip-link, .btn-row, .no-print, .nav-toggle, .chip-row, .filters, .hero-ring { display: none !important; }
   .print-only { display: block; }
+  .reveal { opacity: 1 !important; transform: none !important; }
   .page-hero, .hero, .section-dark { background: #fff !important; color: #000 !important; padding: 0 0 1rem; }
   .page-hero .lead, .hero .lead { color: #333 !important; }
   .section { padding: 1rem 0; }

@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Europäische Alternativen zu Splunk und Sentinel | EU Tech Compass</title>
+<meta name="description" content="Europäische SIEM-, NDR- und SOC-Alternativen zu Splunk und Microsoft Sentinel: worauf es ankommt, wie sich Sekoia, guardsix, Elastic &amp; Co. unterscheiden.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://queue.simpleanalyticscdn.com; style-src 'self'; script-src 'self' https://scripts.simpleanalyticscdn.com https://queue.simpleanalyticscdn.com; connect-src 'self' https://scripts.simpleanalyticscdn.com https://queue.simpleanalyticscdn.com; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#003399">
+<link rel="canonical" href="https://eu-techcompass.eu/de/guide-siem-soc.html">
+<meta name="google-adsense-account" content="ca-pub-1409938663369323">
+<link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/guide-siem-soc.html">
+<link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/guide-siem-soc.html">
+<link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/guide-siem-soc.html">
+<link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/guide-siem-soc.html">
+<link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/guide-siem-soc.html">
+<link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/guide-siem-soc.html">
+<link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/guide-siem-soc.html">
+<link rel="alternate" hreflang="x-default" href="https://eu-techcompass.eu/guide-siem-soc.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="de_DE">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:site_name" content="EU Tech Compass">
+<meta property="og:title" content="Europäische Alternativen zu Splunk und Sentinel">
+<meta property="og:description" content="Europäische SIEM-, NDR- und SOC-Alternativen zu Splunk und Microsoft Sentinel: worauf es ankommt, wie sich Sekoia, guardsix, Elastic &amp; Co. unterscheiden.">
+<meta property="og:url" content="https://eu-techcompass.eu/de/guide-siem-soc.html">
+<meta property="og:image" content="https://eu-techcompass.eu/assets/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css?v=a7af8a9565">
+<script src="../assets/js/i18n/en.js?v=b578824f02"></script>
+<script src="../assets/js/i18n/de.js?v=73c2d2bd54"></script>
+<script src="../assets/js/main.js?v=e5763f5b47"></script>
+<!-- BEGIN:3p -->
+<script data-detect-404="true" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+<!-- END:3p -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://eu-techcompass.eu/#organization","name":"EU Tech Compass","url":"https://eu-techcompass.eu/","logo":"https://eu-techcompass.eu/assets/img/og-image.png","slogan":"Choose European Tech","email":"info@eu-techcompass.eu","sameAs":["https://github.com/ProAdmin007/eu-techcompass"]},{"@type":"WebSite","@id":"https://eu-techcompass.eu/#website","url":"https://eu-techcompass.eu/","name":"EU Tech Compass","inLanguage":["en","de","fr","es","it","pl","nl"],"publisher":{"@id":"https://eu-techcompass.eu/#organization"}},{"@type":"WebPage","@id":"https://eu-techcompass.eu/de/guide-siem-soc.html#webpage","url":"https://eu-techcompass.eu/de/guide-siem-soc.html","name":"Europäische Alternativen zu Splunk und Sentinel","description":"Europäische SIEM-, NDR- und SOC-Alternativen zu Splunk und Microsoft Sentinel: worauf es ankommt, wie sich Sekoia, guardsix, Elastic & Co. unterscheiden.","inLanguage":"de","isPartOf":{"@id":"https://eu-techcompass.eu/#website"},"publisher":{"@id":"https://eu-techcompass.eu/#organization"},"license":"https://creativecommons.org/licenses/by/4.0/","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://eu-techcompass.eu/de/"},{"@type":"ListItem","position":2,"name":"Alternativen","item":"https://eu-techcompass.eu/de/alternatives.html"},{"@type":"ListItem","position":3,"name":"Europäische Alternativen zu Splunk und Sentinel","item":"https://eu-techcompass.eu/de/guide-siem-soc.html"}]},"mainEntity":{"@type":"ItemList","numberOfItems":10,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Organization","name":"Sekoia.io","url":"https://www.sekoia.com","address":{"@type":"PostalAddress","addressCountry":"FR"},"description":"French provider of a cloud-based SOC platform combining SIEM, SOAR and threat intelligence for enterprises and managed security providers."}},{"@type":"ListItem","position":2,"item":{"@type":"Organization","name":"guardsix (formerly Logpoint)","url":"https://guardsix.com","address":{"@type":"PostalAddress","addressCountry":"DK"},"description":"Danish security operations software vendor, renamed from Logpoint in 2026. Offers SIEM, SOAR, NDR (from the Muninn acquisition) and related modules for enterprises and MSSPs."}},{"@type":"ListItem","position":3,"item":{"@type":"Organization","name":"Elastic","url":"https://www.elastic.co","address":{"@type":"PostalAddress","addressCountry":"NL"},"description":"Develops Elasticsearch and the Elastic Stack for search, observability and security analytics (SIEM and endpoint protection), self-managed or as Elastic Cloud."}},{"@type":"ListItem","position":4,"item":{"@type":"Organization","name":"Wazuh","url":"https://wazuh.com","address":{"@type":"PostalAddress","addressCountry":"US"},"description":"Free, open-source security platform providing SIEM and XDR functions (log analysis, intrusion detection, file integrity monitoring, vulnerability detection), originally forked from OSSEC; a commercial cloud service and support are offered."}},{"@type":"ListItem","position":5,"item":{"@type":"Organization","name":"Gatewatcher","url":"https://www.gatewatcher.com","address":{"@type":"PostalAddress","addressCountry":"FR"},"description":"French vendor of network detection and response (NDR) and threat intelligence products used by enterprises and public bodies."}},{"@type":"ListItem","position":6,"item":{"@type":"Organization","name":"Exeon Analytics","url":"https://exeon.com","address":{"@type":"PostalAddress","addressCountry":"CH"},"description":"Swiss vendor of network detection and response software that analyses network metadata with machine learning; added UEBA and AI-agent monitoring modules in 2026."}},{"@type":"ListItem","position":7,"item":{"@type":"Organization","name":"Darktrace","url":"https://www.darktrace.com","address":{"@type":"PostalAddress","addressCountry":"GB"},"description":"UK vendor of AI-based anomaly detection and response covering networks, email, cloud, endpoints and OT."}},{"@type":"ListItem","position":8,"item":{"@type":"Organization","name":"Stamus Networks","url":"https://www.stamus-networks.com","address":{"@type":"PostalAddress","addressCountry":"US"},"description":"Network detection and response vendor built on the open-source Suricata engine, with a free open-source distribution (SELKS / Clear NDR Community) and a commercial platform."}},{"@type":"ListItem","position":9,"item":{"@type":"Organization","name":"Orange Cyberdefense","url":"https://www.orangecyberdefense.com","address":{"@type":"PostalAddress","addressCountry":"FR"},"description":"Managed security services provider of the Orange group, offering SOC/MDR, CERT, threat intelligence, consulting and managed network security across Europe; expanded into Spain in 2026."}},{"@type":"ListItem","position":10,"item":{"@type":"Organization","name":"Airbus Protect","url":"https://www.protect.airbus.com","address":{"@type":"PostalAddress","addressCountry":"FR"},"description":"Airbus subsidiary providing cybersecurity, safety and sustainability consulting and managed services, including SOC operations for airports and critical infrastructure."}}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://eu-techcompass.eu/de/"},{"@type":"ListItem","position":2,"name":"Alternativen","item":"https://eu-techcompass.eu/de/alternatives.html"},{"@type":"ListItem","position":3,"name":"Europäische Alternativen zu Splunk und Sentinel","item":"https://eu-techcompass.eu/de/guide-siem-soc.html"}]}]}</script>
+</head>
+<body>
+<!-- BEGIN:header -->
+<a class="skip-link" href="#main">Zum Hauptinhalt springen</a>
+<div class="lang-bar">
+  <div class="container">
+    <nav class="lang-switch" aria-label="Sprache"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" class="lang-icon"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><ul><li><a href="../guide-siem-soc.html" hreflang="en" lang="en" data-lang="en"><span class="lang-code" aria-hidden="true">EN</span><span class="lang-name">English</span></a></li><li><a href="../de/guide-siem-soc.html" hreflang="de" lang="de" data-lang="de" aria-current="true"><span class="lang-code" aria-hidden="true">DE</span><span class="lang-name">Deutsch</span></a></li><li><a href="../fr/guide-siem-soc.html" hreflang="fr" lang="fr" data-lang="fr"><span class="lang-code" aria-hidden="true">FR</span><span class="lang-name">Français</span></a></li><li><a href="../es/guide-siem-soc.html" hreflang="es" lang="es" data-lang="es"><span class="lang-code" aria-hidden="true">ES</span><span class="lang-name">Español</span></a></li><li><a href="../it/guide-siem-soc.html" hreflang="it" lang="it" data-lang="it"><span class="lang-code" aria-hidden="true">IT</span><span class="lang-name">Italiano</span></a></li><li><a href="../pl/guide-siem-soc.html" hreflang="pl" lang="pl" data-lang="pl"><span class="lang-code" aria-hidden="true">PL</span><span class="lang-name">Polski</span></a></li><li><a href="../nl/guide-siem-soc.html" hreflang="nl" lang="nl" data-lang="nl"><span class="lang-code" aria-hidden="true">NL</span><span class="lang-name">Nederlands</span></a></li></ul></nav>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9" fill="#003399"/><circle cx="32.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="32.50" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="7.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="13.75" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="7.50" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="13.75" r="1.9" fill="#FFCC00"/><path d="M20 12.5l6 2.4v4.6c0 4-2.6 6.9-6 8-3.4-1.1-6-4-6-8v-4.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg><span>EU Tech Compass<small>Choose European Tech</small></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-icon" aria-hidden="true"></span>Menü</button>
+    <nav id="site-nav" class="site-nav" aria-label="Hauptnavigation">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="why-europe.html">Warum Europa</a></li>
+        <li><a href="cybersecurity.html">Cybersicherheit</a></li>
+        <li><a href="alternatives.html">Alternativen</a></li>
+        <li><a href="procurement.html">Beschaffung</a></li>
+        <li><a href="sovereignty.html">Souveränitäts-Check</a></li>
+        <li><a href="sources.html">Quellen</a></li>
+        <li><a href="about.html">Über uns</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<!-- END:header -->
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="container">
+      <p class="eyebrow"><a href="alternatives.html#guides">Leitfäden</a></p>
+      <h1 id="page-title">Europäische Alternativen zu Splunk und Microsoft Sentinel</h1>
+      <p class="lead">Ein SIEM sammelt die Logs einer gesamten Organisation. Dieser Leitfaden erklärt, warum deshalb Standort und Eigentümerschaft wichtig sind, worauf Sie bei der Wahl eines SIEM, einer Netzwerkerkennung oder eines Managed SOC achten sollten und worin sich europäische Optionen unterscheiden.</p>
+      <ul class="toc" aria-label="Auf dieser Seite">
+        <li><a href="#why">Warum es darauf ankommt</a></li>
+        <li><a href="#compare">Worauf Sie achten sollten</a></li>
+        <li><a href="#options">Europäische Optionen</a></li>
+        <li><a href="#switching">So gelingt der Wechsel</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="why" aria-labelledby="why-title">
+    <div class="container narrow">
+      <h2 id="why-title">Warum diese Entscheidung wichtig ist</h2>
+<p>Daten aus der Sicherheitsüberwachung sind eine detaillierte Landkarte einer Organisation: Benutzernamen, IP-Adressen, Systeme, Schwachstellen und Vorfälle. Wer das SIEM betreibt, kann diese Landkarte einsehen. Ist die Plattform ein Cloud-Dienst, der von außerhalb Europas kontrolliert wird, stellen sich dieselben Fragen der Rechtshoheit wie bei allen anderen Cloud-Daten.<a class="cite" href="sources.html#src-us-18-usc-2713" aria-label="Quelle 1">1</a></p>
+<p>Auch die Fähigkeit zu Erkennung und Reaktion ist ein regulatorisches Thema. Nach der NIS-2-Richtlinie müssen wesentliche und wichtige Einrichtungen Sicherheitsvorfälle bewältigen und erhebliche Vorfälle innerhalb strenger Fristen dem nationalen CSIRT oder der zuständigen Behörde melden.<a class="cite" href="sources.html#src-nis2-directive" aria-label="Quelle 2">2</a> Eine Überwachung, die Sie selbst kontrollieren, und ein Anbieter, den Sie in Ihrer Zeitzone und Sprache erreichen, helfen Ihnen, diese Pflichten zu erfüllen.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="compare-title">Worauf Sie achten sollten</h2>
+        <p class="lead">Souveränität ist ein Kriterium unter mehreren. Ob ein Produkt passt, entscheiden weiterhin auch Sicherheit, Funktionalität, Kosten und Support.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card"><h3>Bereitstellung</h3><p>Nur Cloud, On-Premises oder beides. On-Premises-Optionen sind wichtig für eingestufte Netze und für Organisationen, die keine Logs aus ihrem Netzwerk geben wollen.</p></div>
+        <div class="card"><h3>Preismodell</h3><p>Pro aufgenommenem Gigabyte, pro Gerät oder pro Benutzer. Rechnen Sie mit Ihrem tatsächlichen Logvolumen; die Unterschiede können groß sein.</p></div>
+        <div class="card"><h3>Erkennungsinhalte</h3><p>Mitgelieferte Regeln, Unterstützung von Community-Formaten wie Sigma und wie schnell neue Bedrohungen abgedeckt werden.</p></div>
+        <div class="card"><h3>Automatisierung</h3><p>Integrierte SOAR-Playbooks und Integrationen mit Ihren Ticket-, Identitäts- und Endpoint-Werkzeugen.</p></div>
+        <div class="card"><h3>Datenhoheit</h3><p>Können Sie beim Ausstieg Rohlogs und Erkennungsregeln in offenen Formaten exportieren?</p></div>
+        <div class="card"><h3>Personal</h3><p>Betreiben Sie ein eigenes SOC, oder brauchen Sie einen Managed Service? Prüfen Sie Sprache, Abdeckung der Zeitzonen und Eskalationswege.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="options" aria-labelledby="options-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="options-title">Europäische Optionen im Vergleich</h2>
+        <p class="lead">Eine Auswahl aus der Datenbank. Jeder Name führt zum vollständigen Profil mit Angaben zur Eigentümerschaft und zu den Quellen.</p>
+      </div>
+<!-- BEGIN:guide-companies -->
+<div class="table-wrap">
+  <table class="guide-table">
+    <caption class="visually-hidden">Europäische Optionen im Vergleich: Land, Art der Eigentümerschaft, wichtigste Produkte und Bereitstellung</caption>
+    <thead><tr><th scope="col">Unternehmen</th><th scope="col">Land</th><th scope="col">Art der Eigentümerschaft</th><th scope="col">Wichtigste Produkte</th><th scope="col">Open Source</th><th scope="col">On-Premises</th><th scope="col">Cloud</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><a href="alternatives.html#c-sekoia-io">Sekoia.io</a></th><td>Frankreich</td><td><span class="class-badge class-eu-hq">Hauptsitz in der EU/im EWR</span></td><td lang="en">Sekoia SOC Platform (SIEM/XDR); Sekoia Intelligence (CTI)</td><td>Nein</td><td>Nein</td><td>Ja</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-guardsix">guardsix (formerly Logpoint)</a></th><td>Dänemark</td><td><span class="class-badge class-eu-hq">Hauptsitz in der EU/im EWR</span></td><td lang="en">guardsix SIEM; guardsix SOAR; guardsix NDR</td><td>Nein</td><td>Ja</td><td>Optional</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-elastic">Elastic</a></th><td>Niederlande</td><td><span class="class-badge class-mixed">Gemischte / internationale Eigentümerschaft</span></td><td lang="en">Elasticsearch; Kibana; Elastic Observability</td><td>Teilweise</td><td>Ja</td><td>Optional</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-wazuh">Wazuh</a></th><td>Vereinigte Staaten</td><td><span class="class-badge class-mixed">Gemischte / internationale Eigentümerschaft</span></td><td lang="en">Wazuh (open source); Wazuh Cloud</td><td>Ja</td><td>Ja</td><td>Optional</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-gatewatcher">Gatewatcher</a></th><td>Frankreich</td><td><span class="class-badge class-eu-hq">Hauptsitz in der EU/im EWR</span></td><td lang="en">Gatewatcher NDR Platform (Trackwatch / AIONIQ); LastInfoSec Threat Intelligence</td><td>Nein</td><td>Ja</td><td>Optional</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-exeon-analytics">Exeon Analytics</a></th><td>Schweiz</td><td><span class="class-badge class-european-hq">Hauptsitz in Europa (außerhalb der EU)</span></td><td lang="en">ExeonTrace / Exeon.NDR; Exeon.UEBA; Exeon.AgentGuard</td><td>Nein</td><td>Ja</td><td>Optional</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-darktrace">Darktrace</a></th><td>Vereinigtes Königreich</td><td><span class="class-badge class-mixed">Gemischte / internationale Eigentümerschaft</span></td><td lang="en">Darktrace ActiveAI Security Platform; Darktrace / NETWORK; Darktrace / EMAIL</td><td>Nein</td><td>Optional</td><td>Optional</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-stamus-networks">Stamus Networks</a></th><td>Vereinigte Staaten</td><td><span class="class-badge class-mixed">Gemischte / internationale Eigentümerschaft</span></td><td lang="en">Clear NDR; Clear NDR Community (formerly SELKS)</td><td>Teilweise</td><td>Ja</td><td>Optional</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-orange-cyberdefense">Orange Cyberdefense</a></th><td>Frankreich</td><td><span class="class-badge class-european-subsidiary">Teil einer europäischen Gruppe</span></td><td lang="en">Managed Detection and Response (MDR); Managed firewall and SASE services; CERT / incident response</td><td>Nein</td><td>Optional</td><td>Ja</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-airbus-protect">Airbus Protect</a></th><td>Frankreich</td><td><span class="class-badge class-european-subsidiary">Teil einer europäischen Gruppe</span></td><td lang="en">Managed SOC services; Cybersecurity consulting and audits; OT/industrial cybersecurity services</td><td>Nein</td><td>Optional</td><td>Optional</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="note">Erstellt aus der <a href="alternatives.html">Datenbank europäischer Alternativen</a>. Wählen Sie einen Unternehmensnamen, um das vollständige Profil mit Angaben zur Eigentümerschaft und zu den Quellen zu sehen. Die Aufnahme ist keine Empfehlung: Prüfen Sie aktuelle Eigentumsverhältnisse und Eignung immer selbst.</p>
+<!-- END:guide-companies -->
+      <div class="narrow mt-2">
+        <h3 id="differences">Worin sich die Optionen unterscheiden</h3>
+<p><strong>SIEM-Plattformen.</strong> <a href="alternatives.html#c-sekoia-io">Sekoia.io</a> (Frankreich) bietet eine Cloud-basierte SOC-Plattform, die SIEM, SOAR und Threat Intelligence für Unternehmen und Managed Security Provider vereint. <a href="alternatives.html#c-guardsix">guardsix</a> (Dänemark, ehemals Logpoint) bietet SIEM, SOAR und Netzwerkerkennung, die auch On-Premises laufen können. <a href="alternatives.html#c-elastic">Elastic</a> entwickelt den Elastic Stack für Suche, Observability und Sicherheitsanalysen, selbst verwaltet oder als Cloud-Dienst; das Unternehmen ist in New York börsennotiert und als gemischte Eigentümerschaft eingeordnet. <a href="alternatives.html#c-wazuh">Wazuh</a> ist eine kostenlose Open-Source-Sicherheitsplattform mit SIEM- und XDR-Funktionen und einem kommerziellen Cloud-Dienst; auch sie ist als gemischt eingeordnet.</p>
+<p><strong>Network Detection and Response.</strong> <a href="alternatives.html#c-gatewatcher">Gatewatcher</a> (Frankreich) und <a href="alternatives.html#c-exeon-analytics">Exeon</a> (Schweiz) erkennen Bedrohungen im Netzwerkverkehr, Exeon durch die Analyse von Metadaten mit maschinellem Lernen. <a href="alternatives.html#c-stamus-networks">Stamus Networks</a> baut auf der Open-Source-Engine Suricata auf, und <a href="alternatives.html#c-darktrace">Darktrace</a> (Vereinigtes Königreich, im Besitz von Thoma Bravo) setzt KI-basierte Anomalieerkennung in Netzwerken, E-Mail, Cloud und OT ein.</p>
+<p><strong>Managed-SOC-Dienste.</strong> <a href="alternatives.html#c-orange-cyberdefense">Orange Cyberdefense</a> bietet SOC/MDR, CERT-Dienste und Threat Intelligence in ganz Europa, und <a href="alternatives.html#c-airbus-protect">Airbus Protect</a> betreibt SOCs für Flughäfen und kritische Infrastruktur.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="switching" aria-labelledby="switching-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="switching-title">So gelingt der Wechsel: ein praktischer Weg</h2>
+        <p class="lead">Nutzen Sie natürliche Zeitpunkte wie Neuanschaffungen und Vertragsverlängerungen. Ersetzen Sie funktionierende Systeme nicht ohne triftigen Grund.</p>
+      </div>
+      <div class="dep-map dep-map-3">
+        <div class="dep-step"><strong>Logquellen erfassen</strong><span>Listen Sie jede Quelle, ihr tägliches Volumen und ihre Aufbewahrungsanforderung auf. Das bestimmt Kosten und Architektur.</span></div>
+        <div class="dep-step"><strong>Anwendungsfälle priorisieren</strong><span>Gehen Sie von den Angriffen aus, die Sie am dringendsten erkennen müssen, nicht von der Zahl der mitgelieferten Regeln.</span></div>
+        <div class="dep-step"><strong>Parallel betreiben</strong><span>Speisen Sie für eine gewisse Zeit beide Plattformen und vergleichen Sie die Alarme; so prüfen Sie die Erkennung vor dem Wechsel.</span></div>
+        <div class="dep-step"><strong>Erkennungslogik migrieren</strong><span>Übertragen Sie Regeln gezielt und streichen Sie solche, die nie ausgelöst oder nur Rauschen erzeugt haben.</span></div>
+        <div class="dep-step"><strong>Vorfälle proben</strong><span>Testen Sie Playbooks, Eskalation und die NIS-2-Meldefristen auf der neuen Plattform.</span></div>
+        <div class="dep-step"><strong>Aufbewahrung planen</strong><span>Legen Sie fest, wie lange alte Logs aus der bisherigen Plattform durchsuchbar bleiben müssen.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="next" aria-labelledby="next-title">
+    <div class="container">
+      <div class="callout">
+        <span class="callout-title" id="next-title">Bevor Sie entscheiden</span>
+        <p>Mit der <a href="sovereignty.html">Souveränitätsbewertung</a> sehen Sie, wie viel Gewicht Souveränität bei diesem System verdient, und mit der <a href="procurement.html#checklist">Beschaffungs-Checkliste</a> stellen Sie Anbietern die richtigen Fragen zu Eigentümerschaft, Rechtshoheit, Betriebsfähigkeit und Ausstieg.</p>
+      </div>
+      <h2 class="mt-2" id="more-guides">Weitere Leitfäden</h2>
+<!-- BEGIN:guide-more -->
+<div class="grid grid-3">
+<a class="card card-accent" href="guide-microsoft-365.html"><h3>Europäische Alternativen zu Microsoft 365</h3><p class="text-muted">Office, E-Mail, Dateien und Chat: integrierte Suiten, selbst betriebene Bausteine und gehostete Arbeitsplätze.</p></a>
+<a class="card card-accent" href="guide-teams-slack.html"><h3>Europäische Alternativen zu Teams und Slack</h3><p class="text-muted">Team-Chat, sichere Messenger und Videokonferenzen – von offenen Standards bis zum selbst betriebenen Video.</p></a>
+<a class="card card-accent" href="guide-cloud-aws-azure.html"><h3>Europäische Alternativen zu AWS und Azure</h3><p class="text-muted">Public Cloud, souveräne Cloud für regulierte Daten, entwicklerfreundliche Rechenleistung und S3-Speicher.</p></a>
+<a class="card card-accent" href="guide-endpoint-security.html"><h3>Europäische Alternativen zu CrowdStrike</h3><p class="text-muted">Endpoint Protection, EDR/XDR und Managed Detection von europäischen Herstellern.</p></a>
+<a class="card card-accent" href="guide-firewalls.html"><h3>Europäische Alternativen zu Fortinet, Palo Alto</h3><p class="text-muted">Next-Generation-, Open-Source-, Hochsicherheits- und Industrie-Firewalls europäischer Hersteller.</p></a>
+<a class="card card-accent" href="guide-identity-pam.html"><h3>Europäische Alternativen zu Okta und CyberArk</h3><p class="text-muted">Verzeichnisdienste, Kundenidentität, Privileged Access Management und Hardware-Sicherheitsschlüssel.</p></a>
+<a class="card card-accent" href="guide-vpn-remote-access.html"><h3>Europäische Tools für VPN, ZTNA und Fernzugriff</h3><p class="text-muted">Fernzugriffs-VPN, Zero-Trust-Zugriff, OT-Fernwartung und Werkzeuge für die Fernwartung.</p></a>
+<a class="card card-accent" href="guide-email.html"><h3>Europäische Alternativen zu Outlook und Gmail</h3><p class="text-muted">Geschäftliche E-Mail, verschlüsselte E-Mail, Exchange-kompatible Server und E-Mail-Sicherheit.</p></a>
+<a class="card card-accent" href="guide-vmware.html"><h3>Europäische Alternativen zu VMware vSphere</h3><p class="text-muted">Open-Source-Hypervisoren, Private Cloud und Kubernetes-Plattformen für Ihr eigenes Rechenzentrum.</p></a>
+<a class="card card-accent" href="guide-backup.html"><h3>Europäische Alternativen für Backup &amp; Recovery</h3><p class="text-muted">Backup-Software und S3-Speicher, aus denen Sie ohne Cloud oder Lizenzserver des Herstellers wiederherstellen können.</p></a>
+<a class="card card-accent" href="guide-file-sharing.html"><h3>Europäische Alternativen zu Dropbox &amp; OneDrive</h3><p class="text-muted">Selbst betriebene Dateisynchronisierung, Ende-zu-Ende-verschlüsseltes Teilen und Verschlüsselung für jeden Cloud-Speicher.</p></a>
+</div>
+<!-- END:guide-more -->
+    </div>
+  </section>
+</main>
+
+<!-- BEGIN:footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9" fill="#003399"/><circle cx="32.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="32.50" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="7.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="13.75" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="7.50" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="13.75" r="1.9" fill="#FFCC00"/><path d="M20 12.5l6 2.4v4.6c0 4-2.6 6.9-6 8-3.4-1.1-6-4-6-8v-4.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>EU Tech Compass</p>
+        <p>Eine unabhängige Informationsquelle zur Beschaffung europäischer IT und Cybersicherheit und zur digitalen Souveränität, finanziert durch Werbung und Spenden.</p>
+        <p>Nicht verbunden mit den Institutionen der Europäischen Union oder mit einem der aufgeführten Unternehmen.</p>
+      </div>
+      <div>
+        <h2>Entdecken</h2>
+        <ul>
+          <li><a href="why-europe.html">Warum Europa</a></li>
+          <li><a href="cybersecurity.html">Cybersicherheit</a></li>
+          <li><a href="cybersecurity.html#critical-infrastructure">OT &amp; kritische Infrastruktur</a></li>
+          <li><a href="alternatives.html">Europäische Alternativen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Werkzeuge</h2>
+        <ul>
+          <li><a href="procurement.html#checklist">Beschaffungs-Checkliste</a></li>
+          <li><a href="sovereignty.html">Souveränitätsbewertung</a></li>
+          <li><a href="firewall-example.html">Rechenbeispiel: Wohin Ihr Sicherheitsbudget fließt</a></li>
+          <li><a href="why-europe.html#myths">Häufige Argumente</a></li>
+          <li><a href="procurement.html#regulation">Politik &amp; Regulierung</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Diese Website</h2>
+        <ul>
+          <li><a href="about.html">Über uns &amp; Methodik</a></li>
+          <li><a href="sources.html">Quellen</a></li>
+          <li><a href="about.html#corrections">Korrektur melden</a></li>
+          <li><a href="about.html#privacy">Datenschutz &amp; Cookies</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Texte lizenziert unter CC BY 4.0 · Code unter der MIT-Lizenz</p>
+      <p>Nur zur Information – keine Rechts- oder Beschaffungsberatung.</p>
+      <p>Aus dem Englischen übersetzt. Im Zweifel gilt die englische Fassung.</p>
+    </div>
+    <p class="footer-support"><a class="kofi-link" href="https://ko-fi.com/proadmin007"><span aria-hidden="true">☕</span> Diese Website auf Ko-fi unterstützen</a></p>
+  </div>
+</footer>
+<!-- END:footer -->
+</body>
+</html>

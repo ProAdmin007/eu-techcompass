@@ -216,7 +216,69 @@ var LANG_KEY = 'every-it-euro-lang';
     }
   }
 
+  /* ---------- Subtle motion: header shadow and fade-in on scroll ---------- */
+  function initHeaderShadow() {
+    var header = document.querySelector('.site-header');
+    if (!header) return;
+    var ticking = false;
+    function update() {
+      header.classList.toggle('is-scrolled', window.scrollY > 8);
+      ticking = false;
+    }
+    window.addEventListener('scroll', function () {
+      if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
+    }, { passive: true });
+    update();
+  }
+
+  /*
+   * Blocks below the fold get the "reveal" class and fade up when they scroll into view. Content stays
+   * visible without JavaScript, in print, with reduced motion and for blocks already on screen at load.
+   * The filterable company list is left alone so filtering never makes cards fade.
+   */
+  var REVEAL = 'main .section-head, main .card, main .dep-step, main .table-wrap, main .callout, main .pull-quote, ' +
+    'main .flow-node, main .flow-fan, main .reg-box, main details, main .checklist-group';
+  function initReveal() {
+    if (!('IntersectionObserver' in window)) return;
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+
+    var fold = window.innerHeight || document.documentElement.clientHeight;
+    var items = [];
+    document.querySelectorAll(REVEAL).forEach(function (el) {
+      if (el.closest('#alternatives, [data-no-reveal]')) return;
+      if (el.parentElement && el.parentElement.closest(REVEAL)) return; /* nested: the outer block animates */
+      if (el.getBoundingClientRect().top < fold) return;
+      items.push(el);
+    });
+    if (!items.length) return;
+
+    var observer = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        var el = entry.target;
+        observer.unobserve(el);
+        el.classList.add('is-visible');
+        /* Afterwards drop the classes, so hover effects keep their own quick timing. */
+        window.setTimeout(function () {
+          el.classList.remove('reveal', 'is-visible');
+          el.style.removeProperty('--reveal-delay');
+        }, 1200);
+      });
+    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+
+    items.forEach(function (el) {
+      /* Siblings in the same grid appear one after the other. */
+      var parent = el.parentElement;
+      var index = parent ? Array.prototype.indexOf.call(parent.children, el) : 0;
+      if (index > 0) el.style.setProperty('--reveal-delay', Math.min(index, 5) * 0.07 + 's');
+      el.classList.add('reveal');
+      observer.observe(el);
+    });
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
+    initHeaderShadow();
+    initReveal();
     initLanguageSwitch();
     initNav();
     initPrint();

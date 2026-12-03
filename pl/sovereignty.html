@@ -33,10 +33,10 @@
 <meta property="og:image" content="https://eu-techcompass.eu/assets/img/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/css/style.css?v=f4d1705373">
+<link rel="stylesheet" href="../assets/css/style.css?v=a7af8a9565">
 <script src="../assets/js/i18n/en.js?v=b578824f02"></script>
 <script src="../assets/js/i18n/pl.js?v=7e8e07aa8c"></script>
-<script src="../assets/js/main.js?v=bd6cc97a81"></script>
+<script src="../assets/js/main.js?v=e5763f5b47"></script>
 <script src="../assets/js/sovereignty.js?v=ca2491a58c" defer></script>
 <!-- BEGIN:3p -->
 <script data-detect-404="true" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
@@ -77,6 +77,13 @@
       <p class="eyebrow">Narzędzie interaktywne</p>
       <h1 id="page-title">Ocena suwerenności technologicznej</h1>
       <p class="lead">Odpowiedz na 15 pytań dotyczących jednego konkretnego systemu, na przykład platformy EDR, dostawcy tożsamości czy historiana SCADA. Otrzymasz klasyfikację wraz z wyjaśnieniem, skąd się wzięła.</p>
+      <ul class="toc" aria-label="Na tej stronie">
+        <li><a href="#assessment">Rozpocznij ocenę</a></li>
+        <li><a href="#rules">Jak to działa</a></li>
+        <li><a href="#outcomes">Co zrobić z wynikiem</a></li>
+        <li><a href="#examples">Przykłady</a></li>
+        <li><a href="#faq">Pytania i odpowiedzi</a></li>
+      </ul>
     </div>
   </section>
 
@@ -264,6 +271,93 @@
         <li>Narzędzie nie ocenia bezpieczeństwa technicznego, jakości ani kosztów. Te kwestie pozostają kluczowe.</li>
         <li>Wynik służy do ustalenia, <em>ile uwagi</em> wymaga suwerenność; dalszą pracę należy wykonać z pomocą <a href="procurement.html#checklist">listy kontrolnej zakupów</a>.</li>
       </ul>
+    </div>
+  </section>
+
+  <section class="section" id="outcomes" aria-labelledby="outcomes-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="outcomes-title">Co zrobić z wynikiem</h2>
+        <p class="lead">Klasyfikacja pokazuje, ile uwagi należy poświęcić suwerenności w przypadku tego systemu. Poniżej proponujemy kroki dla każdego poziomu; dostosuj je do swojej organizacji i obowiązujących Cię zasad udzielania zamówień.</p>
+      </div>
+      <div class="grid grid-2x2">
+        <div class="card card-accent">
+          <h3>Technologia strategiczna</h3>
+          <p>Traktuj ten wybór jako decyzję kierownictwa, a nie tylko zakup IT.</p>
+          <ul>
+            <li>Uczyń kontrolę twardym wymaganiem: działanie bez chmury dostawcy, pełny eksport danych i konfiguracji oraz klauzule na wypadek zmiany kontroli.</li>
+            <li>Przygotuj plan wyjścia przed podpisaniem umowy i przetestuj jego kluczowe elementy.</li>
+            <li>Unikaj powierzania tożsamości, punktów końcowych, poczty e-mail i chmury jednemu dostawcy.</li>
+            <li>Weryfikuj dostawcę co roku i po każdej zmianie właściciela.</li>
+          </ul>
+        </div>
+        <div class="card card-accent">
+          <h3>Wysokie znaczenie</h3>
+          <p>Nadaj suwerenności wyraźną, udokumentowaną wagę w ocenie ofert.</p>
+          <ul>
+            <li>Zadaj każdemu dostawcy pytania z <a href="procurement.html#checklist">listy kontrolnej zakupów</a> i porównaj odpowiedzi.</li>
+            <li>Zapraszaj europejskich dostawców do przetargów i dokumentuj, dlaczego wygrali lub nie.</li>
+            <li>Ogranicz zidentyfikowane czynniki zależności, na przykład wymagając otwartych standardów lub działania lokalnego (on-premises).</li>
+            <li>Zaplanuj kolejny punkt decyzyjny przy odnowieniu umowy.</li>
+          </ul>
+        </div>
+        <div class="card card-yellow">
+          <h3>Średnie znaczenie</h3>
+          <p>Suwerenność jest jednym z kilku kryteriów; zadbaj o podstawy.</p>
+          <ul>
+            <li>Zapewnij w umowie eksport danych w użytecznym formacie oraz powiadamianie o zmianach właścicielskich.</li>
+            <li>Odnotuj zależności w rejestrze ryzyk, aby o nich nie zapomnieć.</li>
+            <li>Rozważ opcję europejską, jeśli pod innymi względami jest równoważna.</li>
+          </ul>
+        </div>
+        <div class="card card-yellow">
+          <h3>Niskie znaczenie</h3>
+          <p>Zwykle wystarczy standardowa procedura zakupowa.</p>
+          <ul>
+            <li>Dbaj o dobrą praktykę umowną: eksport danych, jasne warunki rozwiązania umowy.</li>
+            <li>Powtórz ocenę, jeśli rola systemu wzrośnie, na przykład gdy zacznie przetwarzać dane wrażliwe.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="mt-1">Szukasz europejskich opcji dla konkretnego produktu? <a href="alternatives.html#guides">Poradniki tematyczne</a> porównują je w zakresie pakietów biurowych, chmury, ochrony punktów końcowych, zapór sieciowych, tożsamości i nie tylko.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="examples" aria-labelledby="examples-title">
+    <div class="container narrow">
+      <h2 id="examples-title">Przykłady</h2>
+      <p>Cztery fikcyjne systemy z odpowiedziami, jakich mogłaby udzielić organizacja. Wyniki wynikają z <a href="#rules">opublikowanych reguł</a>, więc każdy z nich można sprawdzić za pomocą powyższego narzędzia.</p>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden">Przykłady zastosowania oceny suwerenności technologicznej</caption>
+          <thead><tr><th scope="col">System</th><th scope="col">Czynniki znaczenia</th><th scope="col">Czynniki zależności</th><th scope="col">Wynik</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">EDR zarządzany z chmury w regionalnym przedsiębiorstwie wodociągowym</th><td>5: krytyczny dla działalności, informacje wrażliwe, infrastruktura krytyczna, wrażliwość na awarie dostawcy, mechanizm bezpieczeństwa</td><td>8: połączenie z chmurą, brak możliwości niezależnego działania, brak pełnego eksportu, zastrzeżone formaty, pozaeuropejska jurysdykcja i spółka dominująca, ograniczenia eksportowe „Nie wiem”, zdalny kanał aktualizacji</td><td><strong>Technologia strategiczna</strong>: infrastruktura krytyczna, krytyczność dla działalności i co najmniej 3 czynniki zależności</td></tr>
+            <tr><th scope="row">Chmurowy dostawca tożsamości w kancelarii prawnej</th><td>4: krytyczny dla działalności, informacje wrażliwe, wrażliwość na awarie dostawcy, mechanizm bezpieczeństwa</td><td>6: połączenie z chmurą, brak możliwości niezależnego działania, eksport „Nie wiem”, pozaeuropejska jurysdykcja i spółka dominująca, kanał zdalny</td><td><strong>Wysokie znaczenie</strong>: co najmniej 3 czynniki znaczenia w połączeniu z co najmniej 2 czynnikami zależności</td></tr>
+            <tr><th scope="row">Oprogramowanie kadrowe w modelu SaaS w średniej wielkości firmie</th><td>1: informacje wrażliwe</td><td>5: połączenie z chmurą, brak możliwości niezależnego działania, otwarte standardy „Nie wiem”, pozaeuropejska spółka dominująca, kanał zdalny</td><td><strong>Średnie znaczenie</strong>: co najmniej 1 czynnik znaczenia w połączeniu z co najmniej 1 czynnikiem zależności</td></tr>
+            <tr><th scope="row">Samodzielnie hostowane otwartoźródłowe wiki z dokumentacją wewnętrzną</th><td>0</td><td>0: działa niezależnie, pełny eksport, otwarte standardy, dostępne alternatywy europejskie, brak zdalnego dostępu dostawcy</td><td><strong>Niskie znaczenie</strong>: nie ma zastosowania żadna z reguł</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-1">Zwróć uwagę, że dostawca tożsamości kancelarii pozostaje na poziomie „wysokim”, chociaż jest mechanizmem bezpieczeństwa: kancelaria nie jest częścią infrastruktury krytycznej. Gdyby ten sam produkt był używany przez szpital, wynikiem byłaby „technologia strategiczna”. System kadrowy pokazuje, że europejski dostawca należący do pozaeuropejskiego inwestora nadal wnosi czynnik zależności, ale jeden czynnik sam w sobie nie czyni systemu strategicznym.</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container narrow">
+      <h2 id="faq-title">Pytania i odpowiedzi</h2>
+      <h3>Czy europejski dostawca automatycznie oznacza niski wynik?</h3>
+      <p>Nie. Jurysdykcja i spółka dominująca to tylko dwa z dziewięciu pytań o zależność. Europejski produkt, który wymaga chmury dostawcy, nie pozwala na eksport danych i otrzymuje zdalne aktualizacje, nadal wykazuje kilka czynników zależności, a znaczenie systemu liczy się tak samo jak pochodzenie dostawcy.</p>
+      <h3>Nasz dostawca przechowuje dane w centrum danych w UE. Czy jurysdykcja jest wtedy europejska?</h3>
+      <p>Niekoniecznie. Pytanie brzmi, jakie prawo ma zastosowanie do firmy, która ostatecznie kontroluje usługę. Na przykład zgodnie z amerykańskim CLOUD Act dostawca podlegający jurysdykcji USA musi wykonywać amerykańskie nakazy ujawnienia danych pozostających pod jego kontrolą, niezależnie od miejsca ich przechowywania.<a class="cite" href="sources.html#src-us-18-usc-2713" aria-label="Źródło 1">1</a> Zob. <a href="why-europe.html">dlaczego hosting w UE to nie to samo co suwerenność</a>.</p>
+      <h3>Jak odpowiadać na pytania w przypadku oprogramowania open source?</h3>
+      <p>Odpowiadaj zgodnie z tym, jak faktycznie z niego korzystasz. Open source eksploatowany samodzielnie zwykle wypada dobrze pod względem niezależności, eksportu i otwartych standardów. Jeśli w zakresie wsparcia, hostingu lub aktualizacji jesteś zależny od jednej firmy, odpowiedz na pytania o dostawcę w odniesieniu do tej firmy.</p>
+      <h3>Dlaczego „Nie wiem” jest traktowane jako ryzyko?</h3>
+      <p>Ponieważ nieznana zależność może okazać się realna w najgorszym możliwym momencie. Wynik wymienia każdą odpowiedź „Nie wiem” jako otwartą kwestię. Wyjaśnienie ich z dostawcą często obniża wynik, a odpowiedzi stanowią przydatny materiał do dokumentacji zakupowej.</p>
+      <h3>Czy mogę wykorzystać wynik w przetargu?</h3>
+      <p>Wykorzystaj go wewnętrznie, aby zdecydować, jakich kryteriów i jakiej wagi wymaga dane zamówienie, i udokumentuj to uzasadnienie. Zamawiający publiczni, przekładając je na wymagania, nadal muszą przestrzegać prawa zamówień publicznych; zob. <a href="procurement.html#public-buyers">czego zamawiający publiczni mogą, a czego nie mogą wymagać</a>.</p>
+      <h3>Czy moje odpowiedzi są zapisywane?</h3>
+      <p>Nie. Ocena działa w całości w przeglądarce. Nic, co wprowadzisz, nie jest zapisywane ani nigdzie wysyłane.</p>
     </div>
   </section>
 </main>

@@ -184,5 +184,12 @@
   },
   "ads": {
     "label": "Advertisement"
+  },
+  "guides": {
+    "tableCaption": "European options compared: country, ownership type, main products and deployment",
+    "company": "Company",
+    "type": "Ownership type",
+    "mainProducts": "Main products",
+    "tableNote": "Generated from the <a href=\"alternatives.html\">European alternatives database</a>. Select a company name for its full profile with ownership details and sources. Inclusion is not an endorsement: always check current ownership and suitability yourself."
   }
 }

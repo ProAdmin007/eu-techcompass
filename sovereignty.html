@@ -33,9 +33,9 @@
 <meta property="og:image" content="https://eu-techcompass.eu/assets/img/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="assets/css/style.css?v=f4d1705373">
+<link rel="stylesheet" href="assets/css/style.css?v=a7af8a9565">
 <script src="assets/js/i18n/en.js?v=b578824f02"></script>
-<script src="assets/js/main.js?v=bd6cc97a81"></script>
+<script src="assets/js/main.js?v=e5763f5b47"></script>
 <script src="assets/js/sovereignty.js?v=ca2491a58c" defer></script>
 <!-- BEGIN:3p -->
 <script data-detect-404="true" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
@@ -76,6 +76,13 @@
       <p class="eyebrow">Interactive tool</p>
       <h1 id="page-title">Technology Sovereignty Assessment</h1>
       <p class="lead">Answer 15 questions about one specific system, such as your EDR platform, identity provider or SCADA historian. You get a classification and an explanation of why it was produced.</p>
+      <ul class="toc" aria-label="On this page">
+        <li><a href="#assessment">Start the assessment</a></li>
+        <li><a href="#rules">How it works</a></li>
+        <li><a href="#outcomes">What to do with the outcome</a></li>
+        <li><a href="#examples">Worked examples</a></li>
+        <li><a href="#faq">Questions and answers</a></li>
+      </ul>
     </div>
   </section>
 
@@ -263,6 +270,93 @@
         <li>The tool does not assess technical security, quality or cost. Those remain essential.</li>
         <li>Use the outcome to decide <em>how much attention</em> sovereignty needs, then do the work with the <a href="procurement.html#checklist">procurement checklist</a>.</li>
       </ul>
+    </div>
+  </section>
+
+  <section class="section" id="outcomes" aria-labelledby="outcomes-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="outcomes-title">What to do with the outcome</h2>
+        <p class="lead">The classification tells you how much effort sovereignty deserves for this system. These are the steps we suggest for each level; adapt them to your organisation and your procurement rules.</p>
+      </div>
+      <div class="grid grid-2x2">
+        <div class="card card-accent">
+          <h3>Strategic technology</h3>
+          <p>Treat the choice as a management decision, not only an IT purchase.</p>
+          <ul>
+            <li>Make control a hard requirement: operation without the supplier's cloud, full data and configuration export, and change-of-control clauses.</li>
+            <li>Write an exit plan before signing, and test the critical parts of it.</li>
+            <li>Avoid concentrating identity, endpoint, email and cloud with one supplier.</li>
+            <li>Review the supplier every year and after every change of ownership.</li>
+          </ul>
+        </div>
+        <div class="card card-accent">
+          <h3>High relevance</h3>
+          <p>Give sovereignty a clear, documented weight in the evaluation.</p>
+          <ul>
+            <li>Ask every supplier the questions from the <a href="procurement.html#checklist">procurement checklist</a> and compare the answers.</li>
+            <li>Invite European suppliers to tender, and record why they did or did not win.</li>
+            <li>Reduce the dependency factors you found, for example by requiring open standards or on-premises operation.</li>
+            <li>Plan the next decision point at the contract renewal.</li>
+          </ul>
+        </div>
+        <div class="card card-yellow">
+          <h3>Medium relevance</h3>
+          <p>Sovereignty is one criterion among others; cover the basics.</p>
+          <ul>
+            <li>Secure data export in a usable format and notice of ownership changes in the contract.</li>
+            <li>Note the dependencies in your risk register so they are not forgotten.</li>
+            <li>Consider a European option when it is otherwise equivalent.</li>
+          </ul>
+        </div>
+        <div class="card card-yellow">
+          <h3>Low relevance</h3>
+          <p>Standard procurement is usually enough.</p>
+          <ul>
+            <li>Keep good contract hygiene: data export, clear termination terms.</li>
+            <li>Re-run the assessment if the system's role grows, for example when it starts processing sensitive data.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="mt-1">Looking for European options for a specific product? The <a href="alternatives.html#guides">guides by topic</a> compare them for office suites, cloud, endpoint security, firewalls, identity and more.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="examples" aria-labelledby="examples-title">
+    <div class="container narrow">
+      <h2 id="examples-title">Worked examples</h2>
+      <p>Four fictional systems, answered as an organisation might answer them. The outcomes follow the <a href="#rules">published rules</a>, so you can check each one with the tool above.</p>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden">Worked examples of the Technology Sovereignty Assessment</caption>
+          <thead><tr><th scope="col">System</th><th scope="col">Importance factors</th><th scope="col">Dependency factors</th><th scope="col">Outcome</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Cloud-managed EDR at a regional water utility</th><td>5: business critical, sensitive information, critical infrastructure, outage-sensitive, security control</td><td>8: cloud connectivity, cannot run independently, no full export, proprietary formats, non-European jurisdiction and parent, export controls “not sure”, remote update channel</td><td><strong>Strategic technology</strong>: critical infrastructure, business critical, and 3 or more dependency factors</td></tr>
+            <tr><th scope="row">Cloud identity provider at a law firm</th><td>4: business critical, sensitive information, outage-sensitive, security control</td><td>6: cloud connectivity, cannot run independently, export “not sure”, non-European jurisdiction and parent, remote channel</td><td><strong>High relevance</strong>: 3 or more importance factors with 2 or more dependency factors</td></tr>
+            <tr><th scope="row">HR software-as-a-service at a mid-sized company</th><td>1: sensitive information</td><td>5: cloud connectivity, cannot run independently, open standards “not sure”, non-European parent company, remote channel</td><td><strong>Medium relevance</strong>: at least 1 importance factor with at least 1 dependency factor</td></tr>
+            <tr><th scope="row">Self-hosted open-source wiki for internal documentation</th><td>0</td><td>0: runs independently, full export, open standards, European alternatives, no remote supplier access</td><td><strong>Low relevance</strong>: none of the rules applies</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-1">Note how the law firm's identity provider stays at “high” although it is a security control: the firm is not critical infrastructure. If the same product were used by a hospital, the outcome would become “strategic technology”. The HR system shows that a European supplier owned by a non-European investor still adds a dependency factor, but one factor alone does not make a system strategic.</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container narrow">
+      <h2 id="faq-title">Questions and answers</h2>
+      <h3>Does a European supplier automatically lead to a low outcome?</h3>
+      <p>No. Jurisdiction and parent company are only two of the nine dependency questions. A European product that requires the supplier's cloud, cannot export data and receives remote updates still has several dependency factors, and the importance of the system counts as much as the supplier's origin.</p>
+      <h3>Our provider stores the data in an EU data centre. Is the jurisdiction then European?</h3>
+      <p>Not necessarily. The question is which law applies to the company that ultimately controls the service. Under the US CLOUD Act, for example, a provider subject to US jurisdiction must comply with US disclosure orders for data in its control, wherever it is stored.<a class="cite" href="sources.html#src-us-18-usc-2713" aria-label="Source 1">1</a> See <a href="why-europe.html">why EU hosting is not the same as sovereignty</a>.</p>
+      <h3>How do I answer the questions for open-source software?</h3>
+      <p>Answer them for the way you actually run it. Open source that you operate yourself usually scores well on independence, export and open standards. If you depend on one company for support, hosting or updates, answer the supplier questions for that company.</p>
+      <h3>Why does “Not sure” count as a risk?</h3>
+      <p>Because an unknown dependency can turn out to be real at the worst moment. The result lists every “Not sure” as an open question. Resolving them with the supplier often lowers the outcome, and the answers are useful evidence for your procurement file.</p>
+      <h3>Can I use the outcome in a tender?</h3>
+      <p>Use it internally to decide which criteria and how much weight a procurement needs, and document that reasoning. Public buyers must still follow procurement law when they translate it into requirements; see <a href="procurement.html#public-buyers">what public buyers can and cannot require</a>.</p>
+      <h3>Is my input stored?</h3>
+      <p>No. The assessment runs entirely in your browser. Nothing you enter is stored or sent anywhere.</p>
     </div>
   </section>
 </main>

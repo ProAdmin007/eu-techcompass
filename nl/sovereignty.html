@@ -33,10 +33,10 @@
 <meta property="og:image" content="https://eu-techcompass.eu/assets/img/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/css/style.css?v=f4d1705373">
+<link rel="stylesheet" href="../assets/css/style.css?v=a7af8a9565">
 <script src="../assets/js/i18n/en.js?v=b578824f02"></script>
 <script src="../assets/js/i18n/nl.js?v=98901c4d65"></script>
-<script src="../assets/js/main.js?v=bd6cc97a81"></script>
+<script src="../assets/js/main.js?v=e5763f5b47"></script>
 <script src="../assets/js/sovereignty.js?v=ca2491a58c" defer></script>
 <!-- BEGIN:3p -->
 <script data-detect-404="true" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
@@ -77,6 +77,13 @@
       <p class="eyebrow">Interactieve tool</p>
       <h1 id="page-title">Toets technologische soevereiniteit</h1>
       <p class="lead">Beantwoord 15 vragen over één specifiek systeem, zoals uw EDR-platform, identiteitsprovider of SCADA-historian. U krijgt een classificatie en een uitleg van hoe die tot stand is gekomen.</p>
+      <ul class="toc" aria-label="Op deze pagina">
+        <li><a href="#assessment">Start de toets</a></li>
+        <li><a href="#rules">Hoe het werkt</a></li>
+        <li><a href="#outcomes">Wat u met de uitkomst doet</a></li>
+        <li><a href="#examples">Uitgewerkte voorbeelden</a></li>
+        <li><a href="#faq">Vragen en antwoorden</a></li>
+      </ul>
     </div>
   </section>
 
@@ -264,6 +271,93 @@
         <li>De tool beoordeelt geen technische beveiliging, kwaliteit of kosten. Die blijven essentieel.</li>
         <li>Gebruik de uitkomst om te bepalen <em>hoeveel aandacht</em> soevereiniteit nodig heeft, en doe daarna het werk met de <a href="procurement.html#checklist">inkoopchecklist</a>.</li>
       </ul>
+    </div>
+  </section>
+
+  <section class="section" id="outcomes" aria-labelledby="outcomes-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="outcomes-title">Wat u met de uitkomst doet</h2>
+        <p class="lead">De classificatie laat zien hoeveel inspanning soevereiniteit voor dit systeem verdient. Dit zijn de stappen die we per niveau voorstellen; pas ze aan uw organisatie en uw inkoopregels aan.</p>
+      </div>
+      <div class="grid grid-2x2">
+        <div class="card card-accent">
+          <h3>Strategische technologie</h3>
+          <p>Behandel de keuze als een bestuursbesluit, niet alleen als een IT-aankoop.</p>
+          <ul>
+            <li>Maak zeggenschap een harde eis: werking zonder de cloud van de leverancier, volledige export van gegevens en configuratie, en clausules voor een wijziging van zeggenschap.</li>
+            <li>Stel vóór ondertekening een exitplan op en test de kritieke onderdelen ervan.</li>
+            <li>Voorkom dat identiteit, endpoints, e-mail en cloud bij één leverancier samenkomen.</li>
+            <li>Beoordeel de leverancier elk jaar opnieuw en na elke eigendomswijziging.</li>
+          </ul>
+        </div>
+        <div class="card card-accent">
+          <h3>Hoge relevantie</h3>
+          <p>Geef soevereiniteit een duidelijk, gedocumenteerd gewicht in de beoordeling.</p>
+          <ul>
+            <li>Stel elke leverancier de vragen uit de <a href="procurement.html#checklist">inkoopchecklist</a> en vergelijk de antwoorden.</li>
+            <li>Nodig Europese leveranciers uit om in te schrijven en leg vast waarom zij wel of niet hebben gewonnen.</li>
+            <li>Verminder de gevonden afhankelijkheidsfactoren, bijvoorbeeld door open standaarden of on-premises werking te eisen.</li>
+            <li>Plan het volgende beslismoment bij de contractverlenging.</li>
+          </ul>
+        </div>
+        <div class="card card-yellow">
+          <h3>Gemiddelde relevantie</h3>
+          <p>Soevereiniteit is één criterium naast andere; regel de basis.</p>
+          <ul>
+            <li>Leg in het contract vast dat gegevens in een bruikbaar formaat kunnen worden geëxporteerd en dat eigendomswijzigingen worden gemeld.</li>
+            <li>Neem de afhankelijkheden op in uw risicoregister, zodat ze niet worden vergeten.</li>
+            <li>Overweeg een Europese optie wanneer die verder gelijkwaardig is.</li>
+          </ul>
+        </div>
+        <div class="card card-yellow">
+          <h3>Lage relevantie</h3>
+          <p>Een standaard inkoopproces is meestal voldoende.</p>
+          <ul>
+            <li>Zorg voor goede contracthygiëne: export van gegevens en duidelijke opzeggingsvoorwaarden.</li>
+            <li>Doe de toets opnieuw als de rol van het systeem groeit, bijvoorbeeld wanneer het gevoelige gegevens gaat verwerken.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="mt-1">Zoekt u Europese opties voor een specifiek product? De <a href="alternatives.html#guides">gidsen per onderwerp</a> vergelijken ze voor kantoorsoftware, cloud, endpointbeveiliging, firewalls, identiteit en meer.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="examples" aria-labelledby="examples-title">
+    <div class="container narrow">
+      <h2 id="examples-title">Uitgewerkte voorbeelden</h2>
+      <p>Vier fictieve systemen, beantwoord zoals een organisatie dat zou kunnen doen. De uitkomsten volgen de <a href="#rules">gepubliceerde regels</a>, zodat u ze elk met de tool hierboven kunt controleren.</p>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden">Uitgewerkte voorbeelden van de Toets technologische soevereiniteit</caption>
+          <thead><tr><th scope="col">Systeem</th><th scope="col">Belangfactoren</th><th scope="col">Afhankelijkheidsfactoren</th><th scope="col">Uitkomst</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">EDR met beheer vanuit de cloud bij een regionaal waterbedrijf</th><td>5: bedrijfskritisch, gevoelige informatie, kritieke infrastructuur, gevoelig voor storingen, beveiligingsmaatregel</td><td>8: cloudverbinding, kan niet onafhankelijk draaien, geen volledige export, propriëtaire formaten, niet-Europese jurisdictie en moedermaatschappij, exportbeperkingen “weet ik niet”, updatekanaal op afstand</td><td><strong>Strategische technologie</strong>: kritieke infrastructuur, bedrijfskritisch en 3 of meer afhankelijkheidsfactoren</td></tr>
+            <tr><th scope="row">Identiteitsprovider in de cloud bij een advocatenkantoor</th><td>4: bedrijfskritisch, gevoelige informatie, gevoelig voor storingen, beveiligingsmaatregel</td><td>6: cloudverbinding, kan niet onafhankelijk draaien, export “weet ik niet”, niet-Europese jurisdictie en moedermaatschappij, kanaal op afstand</td><td><strong>Hoge relevantie</strong>: 3 of meer belangfactoren met 2 of meer afhankelijkheidsfactoren</td></tr>
+            <tr><th scope="row">HR-software-as-a-service bij een middelgroot bedrijf</th><td>1: gevoelige informatie</td><td>5: cloudverbinding, kan niet onafhankelijk draaien, open standaarden “weet ik niet”, niet-Europese moedermaatschappij, kanaal op afstand</td><td><strong>Gemiddelde relevantie</strong>: ten minste 1 belangfactor met ten minste 1 afhankelijkheidsfactor</td></tr>
+            <tr><th scope="row">Zelf gehoste opensource-wiki voor interne documentatie</th><td>0</td><td>0: draait onafhankelijk, volledige export, open standaarden, Europese alternatieven, geen toegang op afstand door de leverancier</td><td><strong>Lage relevantie</strong>: geen van de regels is van toepassing</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-1">Merk op dat de identiteitsprovider van het advocatenkantoor op “hoog” blijft, hoewel het een beveiligingsmaatregel is: het kantoor is geen kritieke infrastructuur. Zou een ziekenhuis hetzelfde product gebruiken, dan wordt de uitkomst “strategische technologie”. Het HR-systeem laat zien dat een Europese leverancier die eigendom is van een niet-Europese investeerder toch een afhankelijkheidsfactor oplevert, maar dat één factor op zichzelf een systeem niet strategisch maakt.</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container narrow">
+      <h2 id="faq-title">Vragen en antwoorden</h2>
+      <h3>Leidt een Europese leverancier automatisch tot een lage uitkomst?</h3>
+      <p>Nee. Jurisdictie en moedermaatschappij zijn slechts twee van de negen afhankelijkheidsvragen. Een Europees product dat de cloud van de leverancier vereist, geen gegevens kan exporteren en updates op afstand ontvangt, heeft nog steeds meerdere afhankelijkheidsfactoren, en het belang van het systeem telt even zwaar als de herkomst van de leverancier.</p>
+      <h3>Onze provider slaat de gegevens op in een datacenter in de EU. Is de jurisdictie dan Europees?</h3>
+      <p>Niet per se. De vraag is welk recht van toepassing is op het bedrijf dat uiteindelijk zeggenschap heeft over de dienst. Onder de Amerikaanse CLOUD Act moet een provider die onder Amerikaanse jurisdictie valt bijvoorbeeld voldoen aan Amerikaanse bevelen tot verstrekking van gegevens waarover hij zeggenschap heeft, waar die ook zijn opgeslagen.<a class="cite" href="sources.html#src-us-18-usc-2713" aria-label="Bron 1">1</a> Zie <a href="why-europe.html">waarom hosting in de EU niet hetzelfde is als soevereiniteit</a>.</p>
+      <h3>Hoe beantwoord ik de vragen voor opensourcesoftware?</h3>
+      <p>Beantwoord ze voor de manier waarop u de software daadwerkelijk gebruikt. Open source die u zelf beheert, scoort meestal goed op onafhankelijkheid, export en open standaarden. Bent u voor support, hosting of updates afhankelijk van één bedrijf, beantwoord de leveranciersvragen dan voor dat bedrijf.</p>
+      <h3>Waarom telt “Weet ik niet” als risico?</h3>
+      <p>Omdat een onbekende afhankelijkheid op het slechtst denkbare moment reëel kan blijken. De uitkomst vermeldt elk “Weet ik niet” als open vraag. Door die samen met de leverancier op te helderen, daalt de uitkomst vaak, en de antwoorden zijn bruikbaar bewijs voor uw inkoopdossier.</p>
+      <h3>Kan ik de uitkomst gebruiken in een aanbesteding?</h3>
+      <p>Gebruik haar intern om te bepalen welke criteria een inkoop nodig heeft en hoeveel gewicht ze krijgen, en documenteer die redenering. Publieke inkopers moeten zich bij het vertalen naar eisen nog steeds aan het aanbestedingsrecht houden; zie <a href="procurement.html#public-buyers">wat publieke inkopers wel en niet mogen eisen</a>.</p>
+      <h3>Worden mijn antwoorden opgeslagen?</h3>
+      <p>Nee. De toets draait volledig in uw browser. Niets wat u invoert wordt opgeslagen of ergens naartoe verzonden.</p>
     </div>
   </section>
 </main>

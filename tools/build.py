@@ -47,6 +47,11 @@ PAGES = [
     ("about.html", "0.5"),
     ("firewall-example.html", "0.8"),
 ]
+# Topic guides ("European alternatives to ..."): editorial text per language in guide-*.html, with a comparison
+# table generated from data/companies.json. The list and the companies per guide are in data/guides.json.
+GUIDES: list[dict] = json.loads((ROOT / "data/guides.json").read_text(encoding="utf-8"))["guides"]
+GUIDE_FILES = [g["file"] for g in GUIDES]
+PAGES += [(f, "0.8") for f in GUIDE_FILES]
 # The main navigation is the "nav" map in i18n/en/ui.json; pages not in it are linked from content and footer.
 EXTRA_PAGES = ["404.html"]  # English only: GitHub Pages serves the root 404.html for every missing URL.
 
@@ -470,6 +475,51 @@ def render_companies(companies: list[dict], ui: dict, lang: str) -> str:
 </div>"""
 
 
+def guide_companies(file: str) -> list[dict]:
+    by_id = {c["id"]: c for c in COMPANIES}
+    guide = next(g for g in GUIDES if g["file"] == file)
+    return [by_id[i] for i in guide["companies"] if i in by_id]
+
+
+def render_guide_table(file: str, ui: dict, lang: str) -> str:
+    """Comparison table of the companies of one guide; full profiles stay on the database page."""
+    G, T, V = ui["guides"], ui["companies"], ui["values"]
+    en = ' lang="en"' if lang != DEFAULT_LANG else ""
+    rows = []
+    for c in guide_companies(file):
+        cls = c.get("classification", "mixed")
+        products = "; ".join(c.get("products", [])[:3])
+        rows.append(
+            f'<tr><th scope="row"><a href="alternatives.html#c-{esc(c["id"])}">{esc(c["name"])}</a></th>'
+            f'<td>{esc(ui["countries"].get(c.get("country", ""), c.get("country", "")))}</td>'
+            f'<td><span class="class-badge class-{esc(cls)}">{esc(ui["classifications"][cls])}</span></td>'
+            f'<td{en}>{esc(products)}</td>'
+            f'<td>{esc(V[c.get("openSource")])}</td><td>{esc(V[c.get("onPremises")])}</td><td>{esc(V[c.get("cloud")])}</td></tr>')
+    return f"""<div class="table-wrap">
+  <table class="guide-table">
+    <caption class="visually-hidden">{esc(G['tableCaption'])}</caption>
+    <thead><tr><th scope="col">{esc(G['company'])}</th><th scope="col">{esc(T['country'])}</th><th scope="col">{esc(G['type'])}</th><th scope="col">{esc(G['mainProducts'])}</th><th scope="col">{esc(T['openSource'])}</th><th scope="col">{esc(T['onPremises'])}</th><th scope="col">{esc(T['cloud'])}</th></tr></thead>
+    <tbody>
+      {(chr(10) + '      ').join(rows)}
+    </tbody>
+  </table>
+</div>
+<p class="note">{G['tableNote']}</p>"""
+
+
+def render_guide_cards(seo: dict, lang: str, exclude: str = "") -> str:
+    """Linked cards to the topic guides (overview on the database page, 'more guides' on each guide)."""
+    cards = []
+    for f in GUIDE_FILES:
+        if f == exclude:
+            continue
+        entry = seo.get(lang, {}).get(f) or seo.get(DEFAULT_LANG, {}).get(f) or {}
+        href = f if exists(lang, f) else ("../" if lang != DEFAULT_LANG else "") + f
+        cards.append(f'<a class="card card-accent" href="{href}"><h3>{esc(entry.get("title", f))}</h3>'
+                     f'<p class="text-muted">{esc(entry.get("summary", ""))}</p></a>')
+    return '<div class="grid grid-3">\n' + "\n".join(cards) + "\n</div>"
+
+
 def render_watchlist(items: list[dict], ui: dict, lang: str) -> str:
     W = ui["watchlist"]
     C = ui["countries"]
@@ -610,11 +660,22 @@ def structured_data(text: str, file: str, lang: str, title: str, desc: str, site
             "license": "https://creativecommons.org/licenses/by/4.0/"}
     graph = [org, website, page]
     if file != "index.html":
+        trail = [(ui["nav"]["index.html"], home)]
+        if file in GUIDE_FILES:  # guides sit below the database page
+            trail.append((ui["nav"]["alternatives.html"], page_url(site_url, lang, "alternatives.html")))
+        trail.append((ui["nav"].get(file, title), url))
         crumbs = {"@type": "BreadcrumbList", "itemListElement": [
-            {"@type": "ListItem", "position": 1, "name": ui["nav"]["index.html"], "item": home},
-            {"@type": "ListItem", "position": 2, "name": ui["nav"].get(file, title), "item": url}]}
+            {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(trail, 1)]}
         page["breadcrumb"] = crumbs
         graph.append(crumbs)
+    if file in GUIDE_FILES:
+        items = guide_companies(file)
+        page["mainEntity"] = {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
+            {"@type": "ListItem", "position": i, "item": {
+                "@type": "Organization", "name": c.get("name"), "url": c.get("website"),
+                "address": {"@type": "PostalAddress", "addressCountry": c.get("countryCode")},
+                "description": c.get("description")}}
+            for i, c in enumerate(items, 1)]}
     if dataset is not None:
         graph.append({
             "@type": "Dataset", "@id": url + "#dataset", "name": title, "description": desc, "url": url,
@@ -962,6 +1023,11 @@ def main() -> int:
     global COMPANY_COUNT, COMPANIES, ORG
     COMPANY_COUNT = len(companies)
     COMPANIES = companies
+    known = {c["id"] for c in companies}
+    for g in GUIDES:
+        for i in g["companies"]:
+            if i not in known:
+                errors.append(f"data/guides.json: {g['file']} lists unknown company id '{i}'")
     ORG = {"email": config.get("contactEmail", ""), "sameAs": [repo_url] if repo_url.startswith("https://github.com/") and repo_url != "https://github.com/" else []}
 
     outputs: dict[str, str] = {}
@@ -996,6 +1062,11 @@ def main() -> int:
                 text = replace_block(text, "watchlist", render_watchlist(watchlist, ui, lang), rel)
             if f == "sources.html":
                 text = replace_block(text, "sources", render_sources(sources, ui, lang), rel)
+            if f == "alternatives.html" and "<!-- BEGIN:guides -->" in text:
+                text = replace_block(text, "guides", render_guide_cards(seo, lang), rel)
+            if f in GUIDE_FILES:
+                text = replace_block(text, "guide-companies", render_guide_table(f, ui, lang), rel)
+                text = replace_block(text, "guide-more", render_guide_cards(seo, lang, exclude=f), rel)
             text = re.sub(r"<!-- COUNT:companies -->\d*<!-- /COUNT -->", f"<!-- COUNT:companies -->{len(companies)}<!-- /COUNT -->", text)
             text = re.sub(r"<!-- COUNT:sources -->\d*<!-- /COUNT -->", f"<!-- COUNT:sources -->{len(sources)}<!-- /COUNT -->", text)
             if f == "404.html":

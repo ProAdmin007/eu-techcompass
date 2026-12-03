@@ -33,10 +33,10 @@
 <meta property="og:image" content="https://eu-techcompass.eu/assets/img/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/css/style.css?v=f4d1705373">
+<link rel="stylesheet" href="../assets/css/style.css?v=a7af8a9565">
 <script src="../assets/js/i18n/en.js?v=b578824f02"></script>
 <script src="../assets/js/i18n/fr.js?v=2b33acde83"></script>
-<script src="../assets/js/main.js?v=bd6cc97a81"></script>
+<script src="../assets/js/main.js?v=e5763f5b47"></script>
 <script src="../assets/js/sovereignty.js?v=ca2491a58c" defer></script>
 <!-- BEGIN:3p -->
 <script data-detect-404="true" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
@@ -77,6 +77,13 @@
       <p class="eyebrow">Outil interactif</p>
       <h1 id="page-title">Évaluation de la souveraineté technologique</h1>
       <p class="lead">Répondez à 15 questions sur un système précis, comme votre plateforme EDR, votre fournisseur d’identité ou votre historian SCADA. Vous obtenez une classification et une explication de la manière dont elle a été établie.</p>
+      <ul class="toc" aria-label="Sur cette page">
+        <li><a href="#assessment">Commencer l’évaluation</a></li>
+        <li><a href="#rules">Fonctionnement</a></li>
+        <li><a href="#outcomes">Que faire du résultat</a></li>
+        <li><a href="#examples">Exemples commentés</a></li>
+        <li><a href="#faq">Questions et réponses</a></li>
+      </ul>
     </div>
   </section>
 
@@ -264,6 +271,93 @@
         <li>L’outil n’évalue ni la sécurité technique, ni la qualité, ni le coût. Ces critères restent essentiels.</li>
         <li>Utilisez le résultat pour décider de <em>l’attention à accorder</em> à la souveraineté, puis faites le travail avec la <a href="procurement.html#checklist">liste de contrôle pour les achats</a>.</li>
       </ul>
+    </div>
+  </section>
+
+  <section class="section" id="outcomes" aria-labelledby="outcomes-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="outcomes-title">Que faire du résultat</h2>
+        <p class="lead">La classification indique l’effort que mérite la souveraineté pour ce système. Voici les étapes que nous suggérons pour chaque niveau ; adaptez-les à votre organisation et à vos règles d’achat.</p>
+      </div>
+      <div class="grid grid-2x2">
+        <div class="card card-accent">
+          <h3>Technologie stratégique</h3>
+          <p>Traitez ce choix comme une décision de direction, et pas seulement comme un achat informatique.</p>
+          <ul>
+            <li>Faites de la maîtrise une exigence impérative : fonctionnement sans le cloud du fournisseur, export complet des données et de la configuration, et clauses de changement de contrôle.</li>
+            <li>Rédigez un plan de sortie avant de signer, et testez-en les parties critiques.</li>
+            <li>Évitez de concentrer l’identité, les terminaux, la messagerie et le cloud chez un seul fournisseur.</li>
+            <li>Réexaminez le fournisseur chaque année et à chaque changement de propriété.</li>
+          </ul>
+        </div>
+        <div class="card card-accent">
+          <h3>Pertinence élevée</h3>
+          <p>Donnez à la souveraineté un poids clair et documenté dans l’évaluation.</p>
+          <ul>
+            <li>Posez à chaque fournisseur les questions de la <a href="procurement.html#checklist">liste de contrôle pour les achats</a> et comparez les réponses.</li>
+            <li>Invitez des fournisseurs européens à soumissionner, et consignez les raisons pour lesquelles ils ont été retenus ou non.</li>
+            <li>Réduisez les facteurs de dépendance identifiés, par exemple en exigeant des standards ouverts ou une exploitation sur site.</li>
+            <li>Prévoyez le prochain point de décision au renouvellement du contrat.</li>
+          </ul>
+        </div>
+        <div class="card card-yellow">
+          <h3>Pertinence moyenne</h3>
+          <p>La souveraineté est un critère parmi d’autres ; assurez l’essentiel.</p>
+          <ul>
+            <li>Garantissez dans le contrat l’export des données dans un format exploitable et la notification des changements de propriété.</li>
+            <li>Inscrivez les dépendances dans votre registre des risques pour qu’elles ne tombent pas dans l’oubli.</li>
+            <li>Envisagez une option européenne lorsqu’elle est équivalente par ailleurs.</li>
+          </ul>
+        </div>
+        <div class="card card-yellow">
+          <h3>Pertinence faible</h3>
+          <p>Une procédure d’achat classique suffit généralement.</p>
+          <ul>
+            <li>Respectez les bonnes pratiques contractuelles : export des données, conditions de résiliation claires.</li>
+            <li>Refaites l’évaluation si le rôle du système s’accroît, par exemple lorsqu’il commence à traiter des données sensibles.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="mt-1">Vous cherchez des options européennes pour un produit précis ? Les <a href="alternatives.html#guides">guides thématiques</a> les comparent pour les suites bureautiques, le cloud, la sécurité des terminaux, les pare-feu, l’identité et plus encore.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="examples" aria-labelledby="examples-title">
+    <div class="container narrow">
+      <h2 id="examples-title">Exemples commentés</h2>
+      <p>Quatre systèmes fictifs, avec les réponses qu’une organisation pourrait donner. Les résultats découlent des <a href="#rules">règles publiées</a> : vous pouvez donc vérifier chacun d’eux avec l’outil ci-dessus.</p>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden">Exemples commentés de l’Évaluation de la souveraineté technologique</caption>
+          <thead><tr><th scope="col">Système</th><th scope="col">Facteurs d’importance</th><th scope="col">Facteurs de dépendance</th><th scope="col">Résultat</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">EDR géré dans le cloud chez un distributeur d’eau régional</th><td>5 : critique pour l’activité, informations sensibles, infrastructure critique, sensible aux pannes, mesure de sécurité</td><td>8 : accès au cloud, ne peut pas fonctionner indépendamment, pas d’export complet, formats propriétaires, juridiction et société mère hors d’Europe, restrictions à l’exportation « Je ne sais pas », canal de mise à jour à distance</td><td><strong>Technologie stratégique</strong> : infrastructure critique, critique pour l’activité et au moins 3 facteurs de dépendance</td></tr>
+            <tr><th scope="row">Fournisseur d’identité dans le cloud chez un cabinet d’avocats</th><td>4 : critique pour l’activité, informations sensibles, sensible aux pannes, mesure de sécurité</td><td>6 : accès au cloud, ne peut pas fonctionner indépendamment, export « Je ne sais pas », juridiction et société mère hors d’Europe, canal à distance</td><td><strong>Pertinence élevée</strong> : au moins 3 facteurs d’importance avec au moins 2 facteurs de dépendance</td></tr>
+            <tr><th scope="row">Logiciel RH en SaaS dans une entreprise de taille moyenne</th><td>1 : informations sensibles</td><td>5 : accès au cloud, ne peut pas fonctionner indépendamment, standards ouverts « Je ne sais pas », société mère hors d’Europe, canal à distance</td><td><strong>Pertinence moyenne</strong> : au moins 1 facteur d’importance avec au moins 1 facteur de dépendance</td></tr>
+            <tr><th scope="row">Wiki open source auto-hébergé pour la documentation interne</th><td>0</td><td>0 : fonctionne indépendamment, export complet, standards ouverts, alternatives européennes, aucun accès à distance du fournisseur</td><td><strong>Pertinence faible</strong> : aucune des règles ne s’applique</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-1">Notez que le fournisseur d’identité du cabinet d’avocats reste en pertinence « élevée » bien qu’il s’agisse d’une mesure de sécurité : le cabinet ne fait pas partie d’une infrastructure critique. Si le même produit était utilisé par un hôpital, le résultat deviendrait « technologie stratégique ». Le système RH montre qu’un fournisseur européen détenu par un investisseur non européen ajoute tout de même un facteur de dépendance, mais qu’un seul facteur ne suffit pas à rendre un système stratégique.</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container narrow">
+      <h2 id="faq-title">Questions et réponses</h2>
+      <h3>Un fournisseur européen conduit-il automatiquement à un résultat faible ?</h3>
+      <p>Non. La juridiction et la société mère ne représentent que deux des neuf questions de dépendance. Un produit européen qui exige le cloud du fournisseur, ne permet pas d’exporter les données et reçoit des mises à jour à distance présente tout de même plusieurs facteurs de dépendance, et l’importance du système compte autant que l’origine du fournisseur.</p>
+      <h3>Notre fournisseur stocke les données dans un centre de données de l’UE. La juridiction est-elle alors européenne ?</h3>
+      <p>Pas nécessairement. La question est de savoir quel droit s’applique à l’entreprise qui contrôle le service en dernier ressort. En vertu du CLOUD Act américain, par exemple, un fournisseur soumis à la juridiction américaine doit se conformer aux injonctions de divulgation américaines pour les données qu’il contrôle, où qu’elles soient stockées.<a class="cite" href="sources.html#src-us-18-usc-2713" aria-label="Source 1">1</a> Voir <a href="why-europe.html">pourquoi un hébergement dans l’UE n’équivaut pas à la souveraineté</a>.</p>
+      <h3>Comment répondre aux questions pour un logiciel open source ?</h3>
+      <p>Répondez-y en fonction de la manière dont vous l’exploitez réellement. Un logiciel open source que vous exploitez vous-même obtient généralement de bons résultats en matière d’indépendance, d’export et de standards ouverts. Si vous dépendez d’une seule entreprise pour le support, l’hébergement ou les mises à jour, répondez aux questions sur le fournisseur pour cette entreprise.</p>
+      <h3>Pourquoi « Je ne sais pas » compte-t-il comme un risque ?</h3>
+      <p>Parce qu’une dépendance inconnue peut se révéler bien réelle au pire moment. Le résultat liste chaque « Je ne sais pas » comme une question ouverte. Les éclaircir avec le fournisseur fait souvent baisser le résultat, et les réponses constituent des éléments utiles pour votre dossier d’achat.</p>
+      <h3>Puis-je utiliser le résultat dans un appel d’offres ?</h3>
+      <p>Utilisez-le en interne pour décider des critères dont un achat a besoin et du poids à leur donner, et documentez ce raisonnement. Les acheteurs publics doivent toujours respecter le droit des marchés publics lorsqu’ils le traduisent en exigences ; voir <a href="procurement.html#public-buyers">ce que les acheteurs publics peuvent exiger, et ce qu’ils ne peuvent pas exiger</a>.</p>
+      <h3>Mes réponses sont-elles enregistrées ?</h3>
+      <p>Non. L’évaluation s’exécute entièrement dans votre navigateur. Rien de ce que vous saisissez n’est enregistré ni envoyé où que ce soit.</p>
     </div>
   </section>
 </main>

@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alternatives européennes à VMware vSphere | EU Tech Compass</title>
+<meta name="description" content="Alternatives européennes à VMware vSphere et Hyper-V : Proxmox, XCP-ng, OpenStack et Kubernetes comparés, avec étapes de migration et points à tester.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://queue.simpleanalyticscdn.com; style-src 'self'; script-src 'self' https://scripts.simpleanalyticscdn.com https://queue.simpleanalyticscdn.com; connect-src 'self' https://scripts.simpleanalyticscdn.com https://queue.simpleanalyticscdn.com; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#003399">
+<link rel="canonical" href="https://eu-techcompass.eu/fr/guide-vmware.html">
+<meta name="google-adsense-account" content="ca-pub-1409938663369323">
+<link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/guide-vmware.html">
+<link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/guide-vmware.html">
+<link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/guide-vmware.html">
+<link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/guide-vmware.html">
+<link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/guide-vmware.html">
+<link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/guide-vmware.html">
+<link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/guide-vmware.html">
+<link rel="alternate" hreflang="x-default" href="https://eu-techcompass.eu/guide-vmware.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:site_name" content="EU Tech Compass">
+<meta property="og:title" content="Alternatives européennes à VMware vSphere">
+<meta property="og:description" content="Alternatives européennes à VMware vSphere et Hyper-V : Proxmox, XCP-ng, OpenStack et Kubernetes comparés, avec étapes de migration et points à tester.">
+<meta property="og:url" content="https://eu-techcompass.eu/fr/guide-vmware.html">
+<meta property="og:image" content="https://eu-techcompass.eu/assets/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css?v=a7af8a9565">
+<script src="../assets/js/i18n/en.js?v=b578824f02"></script>
+<script src="../assets/js/i18n/fr.js?v=2b33acde83"></script>
+<script src="../assets/js/main.js?v=e5763f5b47"></script>
+<!-- BEGIN:3p -->
+<script data-detect-404="true" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+<!-- END:3p -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://eu-techcompass.eu/#organization","name":"EU Tech Compass","url":"https://eu-techcompass.eu/","logo":"https://eu-techcompass.eu/assets/img/og-image.png","slogan":"Choose European Tech","email":"info@eu-techcompass.eu","sameAs":["https://github.com/ProAdmin007/eu-techcompass"]},{"@type":"WebSite","@id":"https://eu-techcompass.eu/#website","url":"https://eu-techcompass.eu/","name":"EU Tech Compass","inLanguage":["en","de","fr","es","it","pl","nl"],"publisher":{"@id":"https://eu-techcompass.eu/#organization"}},{"@type":"WebPage","@id":"https://eu-techcompass.eu/fr/guide-vmware.html#webpage","url":"https://eu-techcompass.eu/fr/guide-vmware.html","name":"Alternatives européennes à VMware vSphere","description":"Alternatives européennes à VMware vSphere et Hyper-V : Proxmox, XCP-ng, OpenStack et Kubernetes comparés, avec étapes de migration et points à tester.","inLanguage":"fr","isPartOf":{"@id":"https://eu-techcompass.eu/#website"},"publisher":{"@id":"https://eu-techcompass.eu/#organization"},"license":"https://creativecommons.org/licenses/by/4.0/","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://eu-techcompass.eu/fr/"},{"@type":"ListItem","position":2,"name":"Alternatives","item":"https://eu-techcompass.eu/fr/alternatives.html"},{"@type":"ListItem","position":3,"name":"Alternatives européennes à VMware vSphere","item":"https://eu-techcompass.eu/fr/guide-vmware.html"}]},"mainEntity":{"@type":"ItemList","numberOfItems":7,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Organization","name":"Proxmox Server Solutions","url":"https://www.proxmox.com","address":{"@type":"PostalAddress","addressCountry":"AT"},"description":"Develops open-source virtualisation, backup and email security software, sold with optional enterprise support subscriptions."}},{"@type":"ListItem","position":2,"item":{"@type":"Organization","name":"Vates (XCP-ng / Xen Orchestra)","url":"https://vates.tech","address":{"@type":"PostalAddress","addressCountry":"FR"},"description":"Develops the XCP-ng hypervisor and Xen Orchestra management and backup platform, marketed together as Vates VMS."}},{"@type":"ListItem","position":3,"item":{"@type":"Organization","name":"Canonical (Ubuntu)","url":"https://canonical.com","address":{"@type":"PostalAddress","addressCountry":"GB"},"description":"Publishes Ubuntu, a widely used Linux distribution for servers, desktops, cloud and IoT, and sells support and infrastructure software such as OpenStack, Kubernetes and MAAS."}},{"@type":"ListItem","position":4,"item":{"@type":"Organization","name":"SUSE","url":"https://www.suse.com","address":{"@type":"PostalAddress","addressCountry":"LU"},"description":"Develops enterprise Linux distributions and open-source infrastructure software for Kubernetes management, edge and security."}},{"@type":"ListItem","position":5,"item":{"@type":"Organization","name":"Kubermatic","url":"https://www.kubermatic.com","address":{"@type":"PostalAddress","addressCountry":"DE"},"description":"Develops an open-source platform for automating the deployment and operation of many Kubernetes clusters across clouds, on-premises and edge."}},{"@type":"ListItem","position":6,"item":{"@type":"Organization","name":"OVHcloud","url":"https://www.ovhcloud.com","address":{"@type":"PostalAddress","addressCountry":"FR"},"description":"Operates public cloud, private cloud, bare-metal servers and web hosting from its own data centres, mainly in Europe, with SecNumCloud-qualified offerings for regulated workloads."}},{"@type":"ListItem","position":7,"item":{"@type":"Organization","name":"plusserver","url":"https://www.plusserver.com","address":{"@type":"PostalAddress","addressCountry":"DE"},"description":"Provides managed hosting, private cloud and the OpenStack-based pluscloud open sovereign cloud from data centres in Germany."}}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://eu-techcompass.eu/fr/"},{"@type":"ListItem","position":2,"name":"Alternatives","item":"https://eu-techcompass.eu/fr/alternatives.html"},{"@type":"ListItem","position":3,"name":"Alternatives européennes à VMware vSphere","item":"https://eu-techcompass.eu/fr/guide-vmware.html"}]}]}</script>
+</head>
+<body>
+<!-- BEGIN:header -->
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+<div class="lang-bar">
+  <div class="container">
+    <nav class="lang-switch" aria-label="Langue"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" class="lang-icon"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><ul><li><a href="../guide-vmware.html" hreflang="en" lang="en" data-lang="en"><span class="lang-code" aria-hidden="true">EN</span><span class="lang-name">English</span></a></li><li><a href="../de/guide-vmware.html" hreflang="de" lang="de" data-lang="de"><span class="lang-code" aria-hidden="true">DE</span><span class="lang-name">Deutsch</span></a></li><li><a href="../fr/guide-vmware.html" hreflang="fr" lang="fr" data-lang="fr" aria-current="true"><span class="lang-code" aria-hidden="true">FR</span><span class="lang-name">Français</span></a></li><li><a href="../es/guide-vmware.html" hreflang="es" lang="es" data-lang="es"><span class="lang-code" aria-hidden="true">ES</span><span class="lang-name">Español</span></a></li><li><a href="../it/guide-vmware.html" hreflang="it" lang="it" data-lang="it"><span class="lang-code" aria-hidden="true">IT</span><span class="lang-name">Italiano</span></a></li><li><a href="../pl/guide-vmware.html" hreflang="pl" lang="pl" data-lang="pl"><span class="lang-code" aria-hidden="true">PL</span><span class="lang-name">Polski</span></a></li><li><a href="../nl/guide-vmware.html" hreflang="nl" lang="nl" data-lang="nl"><span class="lang-code" aria-hidden="true">NL</span><span class="lang-name">Nederlands</span></a></li></ul></nav>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9" fill="#003399"/><circle cx="32.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="32.50" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="7.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="13.75" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="7.50" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="13.75" r="1.9" fill="#FFCC00"/><path d="M20 12.5l6 2.4v4.6c0 4-2.6 6.9-6 8-3.4-1.1-6-4-6-8v-4.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg><span>EU Tech Compass<small>Choose European Tech</small></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-icon" aria-hidden="true"></span>Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="why-europe.html">Pourquoi l’Europe</a></li>
+        <li><a href="cybersecurity.html">Cybersécurité</a></li>
+        <li><a href="alternatives.html">Alternatives</a></li>
+        <li><a href="procurement.html">Achats</a></li>
+        <li><a href="sovereignty.html">Test de souveraineté</a></li>
+        <li><a href="sources.html">Sources</a></li>
+        <li><a href="about.html">À propos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<!-- END:header -->
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="container">
+      <p class="eyebrow"><a href="alternatives.html#guides">Guides</a></p>
+      <h1 id="page-title">Alternatives européennes à VMware vSphere et Microsoft Hyper-V</h1>
+      <p class="lead">La plateforme de virtualisation porte la quasi-totalité des charges de travail serveur. Ce guide compare les hyperviseurs européens, les logiciels de cloud privé et les plateformes Kubernetes, et explique comment migrer sans longue interruption.</p>
+      <ul class="toc" aria-label="Sur cette page">
+        <li><a href="#why">Pourquoi c’est important</a></li>
+        <li><a href="#compare">Ce qu’il faut comparer</a></li>
+        <li><a href="#options">Options européennes</a></li>
+        <li><a href="#switching">Comment migrer</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="why" aria-labelledby="why-title">
+    <div class="container narrow">
+      <h2 id="why-title">Pourquoi ce choix est important</h2>
+<p>L’hyperviseur se trouve sous chaque serveur virtuel : ses licences, son support et sa feuille de route concernent donc tout le centre de données. En changer est un projet lourd, et c’est précisément pourquoi ce choix mérite d’être examiné avant le prochain renouvellement plutôt qu’après.</p>
+<p>Les hyperviseurs et les solutions de cloud privé open source réduisent la dépendance aux décisions de licence d’un seul éditeur : le logiciel reste utilisable sans abonnement, tandis qu’un support commercial est proposé par des entreprises européennes. Des options de sortie comme l’export des données, les standards ouverts et le séquestre devraient figurer dans chaque contrat ; voir la <a href="procurement.html#checklist">liste de contrôle pour les achats</a>.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="compare-title">Ce qu’il faut comparer</h2>
+        <p class="lead">La souveraineté est un critère parmi d’autres. La sécurité, les fonctionnalités, le coût et le support restent déterminants pour savoir si un produit convient.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card"><h3>Hyperviseur et maturité</h3><p>Les plateformes basées sur KVM et Xen sont largement déployées. Vérifiez le clustering, la migration à chaud, la haute disponibilité et la taille de la communauté d’utilisateurs.</p></div>
+        <div class="card"><h3>Administration</h3><p>Interface web, API, contrôle d’accès basé sur les rôles et prise en charge de l’automatisation (par exemple Ansible ou Terraform).</p></div>
+        <div class="card"><h3>Stockage et réseau</h3><p>Prise en charge de votre stockage (local, NFS, iSCSI, Ceph) et du réseau défini par logiciel (SDN).</p></div>
+        <div class="card"><h3>Intégration de la sauvegarde</h3><p>Sauvegarde intégrée ou prise en charge de votre produit de sauvegarde, y compris les sauvegardes incrémentielles et cohérentes au niveau applicatif.</p></div>
+        <div class="card"><h3>Outils de migration</h3><p>Outils d’import des machines virtuelles existantes, et durée d’interruption nécessaire pour chaque import.</p></div>
+        <div class="card"><h3>Support</h3><p>Abonnements entreprise, délais de réponse et partenaires locaux capables d’exploiter la plateforme avec vous.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="options" aria-labelledby="options-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="options-title">Les options européennes comparées</h2>
+        <p class="lead">Une sélection issue de la base de données. Chaque nom renvoie au profil complet, avec les informations sur la propriété et les sources.</p>
+      </div>
+<!-- BEGIN:guide-companies -->
+<div class="table-wrap">
+  <table class="guide-table">
+    <caption class="visually-hidden">Les options européennes comparées : pays, type de propriété, principaux produits et déploiement</caption>
+    <thead><tr><th scope="col">Entreprise</th><th scope="col">Pays</th><th scope="col">Type de propriété</th><th scope="col">Principaux produits</th><th scope="col">Open source</th><th scope="col">Sur site</th><th scope="col">Cloud</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><a href="alternatives.html#c-proxmox">Proxmox Server Solutions</a></th><td>Autriche</td><td><span class="class-badge class-eu-hq">Siège dans l’UE/EEE</span></td><td lang="en">Proxmox Virtual Environment; Proxmox Backup Server; Proxmox Mail Gateway</td><td>Oui</td><td>Oui</td><td>Non</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-vates">Vates (XCP-ng / Xen Orchestra)</a></th><td>France</td><td><span class="class-badge class-eu-hq">Siège dans l’UE/EEE</span></td><td lang="en">XCP-ng; Xen Orchestra; Vates VMS</td><td>Oui</td><td>Oui</td><td>Non</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-canonical">Canonical (Ubuntu)</a></th><td>Royaume-Uni</td><td><span class="class-badge class-european-hq">Siège en Europe (hors UE)</span></td><td lang="en">Ubuntu; Ubuntu Pro; Canonical OpenStack</td><td>Oui</td><td>Oui</td><td>En option</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-suse">SUSE</a></th><td>Luxembourg</td><td><span class="class-badge class-eu-hq">Siège dans l’UE/EEE</span></td><td lang="en">SUSE Linux Enterprise Server; openSUSE (community); Rancher Prime</td><td>Oui</td><td>Oui</td><td>En option</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-kubermatic">Kubermatic</a></th><td>Allemagne</td><td><span class="class-badge class-eu-hq">Siège dans l’UE/EEE</span></td><td lang="en">Kubermatic Kubernetes Platform (KKP); KubeOne; Kubermatic Developer Platform</td><td>Oui</td><td>Oui</td><td>En option</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-ovhcloud">OVHcloud</a></th><td>France</td><td><span class="class-badge class-eu-hq">Siège dans l’UE/EEE</span></td><td lang="en">Public Cloud; Hosted Private Cloud; Bare Metal servers</td><td>Non</td><td>Non</td><td>Oui</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-plusserver">plusserver</a></th><td>Allemagne</td><td><span class="class-badge class-european-subsidiary">Membre d’un groupe européen</span></td><td lang="en">pluscloud open; pluscloud VMware; Managed hosting</td><td>Non</td><td>Non</td><td>Oui</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="note">Généré à partir de la <a href="alternatives.html">base de données des alternatives européennes</a>. Sélectionnez le nom d’une entreprise pour afficher son profil complet, avec les informations sur la propriété et les sources. Figurer dans la liste ne constitue pas une recommandation : vérifiez toujours vous-même la propriété actuelle et l’adéquation.</p>
+<!-- END:guide-companies -->
+      <div class="narrow mt-2">
+        <h3 id="differences">Ce qui distingue les options</h3>
+<p><strong>Hyperviseurs.</strong> <a href="alternatives.html#c-proxmox">Proxmox</a> (Autriche) développe des logiciels open source de virtualisation, de sauvegarde et de sécurité de la messagerie, avec des abonnements de support entreprise optionnels. <a href="alternatives.html#c-vates">Vates</a> (France) développe l’hyperviseur XCP-ng et la plateforme d’administration et de sauvegarde Xen Orchestra, commercialisés ensemble sous le nom de Vates VMS.</p>
+<p><strong>Cloud privé et Kubernetes.</strong> <a href="alternatives.html#c-canonical">Canonical</a> (Ubuntu) commercialise OpenStack, Kubernetes et MAAS pour bâtir un cloud privé. <a href="alternatives.html#c-suse">SUSE</a> (Luxembourg, détenu par des fonds EQT) fournit Linux pour l’entreprise et la gestion de Kubernetes. <a href="alternatives.html#c-kubermatic">Kubermatic</a> (Allemagne) automatise l’exploitation de nombreux clusters Kubernetes dans le cloud, sur site et en périphérie (edge). Les conteneurs ne remplacent pas directement les machines virtuelles, mais les nouvelles applications y trouvent souvent mieux leur place.</p>
+<p><strong>Cloud privé managé.</strong> Si vous préférez ne pas exploiter la plateforme vous-même, <a href="alternatives.html#c-ovhcloud">OVHcloud</a> propose un cloud privé hébergé et <a href="alternatives.html#c-plusserver">plusserver</a> un hébergement managé ainsi que pluscloud open, basé sur OpenStack.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="switching" aria-labelledby="switching-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="switching-title">Comment migrer : une démarche pratique</h2>
+        <p class="lead">Profitez des moments opportuns, comme les nouveaux achats et les renouvellements de contrats. Évitez de remplacer des systèmes qui fonctionnent sans raison sérieuse.</p>
+      </div>
+      <div class="dep-map dep-map-3">
+        <div class="dep-step"><strong>Inventorier les charges de travail</strong><span>Recensez les machines virtuelles, leurs systèmes d’exploitation, leurs dépendances, leur stockage et leur tolérance aux interruptions.</span></div>
+        <div class="dep-step"><strong>Monter un cluster de test</strong><span>Reproduisez votre configuration de stockage, de réseau et de sauvegarde sur la nouvelle plateforme avant toute migration.</span></div>
+        <div class="dep-step"><strong>Migrer d’abord les machines à faible risque</strong><span>Testez le processus d’import, les pilotes et les performances sur des serveurs non critiques.</span></div>
+        <div class="dep-step"><strong>Planifier les fenêtres de maintenance</strong><span>Regroupez les machines interdépendantes et convenez des interruptions avec les responsables des applications.</span></div>
+        <div class="dep-step"><strong>Rétablir l’exploitation</strong><span>Supervision, sauvegarde, application des correctifs et documentation doivent fonctionner sur la nouvelle plateforme avant de basculer la production.</span></div>
+        <div class="dep-step"><strong>Décommissionner</strong><span>Ne supprimez l’ancien cluster qu’après un test complet de sauvegarde et de restauration sur le nouveau.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="next" aria-labelledby="next-title">
+    <div class="container">
+      <div class="callout">
+        <span class="callout-title" id="next-title">Avant de décider</span>
+        <p>Utilisez l’<a href="sovereignty.html">évaluation de souveraineté</a> pour déterminer le poids à accorder à la souveraineté pour ce système, et la <a href="procurement.html#checklist">liste de contrôle pour les achats</a> pour poser aux fournisseurs les bonnes questions sur la propriété, la juridiction, l’exploitabilité et la sortie.</p>
+      </div>
+      <h2 class="mt-2" id="more-guides">Autres guides</h2>
+<!-- BEGIN:guide-more -->
+<div class="grid grid-3">
+<a class="card card-accent" href="guide-microsoft-365.html"><h3>Alternatives européennes à Microsoft 365</h3><p class="text-muted">Bureautique, messagerie, fichiers et chat : suites intégrées, briques auto-hébergées et environnements de travail hébergés.</p></a>
+<a class="card card-accent" href="guide-teams-slack.html"><h3>Alternatives européennes à Teams et Slack</h3><p class="text-muted">Chat d’équipe, messagerie sécurisée et visioconférence, des standards ouverts à la vidéo auto-hébergée.</p></a>
+<a class="card card-accent" href="guide-cloud-aws-azure.html"><h3>Alternatives européennes à AWS et Azure</h3><p class="text-muted">Cloud public, cloud souverain pour les données réglementées, calcul adapté aux développeurs et stockage S3.</p></a>
+<a class="card card-accent" href="guide-endpoint-security.html"><h3>Alternatives européennes à CrowdStrike</h3><p class="text-muted">Protection des terminaux, EDR/XDR et détection managée par des éditeurs européens.</p></a>
+<a class="card card-accent" href="guide-firewalls.html"><h3>Alternatives européennes à Fortinet, Palo Alto</h3><p class="text-muted">Pare-feu de nouvelle génération, open source, haute assurance et industriels d’éditeurs européens.</p></a>
+<a class="card card-accent" href="guide-siem-soc.html"><h3>Alternatives européennes à Splunk et Sentinel</h3><p class="text-muted">SIEM, détection réseau et services SOC managés qui gardent vos données de sécurité en Europe.</p></a>
+<a class="card card-accent" href="guide-identity-pam.html"><h3>Alternatives européennes à Okta et CyberArk</h3><p class="text-muted">Annuaires, identité client, gestion des accès à privilèges et clés de sécurité matérielles.</p></a>
+<a class="card card-accent" href="guide-vpn-remote-access.html"><h3>VPN, ZTNA et accès à distance européens</h3><p class="text-muted">VPN d’accès distant, accès zero trust, télémaintenance OT et outils d’assistance à distance.</p></a>
+<a class="card card-accent" href="guide-email.html"><h3>Alternatives européennes à Outlook et Gmail</h3><p class="text-muted">Messagerie professionnelle hébergée, e-mail chiffré, serveurs compatibles Exchange et sécurité de la messagerie.</p></a>
+<a class="card card-accent" href="guide-backup.html"><h3>Sauvegarde : options européennes</h3><p class="text-muted">Logiciels de sauvegarde et stockage S3 restaurables sans le cloud ni le serveur de licences d’un éditeur.</p></a>
+<a class="card card-accent" href="guide-file-sharing.html"><h3>Alternatives européennes à Dropbox et OneDrive</h3><p class="text-muted">Synchronisation de fichiers auto-hébergée, partage chiffré de bout en bout et chiffrement pour tout stockage cloud.</p></a>
+</div>
+<!-- END:guide-more -->
+    </div>
+  </section>
+</main>
+
+<!-- BEGIN:footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9" fill="#003399"/><circle cx="32.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="32.50" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="7.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="13.75" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="7.50" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="13.75" r="1.9" fill="#FFCC00"/><path d="M20 12.5l6 2.4v4.6c0 4-2.6 6.9-6 8-3.4-1.1-6-4-6-8v-4.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>EU Tech Compass</p>
+        <p>Une ressource d’information indépendante sur les achats informatiques et de cybersécurité européens et sur la souveraineté numérique, financée par la publicité et les dons.</p>
+        <p>Sans lien avec les institutions de l’Union européenne ni avec aucune des entreprises répertoriées.</p>
+      </div>
+      <div>
+        <h2>Explorer</h2>
+        <ul>
+          <li><a href="why-europe.html">Pourquoi l’Europe</a></li>
+          <li><a href="cybersecurity.html">Cybersécurité</a></li>
+          <li><a href="cybersecurity.html#critical-infrastructure">OT et infrastructures critiques</a></li>
+          <li><a href="alternatives.html">Alternatives européennes</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Outils</h2>
+        <ul>
+          <li><a href="procurement.html#checklist">Liste de contrôle pour les achats</a></li>
+          <li><a href="sovereignty.html">Évaluation de souveraineté</a></li>
+          <li><a href="firewall-example.html">Exemple chiffré : où va votre budget de sécurité</a></li>
+          <li><a href="why-europe.html#myths">Arguments courants</a></li>
+          <li><a href="procurement.html#regulation">Politique et réglementation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Ce site</h2>
+        <ul>
+          <li><a href="about.html">À propos et méthodologie</a></li>
+          <li><a href="sources.html">Sources</a></li>
+          <li><a href="about.html#corrections">Signaler une correction</a></li>
+          <li><a href="about.html#privacy">Confidentialité et cookies</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Textes sous licence CC BY 4.0 · Code sous licence MIT</p>
+      <p>À titre d’information uniquement — ne constitue pas un conseil juridique ni un conseil en matière d’achats.</p>
+      <p>Traduit de l’anglais. En cas de doute, la version anglaise fait foi.</p>
+    </div>
+    <p class="footer-support"><a class="kofi-link" href="https://ko-fi.com/proadmin007"><span aria-hidden="true">☕</span> Soutenir ce site sur Ko-fi</a></p>
+  </div>
+</footer>
+<!-- END:footer -->
+</body>
+</html>

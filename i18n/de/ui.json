@@ -184,5 +184,12 @@
   },
   "ads": {
     "label": "Anzeige"
+  },
+  "guides": {
+    "tableCaption": "Europäische Optionen im Vergleich: Land, Art der Eigentümerschaft, wichtigste Produkte und Bereitstellung",
+    "company": "Unternehmen",
+    "type": "Art der Eigentümerschaft",
+    "mainProducts": "Wichtigste Produkte",
+    "tableNote": "Erstellt aus der <a href=\"alternatives.html\">Datenbank europäischer Alternativen</a>. Wählen Sie einen Unternehmensnamen, um das vollständige Profil mit Angaben zur Eigentümerschaft und zu den Quellen zu sehen. Die Aufnahme ist keine Empfehlung: Prüfen Sie aktuelle Eigentumsverhältnisse und Eignung immer selbst."
   }
 }

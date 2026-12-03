@@ -36,6 +36,66 @@
     "firewall-example.html": {
       "title": "How Much of Your IT Budget Stays in Europe?",
       "description": "secunet vs Fortinet on their 2025 annual reports: of every €100, how much goes to salaries, taxes, development and profit in Europe."
+    },
+    "guide-microsoft-365.html": {
+      "title": "European Alternatives to Microsoft 365",
+      "description": "European alternatives to Microsoft 365 and Google Workspace: what to compare, how openDesk, Nextcloud, LibreOffice and others differ, and how to switch.",
+      "summary": "Office, email, files and chat: integrated suites, self-hosted building blocks and hosted workplaces."
+    },
+    "guide-teams-slack.html": {
+      "title": "European Alternatives to Teams and Slack",
+      "description": "European alternatives to Microsoft Teams, Slack and Zoom: encrypted messengers, open-standard team chat and self-hosted video, compared and explained.",
+      "summary": "Team chat, secure messaging and video meetings, from open standards to self-hosted video."
+    },
+    "guide-cloud-aws-azure.html": {
+      "title": "European Alternatives to AWS and Azure",
+      "description": "European alternatives to AWS, Microsoft Azure and Google Cloud: why an EU region is not sovereignty, what to compare, and how European clouds differ.",
+      "summary": "Public cloud, sovereign cloud for regulated data, developer-friendly compute and S3 storage."
+    },
+    "guide-endpoint-security.html": {
+      "title": "European Alternatives to CrowdStrike",
+      "description": "European EDR and antivirus alternatives to CrowdStrike, Microsoft Defender and SentinelOne: what to compare, how vendors differ and how to switch safely.",
+      "summary": "Endpoint protection, EDR/XDR and managed detection from European vendors."
+    },
+    "guide-firewalls.html": {
+      "title": "European Alternatives to Fortinet and Palo Alto",
+      "description": "European firewall alternatives to Fortinet, Palo Alto Networks and Cisco: licensing, management, certification and how OPNsense, Stormshield and others differ.",
+      "summary": "Next-generation, open-source, high-assurance and industrial firewalls from European vendors."
+    },
+    "guide-siem-soc.html": {
+      "title": "European Alternatives to Splunk and Sentinel",
+      "description": "European SIEM, NDR and SOC alternatives to Splunk and Microsoft Sentinel: what to compare, how Sekoia, guardsix, Elastic and others differ, and how to migrate.",
+      "summary": "SIEM, network detection and managed SOC services that keep your security data in Europe."
+    },
+    "guide-identity-pam.html": {
+      "title": "European Alternatives to Okta and CyberArk",
+      "description": "European identity, MFA and privileged access alternatives to Microsoft Entra ID, Okta and CyberArk: standards, deployment options and how vendors differ.",
+      "summary": "Directories, customer identity, privileged access management and hardware security keys."
+    },
+    "guide-vpn-remote-access.html": {
+      "title": "European VPN, ZTNA and Remote Access Tools",
+      "description": "European alternatives for remote-access VPN, zero trust network access and remote support: what to compare and how NCP, NetBird, TeamViewer and others differ.",
+      "summary": "Remote-access VPN, zero trust access, OT remote maintenance and remote support tools."
+    },
+    "guide-email.html": {
+      "title": "European Alternatives to Outlook and Gmail",
+      "description": "European email alternatives to Exchange Online, Outlook and Gmail, plus email security gateways: encryption trade-offs, Outlook compatibility and migration tips.",
+      "summary": "Hosted business email, encrypted mail, Exchange-compatible servers and email security."
+    },
+    "guide-vmware.html": {
+      "title": "European Alternatives to VMware vSphere",
+      "description": "European alternatives to VMware vSphere and Hyper-V: Proxmox, XCP-ng, OpenStack and Kubernetes platforms compared, with migration steps and what to test.",
+      "summary": "Open-source hypervisors, private cloud and Kubernetes platforms for your own data centre."
+    },
+    "guide-backup.html": {
+      "title": "European Backup and Recovery Alternatives",
+      "description": "European backup and recovery alternatives to Veeam, Commvault and hyperscaler backup: restore independence, immutability and how Bareos, SEP and others differ.",
+      "summary": "Backup software and S3 storage you can restore from without a vendor's cloud or licence server."
+    },
+    "guide-file-sharing.html": {
+      "title": "European Alternatives to Dropbox and OneDrive",
+      "description": "European alternatives to Dropbox, OneDrive, SharePoint and Google Drive: self-hosted, end-to-end encrypted and hosted file sharing compared, with migration tips.",
+      "summary": "Self-hosted file sync, end-to-end encrypted sharing and encryption for any cloud storage."
     }
   },
   "de": {
@@ -74,6 +134,66 @@
     "firewall-example.html": {
       "title": "Wie viel Ihres IT-Budgets bleibt in Europa?",
       "description": "secunet und Fortinet im Vergleich ihrer Geschäftsberichte 2025: Wie viel von 100 € fließt in Europa in Gehälter, Steuern, Entwicklung und Gewinn?"
+    },
+    "guide-microsoft-365.html": {
+      "title": "Europäische Alternativen zu Microsoft 365",
+      "description": "Europäische Alternativen zu Microsoft 365 und Google Workspace: worauf es ankommt, wie sich openDesk, Nextcloud, LibreOffice & Co. unterscheiden.",
+      "summary": "Office, E-Mail, Dateien und Chat: integrierte Suiten, selbst betriebene Bausteine und gehostete Arbeitsplätze."
+    },
+    "guide-teams-slack.html": {
+      "title": "Europäische Alternativen zu Teams und Slack",
+      "description": "Europäische Alternativen zu Microsoft Teams, Slack und Zoom: verschlüsselte Messenger, Team-Chat mit offenen Standards und eigenes Video im Vergleich.",
+      "summary": "Team-Chat, sichere Messenger und Videokonferenzen – von offenen Standards bis zum selbst betriebenen Video."
+    },
+    "guide-cloud-aws-azure.html": {
+      "title": "Europäische Alternativen zu AWS und Azure",
+      "description": "Europäische Alternativen zu AWS, Azure und Google Cloud: warum eine EU-Region keine Souveränität ist und wie sich europäische Clouds unterscheiden.",
+      "summary": "Public Cloud, souveräne Cloud für regulierte Daten, entwicklerfreundliche Rechenleistung und S3-Speicher."
+    },
+    "guide-endpoint-security.html": {
+      "title": "Europäische Alternativen zu CrowdStrike",
+      "description": "Europäische EDR- und Virenschutz-Alternativen zu CrowdStrike, Defender und SentinelOne: Vergleichskriterien, Unterschiede und sicherer Wechsel.",
+      "summary": "Endpoint Protection, EDR/XDR und Managed Detection von europäischen Herstellern."
+    },
+    "guide-firewalls.html": {
+      "title": "Europäische Alternativen zu Fortinet, Palo Alto",
+      "description": "Europäische Firewall-Alternativen zu Fortinet, Palo Alto Networks und Cisco: Lizenzen, Verwaltung, Zertifizierung, OPNsense, Stormshield & Co.",
+      "summary": "Next-Generation-, Open-Source-, Hochsicherheits- und Industrie-Firewalls europäischer Hersteller."
+    },
+    "guide-siem-soc.html": {
+      "title": "Europäische Alternativen zu Splunk und Sentinel",
+      "description": "Europäische SIEM-, NDR- und SOC-Alternativen zu Splunk und Microsoft Sentinel: worauf es ankommt, wie sich Sekoia, guardsix, Elastic & Co. unterscheiden.",
+      "summary": "SIEM, Netzwerkerkennung und Managed-SOC-Dienste, die Ihre Sicherheitsdaten in Europa halten."
+    },
+    "guide-identity-pam.html": {
+      "title": "Europäische Alternativen zu Okta und CyberArk",
+      "description": "Europäische Alternativen zu Entra ID, Okta und CyberArk für Identität, MFA und privilegierten Zugriff: Standards, Betriebsmodelle, Unterschiede.",
+      "summary": "Verzeichnisdienste, Kundenidentität, Privileged Access Management und Hardware-Sicherheitsschlüssel."
+    },
+    "guide-vpn-remote-access.html": {
+      "title": "Europäische Tools für VPN, ZTNA und Fernzugriff",
+      "description": "Europäische Alternativen für VPN, Zero Trust Network Access und Fernwartung: worauf es ankommt und wie sich NCP, NetBird, TeamViewer & Co. unterscheiden.",
+      "summary": "Fernzugriffs-VPN, Zero-Trust-Zugriff, OT-Fernwartung und Werkzeuge für die Fernwartung."
+    },
+    "guide-email.html": {
+      "title": "Europäische Alternativen zu Outlook und Gmail",
+      "description": "Europäische E-Mail-Alternativen zu Exchange Online, Outlook und Gmail plus Security-Gateways: Verschlüsselung, Outlook-Kompatibilität, Migration.",
+      "summary": "Geschäftliche E-Mail, verschlüsselte E-Mail, Exchange-kompatible Server und E-Mail-Sicherheit."
+    },
+    "guide-vmware.html": {
+      "title": "Europäische Alternativen zu VMware vSphere",
+      "description": "Europäische Alternativen zu VMware vSphere und Hyper-V: Proxmox, XCP-ng, OpenStack und Kubernetes im Vergleich, mit Migrationsschritten und Tests.",
+      "summary": "Open-Source-Hypervisoren, Private Cloud und Kubernetes-Plattformen für Ihr eigenes Rechenzentrum."
+    },
+    "guide-backup.html": {
+      "title": "Europäische Alternativen für Backup & Recovery",
+      "description": "Europäische Backup-Alternativen zu Veeam, Commvault und Hyperscaler-Backup: unabhängige Wiederherstellung, Unveränderbarkeit, Bareos, SEP & Co.",
+      "summary": "Backup-Software und S3-Speicher, aus denen Sie ohne Cloud oder Lizenzserver des Herstellers wiederherstellen können."
+    },
+    "guide-file-sharing.html": {
+      "title": "Europäische Alternativen zu Dropbox & OneDrive",
+      "description": "Europäische Alternativen zu Dropbox, OneDrive, SharePoint und Google Drive: selbst betrieben, verschlüsselt oder gehostet, mit Migrationstipps.",
+      "summary": "Selbst betriebene Dateisynchronisierung, Ende-zu-Ende-verschlüsseltes Teilen und Verschlüsselung für jeden Cloud-Speicher."
     }
   },
   "fr": {
@@ -112,6 +232,66 @@
     "firewall-example.html": {
       "title": "Quelle part du budget IT reste en Europe ?",
       "description": "secunet et Fortinet selon leurs rapports annuels 2025 : sur 100 €, combien vont aux salaires, impôts, développement et bénéfices en Europe ?"
+    },
+    "guide-microsoft-365.html": {
+      "title": "Alternatives européennes à Microsoft 365",
+      "description": "Alternatives européennes à Microsoft 365 et Google Workspace : quoi comparer, ce qui distingue openDesk, Nextcloud, LibreOffice et autres, et comment migrer.",
+      "summary": "Bureautique, messagerie, fichiers et chat : suites intégrées, briques auto-hébergées et environnements de travail hébergés."
+    },
+    "guide-teams-slack.html": {
+      "title": "Alternatives européennes à Teams et Slack",
+      "description": "Alternatives européennes à Microsoft Teams, Slack et Zoom : messageries chiffrées, chat d’équipe aux standards ouverts et visio auto-hébergée, comparés.",
+      "summary": "Chat d’équipe, messagerie sécurisée et visioconférence, des standards ouverts à la vidéo auto-hébergée."
+    },
+    "guide-cloud-aws-azure.html": {
+      "title": "Alternatives européennes à AWS et Azure",
+      "description": "Alternatives européennes à AWS, Azure et Google Cloud : pourquoi une région UE n’est pas la souveraineté, quoi comparer, ce qui distingue les clouds européens.",
+      "summary": "Cloud public, cloud souverain pour les données réglementées, calcul adapté aux développeurs et stockage S3."
+    },
+    "guide-endpoint-security.html": {
+      "title": "Alternatives européennes à CrowdStrike",
+      "description": "Alternatives européennes EDR et antivirus à CrowdStrike, Microsoft Defender et SentinelOne : quoi comparer, ce qui distingue les éditeurs, comment migrer.",
+      "summary": "Protection des terminaux, EDR/XDR et détection managée par des éditeurs européens."
+    },
+    "guide-firewalls.html": {
+      "title": "Alternatives européennes à Fortinet, Palo Alto",
+      "description": "Pare-feu européens face à Fortinet, Palo Alto Networks et Cisco : licences, administration, certification et ce qui distingue OPNsense, Stormshield et autres.",
+      "summary": "Pare-feu de nouvelle génération, open source, haute assurance et industriels d’éditeurs européens."
+    },
+    "guide-siem-soc.html": {
+      "title": "Alternatives européennes à Splunk et Sentinel",
+      "description": "SIEM, NDR et SOC européens face à Splunk et Microsoft Sentinel : quoi comparer, ce qui distingue Sekoia, guardsix, Elastic et autres, et comment migrer.",
+      "summary": "SIEM, détection réseau et services SOC managés qui gardent vos données de sécurité en Europe."
+    },
+    "guide-identity-pam.html": {
+      "title": "Alternatives européennes à Okta et CyberArk",
+      "description": "Identité, MFA et accès à privilèges européens face à Microsoft Entra ID, Okta et CyberArk : standards, modes de déploiement et différences entre éditeurs.",
+      "summary": "Annuaires, identité client, gestion des accès à privilèges et clés de sécurité matérielles."
+    },
+    "guide-vpn-remote-access.html": {
+      "title": "VPN, ZTNA et accès à distance européens",
+      "description": "Alternatives européennes pour le VPN d’accès distant, le ZTNA et l’assistance à distance : quoi comparer et ce qui distingue NCP, NetBird, TeamViewer et autres.",
+      "summary": "VPN d’accès distant, accès zero trust, télémaintenance OT et outils d’assistance à distance."
+    },
+    "guide-email.html": {
+      "title": "Alternatives européennes à Outlook et Gmail",
+      "description": "Messageries européennes face à Exchange Online, Outlook et Gmail, et sécurité e-mail : compromis du chiffrement, compatibilité Outlook, conseils de migration.",
+      "summary": "Messagerie professionnelle hébergée, e-mail chiffré, serveurs compatibles Exchange et sécurité de la messagerie."
+    },
+    "guide-vmware.html": {
+      "title": "Alternatives européennes à VMware vSphere",
+      "description": "Alternatives européennes à VMware vSphere et Hyper-V : Proxmox, XCP-ng, OpenStack et Kubernetes comparés, avec étapes de migration et points à tester.",
+      "summary": "Hyperviseurs open source, cloud privé et plateformes Kubernetes pour votre propre centre de données."
+    },
+    "guide-backup.html": {
+      "title": "Sauvegarde : options européennes",
+      "description": "Alternatives européennes à Veeam, Commvault et aux sauvegardes des hyperscalers : restauration autonome, immuabilité et différences entre Bareos, SEP et autres.",
+      "summary": "Logiciels de sauvegarde et stockage S3 restaurables sans le cloud ni le serveur de licences d’un éditeur."
+    },
+    "guide-file-sharing.html": {
+      "title": "Alternatives européennes à Dropbox et OneDrive",
+      "description": "Alternatives européennes à Dropbox, OneDrive, SharePoint et Google Drive : partage de fichiers auto-hébergé, chiffré de bout en bout ou hébergé, comparé.",
+      "summary": "Synchronisation de fichiers auto-hébergée, partage chiffré de bout en bout et chiffrement pour tout stockage cloud."
     }
   },
   "es": {
@@ -150,6 +330,66 @@
     "firewall-example.html": {
       "title": "¿Cuánto del presupuesto TI queda en Europa?",
       "description": "secunet frente a Fortinet según sus informes anuales de 2025: de cada 100 €, cuánto va a salarios, impuestos, desarrollo y beneficios en Europa."
+    },
+    "guide-microsoft-365.html": {
+      "title": "Alternativas europeas a Microsoft 365",
+      "description": "Alternativas europeas a Microsoft 365 y Google Workspace: qué comparar, en qué se diferencian openDesk, Nextcloud, LibreOffice y otros, y cómo cambiar.",
+      "summary": "Ofimática, correo, archivos y chat: suites integradas, componentes autoalojados y entornos de trabajo alojados."
+    },
+    "guide-teams-slack.html": {
+      "title": "Alternativas europeas a Teams y Slack",
+      "description": "Alternativas europeas a Microsoft Teams, Slack y Zoom: mensajeros cifrados, chat de equipo con estándares abiertos y vídeo autoalojado, comparados.",
+      "summary": "Chat de equipo, mensajería segura y videoconferencias, desde estándares abiertos hasta vídeo autoalojado."
+    },
+    "guide-cloud-aws-azure.html": {
+      "title": "Alternativas europeas a AWS y Azure",
+      "description": "Alternativas europeas a AWS, Microsoft Azure y Google Cloud: por qué una región de la UE no es soberanía, qué comparar y cómo se diferencian las nubes europeas.",
+      "summary": "Nube pública, nube soberana para datos regulados, computación para desarrolladores y almacenamiento S3."
+    },
+    "guide-endpoint-security.html": {
+      "title": "Alternativas europeas a CrowdStrike",
+      "description": "Alternativas europeas de EDR y antivirus a CrowdStrike, Microsoft Defender y SentinelOne: qué comparar, en qué se diferencian y cómo cambiar con seguridad.",
+      "summary": "Protección de endpoints, EDR/XDR y detección gestionada de fabricantes europeos."
+    },
+    "guide-firewalls.html": {
+      "title": "Alternativas europeas a Fortinet y Palo Alto",
+      "description": "Cortafuegos europeos frente a Fortinet, Palo Alto Networks y Cisco: licencias, gestión, certificación y en qué se diferencian OPNsense, Stormshield y otros.",
+      "summary": "Cortafuegos de nueva generación, de código abierto, de alta seguridad e industriales de fabricantes europeos."
+    },
+    "guide-siem-soc.html": {
+      "title": "Alternativas europeas a Splunk y Sentinel",
+      "description": "Alternativas europeas de SIEM, NDR y SOC a Splunk y Microsoft Sentinel: qué comparar, en qué se diferencian Sekoia, guardsix, Elastic y otros, y cómo migrar.",
+      "summary": "SIEM, detección en red y servicios SOC gestionados que mantienen sus datos de seguridad en Europa."
+    },
+    "guide-identity-pam.html": {
+      "title": "Alternativas europeas a Okta y CyberArk",
+      "description": "Alternativas europeas de identidad, MFA y accesos privilegiados a Microsoft Entra ID, Okta y CyberArk: estándares, opciones de despliegue y diferencias.",
+      "summary": "Directorios, identidad de clientes, gestión de accesos privilegiados y llaves de seguridad físicas."
+    },
+    "guide-vpn-remote-access.html": {
+      "title": "VPN, ZTNA y acceso remoto europeos",
+      "description": "Alternativas europeas de VPN, acceso a la red zero trust y soporte remoto: qué comparar y en qué se diferencian NCP, NetBird, TeamViewer y otros.",
+      "summary": "VPN de acceso remoto, acceso zero trust, mantenimiento remoto de OT y herramientas de soporte remoto."
+    },
+    "guide-email.html": {
+      "title": "Alternativas europeas a Outlook y Gmail",
+      "description": "Alternativas europeas de correo a Exchange Online, Outlook y Gmail, y pasarelas de seguridad: cifrado, compatibilidad con Outlook y consejos de migración.",
+      "summary": "Correo empresarial alojado, correo cifrado, servidores compatibles con Exchange y seguridad del correo."
+    },
+    "guide-vmware.html": {
+      "title": "Alternativas europeas a VMware vSphere",
+      "description": "Alternativas europeas a VMware vSphere y Hyper-V: Proxmox, XCP-ng, OpenStack y plataformas Kubernetes comparados, con pasos de migración y qué probar.",
+      "summary": "Hipervisores de código abierto, nube privada y plataformas Kubernetes para su propio centro de datos."
+    },
+    "guide-backup.html": {
+      "title": "Alternativas europeas de copia de seguridad",
+      "description": "Alternativas europeas a Veeam, Commvault y la copia de los hiperescaladores: restauración independiente, inmutabilidad y diferencias entre Bareos, SEP y otros.",
+      "summary": "Software de copia de seguridad y almacenamiento S3 desde los que restaurar sin la nube ni el servidor de licencias de un fabricante."
+    },
+    "guide-file-sharing.html": {
+      "title": "Alternativas europeas a Dropbox y OneDrive",
+      "description": "Alternativas europeas a Dropbox, OneDrive, SharePoint y Google Drive: soluciones autoalojadas, con cifrado de extremo a extremo y alojadas, y cómo migrar.",
+      "summary": "Sincronización de archivos autoalojada, uso compartido cifrado de extremo a extremo y cifrado para cualquier almacenamiento en la nube."
     }
   },
   "it": {
@@ -188,6 +428,66 @@
     "firewall-example.html": {
       "title": "Quanto del budget IT resta in Europa?",
       "description": "secunet e Fortinet a confronto sui bilanci 2025: di ogni 100 €, quanto va in Europa a stipendi, imposte, sviluppo e utili?"
+    },
+    "guide-microsoft-365.html": {
+      "title": "Alternative europee a Microsoft 365",
+      "description": "Alternative europee a Microsoft 365 e Google Workspace: che cosa confrontare, come differiscono openDesk, Nextcloud, LibreOffice e altri, e come cambiare.",
+      "summary": "Ufficio, email, file e chat: suite integrate, componenti in self-hosting e workplace in hosting."
+    },
+    "guide-teams-slack.html": {
+      "title": "Alternative europee a Teams e Slack",
+      "description": "Alternative europee a Microsoft Teams, Slack e Zoom: messenger cifrati, chat di team su standard aperti e video in self-hosting, a confronto e spiegati.",
+      "summary": "Chat di team, messaggistica sicura e videoconferenze, dagli standard aperti al video in self-hosting."
+    },
+    "guide-cloud-aws-azure.html": {
+      "title": "Alternative europee ad AWS e Azure",
+      "description": "Alternative europee ad AWS, Microsoft Azure e Google Cloud: perché una region UE non è sovranità, che cosa confrontare e come differiscono i cloud europei.",
+      "summary": "Cloud pubblico, cloud sovrano per dati regolamentati, calcolo per sviluppatori e storage S3."
+    },
+    "guide-endpoint-security.html": {
+      "title": "Alternative europee a CrowdStrike",
+      "description": "Alternative europee EDR e antivirus a CrowdStrike, Microsoft Defender e SentinelOne: che cosa confrontare, come differiscono i fornitori e come cambiare.",
+      "summary": "Protezione degli endpoint, EDR/XDR e rilevamento gestito da fornitori europei."
+    },
+    "guide-firewalls.html": {
+      "title": "Alternative europee a Fortinet e Palo Alto",
+      "description": "Firewall europei alternativi a Fortinet, Palo Alto Networks e Cisco: licenze, gestione, certificazioni e come differiscono OPNsense, Stormshield e altri.",
+      "summary": "Firewall di nuova generazione, open source, ad alta affidabilità e industriali di fornitori europei."
+    },
+    "guide-siem-soc.html": {
+      "title": "Alternative europee a Splunk e Sentinel",
+      "description": "Alternative europee SIEM, NDR e SOC a Splunk e Microsoft Sentinel: che cosa confrontare, come differiscono Sekoia, guardsix, Elastic e altri, e come migrare.",
+      "summary": "SIEM, network detection e servizi SOC gestiti che mantengono i dati di sicurezza in Europa."
+    },
+    "guide-identity-pam.html": {
+      "title": "Alternative europee a Okta e CyberArk",
+      "description": "Alternative europee per identità, MFA e accessi privilegiati a Microsoft Entra ID, Okta e CyberArk: standard, installazione e come differiscono i fornitori.",
+      "summary": "Directory, identità dei clienti, gestione degli accessi privilegiati e chiavi di sicurezza hardware."
+    },
+    "guide-vpn-remote-access.html": {
+      "title": "VPN, ZTNA e accesso remoto: soluzioni europee",
+      "description": "Alternative europee per VPN, zero trust network access e assistenza remota: che cosa confrontare e come differiscono NCP, NetBird, TeamViewer e altri.",
+      "summary": "VPN di accesso remoto, accesso zero trust, manutenzione remota OT e strumenti di assistenza remota."
+    },
+    "guide-email.html": {
+      "title": "Alternative europee a Outlook e Gmail",
+      "description": "Alternative europee a Exchange Online, Outlook e Gmail e gateway di sicurezza email: compromessi della cifratura, compatibilità con Outlook e migrazione.",
+      "summary": "Email aziendale in hosting, posta cifrata, server compatibili con Exchange e sicurezza dell’email."
+    },
+    "guide-vmware.html": {
+      "title": "Alternative europee a VMware vSphere",
+      "description": "Alternative europee a VMware vSphere e Hyper-V: Proxmox, XCP-ng, OpenStack e piattaforme Kubernetes a confronto, con passi di migrazione e che cosa testare.",
+      "summary": "Hypervisor open source, cloud privato e piattaforme Kubernetes per il vostro data center."
+    },
+    "guide-backup.html": {
+      "title": "Alternative europee per backup e ripristino",
+      "description": "Alternative europee per backup e ripristino a Veeam, Commvault e ai backup degli hyperscaler: ripristino indipendente, immutabilità, Bareos, SEP e altri.",
+      "summary": "Software di backup e storage S3 da cui ripristinare senza il cloud o il server delle licenze di un fornitore."
+    },
+    "guide-file-sharing.html": {
+      "title": "Alternative europee a Dropbox e OneDrive",
+      "description": "Alternative europee a Dropbox, OneDrive, SharePoint e Google Drive: condivisione file in self-hosting, cifrata end-to-end e in hosting, con consigli.",
+      "summary": "Sincronizzazione dei file in self-hosting, condivisione cifrata end-to-end e cifratura per qualsiasi storage cloud."
     }
   },
   "pl": {
@@ -226,6 +526,66 @@
     "firewall-example.html": {
       "title": "Ile z budżetu IT zostaje w Europie?",
       "description": "secunet i Fortinet według raportów rocznych za 2025 r.: ile ze 100 € trafia w Europie na wynagrodzenia, podatki, rozwój i zysk?"
+    },
+    "guide-microsoft-365.html": {
+      "title": "Europejskie alternatywy dla Microsoft 365",
+      "description": "Europejskie alternatywy dla Microsoft 365 i Google Workspace: co porównać, czym różnią się openDesk, Nextcloud, LibreOffice i inne oraz jak przejść.",
+      "summary": "Dokumenty, poczta, pliki i czat: zintegrowane pakiety, elementy do samodzielnego utrzymania i hostowane środowiska pracy."
+    },
+    "guide-teams-slack.html": {
+      "title": "Europejskie alternatywy dla Teams i Slacka",
+      "description": "Europejskie alternatywy dla Microsoft Teams, Slacka i Zooma: szyfrowane komunikatory, czat oparty na otwartych standardach i wideo do samodzielnego hostingu.",
+      "summary": "Czat zespołowy, bezpieczne komunikatory i wideokonferencje — od otwartych standardów po samodzielnie hostowane wideo."
+    },
+    "guide-cloud-aws-azure.html": {
+      "title": "Europejskie alternatywy dla AWS i Azure",
+      "description": "Europejskie alternatywy dla AWS, Microsoft Azure i Google Cloud: dlaczego region UE to nie suwerenność, co porównać i czym różnią się europejskie chmury.",
+      "summary": "Chmura publiczna, suwerenna chmura dla danych regulowanych, przystępna moc obliczeniowa i pamięć S3."
+    },
+    "guide-endpoint-security.html": {
+      "title": "Europejskie alternatywy dla CrowdStrike",
+      "description": "Europejskie alternatywy EDR i antywirusowe dla CrowdStrike, Microsoft Defender i SentinelOne: co porównać, czym różnią się producenci i jak bezpiecznie przejść.",
+      "summary": "Ochrona punktów końcowych, EDR/XDR i zarządzane wykrywanie od europejskich producentów."
+    },
+    "guide-firewalls.html": {
+      "title": "Europejskie alternatywy: Fortinet, Palo Alto",
+      "description": "Europejskie zapory sieciowe zamiast Fortinet, Palo Alto Networks i Cisco: licencje, zarządzanie, certyfikacja i czym różnią się OPNsense, Stormshield i inne.",
+      "summary": "Zapory nowej generacji, open source, o wysokim poziomie zaufania i przemysłowe od europejskich producentów."
+    },
+    "guide-siem-soc.html": {
+      "title": "Europejskie alternatywy dla Splunk i Sentinel",
+      "description": "Europejskie alternatywy SIEM, NDR i SOC dla Splunk i Microsoft Sentinel: co porównać, czym różnią się Sekoia, guardsix, Elastic i inne oraz jak migrować.",
+      "summary": "SIEM, wykrywanie zagrożeń w sieci i zarządzane usługi SOC, dzięki którym dane bezpieczeństwa zostają w Europie."
+    },
+    "guide-identity-pam.html": {
+      "title": "Europejskie alternatywy dla Okta i CyberArk",
+      "description": "Europejskie alternatywy w zakresie tożsamości, MFA i dostępu uprzywilejowanego dla Entra ID, Okta i CyberArk: standardy, wdrożenie i różnice między dostawcami.",
+      "summary": "Katalogi, tożsamość klientów, zarządzanie dostępem uprzywilejowanym i sprzętowe klucze bezpieczeństwa."
+    },
+    "guide-vpn-remote-access.html": {
+      "title": "Europejskie VPN i dostęp zdalny",
+      "description": "Europejskie alternatywy w zakresie VPN, dostępu zero trust i zdalnej pomocy: co porównać i czym różnią się NCP, NetBird, TeamViewer i inne.",
+      "summary": "VPN do dostępu zdalnego, dostęp zero trust, zdalne serwisowanie OT i narzędzia zdalnej pomocy."
+    },
+    "guide-email.html": {
+      "title": "Europejskie alternatywy dla Outlooka i Gmaila",
+      "description": "Europejskie alternatywy dla Exchange Online, Outlooka i Gmaila oraz bramy bezpieczeństwa poczty: szyfrowanie, zgodność z Outlookiem i wskazówki migracyjne.",
+      "summary": "Hostowana poczta firmowa, poczta szyfrowana, serwery zgodne z Exchange i bezpieczeństwo poczty."
+    },
+    "guide-vmware.html": {
+      "title": "Europejskie alternatywy dla VMware vSphere",
+      "description": "Europejskie alternatywy dla VMware vSphere i Hyper-V: porównanie Proxmox, XCP-ng, OpenStack i platform Kubernetes, z krokami migracji i zakresem testów.",
+      "summary": "Otwartoźródłowe hiperwizory, chmura prywatna i platformy Kubernetes dla własnego centrum danych."
+    },
+    "guide-backup.html": {
+      "title": "Europejskie alternatywy dla kopii zapasowych",
+      "description": "Europejskie alternatywy dla Veeam, Commvault i kopii zapasowych hiperskalerów: niezależne odtwarzanie, niezmienność i czym różnią się Bareos, SEP i inne.",
+      "summary": "Oprogramowanie do kopii zapasowych i pamięć S3, z których odtworzysz dane bez chmury czy serwera licencji producenta."
+    },
+    "guide-file-sharing.html": {
+      "title": "Europejskie alternatywy dla Dropbox i OneDrive",
+      "description": "Europejskie alternatywy dla Dropbox, OneDrive, SharePoint i Google Drive: porównanie rozwiązań do samodzielnego hostingu, szyfrowanych E2E i hostowanych.",
+      "summary": "Samodzielnie hostowana synchronizacja plików, udostępnianie szyfrowane end-to-end i szyfrowanie dowolnej przestrzeni w chmurze."
     }
   },
   "nl": {
@@ -264,6 +624,66 @@
     "firewall-example.html": {
       "title": "Hoeveel van uw IT-budget blijft in Europa?",
       "description": "secunet en Fortinet volgens hun jaarverslagen 2025: hoeveel van elke € 100 gaat in Europa naar salarissen, belastingen, ontwikkeling en winst?"
+    },
+    "guide-microsoft-365.html": {
+      "title": "Europese alternatieven voor Microsoft 365",
+      "description": "Europese alternatieven voor Microsoft 365 en Google Workspace: wat u vergelijkt, hoe openDesk, Nextcloud, LibreOffice en andere verschillen, en hoe u overstapt.",
+      "summary": "Kantoor, e-mail, bestanden en chat: geïntegreerde suites, zelf gehoste bouwstenen en gehoste werkplekken."
+    },
+    "guide-teams-slack.html": {
+      "title": "Europese alternatieven voor Teams en Slack",
+      "description": "Europese alternatieven voor Microsoft Teams, Slack en Zoom: versleutelde messengers, teamchat op open standaarden en zelf gehoste video, vergeleken.",
+      "summary": "Teamchat, beveiligde berichten en videovergaderingen, van open standaarden tot zelf gehoste video."
+    },
+    "guide-cloud-aws-azure.html": {
+      "title": "Europese alternatieven voor AWS en Azure",
+      "description": "Europese alternatieven voor AWS, Azure en Google Cloud: waarom een EU-regio geen soevereiniteit is, wat u vergelijkt en hoe Europese clouds verschillen.",
+      "summary": "Publieke cloud, soevereine cloud voor gereguleerde gegevens, rekenkracht voor ontwikkelaars en S3-opslag."
+    },
+    "guide-endpoint-security.html": {
+      "title": "Europese alternatieven voor CrowdStrike",
+      "description": "Europese EDR- en antivirusalternatieven voor CrowdStrike, Microsoft Defender en SentinelOne: wat u vergelijkt, hoe ze verschillen en hoe u veilig overstapt.",
+      "summary": "Endpointbescherming, EDR/XDR en managed detection van Europese leveranciers."
+    },
+    "guide-firewalls.html": {
+      "title": "Europese alternatieven voor Fortinet, Palo Alto",
+      "description": "Europese firewalls als alternatief voor Fortinet, Palo Alto en Cisco: licenties, beheer, certificering en hoe OPNsense, Stormshield en andere verschillen.",
+      "summary": "Next-generation, opensource-, high-assurance- en industriële firewalls van Europese leveranciers."
+    },
+    "guide-siem-soc.html": {
+      "title": "Europese alternatieven voor Splunk en Sentinel",
+      "description": "Europese SIEM-, NDR- en SOC-alternatieven voor Splunk en Sentinel: wat u vergelijkt, hoe Sekoia, guardsix, Elastic en andere verschillen, en hoe u migreert.",
+      "summary": "SIEM, netwerkdetectie en beheerde SOC-diensten die uw beveiligingsgegevens in Europa houden."
+    },
+    "guide-identity-pam.html": {
+      "title": "Europese alternatieven voor Okta en CyberArk",
+      "description": "Europese alternatieven voor identiteit, MFA en geprivilegieerde toegang naast Entra ID, Okta en CyberArk: standaarden, inzetopties en verschillen.",
+      "summary": "Directories, klantidentiteit, beheer van geprivilegieerde toegang en hardwarebeveiligingssleutels."
+    },
+    "guide-vpn-remote-access.html": {
+      "title": "Europese VPN-, ZTNA- en remote-accesstools",
+      "description": "Europese opties voor remote-access-VPN, zero-trusttoegang en ondersteuning op afstand: wat u vergelijkt en hoe NCP, NetBird, TeamViewer en andere verschillen.",
+      "summary": "Remote-access-VPN, zero-trusttoegang, onderhoud op afstand van OT en tools voor ondersteuning op afstand."
+    },
+    "guide-email.html": {
+      "title": "Europese alternatieven voor Outlook en Gmail",
+      "description": "Europese alternatieven voor Exchange Online, Outlook en Gmail, plus e-mailbeveiliging: versleuteling, Outlook-compatibiliteit en tips voor de migratie.",
+      "summary": "Gehoste zakelijke e-mail, versleutelde mail, Exchange-compatibele servers en e-mailbeveiliging."
+    },
+    "guide-vmware.html": {
+      "title": "Europese alternatieven voor VMware vSphere",
+      "description": "Europese alternatieven voor VMware vSphere en Hyper-V: Proxmox, XCP-ng, OpenStack en Kubernetes vergeleken, met migratiestappen en wat u test.",
+      "summary": "Opensourcehypervisors, private cloud en Kubernetes-platforms voor uw eigen datacenter."
+    },
+    "guide-backup.html": {
+      "title": "Europese alternatieven voor back-up en herstel",
+      "description": "Europese alternatieven voor Veeam, Commvault en hyperscaler-back-up: onafhankelijk herstellen, onveranderbaarheid en hoe Bareos, SEP en andere verschillen.",
+      "summary": "Back-upsoftware en S3-opslag waaruit u kunt herstellen zonder cloud of licentieserver van een leverancier."
+    },
+    "guide-file-sharing.html": {
+      "title": "Europese alternatieven voor Dropbox en OneDrive",
+      "description": "Europese alternatieven voor Dropbox, OneDrive, SharePoint en Google Drive: zelf gehost, end-to-end versleuteld en gehost delen vergeleken, met migratietips.",
+      "summary": "Zelf gehoste bestandssynchronisatie, end-to-end versleuteld delen en versleuteling voor elke cloudopslag."
     }
   }
 }

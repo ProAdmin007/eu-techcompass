@@ -184,5 +184,12 @@
   },
   "ads": {
     "label": "Reklama"
+  },
+  "guides": {
+    "tableCaption": "Porównanie opcji europejskich: kraj, rodzaj własności, główne produkty i sposób wdrożenia",
+    "company": "Firma",
+    "type": "Rodzaj własności",
+    "mainProducts": "Główne produkty",
+    "tableNote": "Wygenerowano na podstawie <a href=\"alternatives.html\">bazy europejskich alternatyw</a>. Wybierz nazwę firmy, aby zobaczyć jej pełny profil ze szczegółami dotyczącymi własności i źródłami. Uwzględnienie w zestawieniu nie oznacza rekomendacji: zawsze samodzielnie sprawdzaj aktualną strukturę własności i przydatność rozwiązania."
   }
 }

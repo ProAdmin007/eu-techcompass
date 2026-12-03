@@ -184,5 +184,12 @@
   },
   "ads": {
     "label": "Publicité"
+  },
+  "guides": {
+    "tableCaption": "Les options européennes comparées : pays, type de propriété, principaux produits et déploiement",
+    "company": "Entreprise",
+    "type": "Type de propriété",
+    "mainProducts": "Principaux produits",
+    "tableNote": "Généré à partir de la <a href=\"alternatives.html\">base de données des alternatives européennes</a>. Sélectionnez le nom d’une entreprise pour afficher son profil complet, avec les informations sur la propriété et les sources. Figurer dans la liste ne constitue pas une recommandation : vérifiez toujours vous-même la propriété actuelle et l’adéquation."
   }
 }

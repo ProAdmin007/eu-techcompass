@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Europejskie VPN i dostęp zdalny | EU Tech Compass</title>
+<meta name="description" content="Europejskie alternatywy w zakresie VPN, dostępu zero trust i zdalnej pomocy: co porównać i czym różnią się NCP, NetBird, TeamViewer i inne.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://queue.simpleanalyticscdn.com; style-src 'self'; script-src 'self' https://scripts.simpleanalyticscdn.com https://queue.simpleanalyticscdn.com; connect-src 'self' https://scripts.simpleanalyticscdn.com https://queue.simpleanalyticscdn.com; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#003399">
+<link rel="canonical" href="https://eu-techcompass.eu/pl/guide-vpn-remote-access.html">
+<meta name="google-adsense-account" content="ca-pub-1409938663369323">
+<link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/guide-vpn-remote-access.html">
+<link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/guide-vpn-remote-access.html">
+<link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/guide-vpn-remote-access.html">
+<link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/guide-vpn-remote-access.html">
+<link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/guide-vpn-remote-access.html">
+<link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/guide-vpn-remote-access.html">
+<link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/guide-vpn-remote-access.html">
+<link rel="alternate" hreflang="x-default" href="https://eu-techcompass.eu/guide-vpn-remote-access.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:site_name" content="EU Tech Compass">
+<meta property="og:title" content="Europejskie VPN i dostęp zdalny">
+<meta property="og:description" content="Europejskie alternatywy w zakresie VPN, dostępu zero trust i zdalnej pomocy: co porównać i czym różnią się NCP, NetBird, TeamViewer i inne.">
+<meta property="og:url" content="https://eu-techcompass.eu/pl/guide-vpn-remote-access.html">
+<meta property="og:image" content="https://eu-techcompass.eu/assets/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css?v=a7af8a9565">
+<script src="../assets/js/i18n/en.js?v=b578824f02"></script>
+<script src="../assets/js/i18n/pl.js?v=7e8e07aa8c"></script>
+<script src="../assets/js/main.js?v=e5763f5b47"></script>
+<!-- BEGIN:3p -->
+<script data-detect-404="true" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+<!-- END:3p -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://eu-techcompass.eu/#organization","name":"EU Tech Compass","url":"https://eu-techcompass.eu/","logo":"https://eu-techcompass.eu/assets/img/og-image.png","slogan":"Choose European Tech","email":"info@eu-techcompass.eu","sameAs":["https://github.com/ProAdmin007/eu-techcompass"]},{"@type":"WebSite","@id":"https://eu-techcompass.eu/#website","url":"https://eu-techcompass.eu/","name":"EU Tech Compass","inLanguage":["en","de","fr","es","it","pl","nl"],"publisher":{"@id":"https://eu-techcompass.eu/#organization"}},{"@type":"WebPage","@id":"https://eu-techcompass.eu/pl/guide-vpn-remote-access.html#webpage","url":"https://eu-techcompass.eu/pl/guide-vpn-remote-access.html","name":"Europejskie VPN i dostęp zdalny","description":"Europejskie alternatywy w zakresie VPN, dostępu zero trust i zdalnej pomocy: co porównać i czym różnią się NCP, NetBird, TeamViewer i inne.","inLanguage":"pl","isPartOf":{"@id":"https://eu-techcompass.eu/#website"},"publisher":{"@id":"https://eu-techcompass.eu/#organization"},"license":"https://creativecommons.org/licenses/by/4.0/","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://eu-techcompass.eu/pl/"},{"@type":"ListItem","position":2,"name":"Alternatywy","item":"https://eu-techcompass.eu/pl/alternatives.html"},{"@type":"ListItem","position":3,"name":"Europejskie VPN i dostęp zdalny","item":"https://eu-techcompass.eu/pl/guide-vpn-remote-access.html"}]},"mainEntity":{"@type":"ItemList","numberOfItems":8,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Organization","name":"NCP engineering","url":"https://www.ncp-e.com","address":{"@type":"PostalAddress","addressCountry":"DE"},"description":"German developer of IPsec VPN and remote-access software, including BSI-approved clients for classified (VS-NfD) data and OEM VPN stacks."}},{"@type":"ListItem","position":2,"item":{"@type":"Organization","name":"NetBird","url":"https://netbird.io","address":{"@type":"PostalAddress","addressCountry":"DE"},"description":"Berlin-based open-source overlay network and zero-trust access platform built on WireGuard, available self-hosted or as a managed cloud service."}},{"@type":"ListItem","position":3,"item":{"@type":"Organization","name":"Clavister","url":"https://www.clavister.com","address":{"@type":"PostalAddress","addressCountry":"SE"},"description":"Swedish developer of next-generation firewalls and identity/access products, with a focus on telecom and defence customers in Europe."}},{"@type":"ListItem","position":4,"item":{"@type":"Organization","name":"genua","url":"https://www.genua.eu","address":{"@type":"PostalAddress","addressCountry":"DE"},"description":"German developer of BSI-approved IT security products such as high-assurance firewalls, data diodes, VPN gateways and remote maintenance systems, used by government and critical infrastructure operators."}},{"@type":"ListItem","position":5,"item":{"@type":"Organization","name":"OPNsense (Deciso)","url":"https://opnsense.org","address":{"@type":"PostalAddress","addressCountry":"NL"},"description":"OPNsense is an open-source firewall and routing platform (forked from pfSense in 2015) led by Dutch company Deciso, which sells a Business Edition, support and hardware appliances."}},{"@type":"ListItem","position":6,"item":{"@type":"Organization","name":"WALLIX","url":"https://www.wallix.com","address":{"@type":"PostalAddress","addressCountry":"FR"},"description":"French vendor of privileged access management and identity/access security software, including products adapted for industrial (OT) environments."}},{"@type":"ListItem","position":7,"item":{"@type":"Organization","name":"TeamViewer","url":"https://www.teamviewer.com","address":{"@type":"PostalAddress","addressCountry":"DE"},"description":"German provider of remote access, remote support and IT/OT device management software, extended with digital employee experience tools through the 1E acquisition."}},{"@type":"ListItem","position":8,"item":{"@type":"Organization","name":"AnyDesk","url":"https://anydesk.com","address":{"@type":"PostalAddress","addressCountry":"DE"},"description":"German remote desktop and remote support software available as a cloud service or as an on-premises deployment."}}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://eu-techcompass.eu/pl/"},{"@type":"ListItem","position":2,"name":"Alternatywy","item":"https://eu-techcompass.eu/pl/alternatives.html"},{"@type":"ListItem","position":3,"name":"Europejskie VPN i dostęp zdalny","item":"https://eu-techcompass.eu/pl/guide-vpn-remote-access.html"}]}]}</script>
+</head>
+<body>
+<!-- BEGIN:header -->
+<a class="skip-link" href="#main">Przejdź do treści głównej</a>
+<div class="lang-bar">
+  <div class="container">
+    <nav class="lang-switch" aria-label="Język"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" class="lang-icon"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><ul><li><a href="../guide-vpn-remote-access.html" hreflang="en" lang="en" data-lang="en"><span class="lang-code" aria-hidden="true">EN</span><span class="lang-name">English</span></a></li><li><a href="../de/guide-vpn-remote-access.html" hreflang="de" lang="de" data-lang="de"><span class="lang-code" aria-hidden="true">DE</span><span class="lang-name">Deutsch</span></a></li><li><a href="../fr/guide-vpn-remote-access.html" hreflang="fr" lang="fr" data-lang="fr"><span class="lang-code" aria-hidden="true">FR</span><span class="lang-name">Français</span></a></li><li><a href="../es/guide-vpn-remote-access.html" hreflang="es" lang="es" data-lang="es"><span class="lang-code" aria-hidden="true">ES</span><span class="lang-name">Español</span></a></li><li><a href="../it/guide-vpn-remote-access.html" hreflang="it" lang="it" data-lang="it"><span class="lang-code" aria-hidden="true">IT</span><span class="lang-name">Italiano</span></a></li><li><a href="../pl/guide-vpn-remote-access.html" hreflang="pl" lang="pl" data-lang="pl" aria-current="true"><span class="lang-code" aria-hidden="true">PL</span><span class="lang-name">Polski</span></a></li><li><a href="../nl/guide-vpn-remote-access.html" hreflang="nl" lang="nl" data-lang="nl"><span class="lang-code" aria-hidden="true">NL</span><span class="lang-name">Nederlands</span></a></li></ul></nav>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9" fill="#003399"/><circle cx="32.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="32.50" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="7.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="13.75" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="7.50" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="13.75" r="1.9" fill="#FFCC00"/><path d="M20 12.5l6 2.4v4.6c0 4-2.6 6.9-6 8-3.4-1.1-6-4-6-8v-4.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg><span>EU Tech Compass<small>Choose European Tech</small></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-icon" aria-hidden="true"></span>Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Nawigacja główna">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="why-europe.html">Dlaczego Europa</a></li>
+        <li><a href="cybersecurity.html">Cyberbezpieczeństwo</a></li>
+        <li><a href="alternatives.html">Alternatywy</a></li>
+        <li><a href="procurement.html">Zakupy IT</a></li>
+        <li><a href="sovereignty.html">Test suwerenności</a></li>
+        <li><a href="sources.html">Źródła</a></li>
+        <li><a href="about.html">O projekcie</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<!-- END:header -->
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="container">
+      <p class="eyebrow"><a href="alternatives.html#guides">Poradniki</a></p>
+      <h1 id="page-title">Europejskie alternatywy w zakresie VPN, dostępu zero trust i zdalnej pomocy technicznej</h1>
+      <p class="lead">Bramy dostępu zdalnego są z założenia wystawione na internet, a narzędzia zdalnej pomocy mogą przejąć kontrolę nad każdą maszyną, z którą się łączą. Ten poradnik wyjaśnia, co warto porównać i czym różnią się opcje europejskie — od klasycznego VPN po zero trust i zdalne serwisowanie OT.</p>
+      <ul class="toc" aria-label="Na tej stronie">
+        <li><a href="#why">Dlaczego to ważne</a></li>
+        <li><a href="#compare">Co porównać</a></li>
+        <li><a href="#options">Opcje europejskie</a></li>
+        <li><a href="#switching">Jak przeprowadzić zmianę</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="why" aria-labelledby="why-title">
+    <div class="container narrow">
+      <h2 id="why-title">Dlaczego ten wybór ma znaczenie</h2>
+<p>Każde rozwiązanie dostępu zdalnego to drzwi do sieci. Jego bezpieczeństwo zależy od tego, jak szybko producent usuwa podatności, jak egzekwowane jest uwierzytelnianie i kto eksploatuje warstwę sterowania (control plane). W przypadku usług dostępu zarządzanych z chmury o tym, kto wchodzi, decyduje platforma producenta; w przypadku bram hostowanych samodzielnie tę odpowiedzialność ponosisz Ty.</p>
+<p>Narzędzia zdalnej pomocy wymagają takiej samej uwagi: często są zainstalowane na wielu maszynach i dają technikowi pełną kontrolę. Zgodnie z dyrektywą NIS 2 kontrola dostępu i uwierzytelnianie wieloskładnikowe należą do środków zarządzania ryzykiem w cyberbezpieczeństwie, które podmioty kluczowe i ważne muszą w stosownych przypadkach wdrożyć.<a class="cite" href="sources.html#src-nis2-directive" aria-label="Źródło 1">1</a> W środowiskach przemysłowych zdalne serwisowanie przez dostawców to jedna z najbardziej wrażliwych ścieżek dostępu; zob. <a href="cybersecurity.html#critical-infrastructure">pytania dla operatorów infrastruktury krytycznej</a>.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="compare-title">Co warto porównać</h2>
+        <p class="lead">Suwerenność to jedno z kilku kryteriów. O tym, czy produkt jest odpowiedni, nadal decydują bezpieczeństwo, funkcjonalność, koszty i wsparcie.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card"><h3>VPN czy zero trust</h3><p>Klasyczny VPN IPsec lub SSL łączy użytkowników z sieciami; dostęp do sieci typu zero trust (ZTNA) łączy ich z konkretnymi aplikacjami po sprawdzeniu tożsamości i stanu urządzenia.</p></div>
+        <div class="card"><h3>Kto eksploatuje warstwę sterowania</h3><p>Samodzielny hosting, hosting u europejskiego dostawcy lub chmura producenta. Od tego zależy, kto może przyznać lub odebrać dostęp.</p></div>
+        <div class="card"><h3>Dopuszczenia</h3><p>W przypadku informacji niejawnych znaczenie mają krajowe dopuszczenia, takie jak dopuszczenie BSI dla klauzuli VS-NfD.</p></div>
+        <div class="card"><h3>Uwierzytelnianie</h3><p>Integracja z dostawcą tożsamości i obsługa MFA odpornego na phishing.</p></div>
+        <div class="card"><h3>Obsługa klientów</h3><p>Windows, macOS, Linux, iOS i Android, urządzenia zarządzane i niezarządzane.</p></div>
+        <div class="card"><h3>Dostęp do OT i dla dostawców</h3><p>Nagrywanie sesji, procesy zatwierdzania i ograniczony czasowo dostęp dla techników zewnętrznych.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="options" aria-labelledby="options-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="options-title">Porównanie opcji europejskich</h2>
+        <p class="lead">Wybór z bazy danych. Każda nazwa prowadzi do pełnego profilu ze szczegółami dotyczącymi własności i źródłami.</p>
+      </div>
+<!-- BEGIN:guide-companies -->
+<div class="table-wrap">
+  <table class="guide-table">
+    <caption class="visually-hidden">Porównanie opcji europejskich: kraj, rodzaj własności, główne produkty i sposób wdrożenia</caption>
+    <thead><tr><th scope="col">Firma</th><th scope="col">Kraj</th><th scope="col">Rodzaj własności</th><th scope="col">Główne produkty</th><th scope="col">Open source</th><th scope="col">Lokalnie (on-premises)</th><th scope="col">Chmura</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><a href="alternatives.html#c-ncp-engineering">NCP engineering</a></th><td>Niemcy</td><td><span class="class-badge class-eu-hq">Siedziba w UE/EOG</span></td><td lang="en">NCP Secure Enterprise Client; NCP Secure Enterprise Management; NCP VS GovNet Connector</td><td>Nie</td><td>Tak</td><td>Opcjonalnie</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-netbird">NetBird</a></th><td>Niemcy</td><td><span class="class-badge class-eu-hq">Siedziba w UE/EOG</span></td><td lang="en">NetBird (self-hosted); NetBird Cloud</td><td>Tak</td><td>Tak</td><td>Opcjonalnie</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-clavister">Clavister</a></th><td>Szwecja</td><td><span class="class-badge class-eu-hq">Siedziba w UE/EOG</span></td><td lang="en">Clavister NetShield (NGFW); Clavister NetWall; Clavister OneConnect (VPN)</td><td>Nie</td><td>Tak</td><td>Opcjonalnie</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-genua">genua</a></th><td>Niemcy</td><td><span class="class-badge class-european-subsidiary">Część europejskiej grupy</span></td><td lang="en">genugate firewall; genucrypt VPN; cyber-diode (data diode)</td><td>Nie</td><td>Tak</td><td>Nie</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-opnsense-deciso">OPNsense (Deciso)</a></th><td>Niderlandy</td><td><span class="class-badge class-eu-hq">Siedziba w UE/EOG</span></td><td lang="en">OPNsense Community Edition; OPNsense Business Edition; Deciso DEC appliances</td><td>Tak</td><td>Tak</td><td>Nie</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-wallix">WALLIX</a></th><td>Francja</td><td><span class="class-badge class-eu-hq">Siedziba w UE/EOG</span></td><td lang="en">WALLIX PAM; WALLIX One (SaaS); WALLIX IDaaS / Trustelem</td><td>Nie</td><td>Tak</td><td>Opcjonalnie</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-teamviewer">TeamViewer</a></th><td>Niemcy</td><td><span class="class-badge class-eu-hq">Siedziba w UE/EOG</span></td><td lang="en">TeamViewer Remote; TeamViewer Tensor; TeamViewer DEX (1E)</td><td>Nie</td><td>Opcjonalnie</td><td>Tak</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-anydesk">AnyDesk</a></th><td>Niemcy</td><td><span class="class-badge class-mixed">Własność mieszana / międzynarodowa</span></td><td lang="en">AnyDesk (cloud); AnyDesk On-Premises</td><td>Nie</td><td>Opcjonalnie</td><td>Tak</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="note">Wygenerowano na podstawie <a href="alternatives.html">bazy europejskich alternatyw</a>. Wybierz nazwę firmy, aby zobaczyć jej pełny profil ze szczegółami dotyczącymi własności i źródłami. Uwzględnienie w zestawieniu nie oznacza rekomendacji: zawsze samodzielnie sprawdzaj aktualną strukturę własności i przydatność rozwiązania.</p>
+<!-- END:guide-companies -->
+      <div class="narrow mt-2">
+        <h3 id="differences">Czym różnią się poszczególne opcje</h3>
+<p><strong>VPN klasy enterprise.</strong> <a href="alternatives.html#c-ncp-engineering">NCP engineering</a> (Niemcy) rozwija oprogramowanie VPN IPsec i dostępu zdalnego, w tym klienty dopuszczone przez BSI do informacji niejawnych (VS-NfD). <a href="alternatives.html#c-clavister">Clavister</a> oferuje VPN do dostępu zdalnego i uwierzytelnianie wieloskładnikowe obok swoich zapór sieciowych, a <a href="alternatives.html#c-opnsense-deciso">OPNsense</a> może pełnić funkcję otwartoźródłowej bramy VPN.</p>
+<p><strong>Zero trust i sieci typu mesh.</strong> <a href="alternatives.html#c-netbird">NetBird</a> (Berlin) to otwartoźródłowa sieć nakładkowa i platforma dostępu zero trust oparta na WireGuard, dostępna do samodzielnego hostingu lub jako usługa zarządzana.</p>
+<p><strong>Wysoki poziom zaufania i dostęp do OT.</strong> <a href="alternatives.html#c-genua">genua</a> dostarcza bramy VPN i systemy zdalnego serwisowania dla administracji i infrastruktury krytycznej, a <a href="alternatives.html#c-wallix">WALLIX</a> oferuje bezpieczny dostęp zdalny do OT w ramach zarządzania dostępem uprzywilejowanym.</p>
+<p><strong>Zdalna pomoc techniczna.</strong> <a href="alternatives.html#c-teamviewer">TeamViewer</a> i <a href="alternatives.html#c-anydesk">AnyDesk</a> (oba z Niemiec) dostarczają oprogramowanie do zdalnego dostępu i pomocy jako usługi chmurowe, z opcjami wdrożenia lokalnego (on-premises). AnyDesk jest klasyfikowany jako własność mieszana; szczegóły znajdziesz w jego profilu.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="switching" aria-labelledby="switching-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="switching-title">Jak przeprowadzić zmianę: praktyczna ścieżka</h2>
+        <p class="lead">Wykorzystuj naturalne momenty, takie jak nowe zakupy i odnowienia umów. Unikaj wymiany działających systemów bez ważnego powodu.</p>
+      </div>
+      <div class="dep-map dep-map-3">
+        <div class="dep-step"><strong>Zinwentaryzuj ścieżki dostępu</strong><span>Spisz VPN-y, narzędzia pulpitu zdalnego, połączenia dostawców i wszelkie obecnie istniejące przekierowania portów.</span></div>
+        <div class="dep-step"><strong>Wybierz model</strong><span>VPN do dostępu do sieci, zero trust do dostępu do aplikacji lub połączenie obu w zależności od grupy użytkowników.</span></div>
+        <div class="dep-step"><strong>Egzekwuj silne uwierzytelnianie</strong><span>Wymagaj MFA odpornego na phishing od pierwszego dnia; nie przenoś słabych praktyk.</span></div>
+        <div class="dep-step"><strong>Migruj grupami</strong><span>Najpierw przenieś pracowników IT, potem użytkowników pilotażowych, a na końcu wszystkich; przez krótki czas zachowaj starą bramę na wypadek wycofania zmian.</span></div>
+        <div class="dep-step"><strong>Kontroluj dostęp dostawców</strong><span>Kieruj techników zewnętrznych przez nagrywane sesje ograniczone czasowo.</span></div>
+        <div class="dep-step"><strong>Zamknij stare drzwi</strong><span>Wycofaj stare bramy i usuń nieużywane instalacje narzędzi zdalnej pomocy.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="next" aria-labelledby="next-title">
+    <div class="container">
+      <div class="callout">
+        <span class="callout-title" id="next-title">Zanim podejmiesz decyzję</span>
+        <p>Skorzystaj z <a href="sovereignty.html">oceny suwerenności</a>, aby sprawdzić, jaką wagę należy przypisać suwerenności w przypadku tego systemu, oraz z <a href="procurement.html#checklist">listy kontrolnej zakupów</a>, aby zadać dostawcom właściwe pytania o własność, jurysdykcję, możliwość eksploatacji i wyjście.</p>
+      </div>
+      <h2 class="mt-2" id="more-guides">Więcej poradników</h2>
+<!-- BEGIN:guide-more -->
+<div class="grid grid-3">
+<a class="card card-accent" href="guide-microsoft-365.html"><h3>Europejskie alternatywy dla Microsoft 365</h3><p class="text-muted">Dokumenty, poczta, pliki i czat: zintegrowane pakiety, elementy do samodzielnego utrzymania i hostowane środowiska pracy.</p></a>
+<a class="card card-accent" href="guide-teams-slack.html"><h3>Europejskie alternatywy dla Teams i Slacka</h3><p class="text-muted">Czat zespołowy, bezpieczne komunikatory i wideokonferencje — od otwartych standardów po samodzielnie hostowane wideo.</p></a>
+<a class="card card-accent" href="guide-cloud-aws-azure.html"><h3>Europejskie alternatywy dla AWS i Azure</h3><p class="text-muted">Chmura publiczna, suwerenna chmura dla danych regulowanych, przystępna moc obliczeniowa i pamięć S3.</p></a>
+<a class="card card-accent" href="guide-endpoint-security.html"><h3>Europejskie alternatywy dla CrowdStrike</h3><p class="text-muted">Ochrona punktów końcowych, EDR/XDR i zarządzane wykrywanie od europejskich producentów.</p></a>
+<a class="card card-accent" href="guide-firewalls.html"><h3>Europejskie alternatywy: Fortinet, Palo Alto</h3><p class="text-muted">Zapory nowej generacji, open source, o wysokim poziomie zaufania i przemysłowe od europejskich producentów.</p></a>
+<a class="card card-accent" href="guide-siem-soc.html"><h3>Europejskie alternatywy dla Splunk i Sentinel</h3><p class="text-muted">SIEM, wykrywanie zagrożeń w sieci i zarządzane usługi SOC, dzięki którym dane bezpieczeństwa zostają w Europie.</p></a>
+<a class="card card-accent" href="guide-identity-pam.html"><h3>Europejskie alternatywy dla Okta i CyberArk</h3><p class="text-muted">Katalogi, tożsamość klientów, zarządzanie dostępem uprzywilejowanym i sprzętowe klucze bezpieczeństwa.</p></a>
+<a class="card card-accent" href="guide-email.html"><h3>Europejskie alternatywy dla Outlooka i Gmaila</h3><p class="text-muted">Hostowana poczta firmowa, poczta szyfrowana, serwery zgodne z Exchange i bezpieczeństwo poczty.</p></a>
+<a class="card card-accent" href="guide-vmware.html"><h3>Europejskie alternatywy dla VMware vSphere</h3><p class="text-muted">Otwartoźródłowe hiperwizory, chmura prywatna i platformy Kubernetes dla własnego centrum danych.</p></a>
+<a class="card card-accent" href="guide-backup.html"><h3>Europejskie alternatywy dla kopii zapasowych</h3><p class="text-muted">Oprogramowanie do kopii zapasowych i pamięć S3, z których odtworzysz dane bez chmury czy serwera licencji producenta.</p></a>
+<a class="card card-accent" href="guide-file-sharing.html"><h3>Europejskie alternatywy dla Dropbox i OneDrive</h3><p class="text-muted">Samodzielnie hostowana synchronizacja plików, udostępnianie szyfrowane end-to-end i szyfrowanie dowolnej przestrzeni w chmurze.</p></a>
+</div>
+<!-- END:guide-more -->
+    </div>
+  </section>
+</main>
+
+<!-- BEGIN:footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9" fill="#003399"/><circle cx="32.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="32.50" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="7.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="13.75" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="7.50" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="13.75" r="1.9" fill="#FFCC00"/><path d="M20 12.5l6 2.4v4.6c0 4-2.6 6.9-6 8-3.4-1.1-6-4-6-8v-4.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>EU Tech Compass</p>
+        <p>Niezależny serwis informacyjny o zakupach europejskich rozwiązań IT i cyberbezpieczeństwa oraz o suwerenności cyfrowej, finansowany z reklam i darowizn.</p>
+        <p>Serwis nie jest powiązany z instytucjami Unii Europejskiej ani z żadną z wymienionych firm.</p>
+      </div>
+      <div>
+        <h2>Poznaj</h2>
+        <ul>
+          <li><a href="why-europe.html">Dlaczego Europa</a></li>
+          <li><a href="cybersecurity.html">Cyberbezpieczeństwo</a></li>
+          <li><a href="cybersecurity.html#critical-infrastructure">OT i infrastruktura krytyczna</a></li>
+          <li><a href="alternatives.html">Europejskie alternatywy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Narzędzia</h2>
+        <ul>
+          <li><a href="procurement.html#checklist">Lista kontrolna zakupów</a></li>
+          <li><a href="sovereignty.html">Ocena suwerenności</a></li>
+          <li><a href="firewall-example.html">Przykład praktyczny: dokąd trafia Twój budżet na bezpieczeństwo</a></li>
+          <li><a href="why-europe.html#myths">Częste argumenty</a></li>
+          <li><a href="procurement.html#regulation">Polityka i regulacje</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Ten serwis</h2>
+        <ul>
+          <li><a href="about.html">O projekcie i metodologia</a></li>
+          <li><a href="sources.html">Źródła</a></li>
+          <li><a href="about.html#corrections">Zgłoś poprawkę</a></li>
+          <li><a href="about.html#privacy">Prywatność i pliki cookie</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Tekst na licencji CC BY 4.0 · Kod na licencji MIT</p>
+      <p>Wyłącznie informacja — nie stanowi porady prawnej ani porady w zakresie zamówień.</p>
+      <p>Tłumaczenie z języka angielskiego. W razie wątpliwości rozstrzygająca jest wersja angielska.</p>
+    </div>
+    <p class="footer-support"><a class="kofi-link" href="https://ko-fi.com/proadmin007"><span aria-hidden="true">☕</span> Wesprzyj ten serwis na Ko-fi</a></p>
+  </div>
+</footer>
+<!-- END:footer -->
+</body>
+</html>

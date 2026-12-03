@@ -28,6 +28,18 @@ Key facts:
 - [Sources and Evidence](https://eu-techcompass.eu/sources.html): All sources behind EU Tech Compass: EU legislation, court rulings, official policy, annual reports and news, each with publication and access dates.
 - [About, Methodology and Privacy](https://eu-techcompass.eu/about.html): How EU Tech Compass works: editorial principles, how we classify European companies, sources, corrections, funding, privacy and cookies.
 - [How Much of Your IT Budget Stays in Europe?](https://eu-techcompass.eu/firewall-example.html): secunet vs Fortinet on their 2025 annual reports: of every €100, how much goes to salaries, taxes, development and profit in Europe.
+- [European Alternatives to Microsoft 365](https://eu-techcompass.eu/guide-microsoft-365.html): European alternatives to Microsoft 365 and Google Workspace: what to compare, how openDesk, Nextcloud, LibreOffice and others differ, and how to switch.
+- [European Alternatives to Teams and Slack](https://eu-techcompass.eu/guide-teams-slack.html): European alternatives to Microsoft Teams, Slack and Zoom: encrypted messengers, open-standard team chat and self-hosted video, compared and explained.
+- [European Alternatives to AWS and Azure](https://eu-techcompass.eu/guide-cloud-aws-azure.html): European alternatives to AWS, Microsoft Azure and Google Cloud: why an EU region is not sovereignty, what to compare, and how European clouds differ.
+- [European Alternatives to CrowdStrike](https://eu-techcompass.eu/guide-endpoint-security.html): European EDR and antivirus alternatives to CrowdStrike, Microsoft Defender and SentinelOne: what to compare, how vendors differ and how to switch safely.
+- [European Alternatives to Fortinet and Palo Alto](https://eu-techcompass.eu/guide-firewalls.html): European firewall alternatives to Fortinet, Palo Alto Networks and Cisco: licensing, management, certification and how OPNsense, Stormshield and others differ.
+- [European Alternatives to Splunk and Sentinel](https://eu-techcompass.eu/guide-siem-soc.html): European SIEM, NDR and SOC alternatives to Splunk and Microsoft Sentinel: what to compare, how Sekoia, guardsix, Elastic and others differ, and how to migrate.
+- [European Alternatives to Okta and CyberArk](https://eu-techcompass.eu/guide-identity-pam.html): European identity, MFA and privileged access alternatives to Microsoft Entra ID, Okta and CyberArk: standards, deployment options and how vendors differ.
+- [European VPN, ZTNA and Remote Access Tools](https://eu-techcompass.eu/guide-vpn-remote-access.html): European alternatives for remote-access VPN, zero trust network access and remote support: what to compare and how NCP, NetBird, TeamViewer and others differ.
+- [European Alternatives to Outlook and Gmail](https://eu-techcompass.eu/guide-email.html): European email alternatives to Exchange Online, Outlook and Gmail, plus email security gateways: encryption trade-offs, Outlook compatibility and migration tips.
+- [European Alternatives to VMware vSphere](https://eu-techcompass.eu/guide-vmware.html): European alternatives to VMware vSphere and Hyper-V: Proxmox, XCP-ng, OpenStack and Kubernetes platforms compared, with migration steps and what to test.
+- [European Backup and Recovery Alternatives](https://eu-techcompass.eu/guide-backup.html): European backup and recovery alternatives to Veeam, Commvault and hyperscaler backup: restore independence, immutability and how Bareos, SEP and others differ.
+- [European Alternatives to Dropbox and OneDrive](https://eu-techcompass.eu/guide-file-sharing.html): European alternatives to Dropbox, OneDrive, SharePoint and Google Drive: self-hosted, end-to-end encrypted and hosted file sharing compared, with migration tips.
 
 ## Data
 

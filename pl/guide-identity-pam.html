@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Europejskie alternatywy dla Okta i CyberArk | EU Tech Compass</title>
+<meta name="description" content="Europejskie alternatywy w zakresie tożsamości, MFA i dostępu uprzywilejowanego dla Entra ID, Okta i CyberArk: standardy, wdrożenie i różnice między dostawcami.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://queue.simpleanalyticscdn.com; style-src 'self'; script-src 'self' https://scripts.simpleanalyticscdn.com https://queue.simpleanalyticscdn.com; connect-src 'self' https://scripts.simpleanalyticscdn.com https://queue.simpleanalyticscdn.com; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#003399">
+<link rel="canonical" href="https://eu-techcompass.eu/pl/guide-identity-pam.html">
+<meta name="google-adsense-account" content="ca-pub-1409938663369323">
+<link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/guide-identity-pam.html">
+<link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/guide-identity-pam.html">
+<link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/guide-identity-pam.html">
+<link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/guide-identity-pam.html">
+<link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/guide-identity-pam.html">
+<link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/guide-identity-pam.html">
+<link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/guide-identity-pam.html">
+<link rel="alternate" hreflang="x-default" href="https://eu-techcompass.eu/guide-identity-pam.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:site_name" content="EU Tech Compass">
+<meta property="og:title" content="Europejskie alternatywy dla Okta i CyberArk">
+<meta property="og:description" content="Europejskie alternatywy w zakresie tożsamości, MFA i dostępu uprzywilejowanego dla Entra ID, Okta i CyberArk: standardy, wdrożenie i różnice między dostawcami.">
+<meta property="og:url" content="https://eu-techcompass.eu/pl/guide-identity-pam.html">
+<meta property="og:image" content="https://eu-techcompass.eu/assets/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css?v=a7af8a9565">
+<script src="../assets/js/i18n/en.js?v=b578824f02"></script>
+<script src="../assets/js/i18n/pl.js?v=7e8e07aa8c"></script>
+<script src="../assets/js/main.js?v=e5763f5b47"></script>
+<!-- BEGIN:3p -->
+<script data-detect-404="true" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+<!-- END:3p -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://eu-techcompass.eu/#organization","name":"EU Tech Compass","url":"https://eu-techcompass.eu/","logo":"https://eu-techcompass.eu/assets/img/og-image.png","slogan":"Choose European Tech","email":"info@eu-techcompass.eu","sameAs":["https://github.com/ProAdmin007/eu-techcompass"]},{"@type":"WebSite","@id":"https://eu-techcompass.eu/#website","url":"https://eu-techcompass.eu/","name":"EU Tech Compass","inLanguage":["en","de","fr","es","it","pl","nl"],"publisher":{"@id":"https://eu-techcompass.eu/#organization"}},{"@type":"WebPage","@id":"https://eu-techcompass.eu/pl/guide-identity-pam.html#webpage","url":"https://eu-techcompass.eu/pl/guide-identity-pam.html","name":"Europejskie alternatywy dla Okta i CyberArk","description":"Europejskie alternatywy w zakresie tożsamości, MFA i dostępu uprzywilejowanego dla Entra ID, Okta i CyberArk: standardy, wdrożenie i różnice między dostawcami.","inLanguage":"pl","isPartOf":{"@id":"https://eu-techcompass.eu/#website"},"publisher":{"@id":"https://eu-techcompass.eu/#organization"},"license":"https://creativecommons.org/licenses/by/4.0/","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://eu-techcompass.eu/pl/"},{"@type":"ListItem","position":2,"name":"Alternatywy","item":"https://eu-techcompass.eu/pl/alternatives.html"},{"@type":"ListItem","position":3,"name":"Europejskie alternatywy dla Okta i CyberArk","item":"https://eu-techcompass.eu/pl/guide-identity-pam.html"}]},"mainEntity":{"@type":"ItemList","numberOfItems":11,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Organization","name":"Univention","url":"https://www.univention.com","address":{"@type":"PostalAddress","addressCountry":"DE"},"description":"Develops Univention Corporate Server and the Nubus identity and access management platform, used for central user and rights management in schools, public administration and businesses. Nubus is the identity component of openDesk."}},{"@type":"ListItem","position":2,"item":{"@type":"Organization","name":"Nevis Security","url":"https://www.nevis.net","address":{"@type":"PostalAddress","addressCountry":"CH"},"description":"Swiss vendor of customer identity and access management (CIAM) and passwordless authentication, widely used by banks and insurers."}},{"@type":"ListItem","position":3,"item":{"@type":"Organization","name":"Airlock (Ergon Informatik)","url":"https://www.airlock.com","address":{"@type":"PostalAddress","addressCountry":"CH"},"description":"Airlock is the security product line of Swiss software company Ergon, combining a web application and API firewall with customer identity and access management; an IAM-as-a-Service offering launched in 2026."}},{"@type":"ListItem","position":4,"item":{"@type":"Organization","name":"Signicat","url":"https://www.signicat.com","address":{"@type":"PostalAddress","addressCountry":"NO"},"description":"Norwegian digital identity company offering identity verification, eID brokering, authentication and e-signature services; has acquired Encap, Dokobit, Connectis, Sphonic and Inverid."}},{"@type":"ListItem","position":5,"item":{"@type":"Organization","name":"WALLIX","url":"https://www.wallix.com","address":{"@type":"PostalAddress","addressCountry":"FR"},"description":"French vendor of privileged access management and identity/access security software, including products adapted for industrial (OT) environments."}},{"@type":"ListItem","position":6,"item":{"@type":"Organization","name":"Fudo Security","url":"https://fudosecurity.com","address":{"@type":"PostalAddress","addressCountry":"PL"},"description":"Polish developer of privileged access management with session recording and AI-based behavioural analysis."}},{"@type":"ListItem","position":7,"item":{"@type":"Organization","name":"SSH Communications Security","url":"https://www.ssh.com","address":{"@type":"PostalAddress","addressCountry":"FI"},"description":"Finnish company founded by the inventor of the SSH protocol. Develops privileged access management, SSH key management and quantum-safe secure communications products."}},{"@type":"ListItem","position":8,"item":{"@type":"Organization","name":"Eviden (Atos cybersecurity products)","url":"https://eviden.com","address":{"@type":"PostalAddress","addressCountry":"FR"},"description":"Atos' cybersecurity product portfolio covering hardware security modules and encryptors (Trustway), identity and access management (formerly Evidian) and PKI/digital identity (IDnomic)."}},{"@type":"ListItem","position":9,"item":{"@type":"Organization","name":"Yubico","url":"https://www.yubico.com","address":{"@type":"PostalAddress","addressCountry":"SE"},"description":"Swedish maker of YubiKey hardware security keys for phishing-resistant authentication (FIDO2/WebAuthn, smart card, OTP) and of the YubiHSM hardware security module."}},{"@type":"ListItem","position":10,"item":{"@type":"Organization","name":"Nitrokey","url":"https://www.nitrokey.com","address":{"@type":"PostalAddress","addressCountry":"DE"},"description":"German maker of open-source security hardware: USB security keys (FIDO2, OpenPGP), a network HSM, and hardened laptops and phones. Firmware and hardware designs are published."}},{"@type":"ListItem","position":11,"item":{"@type":"Organization","name":"Thales (Cyber & Digital)","url":"https://cpl.thalesgroup.com","address":{"@type":"PostalAddress","addressCountry":"FR"},"description":"French aerospace, defence and digital-security group. Its cybersecurity portfolio includes hardware security modules, data encryption and key management, access management and, through Imperva, application and API security."}}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://eu-techcompass.eu/pl/"},{"@type":"ListItem","position":2,"name":"Alternatywy","item":"https://eu-techcompass.eu/pl/alternatives.html"},{"@type":"ListItem","position":3,"name":"Europejskie alternatywy dla Okta i CyberArk","item":"https://eu-techcompass.eu/pl/guide-identity-pam.html"}]}]}</script>
+</head>
+<body>
+<!-- BEGIN:header -->
+<a class="skip-link" href="#main">Przejdź do treści głównej</a>
+<div class="lang-bar">
+  <div class="container">
+    <nav class="lang-switch" aria-label="Język"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" class="lang-icon"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><ul><li><a href="../guide-identity-pam.html" hreflang="en" lang="en" data-lang="en"><span class="lang-code" aria-hidden="true">EN</span><span class="lang-name">English</span></a></li><li><a href="../de/guide-identity-pam.html" hreflang="de" lang="de" data-lang="de"><span class="lang-code" aria-hidden="true">DE</span><span class="lang-name">Deutsch</span></a></li><li><a href="../fr/guide-identity-pam.html" hreflang="fr" lang="fr" data-lang="fr"><span class="lang-code" aria-hidden="true">FR</span><span class="lang-name">Français</span></a></li><li><a href="../es/guide-identity-pam.html" hreflang="es" lang="es" data-lang="es"><span class="lang-code" aria-hidden="true">ES</span><span class="lang-name">Español</span></a></li><li><a href="../it/guide-identity-pam.html" hreflang="it" lang="it" data-lang="it"><span class="lang-code" aria-hidden="true">IT</span><span class="lang-name">Italiano</span></a></li><li><a href="../pl/guide-identity-pam.html" hreflang="pl" lang="pl" data-lang="pl" aria-current="true"><span class="lang-code" aria-hidden="true">PL</span><span class="lang-name">Polski</span></a></li><li><a href="../nl/guide-identity-pam.html" hreflang="nl" lang="nl" data-lang="nl"><span class="lang-code" aria-hidden="true">NL</span><span class="lang-name">Nederlands</span></a></li></ul></nav>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9" fill="#003399"/><circle cx="32.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="32.50" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="7.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="13.75" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="7.50" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="13.75" r="1.9" fill="#FFCC00"/><path d="M20 12.5l6 2.4v4.6c0 4-2.6 6.9-6 8-3.4-1.1-6-4-6-8v-4.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg><span>EU Tech Compass<small>Choose European Tech</small></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-icon" aria-hidden="true"></span>Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Nawigacja główna">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="why-europe.html">Dlaczego Europa</a></li>
+        <li><a href="cybersecurity.html">Cyberbezpieczeństwo</a></li>
+        <li><a href="alternatives.html">Alternatywy</a></li>
+        <li><a href="procurement.html">Zakupy IT</a></li>
+        <li><a href="sovereignty.html">Test suwerenności</a></li>
+        <li><a href="sources.html">Źródła</a></li>
+        <li><a href="about.html">O projekcie</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<!-- END:header -->
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="container">
+      <p class="eyebrow"><a href="alternatives.html#guides">Poradniki</a></p>
+      <h1 id="page-title">Europejskie alternatywy dla Microsoft Entra ID, Okta i CyberArk</h1>
+      <p class="lead">Systemy tożsamości decydują o tym, kto ma dostęp do wszystkiego innego. Ten poradnik omawia katalogi, tożsamość klientów, uwierzytelnianie wieloskładnikowe i zarządzanie dostępem uprzywilejowanym od europejskich producentów oraz to, co warto porównać.</p>
+      <ul class="toc" aria-label="Na tej stronie">
+        <li><a href="#why">Dlaczego to ważne</a></li>
+        <li><a href="#compare">Co porównać</a></li>
+        <li><a href="#options">Opcje europejskie</a></li>
+        <li><a href="#switching">Jak przeprowadzić zmianę</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="why" aria-labelledby="why-title">
+    <div class="container narrow">
+      <h2 id="why-title">Dlaczego ten wybór ma znaczenie</h2>
+<p>Kto kontroluje tożsamość, ten kontroluje dostęp do wszystkich pozostałych systemów. Jeśli chmurowy dostawca tożsamości jest niedostępny, użytkownicy nie mogą zalogować się do niczego, co od niego zależy; jeśli zostanie przejęty, atakujący zyskują taki sam zasięg. To sprawia, że tożsamość jest jedną z najbardziej strategicznych zależności w organizacji.</p>
+<p>Dyrektywa NIS 2 wymienia stosowanie uwierzytelniania wieloskładnikowego lub ciągłego uwierzytelniania wśród środków zarządzania ryzykiem w cyberbezpieczeństwie, które podmioty kluczowe i ważne muszą w stosownych przypadkach wdrożyć, obok polityk kontroli dostępu.<a class="cite" href="sources.html#src-nis2-directive" aria-label="Źródło 1">1</a> Konta uprzywilejowane, używane przez administratorów i dostawców, wymagają dodatkowej ochrony, ponieważ są najkrótszą drogą do pełnego przejęcia środowiska.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="compare-title">Co warto porównać</h2>
+        <p class="lead">Suwerenność to jedno z kilku kryteriów. O tym, czy produkt jest odpowiedni, nadal decydują bezpieczeństwo, funkcjonalność, koszty i wsparcie.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card"><h3>Tożsamość pracowników czy klientów</h3><p>Katalogi pracowników i jednokrotne logowanie to inny rynek niż tożsamość klientów (CIAM) z rejestracją, zgodami i eID.</p></div>
+        <div class="card"><h3>Standardy</h3><p>Obsługa SAML, OpenID Connect, SCIM, LDAP i FIDO2/WebAuthn decyduje o tym, jak łatwo podłączyć aplikacje i jak łatwo później zmienić dostawcę.</p></div>
+        <div class="card"><h3>Wdrożenie</h3><p>On-premises, chmura prywatna lub SaaS. Tożsamość działająca lokalnie działa nadal, gdy zawiodą połączenia zewnętrzne.</p></div>
+        <div class="card"><h3>Zgodność z katalogiem</h3><p>Sprawdź, jak produkt współpracuje z istniejącymi domenami Active Directory w okresie przejściowym.</p></div>
+        <div class="card"><h3>Dostęp uprzywilejowany</h3><p>Nagrywanie sesji, dostęp just-in-time, sejf poświadczeń oraz obsługa kluczy SSH i systemów OT.</p></div>
+        <div class="card"><h3>Odporność na phishing</h3><p>Sprzętowe klucze bezpieczeństwa i passkeys są znacznie odporniejsze na phishing niż kody SMS czy zatwierdzenia push.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="options" aria-labelledby="options-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="options-title">Porównanie opcji europejskich</h2>
+        <p class="lead">Wybór z bazy danych. Każda nazwa prowadzi do pełnego profilu ze szczegółami dotyczącymi własności i źródłami.</p>
+      </div>
+<!-- BEGIN:guide-companies -->
+<div class="table-wrap">
+  <table class="guide-table">
+    <caption class="visually-hidden">Porównanie opcji europejskich: kraj, rodzaj własności, główne produkty i sposób wdrożenia</caption>
+    <thead><tr><th scope="col">Firma</th><th scope="col">Kraj</th><th scope="col">Rodzaj własności</th><th scope="col">Główne produkty</th><th scope="col">Open source</th><th scope="col">Lokalnie (on-premises)</th><th scope="col">Chmura</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><a href="alternatives.html#c-univention">Univention</a></th><td>Niemcy</td><td><span class="class-badge class-eu-hq">Siedziba w UE/EOG</span></td><td lang="en">Univention Corporate Server (UCS); Nubus</td><td>Tak</td><td>Tak</td><td>Opcjonalnie</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-nevis-security">Nevis Security</a></th><td>Szwajcaria</td><td><span class="class-badge class-european-hq">Siedziba w Europie (poza UE)</span></td><td lang="en">Nevis Identity Suite; Nevis Authentication Cloud; Nevis Access App</td><td>Nie</td><td>Opcjonalnie</td><td>Opcjonalnie</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-airlock-ergon">Airlock (Ergon Informatik)</a></th><td>Szwajcaria</td><td><span class="class-badge class-european-hq">Siedziba w Europie (poza UE)</span></td><td lang="en">Airlock Gateway (WAF); Airlock IAM; Airlock Microgateway</td><td>Nie</td><td>Tak</td><td>Opcjonalnie</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-signicat">Signicat</a></th><td>Norwegia</td><td><span class="class-badge class-eu-hq">Siedziba w UE/EOG</span></td><td lang="en">Signicat Identity Platform; Signicat eID Hub; Signicat Sign</td><td>Nie</td><td>Nie</td><td>Tak</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-wallix">WALLIX</a></th><td>Francja</td><td><span class="class-badge class-eu-hq">Siedziba w UE/EOG</span></td><td lang="en">WALLIX PAM; WALLIX One (SaaS); WALLIX IDaaS / Trustelem</td><td>Nie</td><td>Tak</td><td>Opcjonalnie</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-fudo-security">Fudo Security</a></th><td>Polska</td><td><span class="class-badge class-eu-hq">Siedziba w UE/EOG</span></td><td lang="en">Fudo Enterprise (PAM); Fudo One</td><td>Nie</td><td>Tak</td><td>Opcjonalnie</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-ssh-communications-security">SSH Communications Security</a></th><td>Finlandia</td><td><span class="class-badge class-eu-hq">Siedziba w UE/EOG</span></td><td lang="en">PrivX (PAM); Universal SSH Key Manager (UKM); NQX (quantum-safe encryption)</td><td>Nie</td><td>Tak</td><td>Opcjonalnie</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-eviden-atos">Eviden (Atos cybersecurity products)</a></th><td>Francja</td><td><span class="class-badge class-european-subsidiary">Część europejskiej grupy</span></td><td lang="en">Trustway Proteccio HSM; Trustway IP Protect; Eviden Identity Governance and Administration (formerly Evidian)</td><td>Nie</td><td>Tak</td><td>Opcjonalnie</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-yubico">Yubico</a></th><td>Szwecja</td><td><span class="class-badge class-eu-hq">Siedziba w UE/EOG</span></td><td lang="en">YubiKey 5 Series; YubiKey Bio; Security Key Series</td><td>Nie</td><td>Tak</td><td>Nie</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-nitrokey">Nitrokey</a></th><td>Niemcy</td><td><span class="class-badge class-eu-hq">Siedziba w UE/EOG</span></td><td lang="en">Nitrokey 3; Nitrokey Passkey; NetHSM</td><td>Tak</td><td>Tak</td><td>Nie</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-thales-cybersecurity">Thales (Cyber &amp; Digital)</a></th><td>Francja</td><td><span class="class-badge class-eu-hq">Siedziba w UE/EOG</span></td><td lang="en">Luna HSM; CipherTrust Data Security Platform; SafeNet Trusted Access</td><td>Nie</td><td>Tak</td><td>Opcjonalnie</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="note">Wygenerowano na podstawie <a href="alternatives.html">bazy europejskich alternatyw</a>. Wybierz nazwę firmy, aby zobaczyć jej pełny profil ze szczegółami dotyczącymi własności i źródłami. Uwzględnienie w zestawieniu nie oznacza rekomendacji: zawsze samodzielnie sprawdzaj aktualną strukturę własności i przydatność rozwiązania.</p>
+<!-- END:guide-companies -->
+      <div class="narrow mt-2">
+        <h3 id="differences">Czym różnią się poszczególne opcje</h3>
+<p><strong>Katalogi i tożsamość pracowników.</strong> <a href="alternatives.html#c-univention">Univention</a> rozwija Univention Corporate Server oraz platformę tożsamości Nubus do centralnego zarządzania użytkownikami i uprawnieniami; Nubus jest komponentem tożsamości w openDesk.</p>
+<p><strong>Tożsamość klientów i eID.</strong> <a href="alternatives.html#c-nevis-security">Nevis</a> (Szwajcaria) zapewnia zarządzanie tożsamością klientów i uwierzytelnianie bez haseł, z którego korzysta wiele banków i ubezpieczycieli. <a href="alternatives.html#c-airlock-ergon">Airlock</a> łączy zarządzanie tożsamością i dostępem klientów z zaporą aplikacji internetowych i API. <a href="alternatives.html#c-signicat">Signicat</a> (Norwegia) oferuje weryfikację tożsamości, pośrednictwo eID, uwierzytelnianie i podpisy elektroniczne.</p>
+<p><strong>Zarządzanie dostępem uprzywilejowanym.</strong> <a href="alternatives.html#c-wallix">WALLIX</a> (Francja) ma produkty dostosowane do środowisk przemysłowych; <a href="alternatives.html#c-fudo-security">Fudo Security</a> (Polska) nagrywa sesje uprzywilejowane z analizą behawioralną; <a href="alternatives.html#c-ssh-communications-security">SSH Communications Security</a>, założona przez twórcę protokołu SSH, oferuje dodatkowo zarządzanie kluczami SSH. <a href="alternatives.html#c-eviden-atos">Eviden</a> (Atos) obejmuje zarządzanie tożsamością (identity governance) i PKI.</p>
+<p><strong>Sprzęt do uwierzytelniania.</strong> <a href="alternatives.html#c-yubico">Yubico</a> (Szwecja) produkuje klucze sprzętowe YubiKey do uwierzytelniania odpornego na phishing. <a href="alternatives.html#c-nitrokey">Nitrokey</a> (Niemcy) publikuje oprogramowanie układowe i projekty sprzętu swoich kluczy bezpieczeństwa i sieciowego HSM. <a href="alternatives.html#c-thales-cybersecurity">Thales</a> oferuje zarządzanie dostępem obok swoich sprzętowych modułów bezpieczeństwa.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="switching" aria-labelledby="switching-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="switching-title">Jak przeprowadzić zmianę: praktyczna ścieżka</h2>
+        <p class="lead">Wykorzystuj naturalne momenty, takie jak nowe zakupy i odnowienia umów. Unikaj wymiany działających systemów bez ważnego powodu.</p>
+      </div>
+      <div class="dep-map dep-map-3">
+        <div class="dep-step"><strong>Zmapuj tożsamości i aplikacje</strong><span>Spisz grupy użytkowników, aplikacje, protokoły i miejsca, w których obecnie odbywa się uwierzytelnianie.</span></div>
+        <div class="dep-step"><strong>Najpierw podstawy</strong><span>Odporne na phishing MFA dla administratorów i dostępu zdalnego przynosi korzyści niezależnie od wybranej platformy.</span></div>
+        <div class="dep-step"><strong>Wydziel dostęp uprzywilejowany</strong><span>Wprowadź PAM dla administratorów i dostawców na wczesnym etapie; zmniejsza to ryzyko także w trakcie samej migracji.</span></div>
+        <div class="dep-step"><strong>Najpierw federacja, potem przeniesienie</strong><span>Podłączaj aplikacje przez standardowe protokoły, aby można było wymienić stojącego za nimi dostawcę tożsamości.</span></div>
+        <div class="dep-step"><strong>Zaplanuj awarie</strong><span>Utrzymuj konta awaryjne (break-glass) i przetestuj, jak użytkownicy logują się, gdy usługa tożsamości jest niedostępna.</span></div>
+        <div class="dep-step"><strong>Regularnie weryfikuj</strong><span>Usuwaj nieaktualne konta i uprawnienia; migracja to dobry moment na pełny przegląd dostępów.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="next" aria-labelledby="next-title">
+    <div class="container">
+      <div class="callout">
+        <span class="callout-title" id="next-title">Zanim podejmiesz decyzję</span>
+        <p>Skorzystaj z <a href="sovereignty.html">oceny suwerenności</a>, aby sprawdzić, jaką wagę należy przypisać suwerenności w przypadku tego systemu, oraz z <a href="procurement.html#checklist">listy kontrolnej zakupów</a>, aby zadać dostawcom właściwe pytania o własność, jurysdykcję, możliwość eksploatacji i wyjście.</p>
+      </div>
+      <h2 class="mt-2" id="more-guides">Więcej poradników</h2>
+<!-- BEGIN:guide-more -->
+<div class="grid grid-3">
+<a class="card card-accent" href="guide-microsoft-365.html"><h3>Europejskie alternatywy dla Microsoft 365</h3><p class="text-muted">Dokumenty, poczta, pliki i czat: zintegrowane pakiety, elementy do samodzielnego utrzymania i hostowane środowiska pracy.</p></a>
+<a class="card card-accent" href="guide-teams-slack.html"><h3>Europejskie alternatywy dla Teams i Slacka</h3><p class="text-muted">Czat zespołowy, bezpieczne komunikatory i wideokonferencje — od otwartych standardów po samodzielnie hostowane wideo.</p></a>
+<a class="card card-accent" href="guide-cloud-aws-azure.html"><h3>Europejskie alternatywy dla AWS i Azure</h3><p class="text-muted">Chmura publiczna, suwerenna chmura dla danych regulowanych, przystępna moc obliczeniowa i pamięć S3.</p></a>
+<a class="card card-accent" href="guide-endpoint-security.html"><h3>Europejskie alternatywy dla CrowdStrike</h3><p class="text-muted">Ochrona punktów końcowych, EDR/XDR i zarządzane wykrywanie od europejskich producentów.</p></a>
+<a class="card card-accent" href="guide-firewalls.html"><h3>Europejskie alternatywy: Fortinet, Palo Alto</h3><p class="text-muted">Zapory nowej generacji, open source, o wysokim poziomie zaufania i przemysłowe od europejskich producentów.</p></a>
+<a class="card card-accent" href="guide-siem-soc.html"><h3>Europejskie alternatywy dla Splunk i Sentinel</h3><p class="text-muted">SIEM, wykrywanie zagrożeń w sieci i zarządzane usługi SOC, dzięki którym dane bezpieczeństwa zostają w Europie.</p></a>
+<a class="card card-accent" href="guide-vpn-remote-access.html"><h3>Europejskie VPN i dostęp zdalny</h3><p class="text-muted">VPN do dostępu zdalnego, dostęp zero trust, zdalne serwisowanie OT i narzędzia zdalnej pomocy.</p></a>
+<a class="card card-accent" href="guide-email.html"><h3>Europejskie alternatywy dla Outlooka i Gmaila</h3><p class="text-muted">Hostowana poczta firmowa, poczta szyfrowana, serwery zgodne z Exchange i bezpieczeństwo poczty.</p></a>
+<a class="card card-accent" href="guide-vmware.html"><h3>Europejskie alternatywy dla VMware vSphere</h3><p class="text-muted">Otwartoźródłowe hiperwizory, chmura prywatna i platformy Kubernetes dla własnego centrum danych.</p></a>
+<a class="card card-accent" href="guide-backup.html"><h3>Europejskie alternatywy dla kopii zapasowych</h3><p class="text-muted">Oprogramowanie do kopii zapasowych i pamięć S3, z których odtworzysz dane bez chmury czy serwera licencji producenta.</p></a>
+<a class="card card-accent" href="guide-file-sharing.html"><h3>Europejskie alternatywy dla Dropbox i OneDrive</h3><p class="text-muted">Samodzielnie hostowana synchronizacja plików, udostępnianie szyfrowane end-to-end i szyfrowanie dowolnej przestrzeni w chmurze.</p></a>
+</div>
+<!-- END:guide-more -->
+    </div>
+  </section>
+</main>
+
+<!-- BEGIN:footer -->
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9" fill="#003399"/><circle cx="32.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="32.50" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="7.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="13.75" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="7.50" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="13.75" r="1.9" fill="#FFCC00"/><path d="M20 12.5l6 2.4v4.6c0 4-2.6 6.9-6 8-3.4-1.1-6-4-6-8v-4.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>EU Tech Compass</p>
+        <p>Niezależny serwis informacyjny o zakupach europejskich rozwiązań IT i cyberbezpieczeństwa oraz o suwerenności cyfrowej, finansowany z reklam i darowizn.</p>
+        <p>Serwis nie jest powiązany z instytucjami Unii Europejskiej ani z żadną z wymienionych firm.</p>
+      </div>
+      <div>
+        <h2>Poznaj</h2>
+        <ul>
+          <li><a href="why-europe.html">Dlaczego Europa</a></li>
+          <li><a href="cybersecurity.html">Cyberbezpieczeństwo</a></li>
+          <li><a href="cybersecurity.html#critical-infrastructure">OT i infrastruktura krytyczna</a></li>
+          <li><a href="alternatives.html">Europejskie alternatywy</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Narzędzia</h2>
+        <ul>
+          <li><a href="procurement.html#checklist">Lista kontrolna zakupów</a></li>
+          <li><a href="sovereignty.html">Ocena suwerenności</a></li>
+          <li><a href="firewall-example.html">Przykład praktyczny: dokąd trafia Twój budżet na bezpieczeństwo</a></li>
+          <li><a href="why-europe.html#myths">Częste argumenty</a></li>
+          <li><a href="procurement.html#regulation">Polityka i regulacje</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Ten serwis</h2>
+        <ul>
+          <li><a href="about.html">O projekcie i metodologia</a></li>
+          <li><a href="sources.html">Źródła</a></li>
+          <li><a href="about.html#corrections">Zgłoś poprawkę</a></li>
+          <li><a href="about.html#privacy">Prywatność i pliki cookie</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Tekst na licencji CC BY 4.0 · Kod na licencji MIT</p>
+      <p>Wyłącznie informacja — nie stanowi porady prawnej ani porady w zakresie zamówień.</p>
+      <p>Tłumaczenie z języka angielskiego. W razie wątpliwości rozstrzygająca jest wersja angielska.</p>
+    </div>
+    <p class="footer-support"><a class="kofi-link" href="https://ko-fi.com/proadmin007"><span aria-hidden="true">☕</span> Wesprzyj ten serwis na Ko-fi</a></p>
+  </div>
+</footer>
+<!-- END:footer -->
+</body>
+</html>

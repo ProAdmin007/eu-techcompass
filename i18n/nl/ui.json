@@ -184,5 +184,12 @@
   },
   "ads": {
     "label": "Advertentie"
+  },
+  "guides": {
+    "tableCaption": "Europese opties vergeleken: land, eigendomstype, belangrijkste producten en inzet",
+    "company": "Bedrijf",
+    "type": "Eigendomstype",
+    "mainProducts": "Belangrijkste producten",
+    "tableNote": "Gegenereerd uit de <a href=\"alternatives.html\">database met Europese alternatieven</a>. Klik op een bedrijfsnaam voor het volledige profiel met eigendomsgegevens en bronnen. Opname is geen aanbeveling: controleer de actuele eigendomssituatie en geschiktheid altijd zelf."
   }
 }

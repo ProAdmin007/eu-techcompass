@@ -33,10 +33,10 @@
 <meta property="og:image" content="https://eu-techcompass.eu/assets/img/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-<link rel="stylesheet" href="../assets/css/style.css?v=f4d1705373">
+<link rel="stylesheet" href="../assets/css/style.css?v=a7af8a9565">
 <script src="../assets/js/i18n/en.js?v=b578824f02"></script>
 <script src="../assets/js/i18n/de.js?v=73c2d2bd54"></script>
-<script src="../assets/js/main.js?v=bd6cc97a81"></script>
+<script src="../assets/js/main.js?v=e5763f5b47"></script>
 <script src="../assets/js/sovereignty.js?v=ca2491a58c" defer></script>
 <!-- BEGIN:3p -->
 <script data-detect-404="true" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
@@ -77,6 +77,13 @@
       <p class="eyebrow">Interaktives Werkzeug</p>
       <h1 id="page-title">Bewertung der Technologie&shy;souveränität</h1>
       <p class="lead">Beantworten Sie 15 Fragen zu einem bestimmten System, etwa Ihrer EDR-Plattform, Ihrem Identitätsanbieter oder Ihrem SCADA-Historian. Sie erhalten eine Einstufung und eine Erklärung, wie sie zustande kam.</p>
+      <ul class="toc" aria-label="Auf dieser Seite">
+        <li><a href="#assessment">Zur Bewertung</a></li>
+        <li><a href="#rules">So funktioniert die Einstufung</a></li>
+        <li><a href="#outcomes">Was Sie mit dem Ergebnis tun</a></li>
+        <li><a href="#examples">Durchgerechnete Beispiele</a></li>
+        <li><a href="#faq">Fragen und Antworten</a></li>
+      </ul>
     </div>
   </section>
 
@@ -264,6 +271,93 @@
         <li>Das Werkzeug bewertet weder technische Sicherheit noch Qualität oder Kosten. Diese bleiben unerlässlich.</li>
         <li>Nutzen Sie das Ergebnis, um zu entscheiden, <em>wie viel Aufmerksamkeit</em> Souveränität braucht, und erledigen Sie die eigentliche Arbeit dann mit der <a href="procurement.html#checklist">Beschaffungs-Checkliste</a>.</li>
       </ul>
+    </div>
+  </section>
+
+  <section class="section" id="outcomes" aria-labelledby="outcomes-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="outcomes-title">Was Sie mit dem Ergebnis tun</h2>
+        <p class="lead">Die Einstufung zeigt, wie viel Aufwand Souveränität bei diesem System verdient. Für jede Stufe schlagen wir die folgenden Schritte vor; passen Sie sie an Ihre Organisation und Ihre Beschaffungsregeln an.</p>
+      </div>
+      <div class="grid grid-2x2">
+        <div class="card card-accent">
+          <h3>Strategische Technologie</h3>
+          <p>Behandeln Sie die Auswahl als Entscheidung der Geschäftsleitung, nicht nur als IT-Einkauf.</p>
+          <ul>
+            <li>Machen Sie Kontrolle zur verbindlichen Anforderung: Betrieb ohne die Cloud des Anbieters, vollständiger Export von Daten und Konfiguration sowie Change-of-Control-Klauseln.</li>
+            <li>Erstellen Sie vor der Vertragsunterzeichnung einen Ausstiegsplan und testen Sie dessen kritische Teile.</li>
+            <li>Vermeiden Sie es, Identität, Endpoint, E-Mail und Cloud bei einem einzigen Anbieter zu bündeln.</li>
+            <li>Überprüfen Sie den Anbieter jedes Jahr und nach jedem Eigentümerwechsel.</li>
+          </ul>
+        </div>
+        <div class="card card-accent">
+          <h3>Hohe Relevanz</h3>
+          <p>Geben Sie Souveränität in der Bewertung ein klares, dokumentiertes Gewicht.</p>
+          <ul>
+            <li>Stellen Sie allen Anbietern die Fragen aus der <a href="procurement.html#checklist">Beschaffungs-Checkliste</a> und vergleichen Sie die Antworten.</li>
+            <li>Laden Sie europäische Anbieter zur Angebotsabgabe ein und dokumentieren Sie, warum sie den Zuschlag erhalten haben oder nicht.</li>
+            <li>Verringern Sie die festgestellten Abhängigkeitsfaktoren, etwa indem Sie offene Standards oder einen On-Premises-Betrieb verlangen.</li>
+            <li>Planen Sie den nächsten Entscheidungspunkt bei der Vertragsverlängerung ein.</li>
+          </ul>
+        </div>
+        <div class="card card-yellow">
+          <h3>Mittlere Relevanz</h3>
+          <p>Souveränität ist ein Kriterium unter mehreren; sichern Sie die Grundlagen ab.</p>
+          <ul>
+            <li>Sichern Sie vertraglich den Datenexport in einem nutzbaren Format und die Benachrichtigung über Eigentümerwechsel.</li>
+            <li>Erfassen Sie die Abhängigkeiten in Ihrem Risikoregister, damit sie nicht in Vergessenheit geraten.</li>
+            <li>Ziehen Sie eine europäische Option in Betracht, wenn sie ansonsten gleichwertig ist.</li>
+          </ul>
+        </div>
+        <div class="card card-yellow">
+          <h3>Geringe Relevanz</h3>
+          <p>Eine übliche Beschaffung reicht in der Regel aus.</p>
+          <ul>
+            <li>Achten Sie auf saubere Verträge: Datenexport und klare Kündigungsbedingungen.</li>
+            <li>Wiederholen Sie die Bewertung, wenn die Rolle des Systems wächst, etwa wenn es beginnt, sensible Daten zu verarbeiten.</li>
+          </ul>
+        </div>
+      </div>
+      <p class="mt-1">Sie suchen europäische Optionen für ein bestimmtes Produkt? Die <a href="alternatives.html#guides">Leitfäden nach Thema</a> vergleichen sie für Office-Pakete, Cloud, Endpoint-Sicherheit, Firewalls, Identität und mehr.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="examples" aria-labelledby="examples-title">
+    <div class="container narrow">
+      <h2 id="examples-title">Durchgerechnete Beispiele</h2>
+      <p>Vier fiktive Systeme, so beantwortet, wie eine Organisation es tun könnte. Die Ergebnisse folgen den <a href="#rules">veröffentlichten Regeln</a>, sodass Sie jedes davon mit dem Werkzeug oben nachprüfen können.</p>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden">Durchgerechnete Beispiele der Bewertung der Technologiesouveränität</caption>
+          <thead><tr><th scope="col">System</th><th scope="col">Bedeutungsfaktoren</th><th scope="col">Abhängigkeitsfaktoren</th><th scope="col">Ergebnis</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Cloud-verwaltetes EDR bei einem regionalen Wasserversorger</th><td>5: geschäftskritisch, sensible Informationen, kritische Infrastruktur, ausfallempfindlich, Sicherheitskontrolle</td><td>8: Cloud-Verbindung, kein unabhängiger Betrieb möglich, kein vollständiger Export, proprietäre Formate, nichteuropäische Rechtsordnung und Muttergesellschaft, Exportbeschränkungen „Nicht sicher“, Update-Kanal des Anbieters</td><td><strong>Strategische Technologie</strong>: kritische Infrastruktur, geschäftskritisch und 3 oder mehr Abhängigkeitsfaktoren</td></tr>
+            <tr><th scope="row">Cloud-Identitätsanbieter in einer Anwaltskanzlei</th><td>4: geschäftskritisch, sensible Informationen, ausfallempfindlich, Sicherheitskontrolle</td><td>6: Cloud-Verbindung, kein unabhängiger Betrieb möglich, Export „Nicht sicher“, nichteuropäische Rechtsordnung und Muttergesellschaft, Fernkanal des Anbieters</td><td><strong>Hohe Relevanz</strong>: 3 oder mehr Bedeutungsfaktoren mit 2 oder mehr Abhängigkeitsfaktoren</td></tr>
+            <tr><th scope="row">HR-Software-as-a-Service in einem mittelständischen Unternehmen</th><td>1: sensible Informationen</td><td>5: Cloud-Verbindung, kein unabhängiger Betrieb möglich, offene Standards „Nicht sicher“, nichteuropäische Muttergesellschaft, Fernkanal des Anbieters</td><td><strong>Mittlere Relevanz</strong>: mindestens 1 Bedeutungsfaktor mit mindestens 1 Abhängigkeitsfaktor</td></tr>
+            <tr><th scope="row">Selbst betriebenes Open-Source-Wiki für die interne Dokumentation</th><td>0</td><td>0: unabhängiger Betrieb möglich, vollständiger Export, offene Standards, europäische Alternativen vorhanden, kein Fernzugriff des Anbieters</td><td><strong>Geringe Relevanz</strong>: keine der Regeln trifft zu</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-1">Beachten Sie, dass der Identitätsanbieter der Kanzlei bei „hoch“ bleibt, obwohl er eine Sicherheitskontrolle ist: Die Kanzlei gehört nicht zur kritischen Infrastruktur. Würde dasselbe Produkt in einem Krankenhaus eingesetzt, lautete das Ergebnis „Strategische Technologie“. Das HR-System zeigt, dass ein europäischer Anbieter im Besitz eines nichteuropäischen Investors zwar einen Abhängigkeitsfaktor hinzufügt, ein einzelner Faktor ein System aber noch nicht strategisch macht.</p>
+    </div>
+  </section>
+
+  <section class="section" id="faq" aria-labelledby="faq-title">
+    <div class="container narrow">
+      <h2 id="faq-title">Fragen und Antworten</h2>
+      <h3>Führt ein europäischer Anbieter automatisch zu einem geringen Ergebnis?</h3>
+      <p>Nein. Rechtsordnung und Muttergesellschaft sind nur zwei der neun Fragen zur Abhängigkeit. Ein europäisches Produkt, das die Cloud des Anbieters voraussetzt, keinen Datenexport erlaubt und Updates aus der Ferne erhält, weist trotzdem mehrere Abhängigkeitsfaktoren auf – und die Bedeutung des Systems zählt ebenso viel wie die Herkunft des Anbieters.</p>
+      <h3>Unser Anbieter speichert die Daten in einem EU-Rechenzentrum. Ist die Rechtsordnung dann europäisch?</h3>
+      <p>Nicht unbedingt. Entscheidend ist, welches Recht für das Unternehmen gilt, das den Dienst letztlich kontrolliert. Nach dem US CLOUD Act etwa muss ein Anbieter, der US-Rechtshoheit unterliegt, US-Herausgabeanordnungen für Daten unter seiner Kontrolle befolgen, unabhängig davon, wo sie gespeichert sind.<a class="cite" href="sources.html#src-us-18-usc-2713" aria-label="Quelle 1">1</a> Siehe <a href="why-europe.html">warum EU-Hosting nicht dasselbe ist wie Souveränität</a>.</p>
+      <h3>Wie beantworte ich die Fragen bei Open-Source-Software?</h3>
+      <p>Beantworten Sie sie so, wie Sie die Software tatsächlich betreiben. Selbst betriebene Open-Source-Software schneidet bei Unabhängigkeit, Export und offenen Standards meist gut ab. Wenn Sie bei Support, Hosting oder Updates von einem Unternehmen abhängen, beantworten Sie die Fragen zum Anbieter für dieses Unternehmen.</p>
+      <h3>Warum gilt „Nicht sicher“ als Risiko?</h3>
+      <p>Weil sich eine unbekannte Abhängigkeit im ungünstigsten Moment als real herausstellen kann. Das Ergebnis führt jedes „Nicht sicher“ als offene Frage auf. Klären Sie diese mit dem Anbieter, sinkt das Ergebnis oft, und die Antworten sind nützliche Belege für Ihre Vergabeakte.</p>
+      <h3>Kann ich das Ergebnis in einer Ausschreibung verwenden?</h3>
+      <p>Nutzen Sie es intern, um zu entscheiden, welche Kriterien eine Beschaffung braucht und wie stark sie zu gewichten sind, und dokumentieren Sie diese Begründung. Öffentliche Auftraggeber müssen sich bei der Umsetzung in Anforderungen weiterhin an das Vergaberecht halten; siehe <a href="procurement.html#public-buyers">was öffentliche Auftraggeber verlangen dürfen und was nicht</a>.</p>
+      <h3>Werden meine Eingaben gespeichert?</h3>
+      <p>Nein. Die Bewertung läuft vollständig in Ihrem Browser. Nichts, was Sie eingeben, wird gespeichert oder irgendwohin gesendet.</p>
     </div>
   </section>
 </main>

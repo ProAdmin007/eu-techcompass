@@ -184,5 +184,12 @@
   },
   "ads": {
     "label": "Pubblicità"
+  },
+  "guides": {
+    "tableCaption": "Opzioni europee a confronto: paese, tipo di proprietà, prodotti principali e modalità di installazione",
+    "company": "Azienda",
+    "type": "Tipo di proprietà",
+    "mainProducts": "Prodotti principali",
+    "tableNote": "Generato dalla <a href=\"alternatives.html\">banca dati delle alternative europee</a>. Selezionate il nome di un’azienda per il profilo completo con assetto proprietario e fonti. L’inclusione non costituisce una raccomandazione: verificate sempre in autonomia l’assetto proprietario attuale e l’idoneità."
   }
 }
