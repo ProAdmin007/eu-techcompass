@@ -216,19 +216,184 @@ var LANG_KEY = 'every-it-euro-lang';
     }
   }
 
-  /* ---------- Subtle motion: header shadow and fade-in on scroll ---------- */
+  /* ---------- Motion ---------- */
+  var REDUCED = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+  var FINE_POINTER = !!(window.matchMedia && window.matchMedia('(hover: hover) and (pointer: fine)').matches);
+
+  /* Header shadow and a thin progress line that shows how far you have read. */
   function initHeaderShadow() {
     var header = document.querySelector('.site-header');
     if (!header) return;
+    var bar = document.createElement('div');
+    bar.className = 'scroll-progress';
+    bar.setAttribute('aria-hidden', 'true');
+    header.appendChild(bar);
     var ticking = false;
     function update() {
+      var max = document.documentElement.scrollHeight - window.innerHeight;
       header.classList.toggle('is-scrolled', window.scrollY > 8);
+      bar.style.setProperty('--progress', max > 0 ? Math.min(1, window.scrollY / max).toFixed(4) : '0');
       ticking = false;
     }
     window.addEventListener('scroll', function () {
       if (!ticking) { ticking = true; window.requestAnimationFrame(update); }
     }, { passive: true });
+    window.addEventListener('resize', update);
     update();
+  }
+
+  /* Wrap each word of the hero headline in a span so the words can come into focus one by one. */
+  function splitWords(el) {
+    var i = 0;
+    (function walk(node) {
+      Array.prototype.slice.call(node.childNodes).forEach(function (child) {
+        if (child.nodeType === 1) { walk(child); return; }
+        if (child.nodeType !== 3 || !child.nodeValue.trim()) return;
+        var frag = document.createDocumentFragment();
+        child.nodeValue.split(/(\s+)/).forEach(function (part) {
+          if (!part) return;
+          if (/^\s+$/.test(part)) { frag.appendChild(document.createTextNode(part)); return; }
+          var span = document.createElement('span');
+          span.className = 'w';
+          span.style.setProperty('--i', String(i++));
+          span.textContent = part;
+          frag.appendChild(span);
+        });
+        node.replaceChild(frag, child);
+      });
+    })(el);
+    el.classList.add('split-words');
+  }
+
+  /* The twelve stars of the ring start in the centre and fly out to their place. */
+  function prepareRing(svg) {
+    var stars = svg.querySelectorAll('g:last-of-type circle');
+    stars.forEach(function (c, i) {
+      c.style.setProperty('--dx', (100 - parseFloat(c.getAttribute('cx'))) + 'px');
+      c.style.setProperty('--dy', (100 - parseFloat(c.getAttribute('cy'))) + 'px');
+      c.style.setProperty('--i', String(i));
+    });
+  }
+
+  /* A quiet field of drifting, twinkling stars behind the hero text. Paused when out of view. */
+  function starfield(host, density) {
+    var canvas = document.createElement('canvas');
+    canvas.className = 'fx-stars';
+    canvas.setAttribute('aria-hidden', 'true');
+    host.insertBefore(canvas, host.firstChild);
+    var ctx = canvas.getContext('2d');
+    if (!ctx) return null;
+    var dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var w = 0, h = 0, stars = [], running = false, visible = true, mx = 0, my = 0, t0 = 0;
+
+    function resize() {
+      w = host.clientWidth; h = host.clientHeight;
+      canvas.width = Math.round(w * dpr); canvas.height = Math.round(h * dpr);
+      ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+      var n = Math.round(w * h / density);
+      stars = [];
+      for (var i = 0; i < n; i++) {
+        stars.push({
+          x: Math.random() * w, y: Math.random() * h,
+          r: Math.random() * 1.1 + .25, z: Math.random() * .8 + .2,
+          a: Math.random() * Math.PI * 2, s: Math.random() * .8 + .3,
+          gold: Math.random() < .18
+        });
+      }
+    }
+    function frame(t) {
+      if (!running) return;
+      var dt = Math.min(50, t - (t0 || t)); t0 = t;
+      ctx.clearRect(0, 0, w, h);
+      for (var i = 0; i < stars.length; i++) {
+        var p = stars[i];
+        p.y -= p.z * dt * .006;
+        if (p.y < -4) { p.y = h + 4; p.x = Math.random() * w; }
+        var alpha = .35 + .45 * (0.5 + 0.5 * Math.sin(t * .0012 * p.s + p.a));
+        ctx.globalAlpha = alpha * p.z;
+        ctx.fillStyle = p.gold ? '#FFE680' : '#FFFFFF';
+        ctx.beginPath(); ctx.arc(p.x + mx * 14 * p.z, p.y + my * 10 * p.z, p.r, 0, 6.2832); ctx.fill();
+      }
+      window.requestAnimationFrame(frame);
+    }
+    function setRunning(on) {
+      if (on === running) return;
+      running = on;
+      if (on) { t0 = 0; window.requestAnimationFrame(frame); }
+    }
+    resize();
+    window.addEventListener('resize', resize);
+    if ('IntersectionObserver' in window) {
+      new IntersectionObserver(function (e) { visible = e[0].isIntersecting; setRunning(visible && !document.hidden); }).observe(host);
+    }
+    document.addEventListener('visibilitychange', function () { setRunning(visible && !document.hidden); });
+    setRunning(true);
+    return function (x, y) { mx = x; my = y; };
+  }
+
+  /* Hero: words, ring, stars and a little parallax that follows the mouse. */
+  function initHero() {
+    if (REDUCED) return;
+    var hero = document.querySelector('.hero, .page-hero');
+    if (!hero) return;
+    var h1 = hero.querySelector('h1');
+    if (h1) splitWords(h1);
+    var ring = hero.querySelector('.hero-ring');
+    if (!ring && hero.classList.contains('page-hero')) {
+      /* Sub-pages get the same ring of twelve stars, built here so the HTML stays plain. */
+      var stars = '';
+      for (var k = 0; k < 12; k++) {
+        var ang = k * Math.PI / 6;
+        stars += '<circle cx="' + (100 + 80 * Math.cos(ang)).toFixed(1) + '" cy="' + (100 + 80 * Math.sin(ang)).toFixed(1) + '" r="3.2"/>';
+      }
+      hero.insertAdjacentHTML('afterbegin',
+        '<svg class="hero-ring" viewBox="0 0 200 200" aria-hidden="true" focusable="false">' +
+        '<g fill="none" stroke="#FFCC00" stroke-width="1.2"><circle cx="100" cy="100" r="80" stroke-dasharray="2 10"/>' +
+        '<circle cx="100" cy="100" r="62" stroke="#ffffff" stroke-opacity=".35"/>' +
+        '<circle cx="100" cy="100" r="44" stroke="#ffffff" stroke-opacity=".25" stroke-dasharray="1 6"/></g>' +
+        '<g fill="#FFCC00">' + stars + '</g></svg>');
+      ring = hero.querySelector('.hero-ring');
+    }
+    if (ring) prepareRing(ring);
+    var moveStars = starfield(hero, hero.classList.contains('hero') ? 5200 : 7000);
+    if (!FINE_POINTER) return;
+    var pending = false, nx = 0, ny = 0;
+    hero.addEventListener('pointermove', function (e) {
+      var r = hero.getBoundingClientRect();
+      nx = (e.clientX - r.left) / r.width - .5; ny = (e.clientY - r.top) / r.height - .5;
+      if (pending) return;
+      pending = true;
+      window.requestAnimationFrame(function () {
+        hero.style.setProperty('--mx', nx.toFixed(3)); hero.style.setProperty('--my', ny.toFixed(3));
+        if (moveStars) moveStars(nx, ny);
+        pending = false;
+      });
+    });
+    hero.addEventListener('pointerleave', function () {
+      hero.style.setProperty('--mx', '0'); hero.style.setProperty('--my', '0');
+      if (moveStars) moveStars(0, 0);
+    });
+  }
+
+  /* Linked cards: a soft light follows the cursor and the card tilts very slightly. */
+  function initCards() {
+    if (!FINE_POINTER) return;
+    document.addEventListener('pointermove', function (e) {
+      var card = e.target.closest && e.target.closest('a.card');
+      if (!card) return;
+      var r = card.getBoundingClientRect();
+      var x = e.clientX - r.left, y = e.clientY - r.top;
+      card.style.setProperty('--x', x + 'px');
+      card.style.setProperty('--y', y + 'px');
+      if (REDUCED || card.closest('#alternatives')) return;
+      card.style.setProperty('--rx', ((.5 - y / r.height) * 5).toFixed(2) + 'deg');
+      card.style.setProperty('--ry', ((x / r.width - .5) * 6).toFixed(2) + 'deg');
+      card.classList.add('is-tilting');
+    }, { passive: true });
+    document.addEventListener('pointerout', function (e) {
+      var card = e.target.closest && e.target.closest('a.card');
+      if (card && !card.contains(e.relatedTarget)) card.classList.remove('is-tilting');
+    });
   }
 
   /*
@@ -240,7 +405,7 @@ var LANG_KEY = 'every-it-euro-lang';
     'main .flow-node, main .flow-fan, main .reg-box, main details, main .checklist-group';
   function initReveal() {
     if (!('IntersectionObserver' in window)) return;
-    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (REDUCED) return;
 
     var fold = window.innerHeight || document.documentElement.clientHeight;
     var items = [];
@@ -262,7 +427,7 @@ var LANG_KEY = 'every-it-euro-lang';
         window.setTimeout(function () {
           el.classList.remove('reveal', 'is-visible');
           el.style.removeProperty('--reveal-delay');
-        }, 1200);
+        }, 1700);
       });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
 
@@ -278,6 +443,8 @@ var LANG_KEY = 'every-it-euro-lang';
 
   document.addEventListener('DOMContentLoaded', function () {
     initHeaderShadow();
+    initHero();
+    initCards();
     initReveal();
     initLanguageSwitch();
     initNav();
