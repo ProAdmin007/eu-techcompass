@@ -4,7 +4,7 @@
 
 Key facts:
 - Website: https://eu-techcompass.eu/ (English is the default; also available in Deutsch, Français, Español, Italiano, Polski, Nederlands).
-- Company database: 110 European technology companies, last updated 2026-11-12. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
+- Company database: 110 European technology companies, last updated 2026-12-06. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
 - Categories: Cybersecurity (54), Cloud (46), Open Source (43), Infrastructure (28), Encryption (26), Collaboration (25), Network Security (20), Identity (16), Endpoint Security (14), Email (14), Monitoring (13), Hosting (11), OT Security (8), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
 - Classification by ownership:
   - EU/EEA headquartered: 59
@@ -35,7 +35,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud; Sovereign cloud for regulated workloads (SecNumCloud)
 - Website: https://en.outscale.com
 - Verified against: https://en.outscale.com/; https://www.3ds.com/newsroom/press-releases/outscale-achieves-soc-2-type-2-attestation-strengthening-transparency-and-confidence-its-security-controls
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Acronis
 
@@ -51,7 +51,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Backup and disaster recovery platforms; MSP security platforms; EDR/XDR for SMBs
 - Website: https://www.acronis.com
 - Verified against: https://www.acronis.com/en-gb/pr/2024/eqt-to-acquire-a-majority-stake-in-acronis/; https://en.wikipedia.org/wiki/Acronis; https://www.greaterzuricharea.com/en/news/eqt-acquire-majority-stake-acronis
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Airbus Protect
 
@@ -67,7 +67,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Managed security service providers (MSSP); Managed SOC services; OT security consulting
 - Website: https://www.protect.airbus.com
 - Verified against: https://www.protect.airbus.com/about-us/; https://www.protect.airbus.com/soc-services-cologne-bonn-airport/; https://www.asdnews.com/news/aerospace/2022/07/01/airbus-protect-new-global-player-cybersecurity-safety-sustainability-services
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Airlock (Ergon Informatik)
 
@@ -83,7 +83,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Web application firewalls (WAF/WAAP); Customer identity and access management (CIAM); API gateways and API security
 - Website: https://www.airlock.com
 - Verified against: https://www.ergon.ch/en/news/2026/ergon-informatik-ag-gains-a-new-majority-shareholder-in-afinum; https://www.itreseller.ch/Artikel/104678/Ergon_Informatik_bekommt_neuen_Mehrheitsbesitzer.html; https://www.netzwoche.ch/news/2026-05-12/airlock-iam-as-a-service-sicherheit-aus-der-cloud
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### AnyDesk
 
@@ -99,7 +99,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Remote access and remote support tools
 - Website: https://anydesk.com
 - Verified against: https://www.generalatlantic.com/media-article/anydesk-raises-over-e60m-70m-in-series-c-round-led-by-general-atlantic/; https://www.insightpartners.com/about-us/news-press/global-software-innovator-anydesk-launches-expansion-with-leading-growth-equity-investor-insight-partners/; https://anydesk.com/data-processing-agreement
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Aruba S.p.A.
 
@@ -115,7 +115,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Hyperscale public cloud (IaaS/PaaS); Web hosting and email providers; Colocation data centres
 - Website: https://www.aruba.it
 - Verified against: https://www.arubacloud.com/infrastructures.aspx; https://www.datacentermap.com/c/aruba-s-p-a/; https://www.lanazione.it/arezzo/cronaca/il-sindaco-vagnoli-e-il-vice-sindaco-caporali-a-roma-a-portare-il-saluto-dellamministrazione-allinaugurazione-dellyper-cloud-data-center-di-aruba-yz8vl4cn
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Bareos
 
@@ -131,7 +131,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Enterprise backup and recovery software; Open-source backup platforms
 - Website: https://www.bareos.com
 - Verified against: https://bareos.com/company; https://www.bareos.com/product
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Bitdefender
 
@@ -147,7 +147,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: EDR/XDR platforms; Endpoint protection platforms (EPP); Cloud workload protection; Managed detection and response (MDR)
 - Website: https://www.bitdefender.com
 - Verified against: https://www.zf.ro/business-hi-tech/exclusiv-zf-bitdefender-una-dintre-cele-succes-companii-it-pornita-23188666; https://cursdeguvernare.ro/british-vitruvian-partners-bought-30-of-bitdefender.html; https://www.revenuememo.com/p/who-owns-bitdefender
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Canonical (Ubuntu)
 
@@ -163,7 +163,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Enterprise Linux distributions such as Red Hat Enterprise Linux; Desktop operating systems such as Windows or macOS; Private cloud platforms such as VMware
 - Website: https://canonical.com
 - Verified against: https://find-and-update.company-information.service.gov.uk/company/06870835; https://find-and-update.company-information.service.gov.uk/company/06870835/persons-with-significant-control; https://forums.theregister.com/forum/all/2025/10/30/canonical_ceo_mark_shuttleworth_ipo/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Checkmk
 
@@ -172,30 +172,30 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Parent company: PSG Equity (United States), majority shareholder
 - Ownership: Checkmk GmbH (formerly tribe29 GmbH) received an investment from US-based private equity firm PSG Equity in early 2025, reported as a majority stake.
 - Categories: Monitoring, Open Source
-- Description: Develops Checkmk, an IT infrastructure and application monitoring platform available as an open-source Raw edition and commercial editions.
-- Products: Checkmk Raw; Checkmk Enterprise; Checkmk Cloud
+- Description: Develops Checkmk, an IT infrastructure and application monitoring platform available as an open-source Community edition and commercial editions.
+- Products: Checkmk Community; Checkmk Pro; Checkmk Ultimate; Checkmk Cloud
 - Deployment: On-premises; Public cloud / SaaS
 - Open source: Partly; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: Infrastructure monitoring tools such as Datadog, SolarWinds or PRTG
 - Website: https://checkmk.com
-- Verified against: https://www.pplaw.com/en/transactions/poellath-advises-shareholders-and-management-checkmk-psg-equity-investment; https://hengeler-news.com/en/articles/hengeler-mueller-advises-psg-equity-on-investment-in-checkmk
-- Last verified: 2026-11-12
+- Verified against: https://www.pplaw.com/en/transactions/poellath-advises-shareholders-and-management-checkmk-psg-equity-investment; https://hengeler-news.com/en/articles/hengeler-mueller-advises-psg-equity-on-investment-in-checkmk; https://checkmk.com/blog/meet-new-checkmk-lineup
+- Last verified: 2026-12-06
 
 ### Clavister
 
 - Country: Sweden (headquarters: Ornskoldsvik, Sweden)
 - Classification: EU/EEA headquartered. Swedish listed company with dispersed ownership.
 - Parent company: None (independent)
-- Ownership: Listed on Nasdaq Stockholm (First North) as Clavister Holding AB; widely held, no controlling shareholder identified
+- Ownership: Listed on Nasdaq First North Growth Market as Clavister AB (renamed from Clavister Holding AB in 2025); largest shareholder Per Anders Bendt held 16.0% at the end of 2025; widely held, no controlling shareholder identified
 - Categories: Cybersecurity, Network Security, Identity
 - Description: Swedish developer of next-generation firewalls and identity/access products, with a focus on telecom and defence customers in Europe.
-- Products: Clavister NetShield (NGFW); Clavister NetWall; Clavister OneConnect (VPN); Clavister EasyAccess (MFA); Clavister Cyber Arma (defence)
+- Products: Clavister NetShield (NGFW); Clavister NetWall; Clavister CyberArmour (defence); Clavister IdAuth (MFA); Clavister TactiGate XD (cross-domain)
 - Deployment: On-premises; Appliance; Private cloud; Hybrid
 - Open source: No; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: Next-generation firewalls; Ruggedised firewalls for defence; Remote-access VPN; Multi-factor authentication
 - Website: https://www.clavister.com
-- Verified against: https://uk.marketscreener.com/quote/stock/CLAVISTER-HOLDING-AB-39435311/news/; https://stockanalysis.com/quote/sto/CLAV/company/
-- Last verified: 2026-11-12
+- Verified against: https://www.clavister.com/wp-content/uploads/2026/04/Clavister-Annual-Report-2025.pdf; https://stockanalysis.com/quote/sto/CLAV/company/; https://www.clavister.com/products/
+- Last verified: 2026-12-06
 
 ### Cleura
 
@@ -210,8 +210,8 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: Partly; on-premises: No; cloud: Yes
 - European option to consider when evaluating: Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud
 - Website: https://cleura.com
-- Verified against: https://cleura.com/about/; https://iver.com/en/press-articles/icg-ingar-partnerskap-med-iver-genom-att-forvarva-en-signifikant-aktiepost; https://www.marketscreener.com/quote/stock/EQT-AB-66480635/news/EQT-Agrees-to-Sell-IT-Service-Provider-Iver-to-Intermediate-Capital-Group-35774673
-- Last verified: 2026-11-12
+- Verified against: https://cleura.com/about/; https://eqtgroup.com/news/eqt-private-equity-to-sell-iver-one-of-the-leading-nordic-managed-it-services-providers-2021-07-02; https://www.marketscreener.com/quote/stock/EQT-AB-66480635/news/EQT-Agrees-to-Sell-IT-Service-Provider-Iver-to-Intermediate-Capital-Group-35774673; https://news.cision.com/iver/r/iver-appoints-par-fors-as-new-ceo,c4350764
+- Last verified: 2026-12-06
 
 ### Clever Cloud
 
@@ -227,7 +227,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Platform-as-a-service offerings such as Heroku, AWS Elastic Beanstalk or Azure App Service
 - Website: https://www.clever.cloud
 - Verified against: https://www.clever.cloud/about/; https://live.euronext.com/en/products/equities/company-news/2026-04-17-deep-ovhcloud-and-clever-cloud-consortium-selected; https://www.cbinsights.com/company/clever-cloud
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Codeberg / Forgejo
 
@@ -243,7 +243,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Code hosting and DevOps platforms such as GitHub or GitLab
 - Website: https://codeberg.org
 - Verified against: https://docs.codeberg.org/getting-started/what-is-codeberg/; https://forgejo.org/2022-12-15-hello-forgejo/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Collabora Productivity
 
@@ -259,7 +259,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Office and collaboration suites such as Microsoft 365 or Google Workspace
 - Website: https://www.collaboraonline.com
 - Verified against: https://find-and-update.company-information.service.gov.uk/company/08644931/persons-with-significant-control; https://find-and-update.company-information.service.gov.uk/company/05513718/persons-with-significant-control; https://find-and-update.company-information.service.gov.uk/company/08627499/persons-with-significant-control
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Cryptomator (Skymatic)
 
@@ -275,7 +275,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Client-side cloud file encryption; Encrypted file sharing for teams
 - Website: https://cryptomator.org
 - Verified against: https://implisense.com/de/companies/skymatic-gmbh-bonn-DEGNFF9H6X78; https://cryptomator.org/presskit
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Cubbit
 
@@ -291,7 +291,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Object storage services such as Amazon S3 or Azure Blob Storage; Backup storage targets
 - Website: https://www.cubbit.io
 - Verified against: https://tech.eu/2024/07/16/cubbit-raises-125m-for-geo-distributed-cloud-storage-solution/; https://blog.cubbit.io/cubbit-round/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Darktrace
 
@@ -307,7 +307,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Network detection and response (NDR); Email security (API-based); OT network monitoring
 - Website: https://www.darktrace.com
 - Verified against: https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-darktrace; https://darktrace.com/news/darktrace-announces-formal-completion-of-its-acquisition-by-thoma-bravo
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Detectify
 
@@ -317,13 +317,13 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Ownership: Majority owned by US investment firm Insight Partners since October 2024; Balderton remains a minority shareholder
 - Categories: Cybersecurity, Cloud
 - Description: Swedish attack surface management and web application scanning service that uses vulnerability research contributed by ethical hackers.
-- Products: Detectify Surface Monitoring; Detectify Application Scanning
+- Products: Detectify Surface Monitoring; Detectify Application Scanning; Detectify API Scanning; Detectify Internal Scanning
 - Deployment: Public cloud / SaaS
 - Open source: No; on-premises: No; cloud: Yes
 - European option to consider when evaluating: External attack surface management (EASM); Dynamic application security testing (DAST)
 - Website: https://detectify.com
-- Verified against: https://www.privateequityinternational.com/insight-partners-picks-up-majority-stake-in-detectify/; https://www.govinfosecurity.com/detectify-eyes-appsec-expansion-after-insight-partners-buy-a-26689
-- Last verified: 2026-11-12
+- Verified against: https://www.privateequityinternational.com/insight-partners-picks-up-majority-stake-in-detectify/; https://www.govinfosecurity.com/detectify-eyes-appsec-expansion-after-insight-partners-buy-a-26689; https://www.businesswire.com/news/home/20260203913772/en
+- Last verified: 2026-12-06
 
 ### DriveLock
 
@@ -339,7 +339,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Device and application control; Endpoint encryption management; Secure data rooms / file sharing
 - Website: https://www.drivelock.com
 - Verified against: https://hengeler-news.com/en/articles/hengeler-mueller-advises-nordwind-growth-and-drivelock-on-acquisition-of-idgard; https://drivelock.com/en/blog/drivelock-acquires-idgard; https://live.deutsche-boerse.com/nachrichten/EQS-HV-DriveLock-SE-Bekanntmachung-der-Einberufung-zur-Hauptversammlung-am-13102026-in-Muenchen-mit-dem-Ziel-der-europaweiten-Verbreitung-gemaess-121-AktG-cda74e05-c269-4a6f-bd9a-e63532274744
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Elastic
 
@@ -355,7 +355,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Observability platforms such as Datadog or Splunk; SIEM platforms such as Microsoft Sentinel or Splunk Enterprise Security
 - Website: https://www.elastic.co
 - Verified against: https://www.sec.gov/Archives/edgar/data/1707753/000170775325000021/0001707753-25-000021-index.html; https://s206.q4cdn.com/471820867/files/doc_events/2026/Oct/15/Elastic-N-V-Annual-Report-2026.pdf
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Elastx
 
@@ -371,14 +371,14 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud
 - Website: https://elastx.se
 - Verified against: https://elastx.se/en/about; https://effso.se/en/blog/2023/11/16/effso-group-brings-in-sobro-as-a-partner-for-continued-growth
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Element
 
 - Country: United Kingdom (headquarters: London, United Kingdom)
 - Classification: European headquartered (non-EU). Headquartered in the UK with no single controlling shareholder; international investors hold minority stakes.
 - Parent company: None (independent)
-- Ownership: Operated by New Vector Limited (London), venture-backed; Companies House lists no person with significant control. Disclosed investors include Notion Capital, Dawn Capital (UK), Metaplanet, and US-based Automattic and Protocol Labs as minority investors.
+- Ownership: Operated by Element Creations Limited (London; named New Vector Limited until October 2025), venture-backed; Companies House lists no person with significant control. Disclosed investors include Notion Capital, Dawn Capital (UK), Metaplanet, and US-based Automattic and Protocol Labs as minority investors.
 - Categories: Collaboration, Encryption, Open Source
 - Description: Develops Element, an end-to-end encrypted messaging and collaboration application built on the open Matrix protocol, and the Element Server Suite for self-hosted deployments. Element was founded by the creators of Matrix.
 - Products: Element; Element Server Suite; Synapse
@@ -387,7 +387,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Team messaging platforms such as Microsoft Teams or Slack; Secure messaging for government and defence
 - Website: https://element.io
 - Verified against: https://find-and-update.company-information.service.gov.uk/company/10873661; https://find-and-update.company-information.service.gov.uk/company/10873661/persons-with-significant-control; https://matrix.org/blog/2021/07/27/element-raises-30m-to-boost-matrix/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### ESET
 
@@ -403,14 +403,14 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Endpoint protection platforms (EPP); EDR/XDR platforms; Managed detection and response (MDR); Full disk encryption
 - Website: https://www.eset.com
 - Verified against: https://web.archive.org/web/20260718173023/https://www.eset.com/ca/about/newsroom/corporate-blog/why-being-a-privately-held-cybersecurity-company-matters/; https://web.archive.org/web/20250320185921/https://www.eset.com/int/about/newsroom/press-releases/company/cybersecurity-firm-eset-welcomes-new-member-of-the-board/; https://www.eset.com/us/about/newsroom/company/eset-2025-annual-report/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Eviden (Atos cybersecurity products)
 
 - Country: France (headquarters: Bezons (Paris area), France)
-- Classification: Part of a European group. Product line of the French Atos group; Atos' post-restructuring shareholder base consists largely of financial creditors whose nationalities were not individually verified.
-- Parent company: Atos SE (France)
-- Ownership: Eviden is the product brand of Atos SE (listed on Euronext Paris); after the 2024 financial restructuring Atos is majority owned by its former financial creditors; Atos sold its Advanced Computing (Bull) unit to the French State in March 2026 and kept cybersecurity products as core
+- Classification: Part of a European group. Product line of the French Atos group; Atos is a widely held listed company whose largest disclosed shareholders (each under 10%) are UK and US investment firms, none holding control.
+- Parent company: Atos Group (France)
+- Ownership: Eviden is the product brand of Atos Group (named Atos SE until May 2026; listed on Euronext Paris). After the 2024 financial restructuring the shares are widely held; the largest disclosed shareholders at the end of August 2026 were Melqart Asset Management (UK, about 8.9%), D. E. Shaw (US, about 7.9%) and Tresidor (UK, about 6.3%). Atos sold its Advanced Computing (Bull) unit to the French State in March 2026 and kept cybersecurity products as core
 - Categories: Cybersecurity, Encryption, Identity, PAM
 - Description: Atos' cybersecurity product portfolio covering hardware security modules and encryptors (Trustway), identity and access management (formerly Evidian) and PKI/digital identity (IDnomic).
 - Products: Trustway Proteccio HSM; Trustway IP Protect; Eviden Identity Governance and Administration (formerly Evidian); IDnomic PKI; Orbion
@@ -418,8 +418,8 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: No; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: Hardware security modules (HSM); Identity governance and administration (IGA); PKI and certificate management; Network encryptors
 - Website: https://eviden.com
-- Verified against: https://eviden.com/insights/news/eviden-receives-the-france-cybersecurity-label-for-three-of-its-key-solutions-proteccio-hsm-kms-and-orbion/; https://www.atosgroup.com/en/press/atos-group-completes-sale-bull-its-advanced-computing-activities-french-state; https://www.atosgroup.com/en/press/atos-opens-a-new-chapter-with-the-successful-closing-of-its-financial-restructuring
-- Last verified: 2026-11-12
+- Verified against: https://live.euronext.com/en/products/equities/company-news/2026-03-23-eviden-receives-france-cybersecurity-label-three-its-key; https://www.atosgroup.com/en/press/atos-group-completes-sale-bull-its-advanced-computing-activities-french-state; https://www.atosgroup.com/en/press/atos-opens-a-new-chapter-with-the-successful-closing-of-its-financial-restructuring; https://www.atosgroup.com/en/press/combined-general-meeting-may-22-2026; https://www.atosgroup.com/en/investors/capital-structure
+- Last verified: 2026-12-06
 
 ### Exeon Analytics
 
@@ -435,23 +435,23 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Network detection and response (NDR); User and entity behaviour analytics (UEBA)
 - Website: https://exeon.com
 - Verified against: https://www.startupticker.ch/en/company/exeon-analytics; https://www.sttinfo.fi/tiedote/72447715/exeon-analytics-introduces-agentguard-for-visibility-and-threat-detection-across-ai-use-and-agent-activity?publisherId=58763726; https://www.preqin.com/data/profile/asset/exeon-analytics-ag/446597
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Exoscale
 
 - Country: Switzerland (headquarters: Lausanne, Switzerland)
 - Classification: Mixed / international ownership. Operations and HQ are European, but the ultimate majority shareholder of the parent group is Mexico-based América Movil.
 - Parent company: A1 Digital / A1 Telekom Austria Group (Austria), majority-owned by América Movil (Mexico)
-- Ownership: A1 Digital, a subsidiary of Telekom Austria (A1 Group), acquired Exoscale in 2017. América Movil (Mexico) increased its stake in Telekom Austria from 51% to 56.55% in 2023 and later reported holding about 58%; the Austrian state holding ÖBAG holds a significant minority stake under a shareholder agreement.
+- Ownership: A1 Digital, a subsidiary of Telekom Austria (A1 Group), acquired Exoscale in 2017. América Movil (Mexico) increased its stake in Telekom Austria from 51% to 56.55% in 2023 and is named as controlling shareholder in A1 Group's 2025 corporate governance report, which puts the free float at around 11%. The Austrian state holding ÖBAG holds about 28% under a shareholder agreement renewed in 2023 for ten years.
 - Categories: Cloud, Infrastructure
-- Description: Provides public cloud infrastructure including compute, S3-compatible object storage, managed Kubernetes (SKS) and managed databases, from data centres in Switzerland, Austria, Germany and Bulgaria.
+- Description: Provides public cloud infrastructure including compute, S3-compatible object storage, managed Kubernetes (SKS) and managed databases, from data centres in Switzerland, Austria, Germany, Bulgaria, Croatia and Spain.
 - Products: Compute instances; Simple Object Storage; Scalable Kubernetes Service (SKS); DBaaS
 - Deployment: Public cloud / SaaS
 - Open source: No; on-premises: No; cloud: Yes
 - European option to consider when evaluating: Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud
 - Website: https://www.exoscale.com
-- Verified against: https://www.netzwoche.ch/news/2017-09-01/telekom-austria-uebernimmt-exoscale; https://www.telecomtv.com/content/industry-announcements/a1-digital-acquires-swiss-cloud-provider-exoscale-28170/; https://www.rcrwireless.com/20230726/featured/america-movil-increases-ownership-telekom-austria; https://oebag.gv.at/oebag-newsroom/america-movil-and-obag-agree-to-extend-partnership-spin-off-of-passive-infrastructure/
-- Last verified: 2026-11-12
+- Verified against: https://www.netzwoche.ch/news/2017-09-01/telekom-austria-uebernimmt-exoscale; https://www.telecomtv.com/content/industry-announcements/a1-digital-acquires-swiss-cloud-provider-exoscale-28170/; https://www.rcrwireless.com/20230726/featured/america-movil-increases-ownership-telekom-austria; https://s22.q4cdn.com/604986553/files/doc_news/2023/02/ER-Telekom-Austria-acuerdo-de-accionistas-ENG-(VF).pdf; https://a1.com/wp-content/uploads/sites/6/2026/05/A1-Group-Corporate-Governance-Report-2025.pdf; https://www.exoscale.com/datacenters/
+- Last verified: 2026-12-06
 
 ### F-Secure
 
@@ -467,7 +467,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Consumer endpoint security suites; Operator-delivered (B2B2C) security services
 - Website: https://www.f-secure.com
 - Verified against: https://www.inderes.dk/en/releases/f-secure-corporation-managers-transactions-nina-lehto; https://financialreports.eu/filings/f-secure-oyj/directors-dealing/2025/8063870/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Fudo Security
 
@@ -483,12 +483,12 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Privileged access management (PAM); Privileged session monitoring and recording
 - Website: https://fudosecurity.com
 - Verified against: https://web.archive.org/web/20250512235026/https://fudosecurity.com/blog/2025/01/21/fudo-security-secures-10-million-to-drive-technological-advancements-in-the-multibillion-dollar-pam-market/; https://hbs.fudosecurity.com/portal-registration-form
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### G DATA CyberDefense
 
 - Country: Germany (headquarters: Bochum, Germany)
-- Classification: EU/EEA headquartered. German HQ and German management; no evidence of non-European ownership, but the exact shareholder structure was not publicly verifiable.
+- Classification: EU/EEA headquartered. German HQ and German management. Russian entrepreneur Natalya Kaspersky acquired a minority stake of about 16.8% in 2012; whether she still holds it is not publicly disclosed, and she is no longer on the supervisory board (2024 annual accounts). No evidence of a controlling non-European owner, but the shareholder structure is not published.
 - Parent company: None (independent)
 - Ownership: Privately held German stock corporation (AG, unlisted); co-founder Andreas Luning sits on the management board; shareholder list not publicly disclosed
 - Categories: Cybersecurity, Endpoint Security
@@ -498,8 +498,8 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: No; on-premises: Optional; cloud: Optional
 - European option to consider when evaluating: Endpoint protection platforms (EPP); Managed detection and response (MDR); Security awareness training
 - Website: https://www.gdata.de
-- Verified against: https://www.gdatasoftware.com/imprint; https://www.gdata.de/en/facts; https://www.ikarussecurity.com/en/press-releases/g-data-cyberdefense-ikarus-security-and-securepoint-enter-into-a-strategic-partnership/
-- Last verified: 2026-11-12
+- Verified against: https://www.gdatasoftware.com/imprint; https://www.gdata.de/en/facts; https://www.ikarussecurity.com/en/press-releases/g-data-cyberdefense-ikarus-security-and-securepoint-enter-into-a-strategic-partnership/; https://infowatch.com/news/natalya-kaspersky-acquires-g-data-software-shares-joins-board; https://www.lobbyregister.bundestag.de/media/d9/8d/857096/JA-Offenlegung-31-12-2024.pdf
+- Last verified: 2026-12-06
 
 ### Gatewatcher
 
@@ -515,7 +515,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Network detection and response (NDR); Intrusion detection systems; Threat intelligence feeds
 - Website: https://www.gatewatcher.com
 - Verified against: https://fintech.global/2025/06/30/cybersecurity-firm-gatewatcher-lands-e25m-from-eib/; https://www.keplercheuvreux.com/?p=30886; https://www.frenchweb.fr/gatewatcher-leve-25-millions-deuros-pour-devenir-un-pilier-strategique-de-la-cybersecurite-europeenne/455781
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### genua
 
@@ -531,7 +531,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: High-assurance firewalls; Data diodes; VPN gateways for classified data; Secure remote maintenance for OT
 - Website: https://www.genua.eu
 - Verified against: https://www.bundesdruckerei.de/en/group/group-structure; https://www.lobbyregister.bundestag.de/media/8e/05/774461/2025_BDr-Gruppe-GmbH_Testat-KA.pdf
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Grafana Labs
 
@@ -547,7 +547,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Observability platforms such as Datadog, New Relic or Splunk Observability
 - Website: https://grafana.com
 - Verified against: https://www.businesswire.com/news/home/20250930115320/en/Grafana-Labs-Surpasses-400M-ARR-and-7000-Customers-Gains-New-Investors-to-Accelerate-Global-Expansion; https://businesswire.com/news/home/20240821710104/en
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Greenbone (OpenVAS)
 
@@ -562,8 +562,8 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: Partly; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: Vulnerability scanners; Vulnerability management platforms
 - Website: https://www.greenbone.net
-- Verified against: https://www.greenbone.net/en/about-greenbone/; https://www.greenbone.net/en/blog/change-in-the-greenbone-ag-executive-board/
-- Last verified: 2026-11-12
+- Verified against: https://www.greenbone.net/en/about-greenbone/; https://www.greenbone.net/en/imprint/
+- Last verified: 2026-12-06
 
 ### grommunio
 
@@ -579,7 +579,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Email and groupware servers such as Microsoft Exchange Server or Exchange Online
 - Website: https://grommunio.com
 - Verified against: https://grommunio.com/; https://opensource.com/article/21/9/open-source-groupware-grommunio
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### guardsix (formerly Logpoint)
 
@@ -595,7 +595,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: SIEM platforms; SOAR; Network detection and response (NDR); SAP security monitoring
 - Website: https://guardsix.com
 - Verified against: https://www.mynewsdesk.com/guardsix/pressreleases/logpoint-becomes-guardsix-as-europe-reassesses-sovereign-security-operations-3436974; https://summaequity.com/investments/guardsix/; https://www.unquote.com/uk/official-record/3028790/summa-equity-buys-majority-stake-in-cybersecurity-specialist-logpoint
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### HarfangLab
 
@@ -605,13 +605,13 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Ownership: Privately held, venture-backed; Series A (2023) led by Credit Mutuel Innovation with Elaia and MassMutual Ventures (US) among investors
 - Categories: Cybersecurity, Endpoint Security
 - Description: French developer of endpoint detection and response software founded in 2018. Its EDR was certified by the French cybersecurity agency ANSSI.
-- Products: HarfangLab EDR; HarfangLab EPP; HarfangLab Threat Intelligence
+- Products: HarfangLab EDR; HarfangLab EPP; HarfangLab Scout (Attack Surface Management); HarfangLab ITDR; HarfangLab Email Security
 - Deployment: On-premises; Public cloud / SaaS; Hybrid
 - Open source: No; on-premises: Optional; cloud: Optional
 - European option to consider when evaluating: EDR/XDR platforms; Endpoint protection platforms (EPP); Air-gapped / on-premises EDR
 - Website: https://harfanglab.io
 - Verified against: https://harfanglab.io/press/cybersecurity-company-harfanglab-raises-e25-million-to-expand-in-europe/; https://www.creditmutuel-equity.eu/en/news/press-releases/harfanglab.html
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Hetzner
 
@@ -627,7 +627,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Hyperscale public cloud (IaaS) such as AWS EC2 or DigitalOcean-style virtual servers; Dedicated server providers
 - Website: https://www.hetzner.com
 - Verified against: https://www.hetzner.com/legal/legal-notice/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Icinga
 
@@ -642,8 +642,8 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: Yes; on-premises: Yes; cloud: No
 - European option to consider when evaluating: Infrastructure monitoring tools such as Nagios XI, SolarWinds or PRTG
 - Website: https://icinga.com
-- Verified against: https://icinga.com/?p=504197; https://netways.de/en/company/
-- Last verified: 2026-11-12
+- Verified against: https://icinga.com/about/; https://netways.de/en/company/
+- Last verified: 2026-12-06
 
 ### Infomaniak
 
@@ -659,7 +659,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Office and collaboration suites such as Microsoft 365 or Google Workspace; Hyperscale public cloud (IaaS/PaaS); Web hosting providers
 - Website: https://www.infomaniak.com
 - Verified against: https://www.infomaniak.com/en/investors/corporate-governance; https://www.six-group.com/en/newsroom/media-releases/2026/20261001-infomaniak-listing.html; https://news.infomaniak.com/en/infomaniak-foundation-sovereign-cloud/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Intigriti
 
@@ -668,14 +668,14 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Parent company: None (independent)
 - Ownership: Privately held, founder-led (Stijn Jans); venture-backed by ETF Partners, Octopus Ventures (UK) and others
 - Categories: Cybersecurity, Cloud
-- Description: Belgian crowdsourced security platform offering bug bounty, vulnerability disclosure and hybrid pentesting programmes.
-- Products: Intigriti Bug Bounty; Intigriti VDP; Hybrid Pentesting
+- Description: Belgian crowdsourced security platform offering bug bounty, vulnerability disclosure and pentest-as-a-service (PTaaS) programmes.
+- Products: Intigriti Bug Bounty; Intigriti VDP; Intigriti Pentest as a Service (PTaaS)
 - Deployment: Public cloud / SaaS
 - Open source: No; on-premises: No; cloud: Yes
 - European option to consider when evaluating: Bug bounty platforms; Vulnerability disclosure programme (VDP) platforms; Penetration testing as a service (PTaaS)
 - Website: https://www.intigriti.com
 - Verified against: https://tech.eu/2020/06/25/intigriti-funding/; https://siliconcanals.com/belgian-intigriti-gets-21m/; https://web.archive.org/web/20260316030758/https://www.belganewsagency.eu/flemish-hacking-platform-gets-largest-crowdsourced-funding-in-the-sector-in-europe
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### IONOS
 
@@ -691,7 +691,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud; Web hosting providers
 - Website: https://www.ionos.com
 - Verified against: https://www.ionos-group.com/fileadmin/Publications/Berichte/FY_2025/IONOS_Group_SE_Financial_Statements_2025.pdf; https://www.ionos-group.com/investor-relations/share/details-on-the-share.html
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Jolla (Sailfish OS)
 
@@ -707,7 +707,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Mobile operating systems such as Android or iOS; Licensable mobile OS platforms for government devices
 - Website: https://jolla.com
 - Verified against: https://www.sttinfo.fi/tiedote/70063024/teknologiayhtio-jollan-entinen-johto-ostaa-jolla-oyn-liiketoiminnan; https://jolla.com/about/; https://www.theregister.com/2025/12/15/jolla_sailfish_5_hands_on/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Kubermatic
 
@@ -723,7 +723,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Kubernetes management platforms such as Red Hat OpenShift, VMware Tanzu or managed Kubernetes from hyperscalers
 - Website: https://www.kubermatic.com
 - Verified against: https://www.kubermatic.com/company/about-us/; https://medium.com/nauta-capital/living-on-the-edge-or-why-we-invested-in-kubermatic-be90269e9beb
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### La Suite numérique (DINUM)
 
@@ -739,7 +739,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Office and collaboration suites such as Microsoft 365 or Google Workspace; Video conferencing platforms such as Microsoft Teams or Zoom
 - Website: https://lasuite.numerique.gouv.fr
 - Verified against: https://heise.de/-11155347; https://www.blogdumoderateur.com/tools/la-suite-numerique/; https://www.frenchtechjournal.com/la-suite-life-inside-the-states-plan-to-swap-big-tech-for-open-source/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Leaseweb
 
@@ -754,8 +754,8 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: No; on-premises: No; cloud: Yes
 - European option to consider when evaluating: Hyperscale public cloud (IaaS); Dedicated server and colocation providers
 - Website: https://www.leaseweb.com
-- Verified against: https://www.leaseweb.com/en/press/releases/senior-leadership-transition; https://www.dutchitchannel.nl/news/599119/svenja-de-vos-en-lex-boost-benoemd-tot-co-ceos-van-leaseweb-global; https://www.newswire.com/news/ocom-group-nominated-as-fastest-growing-company-for-technology-fast50-59009
-- Last verified: 2026-11-12
+- Verified against: https://www.leaseweb.com/en/press/releases/senior-leadership-transition; https://www.dutchitchannel.nl/news/599119/svenja-de-vos-en-lex-boost-benoemd-tot-co-ceos-van-leaseweb-global; https://www.newswire.com/newsroom/en/ocom-group-nominated-as-fastest-growing-company-for-technology-fast50-benelux-1257533
+- Last verified: 2026-12-06
 
 ### mailbox (mailbox.org)
 
@@ -771,7 +771,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Office and collaboration suites such as Microsoft 365 or Google Workspace; Business email services
 - Website: https://mailbox.org
 - Verified against: https://mailbox.org/en/legal-information; https://www.mailbox.org/en/news/spin-out-mailboxorg-separate-limited-liability-company-gmbh; https://mailbox.org/en/news/jutta-horstmann-joins-heinleins-leadership-team-co-ceo/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Murena (/e/OS)
 
@@ -787,7 +787,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Mobile operating systems such as Android with Google services or iOS
 - Website: https://murena.com
 - Verified against: https://murena.com/legal-notice/; https://ngi.eu/ngi-interviews/2024/11/22/gael-duval-allma-project-ngi-search-beneficiary/; https://www.caplight.com/company/murena
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Myra Security
 
@@ -803,7 +803,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: DDoS protection services; Cloud WAF / WAAP; Content delivery networks (CDN); Managed DNS
 - Website: https://www.myrasecurity.com
 - Verified against: https://myrasecurity.com/en/legal-notice; https://techround.co.uk/news/round2-announces-8-digit-investment-in-myra-security/; https://www.lobbyregister.bundestag.de/suche/R006896
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### NCP engineering
 
@@ -819,7 +819,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Remote-access VPN; Zero trust network access (ZTNA); VPN for classified government data
 - Website: https://www.ncp-e.com
 - Verified against: https://www.ncp-e.com/en/legal-disclosure; https://www.lobbyregister.bundestag.de/media/7a/60/797111/Lobbyregister-Registereintraege-Detailansicht-R005739-2026-06-30_23-54-18.pdf; https://www.keytobavaria.com/company-details/ncp-engineering-gmbh-5311
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### NetBird
 
@@ -835,7 +835,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Zero trust network access (ZTNA); Mesh VPN / overlay networks; Remote-access VPN
 - Website: https://netbird.io
 - Verified against: https://tech.eu/2026/01/13/netbird-announces-10m-series-a-to-expand-open-source-vpn-alternative/; https://tech.eu/2024/12/03/netbird-raises-4m-for-open-source-cybersecurity-platform/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Nevis Security
 
@@ -845,13 +845,13 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Ownership: Privately held; spun off from AdNovum Informatik in 2020; Swiss IHAG Holding reported as an investor (stake not disclosed)
 - Categories: Cybersecurity, Identity
 - Description: Swiss vendor of customer identity and access management (CIAM) and passwordless authentication, widely used by banks and insurers.
-- Products: Nevis Identity Suite; Nevis Authentication Cloud; Nevis Access App
+- Products: Nevis Identity Suite; Nevis ID (SaaS CIAM); Nevis Authentication Cloud; Nevis Access App
 - Deployment: On-premises; Private cloud; Public cloud / SaaS
 - Open source: No; on-premises: Optional; cloud: Optional
 - European option to consider when evaluating: Customer identity and access management (CIAM); Passwordless / FIDO2 authentication
 - Website: https://www.nevis.net
 - Verified against: https://pitchbook.com/profiles/company/493235-38; https://cybersectools.com/companies/nevis-security-ag
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Nextcloud
 
@@ -867,7 +867,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: File sharing and sync services; Office and collaboration suites such as Microsoft 365 or Google Workspace; Team chat and video conferencing platforms
 - Website: https://nextcloud.com
 - Verified against: https://nextcloud.com/blog/press_releases/nextcloud-and-armira-growth-team-up-to-build-digital-sovereignty-champion/; https://webhosting.today/2026/10/14/nextcloud-takes-its-first-outside-investor-armira-growth-joins-as-a-minority-shareholder/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Nexus Group
 
@@ -882,8 +882,8 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: No; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: PKI and certificate lifecycle management; Credential and smart-card management; IoT device identity
 - Website: https://nexus.ingroupe.com
-- Verified against: https://nexus.ingroupe.com/about/; https://nexus.ingroupe.com/about-nexus/
-- Last verified: 2026-11-12
+- Verified against: https://nexus.ingroupe.com/about/; https://www.prnewswire.com/news-releases/in-groupe-announces-the-acquisition-of-nexus-to-strengthen-its-position-at-the-heart-of-the-identity-value-chain-in-europe-300998572.html
+- Last verified: 2026-12-06
 
 ### Nitrokey
 
@@ -899,7 +899,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: FIDO2 / OpenPGP hardware security keys; Network hardware security modules (HSM); Hardened endpoints for high-risk users
 - Website: https://www.nitrokey.com
 - Verified against: https://nitrokey.com/about; https://nitrokey.com/node/665
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### NoSpamProxy (Net at Work)
 
@@ -915,7 +915,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Secure email gateways; Email encryption gateways; Secure large file transfer
 - Website: https://www.nospamproxy.de
 - Verified against: https://www.nospamproxy.de/en/digital-sovereignty-from-europe-why-nospam-proxy-is-more-than-just-email-security/; https://www.channelpartner.de/article/4224252/nospamproxy-jetzt-organisatorisch-eigenstandig.html
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Olvid
 
@@ -931,7 +931,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Consumer and business messengers such as WhatsApp, Signal or Telegram
 - Website: https://www.olvid.io
 - Verified against: https://messervices.cyber.gouv.fr/visas/ANSSI-CSPN-2021-12-rapport.pdf; https://www.publicsenat.fr/actualites/societe/elisabeth-borne-demande-aux-ministres-de-supprimer-whatsapp-signal-et-telegram-de-leurs-telephones-et-dutiliser-olvid; https://apps.apple.com/FR/app/id1414865219
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Open-Xchange (OX)
 
@@ -947,7 +947,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Email and groupware platforms such as Microsoft Exchange or Gmail; Carrier-grade mail servers; Authoritative and recursive DNS software
 - Website: https://ox.io
 - Verified against: https://ox.io/legal; https://ox.io/about
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### OpenCloud
 
@@ -963,7 +963,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: File sharing services such as Dropbox, Box or OneDrive/SharePoint
 - Website: https://opencloud.eu
 - Verified against: https://opencloud.eu/en/news/heinlein-group-strengthens-open-source-ecosystem-germany-founding-opencloud-gmbh; https://heise.de/-10254438
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### openDesk (ZenDiS)
 
@@ -979,7 +979,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Office and collaboration suites such as Microsoft 365 or Google Workspace
 - Website: https://www.opendesk.eu
 - Verified against: https://www.opendesk.eu/en/about; https://cybernews.com/tech/opendesk-private-sector/; https://www.cloudmagazin.com/en/2026/09/27/opening-desk-for-private-cloud-providers/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### OpenProject
 
@@ -995,7 +995,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Project management tools such as Jira, Microsoft Project or Asana
 - Website: https://www.openproject.org
 - Verified against: https://www.openproject.org/imprint; https://www.openproject.org/blog/openproject-msg-partnership/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### OPNsense (Deciso)
 
@@ -1011,7 +1011,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Next-generation / UTM firewalls; Open-source firewall platforms; VPN gateways
 - Website: https://opnsense.org
 - Verified against: https://deciso.com/nordian_partners_with_deciso/; https://www.emerce.nl/wire/deciso-lanceert-opnsense-nieuw-open-source-firewall-initiatief; https://shop.opnsense.com/contact
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Orange Cyberdefense
 
@@ -1027,7 +1027,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Managed security service providers (MSSP); Managed detection and response (MDR); Incident response retainers
 - Website: https://www.orangecyberdefense.com
 - Verified against: https://pappers.fr/entreprise/512664194; https://www.telecomtv.com/content/security/orange-cyberdefense-expands-into-spain-in-collaboration-with-masorange-55489/amp/; https://acteurspublics.fr/articles/cybersecurite-orange-cyberdefense-sattaque-au-marche-espagnol-avec-masorange/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Outpost24
 
@@ -1043,14 +1043,14 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: External attack surface management (EASM); Vulnerability management; Penetration testing as a service (PTaaS); Active Directory password security
 - Website: https://outpost24.com
 - Verified against: https://outpost24.com/about; https://careers.outpost24.com/locations/karlskrona; https://www.msspalert.com/news/outpost24-charts-cybersecurity-market-growth-following-acquisition-by-vitruvian-partners
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### OVHcloud
 
 - Country: France (headquarters: Roubaix, France)
 - Classification: EU/EEA headquartered. French listed company controlled by its founding family.
 - Parent company: None (independent; listed on Euronext Paris)
-- Ownership: Listed company majority-controlled by the founding Klaba family (about 81% of capital after a buyback offer closed in January 2025; partly reduced by a December 2025 share sale). KKR and TowerBrook hold minority stakes. Octave Klaba became Chairman and CEO in October 2025.
+- Ownership: Listed company majority-controlled by the founding Klaba family (74.27% of capital and 74.54% of voting rights at 23 October 2026, down from about 81% after the buyback offer of January 2025, following share placements in December 2025 and October 2026); free float about 23.5%. Octave Klaba became Chairman and CEO in October 2025.
 - Categories: Cloud, Hosting, Infrastructure
 - Description: Operates public cloud, private cloud, bare-metal servers and web hosting from its own data centres, mainly in Europe, with SecNumCloud-qualified offerings for regulated workloads.
 - Products: Public Cloud; Hosted Private Cloud; Bare Metal servers; Web hosting; SecNumCloud-qualified cloud
@@ -1058,24 +1058,24 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: No; on-premises: No; cloud: Yes
 - European option to consider when evaluating: Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud; Dedicated server and hosting providers
 - Website: https://www.ovhcloud.com
-- Verified against: https://corporate.ovhcloud.com/en/newsroom/news/ovh-partners-kkr-and-towerbrook-further-global-expansion/; https://live.euronext.com/en/products/equities/company-news/2025-12-05-ovhcloud-sale-shares-deep-code-sas; https://bdif.amf-france.org/back/api/v1/documents/2024/224C2704/80A928C312F8E25A4183820EFA356B0A939DE9FEEC075680BB7E362F0A876159.pdf
-- Last verified: 2026-11-12
+- Verified against: https://corporate.ovhcloud.com/en/investor-relations/shareholders-and-governance/; https://live.euronext.com/en/products/equities/company-news/2025-12-05-ovhcloud-sale-shares-deep-code-sas; https://bdif.amf-france.org/back/api/v1/documents/2024/224C2704/80A928C312F8E25A4183820EFA356B0A939DE9FEEC075680BB7E362F0A876159.pdf; https://corporate.ovhcloud.com/en/newsroom/news/octave-klaba-chairman-ceo/
+- Last verified: 2026-12-06
 
 ### Paessler (PRTG)
 
 - Country: Germany (headquarters: Nuremberg, Germany)
 - Classification: Mixed / international ownership. German HQ and development, but a US private equity firm holds a significant (reportedly majority) stake.
 - Parent company: Turn/River Capital (United States), investor since 2024
-- Ownership: In May 2024 San Francisco-based private equity firm Turn/River Capital made a strategic investment in Paessler AG; some reports describe it as a majority stake, while Paessler's release does not state the size.
+- Ownership: In May 2024 San Francisco-based private equity firm Turn/River Capital made a strategic investment in Paessler AG (now Paessler GmbH); some reports describe it as a majority stake, while Paessler's release does not state the size.
 - Categories: Monitoring, OT Security
 - Description: Develops PRTG, a network, infrastructure and OT monitoring product available on-premises and as a hosted service.
-- Products: PRTG Network Monitor; PRTG Hosted Monitor; PRTG Enterprise Monitor
+- Products: PRTG Network Monitor; PRTG Hosted Monitor; PRTG Enterprise Monitor; UVexplorer
 - Deployment: On-premises; Public cloud / SaaS
 - Open source: No; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: Infrastructure and network monitoring tools such as SolarWinds or Datadog
 - Website: https://www.paessler.com
 - Verified against: https://paessler.com/press/pressreleases/paessler-secures-strategic-investment-from-turn-river-capital; https://orrick.com/News/2024/05/IT-and-OT-Monitoring-Turn-River-Capital-Makes-Strategic-Investment-in-Paessler-AG
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Pexip
 
@@ -1091,7 +1091,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Video conferencing platforms such as Zoom, Webex or Microsoft Teams meetings; Self-hosted secure video for government and defence
 - Website: https://www.pexip.com
 - Verified against: https://live.euronext.com/en/products/equities/company-news/2026-03-27-pexip-holding-asa-annual-report-2025; https://investor.pexip.com/hubfs/investor-resources/reports-and-presentations/2026/AGM-2026/2025-Pexip-Annual-Report.pdf
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### plusserver
 
@@ -1107,7 +1107,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Hyperscale public cloud (IaaS/PaaS); Managed private cloud and hosting
 - Website: https://www.plusserver.com
 - Verified against: https://www.bcpartners.com/?p=1496; https://www.unquote.com/dach/news/3029833/plusserver-owner-bc-partners-seeks-sale-via-jefferies-as-loan-maturity-looms
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Posteo
 
@@ -1122,8 +1122,8 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: No; on-premises: No; cloud: Yes
 - European option to consider when evaluating: Consumer and small-business email services such as Gmail or Outlook.com
 - Website: https://posteo.de
-- Verified against: https://posteo.de/en/site/legal_notice; https://posteo.de/en/site/impressum
-- Last verified: 2026-11-12
+- Verified against: https://posteo.de/en/site/legal_notice
+- Last verified: 2026-12-06
 
 ### Proton
 
@@ -1139,7 +1139,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Encrypted email services; Business email and collaboration suites; Password managers; VPN services
 - Website: https://proton.me
 - Verified against: https://proton.me/nb/blog/proton-non-profit-foundation; https://techcrunch.com/2024/06/17/privacy-app-maker-proton-transitions-to-non-profit-foundation-structure/embed/; https://startupticker.ch/en/news/proton-founders-establish-foundation-as-primary-shareholder
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Proxmox Server Solutions
 
@@ -1155,7 +1155,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Server virtualisation platforms such as VMware vSphere or Microsoft Hyper-V; Backup software
 - Website: https://www.proxmox.com
 - Verified against: https://www.proxmox.com/legal; https://proxmox.com/en/about/company-details/media-kit; https://proxmox.com/en/news/press-releases/10-years-of-proxmox
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Retarus
 
@@ -1171,7 +1171,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Secure email gateways; Email continuity and archiving services; Enterprise messaging infrastructure
 - Website: https://www.retarus.com
 - Verified against: https://www.retarus.com/wp-content/uploads/2026/03/2026_retarus_ESG-Report_260304.pdf; https://en.wikipedia.org/wiki/Retarus
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Rhebo
 
@@ -1187,7 +1187,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: OT network monitoring and intrusion detection; Industrial anomaly detection
 - Website: https://rhebo.com
 - Verified against: https://www.aap.com.au/aapreleases/cision20260430ae46762/; https://cms.law/en/deu/news-information/cms-advises-everfield-on-the-proposed-acquisition-of-ot-security-specialist-rhebo; https://www.aquiline.com/portfolio/everfield
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Rohde & Schwarz Networks and Cybersecurity (incl. LANCOM)
 
@@ -1203,7 +1203,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Next-generation / UTM firewalls; SD-WAN; Enterprise switching and Wi-Fi; Disk encryption for classified data (VS-NfD); Browser isolation
 - Website: https://rs-nc.rohde-schwarz.com
 - Verified against: https://rs-nc.rohde-schwarz.com/en/newsroom/press/press-release/lancom-systems-und-rohde-schwarz-cybersecurity-schliessen-sich-zur-rohde-schwarz-networks-and-cybersecurity-gmbh-zusammen; https://rs-nc.rohde-schwarz.com/en/company/contact-and-offices; https://www.dutchitchannel.nl/news/763649/rohde-schwarz-presenteert-ge%C3%AFntegreerd-it-portfolio-en-schijfencryptie; https://rs-nc.rohde-schwarz.com/en/company/profile
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Safetica
 
@@ -1219,14 +1219,14 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Data loss prevention (DLP); Insider risk management
 - Website: https://www.safetica.com
 - Verified against: https://www.safetica.com/contact; https://www.e15.cz/byznys/tomek-k-odchodu-safeticy-do-usa-nechceme-si-tu-dal-podrezavat-perspektivu-firmy-1421823; https://forbes.cz/kyberbezpecnost-po-cesku-na-ai-expanzi-do-usa-dostava-safetica-4-miliony-dolaru/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Scaleway
 
 - Country: France (headquarters: Paris, France)
 - Classification: Part of a European group. Operating company is a subsidiary of the French iliad Group.
 - Parent company: iliad Group (France)
-- Ownership: Cloud and AI subsidiary of the French telecom group iliad. In July 2026 Scaleway agreed to acquire French HPC specialist Qarnot.
+- Ownership: Cloud and AI subsidiary of the French telecom group iliad. In July 2026 Scaleway acquired French HPC specialist Qarnot.
 - Categories: Cloud, Hosting, Infrastructure
 - Description: Provides public cloud services including compute, GPU instances for AI, object storage, managed Kubernetes and databases, and bare-metal servers, with regions in France, the Netherlands, Poland and Italy.
 - Products: Scaleway Instances; GPU Instances; Object Storage; Kubernetes Kapsule; Dedibox; Generative APIs
@@ -1235,7 +1235,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud; GPU cloud for AI workloads
 - Website: https://www.scaleway.com
 - Verified against: https://www.scaleway.com/en/news/european-cloud-and-ai-strategic-autonomy-moves-from-intent-to-action-as-leading-organizations-choose-scaleway/; https://www-uploads.scaleway.com/Press_Release_Scaleway_Qarnot_ENG_46780f6c89.pdf; https://www.telecomtv.com/content/ai/iliad-s-scaleway-bangs-the-digital-sovereignty-drum-56463/amp/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### secunet Security Networks
 
@@ -1251,14 +1251,14 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: High-assurance network encryptors; Secure workstations for classified data; Sovereign private cloud platforms; Biometric border control
 - Website: https://www.secunet.com
 - Verified against: https://www.secunet.com/en/about-us/company; secunet Security Networks AG — Annual Financial Statements 2025 (HGB) and combined management report (https://www.secunet.com/fileadmin/user_upload/02_Downloads/IR/Finanzpublikationen/2026/Gesch%C3%A4ftsbericht_2025/Jahresabschluss_2025_e.pdf)
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Securepoint
 
 - Country: Germany (headquarters: Luneburg, Germany)
 - Classification: Mixed / international ownership. German company managed by a German PE firm, but the vehicle's lead investor is a US private equity firm.
 - Parent company: Maxburg continuation fund (Germany), led by Accel-KKR (United States)
-- Ownership: In June 2026 a single-asset continuation fund of Munich private equity firm Maxburg, with US private equity firm Accel-KKR as lead investor, took over Securepoint from the founders and Maxburg's earlier fund; regulatory approval was pending at announcement
+- Ownership: In June 2026 a single-asset continuation fund of Munich private equity firm Maxburg, with US private equity firm Accel-KKR as lead investor, agreed to take over Securepoint from the founders and Maxburg's earlier fund; the transaction closed on 30 September 2026
 - Categories: Cybersecurity, Network Security, Endpoint Security, Email, Backup
 - Description: German vendor of UTM firewalls, VPN, endpoint antivirus, email security and backup aimed at SMBs and sold through IT resellers.
 - Products: Securepoint UTM firewalls; Securepoint Antivirus Pro; Securepoint Mail Security; Securepoint Unified Backup; SecuLution application control
@@ -1266,8 +1266,8 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: No; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: UTM / next-generation firewalls for SMBs; Email security gateways; SMB endpoint protection; Backup for SMBs
 - Website: https://www.securepoint.de
-- Verified against: https://www.taylorwessing.com/en/insights-and-events/news/media-centre/press-releases/2026/06/taylor-wessing-advises-founding-partners-of-securepoint; https://www.pplaw.com/en/transactions/poellath-advises-maxburg-closing-accel-kkr-led-continuation-fund-support-next-growth
-- Last verified: 2026-11-12
+- Verified against: https://accel-kkr.com/accel-kkr-acts-as-lead-investor-in-maxburgs-continuation-fund-to-support-securepoints-next-phase-of-growth; https://www.taylorwessing.com/en/insights-and-events/news/media-centre/press-releases/2026/06/taylor-wessing-advises-founding-partners-of-securepoint; https://www.pplaw.com/en/transactions/poellath-advises-maxburg-closing-accel-kkr-led-continuation-fund-support-next-growth; https://www.goodwinlaw.com/en/news-and-events/news/2026/11/announcements-privateequity-ares-acquisition-financing-securepoint
+- Last verified: 2026-12-06
 
 ### Sekoia.io
 
@@ -1283,7 +1283,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Cloud SIEM; SOAR; Cyber threat intelligence platforms; Open XDR
 - Website: https://www.sekoia.com
 - Verified against: https://www.essential-business.pt/2025/04/09/bright-pixel-in-e26-million-investment-round-for-french-cybersecurity-company-sekoia/; https://www.gide.com/en/news-insights/gide-conseil-de-sekoia-io-dans-le-cadre-de-sa-levee-de-fonds-de-serie-b-de-26-millions-deuros/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### SEP
 
@@ -1299,7 +1299,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Enterprise backup and recovery software; Backup for SAP HANA and databases
 - Website: https://www.sep.de
 - Verified against: https://cms.law/en/deu/news-information/cms-advises-bip-on-the-acquisition-of-a-majority-stake-in-sep-ag; https://bip.lu/wp-content/uploads/BIP-Press-Release-SEP_GER_FINAL.pdf
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Siemens (industrial cybersecurity)
 
@@ -1315,7 +1315,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Industrial firewalls and VPN; OT asset and vulnerability management; OT network anomaly detection
 - Website: https://www.siemens.com
 - Verified against: https://www.siemens.com/en-us/products/scalance/s-industrial-security-appliance; https://www.geartechnology.com/siemens-software-automatically-identifies-vulnerable-production-assets
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Signicat
 
@@ -1330,8 +1330,8 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: No; on-premises: No; cloud: Yes
 - European option to consider when evaluating: Identity verification / KYC platforms; eID and authentication brokers; Electronic signature services
 - Website: https://www.signicat.com
-- Verified against: https://www.nordiccapital.com/news-views/press-releases/nordic-capital-acquires-digital-identity-pioneer-signicat/; https://www.nordiccapital.com/insights/press-releases/nordic-capital-backed-signicat-climbs-financial-times-statista-s-europe-s-long-term-growth-champions-ranking-for-third-consecutive-year/; https://helpx.adobe.com/document-cloud/digital-identity/signicat.html
-- Last verified: 2026-11-12
+- Verified against: https://www.nordiccapital.com/insights/press-releases/nordic-capital-acquires-digital-identity-pioneer-signicat/; https://www.nordiccapital.com/insights/press-releases/nordic-capital-backed-signicat-climbs-financial-times-statista-s-europe-s-long-term-growth-champions-ranking-for-third-consecutive-year/; https://helpx.adobe.com/document-cloud/digital-identity/signicat.html
+- Last verified: 2026-12-06
 
 ### Sophos
 
@@ -1347,7 +1347,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: EDR/XDR platforms; Managed detection and response (MDR); Next-generation firewalls
 - Website: https://www.sophos.com
 - Verified against: https://www.thomabravo.com/companies/sophos; https://www.channelweb.co.uk/news/4011635/thoma-bravo%E2%80%99-sophos-acquisition-crosses-line-following-cycle-blip
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### SSH Communications Security
 
@@ -1363,7 +1363,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Privileged access management (PAM); SSH key and machine identity management; Secure messaging and collaboration for regulated sectors; Network encryption
 - Website: https://www.ssh.com
 - Verified against: https://quartr.com/events/ssh-communications-security-ssh1v-q4-2025_3YuZ9qGb; https://www.placera.se/pressmeddelanden/ssh-communications-security-ssh-communications-security-corporations-annual-report-2025-has-been-published-20260312; https://financialreports.eu/filings/ssh-communications-security/governance-information/2026/32903009/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Stackfield
 
@@ -1379,7 +1379,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Team collaboration tools such as Microsoft Teams, Slack, Asana or Trello
 - Website: https://www.stackfield.com
 - Verified against: https://munich-startup.de/news/stackfield-investment-nordwind-growth; https://www.lobbyregister.bundestag.de/suche/R007875/72881
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### STACKIT
 
@@ -1395,7 +1395,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud
 - Website: https://stackit.com
 - Verified against: https://stackit.com/en/facts; https://schwarz-digits.de/en/presse/archive/2026/digital-sovereignty-bsi-and-schwarz-digits-enter-into-strategic-partnership
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Stamus Networks
 
@@ -1411,7 +1411,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Network detection and response (NDR); Intrusion detection systems (Suricata-based)
 - Website: https://www.stamus-networks.com
 - Verified against: https://go.stamus-networks.com/contact-us; https://www.stamus-networks.com/about-us
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Stormshield
 
@@ -1427,7 +1427,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Next-generation firewalls; Industrial (OT) firewalls; Endpoint protection / EDR; File and email encryption
 - Website: https://www.stormshield.com
 - Verified against: https://www.itreseller.ch/Artikel/106356/Christophe_Canguilhem_wird_CEO_von_Stormshield.html; https://www.cyber.airbus.com/en; https://digital-skills-jobs.europa.eu/en/community/networking/organisations/stormshield
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### SUSE
 
@@ -1443,7 +1443,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Enterprise Linux distributions such as Red Hat Enterprise Linux; Kubernetes management platforms
 - Website: https://www.suse.com
 - Verified against: https://www.theregister.com/2023/08/18/suse_delisting/; https://elvingerhoss.lu/news/categories/selected-deals/elvinger-hoss-prussen-advised-eqt-private-equity-voluntary-purchase; https://www.phoronix.com/news/SUSE-Possibly-For-Sale-2026
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### T Cloud Public (formerly Open Telekom Cloud)
 
@@ -1459,7 +1459,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud
 - Website: https://www.t-cloud-public.com
 - Verified against: https://www.t-cloud-public.com/en/facts; https://www.t-cloud-public.com/en/blog/product-news/t-cloud-public-new-name-for-open-telekom-cloud; https://heise.de/-11171710
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### TeamViewer
 
@@ -1475,7 +1475,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Remote access and remote support tools; Digital employee experience (DEX) platforms; Remote monitoring and management (RMM)
 - Website: https://www.teamviewer.com
 - Verified against: https://permira.com/news-and-insights/announcements/tigerluxone-successfully-places-125-million-shares-of-teamviewer-se-with-institutional-investors; https://www.permira.com/portfolio/our-portfolio/teamviewer; https://theprint.in/tech/teamviewer-acquires-london-based-1e-in-720-million-deal/2396052
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Thales (Cyber & Digital)
 
@@ -1491,7 +1491,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Hardware security modules (HSM); Encryption and key management; Web application and API protection (WAAP); Access management / MFA
 - Website: https://cpl.thalesgroup.com
 - Verified against: https://www.thalesgroup.com/en/investor-relations/share-and-shareholding; https://stockanalysis.com/quote/epa/HO/company; https://ibsintelligence.com/?p=549279; https://www.thalesgroup.com/en/news-centre/press-releases/thales-launches-imperva-aws-help-organizations-protect-applications-and
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### The Document Foundation (LibreOffice)
 
@@ -1507,7 +1507,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Desktop office suites such as Microsoft Office
 - Website: https://www.documentfoundation.org
 - Verified against: https://en.wikipedia.org/wiki/The_Document_Foundation; https://listarchives.tdf.io/i/OE8JLluT_lODezKdy1MrYI8G; https://lwn.net/Articles/1066418/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Threema
 
@@ -1523,7 +1523,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Consumer and business messengers such as WhatsApp or Microsoft Teams chat
 - Website: https://threema.com
 - Verified against: https://threema.com/en/faq/owners; https://heise.de/-11138748; https://www.privacyguides.org/news/2026/01/16/another-private-equity-firm-acquires-threema/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Tresorit
 
@@ -1539,7 +1539,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Enterprise file sharing services such as Dropbox, Box or OneDrive
 - Website: https://tresorit.com
 - Verified against: https://tresorit.com/blog/end-to-end-encrypted-collaboration-company-tresorit-acquired-by-swiss-post-to-further-its-mission-of-protecting-privacy; https://tresorit.com/about-us
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Tuta
 
@@ -1555,7 +1555,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Encrypted email services; Business email and calendar services
 - Website: https://tuta.com
 - Verified against: https://tuta.com/blog/tutanota-not-a-honeypot; https://tuta.com/privacy-policy; https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/tutanota
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Univention
 
@@ -1571,7 +1571,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Directory and identity services such as Microsoft Active Directory or Entra ID
 - Website: https://www.univention.com
 - Verified against: https://www.univention.com/imprint/; https://web.archive.org/web/20260712023455/https://www.univention.com/blog-en/2026/06/univention-makes-nubus-the-brand-for-identity-access-management/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### UpCloud
 
@@ -1587,7 +1587,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Hyperscale public cloud (IaaS) such as AWS, Azure or DigitalOcean-style virtual servers
 - Website: https://upcloud.com
 - Verified against: https://news.cision.com/upcloud/r/upcloud-secures-18-million-euro-funding-boost,c3012057; https://www.castren.fi/cases/inventure-investment-in-upcloud/; https://www.solita.fi/news/solita-partners-with-upcloud-to-strengthen-europes-digital-sovereignty/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Utimaco
 
@@ -1603,7 +1603,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Hardware security modules (HSM); Payment HSMs; Key management systems; File and folder encryption
 - Website: https://utimaco.com
 - Verified against: https://web.archive.org/web/20250426200821/https://utimaco.com/current-topics/press-releases/utimaco-closes-investment-round-led-sgt-capital; https://utimaco.com/news/press-releases/invision-and-pinova-acquire-utimacos-lawful-interception-business; https://privateequitywire.com/news/sgt-capital-acquires-utimaco; https://www.bloomberg.com/news/articles/2021-08-13/eqt-sells-cybersecurity-firm-utimaco-to-sgt-in-500-million-deal
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Vates (XCP-ng / Xen Orchestra)
 
@@ -1619,7 +1619,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Server virtualisation platforms such as VMware vSphere or Microsoft Hyper-V
 - Website: https://vates.tech
 - Verified against: https://techfundingnews.com/vates-snaps-e30m-from-iris-and-bpifrance-to-transform-enterprise-virtualisation-with-open-source-technology/; https://www.startupresearcher.com/news/vates-raises-30-million-in-first-funding-round; https://vates.tech/de/ueber-vates
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### VeraCrypt (IDRIX)
 
@@ -1635,7 +1635,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Full disk encryption; Encrypted containers / volumes
 - Website: https://veracrypt.io
 - Verified against: https://veracrypt.io/en/Authors.html; https://www.ossir.org/paris/supports/2016/2016-05-10/VeraCrypt-IDRIX-presentation.pdf
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### WALLIX
 
@@ -1651,7 +1651,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Privileged access management (PAM); Identity-as-a-Service / SSO; Secure remote access for OT
 - Website: https://www.wallix.com
 - Verified against: https://www.abcbourse.com/marches/nextstage-am-renforce-son-engagement-au-capital-pour-soutenir-la-strategie-de-co_701203; https://live.euronext.com/en/products/equities/company-news/2026-03-19-second-half-operating-margin-close-10-positive-full-year; https://www.abcbourse.com/marches/descriptif-du-programme-de-rachat-d-actions_697853
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Wazuh
 
@@ -1667,7 +1667,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: SIEM platforms; Open-source XDR / host intrusion detection; File integrity monitoring
 - Website: https://wazuh.com
 - Verified against: https://wazuh.com/docs/WAZUH-PCI-DSS-v4-0-1-ROC-AOC-2024.pdf; https://wazuh.com/blog/wazuh-and-cloud-carib-join-forces-to-enhance-soc-services/; https://www.noze.it/en/insights/wazuh-open-source/
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Wire
 
@@ -1683,14 +1683,14 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Team messaging platforms such as Microsoft Teams or Slack; Secure messaging for government
 - Website: https://wire.com
 - Verified against: https://wire.com/en/about; https://www.cipiopartners.com/news/2026-08-04-uniting-capital-and-innovation-to-strengthen-digital-independence; https://techcrunch.com/2019/11/13/messaging-app-wire-confirms-8-2m-raise-responds-to-privacy-concerns-after-moving-holding-company-to-the-us
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### WithSecure
 
 - Country: Finland (headquarters: Helsinki, Finland)
-- Classification: EU/EEA headquartered. HQ in Finland; the 2025 take-private was led by European private equity firm CVC together with the Finnish founder, so control remains European (the bid vehicle sits under a Luxembourg holding).
+- Classification: EU/EEA headquartered. HQ in Finland; the 2025-2026 take-private was led by European private equity firm CVC together with the Finnish founder, so control remains European (the bid vehicle sits under a Luxembourg holding).
 - Parent company: Diana BidCo Oy (consortium of funds advised by CVC Capital Partners and Risto Siilasmaa)
-- Ownership: About 93% held since November 2025 by Diana BidCo Oy, a vehicle of a consortium formed by funds advised by CVC Capital Partners (European private equity) and WithSecure founder Risto Siilasmaa; the offeror stated its aim to delist the shares from Nasdaq Helsinki
+- Ownership: Wholly owned since 26 March 2026 by Diana BidCo Oy, a vehicle of a consortium formed by funds advised by CVC Capital Partners (European private equity) and WithSecure founder Risto Siilasmaa; after the 2025 tender offer (about 93%) and a squeeze-out, the shares were delisted from Nasdaq Helsinki in March 2026
 - Categories: Cybersecurity, Endpoint Security, Cloud
 - Description: Finnish vendor of business security software and services, formed in 2022 when F-Secure's corporate business was separated and renamed. Provides endpoint protection, XDR, exposure management and co-security services, largely through partners.
 - Products: WithSecure Elements (EPP/EDR/XDR); WithSecure Elements Exposure Management; WithSecure Co-Monitoring / MDR
@@ -1698,8 +1698,8 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: No; on-premises: Optional; cloud: Yes
 - European option to consider when evaluating: EDR/XDR platforms; Endpoint protection platforms (EPP); Exposure and vulnerability management; Managed detection and response (MDR)
 - Website: https://www.withsecure.com
-- Verified against: https://www.investegate.co.uk/announcement/mfn/f-secure-oyj--0eie/withsecure-corporation-notice-pursuant-to-th-/9224552; https://mfn.se/a/withsecure/final-result-diana-bidco-oy-has-secured-93-1-of-the-shares-in-withsecure-corporation-diana-bidco-oy-completes-the-tender-offer-and-commences-a-subsequent-offer-period-until-3-november-2025; https://www.investegate.co.uk/announcement/mfn/f-secure-oyj--0eie/inside-information-a-consortium-formed-by-cv-/9036817
-- Last verified: 2026-11-12
+- Verified against: https://www.investegate.co.uk/announcement/mfn/f-secure-oyj--0eie/withsecure-corporation-notice-pursuant-to-th-/9224552; https://mfn.se/a/withsecure/final-result-diana-bidco-oy-has-secured-93-1-of-the-shares-in-withsecure-corporation-diana-bidco-oy-completes-the-tender-offer-and-commences-a-subsequent-offer-period-until-3-november-2025; https://www.investegate.co.uk/announcement/mfn/f-secure-oyj--0eie/inside-information-a-consortium-formed-by-cv-/9036817; https://www.withsecure.com/en/recommended-cash-tender-offer/the-arbitral-tribunal-confirmed-diana-bidco-oys-redemption-right-over-the-minority-shares/; https://www.investegate.co.uk/announcement/mfn/f-secure-oyj--0eie/diana-bidco-oy-has-gained-title-to-the-minori-/9494379
+- Last verified: 2026-12-06
 
 ### XWiki SAS (XWiki and CryptPad)
 
@@ -1715,7 +1715,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Wiki and knowledge platforms such as Confluence or SharePoint; Online document editors such as Google Docs
 - Website: https://xwiki.com
 - Verified against: https://xwiki.com/en/about; https://cryptpad.org/about; https://web.archive.org/web/20250221083538/https://fosdem.org/2025/events/attachments/fosdem-2025-4601-20-years-of-hacking-the-funding-of-xwiki-and-cryptpad/slides/237318/FOSDEM-25_oKohxQK.pdf
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### YesWeHack
 
@@ -1731,7 +1731,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Bug bounty platforms; Vulnerability disclosure programme (VDP) platforms; Penetration testing as a service (PTaaS)
 - Website: https://www.yeswehack.com
 - Verified against: https://www.yeswehack.com/news/yeswehack-completes-first-acquisition-sekost; https://webdisclosure.com/article/wendel-investissement-epa-mf-wendel-growth-invests-in-cybersecurity-firm-yeswehack-8OPnQtRk1xQ; https://en.wikipedia.org/wiki/YesWeHack
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Yubico
 
@@ -1747,7 +1747,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Phishing-resistant MFA / FIDO2 hardware keys; Smart card / PIV authentication; Small-form-factor HSMs
 - Website: https://www.yubico.com
 - Verified against: https://investors.yubico.com/sv/yubico-establishes-singapore-as-third-global-headquarters-accelerating-asia-pacific-growth/; https://www.placera.se/pressmeddelanden/yubico-jerrod-chong-appointed-ceo-of-yubico-20260504
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Zabbix
 
@@ -1763,7 +1763,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Infrastructure monitoring tools such as Datadog, SolarWinds or PRTG
 - Website: https://www.zabbix.com
 - Verified against: https://www.zabbix.com/pr/pr280; https://assets.zabbix.com/files/company/Zabbix-Alexei-Vladishev-bio.pdf
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ### Zammad
 
@@ -1779,7 +1779,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Helpdesk and ticketing systems such as Zendesk, Freshdesk or ServiceNow
 - Website: https://zammad.com
 - Verified against: https://docs.zammad.org/en/latest/about/zammad.html; https://zammad.com/media/pages/company/press/cf32d36080-1698589020/presse-kit_en.pdf
-- Last verified: 2026-11-12
+- Last verified: 2026-12-06
 
 ## Watchlist: European companies that moved to non-European ownership
 - Nozomi Networks (Italy, 2026): Founded in Italy and later US-headquartered; acquired by Mitsubishi Electric (Japan), announced September 2025 and completed 28 January 2026. New owner country: Japan. Source: https://www.businesswire.com/news/home/20260128042624/en/Mitsubishi-Electric-Completes-Full-Acquisition-of-Nozomi-Networks

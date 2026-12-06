@@ -4,8 +4,8 @@
   "date": "2026-11-21"
  },
  "alternatives.html": {
-  "hash": "ac318a5407da9ca1",
-  "date": "2026-12-03"
+  "hash": "13a916d8c474bc17",
+  "date": "2026-12-06"
  },
  "cybersecurity.html": {
   "hash": "81300748529ddded",
@@ -16,8 +16,8 @@
   "date": "2026-11-21"
  },
  "de/alternatives.html": {
-  "hash": "7a20abc6d5604d16",
-  "date": "2026-12-03"
+  "hash": "1de790caf7c690bc",
+  "date": "2026-12-06"
  },
  "de/cybersecurity.html": {
   "hash": "35fa5ddd12d16358",
@@ -40,20 +40,20 @@
   "date": "2026-12-03"
  },
  "de/guide-endpoint-security.html": {
-  "hash": "7570126ec135481f",
-  "date": "2026-12-03"
+  "hash": "4f4192a6d64e8586",
+  "date": "2026-12-06"
  },
  "de/guide-file-sharing.html": {
   "hash": "669825075ba0108b",
   "date": "2026-12-03"
  },
  "de/guide-firewalls.html": {
-  "hash": "32738d13bc9bbb36",
-  "date": "2026-12-03"
+  "hash": "4a049d9cba5e1975",
+  "date": "2026-12-06"
  },
  "de/guide-identity-pam.html": {
-  "hash": "4b5fac59587b022c",
-  "date": "2026-12-03"
+  "hash": "635802a32a202f57",
+  "date": "2026-12-06"
  },
  "de/guide-microsoft-365.html": {
   "hash": "cce2fe3603dd4aa2",
@@ -72,8 +72,8 @@
   "date": "2026-12-03"
  },
  "de/guide-vpn-remote-access.html": {
-  "hash": "bf4254b6f00bed6d",
-  "date": "2026-12-03"
+  "hash": "12bbbcfe8385deca",
+  "date": "2026-12-06"
  },
  "de/index.html": {
   "hash": "cfa8b0ed056211c4",
@@ -92,8 +92,8 @@
   "date": "2026-12-03"
  },
  "de/updates.html": {
-  "hash": "fa484eb7fed2853e",
-  "date": "2026-12-03"
+  "hash": "f7b8496a46108c04",
+  "date": "2026-12-06"
  },
  "de/why-europe.html": {
   "hash": "dcf93b22e00da8f1",
@@ -104,8 +104,8 @@
   "date": "2026-11-21"
  },
  "es/alternatives.html": {
-  "hash": "67368e8632dd545e",
-  "date": "2026-12-03"
+  "hash": "a5b9385bd76e04a1",
+  "date": "2026-12-06"
  },
  "es/cybersecurity.html": {
   "hash": "3c01862cd1733435",
@@ -128,20 +128,20 @@
   "date": "2026-12-03"
  },
  "es/guide-endpoint-security.html": {
-  "hash": "f36de309f574d1a4",
-  "date": "2026-12-03"
+  "hash": "7b03953da9da7712",
+  "date": "2026-12-06"
  },
  "es/guide-file-sharing.html": {
   "hash": "05eead815cf0ebbc",
   "date": "2026-12-03"
  },
  "es/guide-firewalls.html": {
-  "hash": "d4e70b82a2735ff6",
-  "date": "2026-12-03"
+  "hash": "8a3a499db9a10933",
+  "date": "2026-12-06"
  },
  "es/guide-identity-pam.html": {
-  "hash": "9360080abc216a58",
-  "date": "2026-12-03"
+  "hash": "e48a270099a8ca96",
+  "date": "2026-12-06"
  },
  "es/guide-microsoft-365.html": {
   "hash": "417ad7a010ce5fad",
@@ -160,8 +160,8 @@
   "date": "2026-12-03"
  },
  "es/guide-vpn-remote-access.html": {
-  "hash": "ce3f395f04a385c5",
-  "date": "2026-12-03"
+  "hash": "0469c5b54b39bf12",
+  "date": "2026-12-06"
  },
  "es/index.html": {
   "hash": "c8b12a026b2fdd0d",
@@ -180,8 +180,8 @@
   "date": "2026-12-03"
  },
  "es/updates.html": {
-  "hash": "858255cd791dd49a",
-  "date": "2026-12-03"
+  "hash": "744e58629152f0ee",
+  "date": "2026-12-06"
  },
  "es/why-europe.html": {
   "hash": "20de927838c7d216",
@@ -196,8 +196,8 @@
   "date": "2026-11-21"
  },
  "fr/alternatives.html": {
-  "hash": "52d634488114908a",
-  "date": "2026-12-03"
+  "hash": "1d85f36edcd551f5",
+  "date": "2026-12-06"
  },
  "fr/cybersecurity.html": {
   "hash": "a95adedf4b66c091",
@@ -220,20 +220,20 @@
   "date": "2026-12-03"
  },
  "fr/guide-endpoint-security.html": {
-  "hash": "35ee1676c59b9b4e",
-  "date": "2026-12-03"
+  "hash": "0fd5e6a2f3d93591",
+  "date": "2026-12-06"
  },
  "fr/guide-file-sharing.html": {
   "hash": "46dc77cedbfcbb65",
   "date": "2026-12-03"
  },
  "fr/guide-firewalls.html": {
-  "hash": "de7e49780a1a30b2",
-  "date": "2026-12-03"
+  "hash": "5f3a7d309e0d923f",
+  "date": "2026-12-06"
  },
  "fr/guide-identity-pam.html": {
-  "hash": "271d2728b90002d6",
-  "date": "2026-12-03"
+  "hash": "f98662a555d0a95f",
+  "date": "2026-12-06"
  },
  "fr/guide-microsoft-365.html": {
   "hash": "b5d731b9db1e6878",
@@ -252,8 +252,8 @@
   "date": "2026-12-03"
  },
  "fr/guide-vpn-remote-access.html": {
-  "hash": "ab2f28803b2708bb",
-  "date": "2026-12-03"
+  "hash": "a7ca650a36c5f9e5",
+  "date": "2026-12-06"
  },
  "fr/index.html": {
   "hash": "07517f325ed9a72e",
@@ -272,8 +272,8 @@
   "date": "2026-12-03"
  },
  "fr/updates.html": {
-  "hash": "e854c5679a6e2757",
-  "date": "2026-12-03"
+  "hash": "b160dbf7d0e82c87",
+  "date": "2026-12-06"
  },
  "fr/why-europe.html": {
   "hash": "3913c7f9d117fab7",
@@ -292,20 +292,20 @@
   "date": "2026-12-03"
  },
  "guide-endpoint-security.html": {
-  "hash": "d32410f7071d3182",
-  "date": "2026-12-03"
+  "hash": "dac89c8420e45d82",
+  "date": "2026-12-06"
  },
  "guide-file-sharing.html": {
   "hash": "d98c3dc0296b5a3b",
   "date": "2026-12-03"
  },
  "guide-firewalls.html": {
-  "hash": "8fd6a75065b0ef4b",
-  "date": "2026-12-03"
+  "hash": "a5126acd6544507f",
+  "date": "2026-12-06"
  },
  "guide-identity-pam.html": {
-  "hash": "f9d0642f4ee5a2ca",
-  "date": "2026-12-03"
+  "hash": "3d9bba1d50c544bb",
+  "date": "2026-12-06"
  },
  "guide-microsoft-365.html": {
   "hash": "2d32200f654f12ef",
@@ -324,8 +324,8 @@
   "date": "2026-12-03"
  },
  "guide-vpn-remote-access.html": {
-  "hash": "46faacc9e892ec96",
-  "date": "2026-12-03"
+  "hash": "5fd7b09e4accc765",
+  "date": "2026-12-06"
  },
  "index.html": {
   "hash": "a9f855e016431343",
@@ -336,8 +336,8 @@
   "date": "2026-11-21"
  },
  "it/alternatives.html": {
-  "hash": "e11b9381679c8891",
-  "date": "2026-12-03"
+  "hash": "a08f972a0579ac2a",
+  "date": "2026-12-06"
  },
  "it/cybersecurity.html": {
   "hash": "ae61040a18b66bd3",
@@ -360,20 +360,20 @@
   "date": "2026-12-03"
  },
  "it/guide-endpoint-security.html": {
-  "hash": "a368213be30b4f3b",
-  "date": "2026-12-03"
+  "hash": "a5248bfce216f547",
+  "date": "2026-12-06"
  },
  "it/guide-file-sharing.html": {
   "hash": "a54b37fdbc4fc2bf",
   "date": "2026-12-03"
  },
  "it/guide-firewalls.html": {
-  "hash": "b927333f5a16048b",
-  "date": "2026-12-03"
+  "hash": "0a491ceea85c1a29",
+  "date": "2026-12-06"
  },
  "it/guide-identity-pam.html": {
-  "hash": "86c4d66919ed1e3b",
-  "date": "2026-12-03"
+  "hash": "5d80e7c784a57fd6",
+  "date": "2026-12-06"
  },
  "it/guide-microsoft-365.html": {
   "hash": "68348d49d6d1778b",
@@ -392,8 +392,8 @@
   "date": "2026-12-03"
  },
  "it/guide-vpn-remote-access.html": {
-  "hash": "c4e8febb7a50ec4e",
-  "date": "2026-12-03"
+  "hash": "7f908f6280959caf",
+  "date": "2026-12-06"
  },
  "it/index.html": {
   "hash": "6485741497cd33ea",
@@ -412,8 +412,8 @@
   "date": "2026-12-03"
  },
  "it/updates.html": {
-  "hash": "209fa6a98aa4bc52",
-  "date": "2026-12-03"
+  "hash": "ce3ae4faad436b19",
+  "date": "2026-12-06"
  },
  "it/why-europe.html": {
   "hash": "0dcd9e43757c3eb9",
@@ -424,8 +424,8 @@
   "date": "2026-11-21"
  },
  "nl/alternatives.html": {
-  "hash": "d9140182f18d1424",
-  "date": "2026-12-03"
+  "hash": "50304e1b835dfff8",
+  "date": "2026-12-06"
  },
  "nl/cybersecurity.html": {
   "hash": "409bbd6a5160394d",
@@ -448,20 +448,20 @@
   "date": "2026-12-03"
  },
  "nl/guide-endpoint-security.html": {
-  "hash": "f05688b7dfcb8a44",
-  "date": "2026-12-03"
+  "hash": "66acd1812101eb68",
+  "date": "2026-12-06"
  },
  "nl/guide-file-sharing.html": {
   "hash": "292ad5a59346996b",
   "date": "2026-12-03"
  },
  "nl/guide-firewalls.html": {
-  "hash": "e18772f6bec12529",
-  "date": "2026-12-03"
+  "hash": "32341aef6e04245b",
+  "date": "2026-12-06"
  },
  "nl/guide-identity-pam.html": {
-  "hash": "7a3a2c4ce14b719d",
-  "date": "2026-12-03"
+  "hash": "3da2ff568116bbb5",
+  "date": "2026-12-06"
  },
  "nl/guide-microsoft-365.html": {
   "hash": "021e671264f707ce",
@@ -480,8 +480,8 @@
   "date": "2026-12-03"
  },
  "nl/guide-vpn-remote-access.html": {
-  "hash": "f362534e638455b2",
-  "date": "2026-12-03"
+  "hash": "eea4160cb3c3c2b6",
+  "date": "2026-12-06"
  },
  "nl/index.html": {
   "hash": "09aa404b7f090a4c",
@@ -500,8 +500,8 @@
   "date": "2026-12-03"
  },
  "nl/updates.html": {
-  "hash": "b1551afd7843ebf9",
-  "date": "2026-12-03"
+  "hash": "cf8509dd7c168e0b",
+  "date": "2026-12-06"
  },
  "nl/why-europe.html": {
   "hash": "b4671aa3ff1e060e",
@@ -512,8 +512,8 @@
   "date": "2026-11-21"
  },
  "pl/alternatives.html": {
-  "hash": "2d90d54cf9323622",
-  "date": "2026-12-03"
+  "hash": "7d91ea0ce98f12d9",
+  "date": "2026-12-06"
  },
  "pl/cybersecurity.html": {
   "hash": "73c6a6393a07a0c9",
@@ -536,20 +536,20 @@
   "date": "2026-12-03"
  },
  "pl/guide-endpoint-security.html": {
-  "hash": "7c45253edf780606",
-  "date": "2026-12-03"
+  "hash": "3d96ce4053d576f0",
+  "date": "2026-12-06"
  },
  "pl/guide-file-sharing.html": {
   "hash": "c78e5496bcd64647",
   "date": "2026-12-03"
  },
  "pl/guide-firewalls.html": {
-  "hash": "b348cacc1b2edc2b",
-  "date": "2026-12-03"
+  "hash": "455bcc9eaccf9b2a",
+  "date": "2026-12-06"
  },
  "pl/guide-identity-pam.html": {
-  "hash": "ecd5f94eebb842bd",
-  "date": "2026-12-03"
+  "hash": "8c9462ce9645710b",
+  "date": "2026-12-06"
  },
  "pl/guide-microsoft-365.html": {
   "hash": "ee80c6f2356a6bf2",
@@ -568,8 +568,8 @@
   "date": "2026-12-03"
  },
  "pl/guide-vpn-remote-access.html": {
-  "hash": "11f4a5e1af6b3528",
-  "date": "2026-12-03"
+  "hash": "c9fddc4dd8fed858",
+  "date": "2026-12-06"
  },
  "pl/index.html": {
   "hash": "dab4cfa18b239388",
@@ -588,8 +588,8 @@
   "date": "2026-12-03"
  },
  "pl/updates.html": {
-  "hash": "c403af37825e5185",
-  "date": "2026-12-03"
+  "hash": "0ba7e191abfcdd23",
+  "date": "2026-12-06"
  },
  "pl/why-europe.html": {
   "hash": "456689c0726de5ee",
@@ -608,8 +608,8 @@
   "date": "2026-12-03"
  },
  "updates.html": {
-  "hash": "380282f77a35ffe2",
-  "date": "2026-12-03"
+  "hash": "c8853f327ebafd58",
+  "date": "2026-12-06"
  },
  "why-europe.html": {
   "hash": "900b7fcfc4fb22dd",

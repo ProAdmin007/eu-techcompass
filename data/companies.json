@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "European technology alternatives database for EU Tech Compass. Inclusion is not an endorsement. Verify current ownership with the supplier.",
-    "lastUpdated": "2026-11-12",
+    "lastUpdated": "2026-12-06",
     "licence": "CC BY 4.0"
   },
   "companies": [
@@ -41,7 +41,7 @@
         "https://en.outscale.com/",
         "https://www.3ds.com/newsroom/press-releases/outscale-achieves-soc-2-type-2-attestation-strengthening-transparency-and-confidence-its-security-controls"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "acronis",
@@ -85,7 +85,7 @@
         "https://en.wikipedia.org/wiki/Acronis",
         "https://www.greaterzuricharea.com/en/news/eqt-acquire-majority-stake-acronis"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "airbus-protect",
@@ -127,7 +127,7 @@
         "https://www.protect.airbus.com/soc-services-cologne-bonn-airport/",
         "https://www.asdnews.com/news/aerospace/2022/07/01/airbus-protect-new-global-player-cybersecurity-safety-sustainability-services"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "airlock-ergon",
@@ -172,7 +172,7 @@
         "https://www.itreseller.ch/Artikel/104678/Ergon_Informatik_bekommt_neuen_Mehrheitsbesitzer.html",
         "https://www.netzwoche.ch/news/2026-05-12/airlock-iam-as-a-service-sicherheit-aus-der-cloud"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "anydesk",
@@ -209,7 +209,7 @@
         "https://www.insightpartners.com/about-us/news-press/global-software-innovator-anydesk-launches-expansion-with-leading-growth-equity-investor-insight-partners/",
         "https://anydesk.com/data-processing-agreement"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "aruba",
@@ -253,7 +253,7 @@
         "https://www.datacentermap.com/c/aruba-s-p-a/",
         "https://www.lanazione.it/arezzo/cronaca/il-sindaco-vagnoli-e-il-vice-sindaco-caporali-a-roma-a-portare-il-saluto-dellamministrazione-allinaugurazione-dellyper-cloud-data-center-di-aruba-yz8vl4cn"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "bareos",
@@ -292,7 +292,7 @@
         "https://bareos.com/company",
         "https://www.bareos.com/product"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "bitdefender",
@@ -336,7 +336,7 @@
         "https://cursdeguvernare.ro/british-vitruvian-partners-bought-30-of-bitdefender.html",
         "https://www.revenuememo.com/p/who-owns-bitdefender"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "canonical",
@@ -383,7 +383,7 @@
         "https://find-and-update.company-information.service.gov.uk/company/06870835/persons-with-significant-control",
         "https://forums.theregister.com/forum/all/2025/10/30/canonical_ceo_mark_shuttleworth_ipo/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "checkmk",
@@ -399,10 +399,11 @@
         "Monitoring",
         "Open Source"
       ],
-      "description": "Develops Checkmk, an IT infrastructure and application monitoring platform available as an open-source Raw edition and commercial editions.",
+      "description": "Develops Checkmk, an IT infrastructure and application monitoring platform available as an open-source Community edition and commercial editions.",
       "products": [
-        "Checkmk Raw",
-        "Checkmk Enterprise",
+        "Checkmk Community",
+        "Checkmk Pro",
+        "Checkmk Ultimate",
         "Checkmk Cloud"
       ],
       "deployment": [
@@ -418,9 +419,10 @@
       ],
       "sources": [
         "https://www.pplaw.com/en/transactions/poellath-advises-shareholders-and-management-checkmk-psg-equity-investment",
-        "https://hengeler-news.com/en/articles/hengeler-mueller-advises-psg-equity-on-investment-in-checkmk"
+        "https://hengeler-news.com/en/articles/hengeler-mueller-advises-psg-equity-on-investment-in-checkmk",
+        "https://checkmk.com/blog/meet-new-checkmk-lineup"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "clavister",
@@ -429,7 +431,7 @@
       "countryCode": "SE",
       "headquarters": "Ornskoldsvik, Sweden",
       "parentCompany": "None (independent)",
-      "ownership": "Listed on Nasdaq Stockholm (First North) as Clavister Holding AB; widely held, no controlling shareholder identified",
+      "ownership": "Listed on Nasdaq First North Growth Market as Clavister AB (renamed from Clavister Holding AB in 2025); largest shareholder Per Anders Bendt held 16.0% at the end of 2025; widely held, no controlling shareholder identified",
       "classification": "eu-hq",
       "classificationNote": "Swedish listed company with dispersed ownership.",
       "categories": [
@@ -441,9 +443,9 @@
       "products": [
         "Clavister NetShield (NGFW)",
         "Clavister NetWall",
-        "Clavister OneConnect (VPN)",
-        "Clavister EasyAccess (MFA)",
-        "Clavister Cyber Arma (defence)"
+        "Clavister CyberArmour (defence)",
+        "Clavister IdAuth (MFA)",
+        "Clavister TactiGate XD (cross-domain)"
       ],
       "deployment": [
         "On-premises",
@@ -462,10 +464,11 @@
         "Multi-factor authentication"
       ],
       "sources": [
-        "https://uk.marketscreener.com/quote/stock/CLAVISTER-HOLDING-AB-39435311/news/",
-        "https://stockanalysis.com/quote/sto/CLAV/company/"
+        "https://www.clavister.com/wp-content/uploads/2026/04/Clavister-Annual-Report-2025.pdf",
+        "https://stockanalysis.com/quote/sto/CLAV/company/",
+        "https://www.clavister.com/products/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "cleura",
@@ -501,10 +504,11 @@
       ],
       "sources": [
         "https://cleura.com/about/",
-        "https://iver.com/en/press-articles/icg-ingar-partnerskap-med-iver-genom-att-forvarva-en-signifikant-aktiepost",
-        "https://www.marketscreener.com/quote/stock/EQT-AB-66480635/news/EQT-Agrees-to-Sell-IT-Service-Provider-Iver-to-Intermediate-Capital-Group-35774673"
+        "https://eqtgroup.com/news/eqt-private-equity-to-sell-iver-one-of-the-leading-nordic-managed-it-services-providers-2021-07-02",
+        "https://www.marketscreener.com/quote/stock/EQT-AB-66480635/news/EQT-Agrees-to-Sell-IT-Service-Provider-Iver-to-Intermediate-Capital-Group-35774673",
+        "https://news.cision.com/iver/r/iver-appoints-par-fors-as-new-ceo,c4350764"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "clever-cloud",
@@ -542,7 +546,7 @@
         "https://live.euronext.com/en/products/equities/company-news/2026-04-17-deep-ovhcloud-and-clever-cloud-consortium-selected",
         "https://www.cbinsights.com/company/clever-cloud"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "codeberg-forgejo",
@@ -579,7 +583,7 @@
         "https://docs.codeberg.org/getting-started/what-is-codeberg/",
         "https://forgejo.org/2022-12-15-hello-forgejo/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "collabora-productivity",
@@ -617,7 +621,7 @@
         "https://find-and-update.company-information.service.gov.uk/company/05513718/persons-with-significant-control",
         "https://find-and-update.company-information.service.gov.uk/company/08627499/persons-with-significant-control"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "cryptomator",
@@ -656,7 +660,7 @@
         "https://implisense.com/de/companies/skymatic-gmbh-bonn-DEGNFF9H6X78",
         "https://cryptomator.org/presskit"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "cubbit",
@@ -695,7 +699,7 @@
         "https://tech.eu/2024/07/16/cubbit-raises-125m-for-geo-distributed-cloud-storage-solution/",
         "https://blog.cubbit.io/cubbit-round/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "darktrace",
@@ -741,7 +745,7 @@
         "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-darktrace",
         "https://darktrace.com/news/darktrace-announces-formal-completion-of-its-acquisition-by-thoma-bravo"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "detectify",
@@ -760,7 +764,9 @@
       "description": "Swedish attack surface management and web application scanning service that uses vulnerability research contributed by ethical hackers.",
       "products": [
         "Detectify Surface Monitoring",
-        "Detectify Application Scanning"
+        "Detectify Application Scanning",
+        "Detectify API Scanning",
+        "Detectify Internal Scanning"
       ],
       "deployment": [
         "Public cloud / SaaS"
@@ -775,9 +781,10 @@
       ],
       "sources": [
         "https://www.privateequityinternational.com/insight-partners-picks-up-majority-stake-in-detectify/",
-        "https://www.govinfosecurity.com/detectify-eyes-appsec-expansion-after-insight-partners-buy-a-26689"
+        "https://www.govinfosecurity.com/detectify-eyes-appsec-expansion-after-insight-partners-buy-a-26689",
+        "https://www.businesswire.com/news/home/20260203913772/en"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "drivelock",
@@ -822,7 +829,7 @@
         "https://drivelock.com/en/blog/drivelock-acquires-idgard",
         "https://live.deutsche-boerse.com/nachrichten/EQS-HV-DriveLock-SE-Bekanntmachung-der-Einberufung-zur-Hauptversammlung-am-13102026-in-Muenchen-mit-dem-Ziel-der-europaweiten-Verbreitung-gemaess-121-AktG-cda74e05-c269-4a6f-bd9a-e63532274744"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "elastic",
@@ -865,7 +872,7 @@
         "https://www.sec.gov/Archives/edgar/data/1707753/000170775325000021/0001707753-25-000021-index.html",
         "https://s206.q4cdn.com/471820867/files/doc_events/2026/Oct/15/Elastic-N-V-Annual-Report-2026.pdf"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "elastx",
@@ -903,7 +910,7 @@
         "https://elastx.se/en/about",
         "https://effso.se/en/blog/2023/11/16/effso-group-brings-in-sobro-as-a-partner-for-continued-growth"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "element",
@@ -912,7 +919,7 @@
       "countryCode": "GB",
       "headquarters": "London, United Kingdom",
       "parentCompany": "None (independent)",
-      "ownership": "Operated by New Vector Limited (London), venture-backed; Companies House lists no person with significant control. Disclosed investors include Notion Capital, Dawn Capital (UK), Metaplanet, and US-based Automattic and Protocol Labs as minority investors.",
+      "ownership": "Operated by Element Creations Limited (London; named New Vector Limited until October 2025), venture-backed; Companies House lists no person with significant control. Disclosed investors include Notion Capital, Dawn Capital (UK), Metaplanet, and US-based Automattic and Protocol Labs as minority investors.",
       "classification": "european-hq",
       "classificationNote": "Headquartered in the UK with no single controlling shareholder; international investors hold minority stakes.",
       "categories": [
@@ -944,7 +951,7 @@
         "https://find-and-update.company-information.service.gov.uk/company/10873661/persons-with-significant-control",
         "https://matrix.org/blog/2021/07/27/element-raises-30m-to-boost-matrix/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "eset",
@@ -989,7 +996,7 @@
         "https://web.archive.org/web/20250320185921/https://www.eset.com/int/about/newsroom/press-releases/company/cybersecurity-firm-eset-welcomes-new-member-of-the-board/",
         "https://www.eset.com/us/about/newsroom/company/eset-2025-annual-report/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "eviden-atos",
@@ -997,10 +1004,10 @@
       "country": "France",
       "countryCode": "FR",
       "headquarters": "Bezons (Paris area), France",
-      "parentCompany": "Atos SE (France)",
-      "ownership": "Eviden is the product brand of Atos SE (listed on Euronext Paris); after the 2024 financial restructuring Atos is majority owned by its former financial creditors; Atos sold its Advanced Computing (Bull) unit to the French State in March 2026 and kept cybersecurity products as core",
+      "parentCompany": "Atos Group (France)",
+      "ownership": "Eviden is the product brand of Atos Group (named Atos SE until May 2026; listed on Euronext Paris). After the 2024 financial restructuring the shares are widely held; the largest disclosed shareholders at the end of August 2026 were Melqart Asset Management (UK, about 8.9%), D. E. Shaw (US, about 7.9%) and Tresidor (UK, about 6.3%). Atos sold its Advanced Computing (Bull) unit to the French State in March 2026 and kept cybersecurity products as core",
       "classification": "european-subsidiary",
-      "classificationNote": "Product line of the French Atos group; Atos' post-restructuring shareholder base consists largely of financial creditors whose nationalities were not individually verified.",
+      "classificationNote": "Product line of the French Atos group; Atos is a widely held listed company whose largest disclosed shareholders (each under 10%) are UK and US investment firms, none holding control.",
       "categories": [
         "Cybersecurity",
         "Encryption",
@@ -1032,11 +1039,13 @@
         "Network encryptors"
       ],
       "sources": [
-        "https://eviden.com/insights/news/eviden-receives-the-france-cybersecurity-label-for-three-of-its-key-solutions-proteccio-hsm-kms-and-orbion/",
+        "https://live.euronext.com/en/products/equities/company-news/2026-03-23-eviden-receives-france-cybersecurity-label-three-its-key",
         "https://www.atosgroup.com/en/press/atos-group-completes-sale-bull-its-advanced-computing-activities-french-state",
-        "https://www.atosgroup.com/en/press/atos-opens-a-new-chapter-with-the-successful-closing-of-its-financial-restructuring"
+        "https://www.atosgroup.com/en/press/atos-opens-a-new-chapter-with-the-successful-closing-of-its-financial-restructuring",
+        "https://www.atosgroup.com/en/press/combined-general-meeting-may-22-2026",
+        "https://www.atosgroup.com/en/investors/capital-structure"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "exeon-analytics",
@@ -1077,7 +1086,7 @@
         "https://www.sttinfo.fi/tiedote/72447715/exeon-analytics-introduces-agentguard-for-visibility-and-threat-detection-across-ai-use-and-agent-activity?publisherId=58763726",
         "https://www.preqin.com/data/profile/asset/exeon-analytics-ag/446597"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "exoscale",
@@ -1086,14 +1095,14 @@
       "countryCode": "CH",
       "headquarters": "Lausanne, Switzerland",
       "parentCompany": "A1 Digital / A1 Telekom Austria Group (Austria), majority-owned by América Movil (Mexico)",
-      "ownership": "A1 Digital, a subsidiary of Telekom Austria (A1 Group), acquired Exoscale in 2017. América Movil (Mexico) increased its stake in Telekom Austria from 51% to 56.55% in 2023 and later reported holding about 58%; the Austrian state holding ÖBAG holds a significant minority stake under a shareholder agreement.",
+      "ownership": "A1 Digital, a subsidiary of Telekom Austria (A1 Group), acquired Exoscale in 2017. América Movil (Mexico) increased its stake in Telekom Austria from 51% to 56.55% in 2023 and is named as controlling shareholder in A1 Group's 2025 corporate governance report, which puts the free float at around 11%. The Austrian state holding ÖBAG holds about 28% under a shareholder agreement renewed in 2023 for ten years.",
       "classification": "mixed",
       "classificationNote": "Operations and HQ are European, but the ultimate majority shareholder of the parent group is Mexico-based América Movil.",
       "categories": [
         "Cloud",
         "Infrastructure"
       ],
-      "description": "Provides public cloud infrastructure including compute, S3-compatible object storage, managed Kubernetes (SKS) and managed databases, from data centres in Switzerland, Austria, Germany and Bulgaria.",
+      "description": "Provides public cloud infrastructure including compute, S3-compatible object storage, managed Kubernetes (SKS) and managed databases, from data centres in Switzerland, Austria, Germany, Bulgaria, Croatia and Spain.",
       "products": [
         "Compute instances",
         "Simple Object Storage",
@@ -1114,9 +1123,11 @@
         "https://www.netzwoche.ch/news/2017-09-01/telekom-austria-uebernimmt-exoscale",
         "https://www.telecomtv.com/content/industry-announcements/a1-digital-acquires-swiss-cloud-provider-exoscale-28170/",
         "https://www.rcrwireless.com/20230726/featured/america-movil-increases-ownership-telekom-austria",
-        "https://oebag.gv.at/oebag-newsroom/america-movil-and-obag-agree-to-extend-partnership-spin-off-of-passive-infrastructure/"
+        "https://s22.q4cdn.com/604986553/files/doc_news/2023/02/ER-Telekom-Austria-acuerdo-de-accionistas-ENG-(VF).pdf",
+        "https://a1.com/wp-content/uploads/sites/6/2026/05/A1-Group-Corporate-Governance-Report-2025.pdf",
+        "https://www.exoscale.com/datacenters/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "f-secure",
@@ -1154,7 +1165,7 @@
         "https://www.inderes.dk/en/releases/f-secure-corporation-managers-transactions-nina-lehto",
         "https://financialreports.eu/filings/f-secure-oyj/directors-dealing/2025/8063870/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "fudo-security",
@@ -1194,7 +1205,7 @@
         "https://web.archive.org/web/20250512235026/https://fudosecurity.com/blog/2025/01/21/fudo-security-secures-10-million-to-drive-technological-advancements-in-the-multibillion-dollar-pam-market/",
         "https://hbs.fudosecurity.com/portal-registration-form"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "g-data",
@@ -1205,7 +1216,7 @@
       "parentCompany": "None (independent)",
       "ownership": "Privately held German stock corporation (AG, unlisted); co-founder Andreas Luning sits on the management board; shareholder list not publicly disclosed",
       "classification": "eu-hq",
-      "classificationNote": "German HQ and German management; no evidence of non-European ownership, but the exact shareholder structure was not publicly verifiable.",
+      "classificationNote": "German HQ and German management. Russian entrepreneur Natalya Kaspersky acquired a minority stake of about 16.8% in 2012; whether she still holds it is not publicly disclosed, and she is no longer on the supervisory board (2024 annual accounts). No evidence of a controlling non-European owner, but the shareholder structure is not published.",
       "categories": [
         "Cybersecurity",
         "Endpoint Security"
@@ -1234,9 +1245,11 @@
       "sources": [
         "https://www.gdatasoftware.com/imprint",
         "https://www.gdata.de/en/facts",
-        "https://www.ikarussecurity.com/en/press-releases/g-data-cyberdefense-ikarus-security-and-securepoint-enter-into-a-strategic-partnership/"
+        "https://www.ikarussecurity.com/en/press-releases/g-data-cyberdefense-ikarus-security-and-securepoint-enter-into-a-strategic-partnership/",
+        "https://infowatch.com/news/natalya-kaspersky-acquires-g-data-software-shares-joins-board",
+        "https://www.lobbyregister.bundestag.de/media/d9/8d/857096/JA-Offenlegung-31-12-2024.pdf"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "gatewatcher",
@@ -1277,7 +1290,7 @@
         "https://www.keplercheuvreux.com/?p=30886",
         "https://www.frenchweb.fr/gatewatcher-leve-25-millions-deuros-pour-devenir-un-pilier-strategique-de-la-cybersecurite-europeenne/455781"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "genua",
@@ -1320,7 +1333,7 @@
         "https://www.bundesdruckerei.de/en/group/group-structure",
         "https://www.lobbyregister.bundestag.de/media/8e/05/774461/2025_BDr-Gruppe-GmbH_Testat-KA.pdf"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "grafana-labs",
@@ -1361,7 +1374,7 @@
         "https://www.businesswire.com/news/home/20250930115320/en/Grafana-Labs-Surpasses-400M-ARR-and-7000-Customers-Gains-New-Investors-to-Accelerate-Global-Expansion",
         "https://businesswire.com/news/home/20240821710104/en"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "greenbone",
@@ -1400,9 +1413,9 @@
       ],
       "sources": [
         "https://www.greenbone.net/en/about-greenbone/",
-        "https://www.greenbone.net/en/blog/change-in-the-greenbone-ag-executive-board/"
+        "https://www.greenbone.net/en/imprint/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "grommunio",
@@ -1439,7 +1452,7 @@
         "https://grommunio.com/",
         "https://opensource.com/article/21/9/open-source-groupware-grommunio"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "guardsix",
@@ -1483,7 +1496,7 @@
         "https://summaequity.com/investments/guardsix/",
         "https://www.unquote.com/uk/official-record/3028790/summa-equity-buys-majority-stake-in-cybersecurity-specialist-logpoint"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "harfanglab",
@@ -1503,7 +1516,9 @@
       "products": [
         "HarfangLab EDR",
         "HarfangLab EPP",
-        "HarfangLab Threat Intelligence"
+        "HarfangLab Scout (Attack Surface Management)",
+        "HarfangLab ITDR",
+        "HarfangLab Email Security"
       ],
       "deployment": [
         "On-premises",
@@ -1523,7 +1538,7 @@
         "https://harfanglab.io/press/cybersecurity-company-harfanglab-raises-e25-million-to-expand-in-europe/",
         "https://www.creditmutuel-equity.eu/en/news/press-releases/harfanglab.html"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "hetzner",
@@ -1562,7 +1577,7 @@
       "sources": [
         "https://www.hetzner.com/legal/legal-notice/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "icinga",
@@ -1596,10 +1611,10 @@
         "Infrastructure monitoring tools such as Nagios XI, SolarWinds or PRTG"
       ],
       "sources": [
-        "https://icinga.com/?p=504197",
+        "https://icinga.com/about/",
         "https://netways.de/en/company/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "infomaniak",
@@ -1643,7 +1658,7 @@
         "https://www.six-group.com/en/newsroom/media-releases/2026/20261001-infomaniak-listing.html",
         "https://news.infomaniak.com/en/infomaniak-foundation-sovereign-cloud/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "intigriti",
@@ -1659,11 +1674,11 @@
         "Cybersecurity",
         "Cloud"
       ],
-      "description": "Belgian crowdsourced security platform offering bug bounty, vulnerability disclosure and hybrid pentesting programmes.",
+      "description": "Belgian crowdsourced security platform offering bug bounty, vulnerability disclosure and pentest-as-a-service (PTaaS) programmes.",
       "products": [
         "Intigriti Bug Bounty",
         "Intigriti VDP",
-        "Hybrid Pentesting"
+        "Intigriti Pentest as a Service (PTaaS)"
       ],
       "deployment": [
         "Public cloud / SaaS"
@@ -1682,7 +1697,7 @@
         "https://siliconcanals.com/belgian-intigriti-gets-21m/",
         "https://web.archive.org/web/20260316030758/https://www.belganewsagency.eu/flemish-hacking-platform-gets-largest-crowdsourced-funding-in-the-sector-in-europe"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "ionos",
@@ -1722,7 +1737,7 @@
         "https://www.ionos-group.com/fileadmin/Publications/Berichte/FY_2025/IONOS_Group_SE_Financial_Statements_2025.pdf",
         "https://www.ionos-group.com/investor-relations/share/details-on-the-share.html"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "jolla",
@@ -1760,7 +1775,7 @@
         "https://jolla.com/about/",
         "https://www.theregister.com/2025/12/15/jolla_sailfish_5_hands_on/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "kubermatic",
@@ -1799,7 +1814,7 @@
         "https://www.kubermatic.com/company/about-us/",
         "https://medium.com/nauta-capital/living-on-the-edge-or-why-we-invested-in-kubermatic-be90269e9beb"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "la-suite-numerique",
@@ -1840,7 +1855,7 @@
         "https://www.blogdumoderateur.com/tools/la-suite-numerique/",
         "https://www.frenchtechjournal.com/la-suite-life-inside-the-states-plan-to-swap-big-tech-for-open-source/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "leaseweb",
@@ -1881,9 +1896,9 @@
       "sources": [
         "https://www.leaseweb.com/en/press/releases/senior-leadership-transition",
         "https://www.dutchitchannel.nl/news/599119/svenja-de-vos-en-lex-boost-benoemd-tot-co-ceos-van-leaseweb-global",
-        "https://www.newswire.com/news/ocom-group-nominated-as-fastest-growing-company-for-technology-fast50-59009"
+        "https://www.newswire.com/newsroom/en/ocom-group-nominated-as-fastest-growing-company-for-technology-fast50-benelux-1257533"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "mailbox-org",
@@ -1924,7 +1939,7 @@
         "https://www.mailbox.org/en/news/spin-out-mailboxorg-separate-limited-liability-company-gmbh",
         "https://mailbox.org/en/news/jutta-horstmann-joins-heinleins-leadership-team-co-ceo/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "murena",
@@ -1962,7 +1977,7 @@
         "https://ngi.eu/ngi-interviews/2024/11/22/gael-duval-allma-project-ngi-search-beneficiary/",
         "https://www.caplight.com/company/murena"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "myra-security",
@@ -2005,7 +2020,7 @@
         "https://techround.co.uk/news/round2-announces-8-digit-investment-in-myra-security/",
         "https://www.lobbyregister.bundestag.de/suche/R006896"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "ncp-engineering",
@@ -2048,7 +2063,7 @@
         "https://www.lobbyregister.bundestag.de/media/7a/60/797111/Lobbyregister-Registereintraege-Detailansicht-R005739-2026-06-30_23-54-18.pdf",
         "https://www.keytobavaria.com/company-details/ncp-engineering-gmbh-5311"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "netbird",
@@ -2088,7 +2103,7 @@
         "https://tech.eu/2026/01/13/netbird-announces-10m-series-a-to-expand-open-source-vpn-alternative/",
         "https://tech.eu/2024/12/03/netbird-raises-4m-for-open-source-cybersecurity-platform/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "nevis-security",
@@ -2107,6 +2122,7 @@
       "description": "Swiss vendor of customer identity and access management (CIAM) and passwordless authentication, widely used by banks and insurers.",
       "products": [
         "Nevis Identity Suite",
+        "Nevis ID (SaaS CIAM)",
         "Nevis Authentication Cloud",
         "Nevis Access App"
       ],
@@ -2127,7 +2143,7 @@
         "https://pitchbook.com/profiles/company/493235-38",
         "https://cybersectools.com/companies/nevis-security-ag"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "nextcloud",
@@ -2171,7 +2187,7 @@
         "https://nextcloud.com/blog/press_releases/nextcloud-and-armira-growth-team-up-to-build-digital-sovereignty-champion/",
         "https://webhosting.today/2026/10/14/nextcloud-takes-its-first-outside-investor-armira-growth-joins-as-a-minority-shareholder/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "nexus-group",
@@ -2211,9 +2227,9 @@
       ],
       "sources": [
         "https://nexus.ingroupe.com/about/",
-        "https://nexus.ingroupe.com/about-nexus/"
+        "https://www.prnewswire.com/news-releases/in-groupe-announces-the-acquisition-of-nexus-to-strengthen-its-position-at-the-heart-of-the-identity-value-chain-in-europe-300998572.html"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "nitrokey",
@@ -2256,7 +2272,7 @@
         "https://nitrokey.com/about",
         "https://nitrokey.com/node/665"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "nospamproxy",
@@ -2297,7 +2313,7 @@
         "https://www.nospamproxy.de/en/digital-sovereignty-from-europe-why-nospam-proxy-is-more-than-just-email-security/",
         "https://www.channelpartner.de/article/4224252/nospamproxy-jetzt-organisatorisch-eigenstandig.html"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "olvid",
@@ -2335,7 +2351,7 @@
         "https://www.publicsenat.fr/actualites/societe/elisabeth-borne-demande-aux-ministres-de-supprimer-whatsapp-signal-et-telegram-de-leurs-telephones-et-dutiliser-olvid",
         "https://apps.apple.com/FR/app/id1414865219"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "open-xchange",
@@ -2377,7 +2393,7 @@
         "https://ox.io/legal",
         "https://ox.io/about"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "opencloud",
@@ -2414,7 +2430,7 @@
         "https://opencloud.eu/en/news/heinlein-group-strengthens-open-source-ecosystem-germany-founding-opencloud-gmbh",
         "https://heise.de/-10254438"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "opendesk",
@@ -2452,7 +2468,7 @@
         "https://cybernews.com/tech/opendesk-private-sector/",
         "https://www.cloudmagazin.com/en/2026/09/27/opening-desk-for-private-cloud-providers/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "openproject",
@@ -2488,7 +2504,7 @@
         "https://www.openproject.org/imprint",
         "https://www.openproject.org/blog/openproject-msg-partnership/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "opnsense-deciso",
@@ -2530,7 +2546,7 @@
         "https://www.emerce.nl/wire/deciso-lanceert-opnsense-nieuw-open-source-firewall-initiatief",
         "https://shop.opnsense.com/contact"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "orange-cyberdefense",
@@ -2573,7 +2589,7 @@
         "https://www.telecomtv.com/content/security/orange-cyberdefense-expands-into-spain-in-collaboration-with-masorange-55489/amp/",
         "https://acteurspublics.fr/articles/cybersecurite-orange-cyberdefense-sattaque-au-marche-espagnol-avec-masorange/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "outpost24",
@@ -2617,7 +2633,7 @@
         "https://careers.outpost24.com/locations/karlskrona",
         "https://www.msspalert.com/news/outpost24-charts-cybersecurity-market-growth-following-acquisition-by-vitruvian-partners"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "ovhcloud",
@@ -2626,7 +2642,7 @@
       "countryCode": "FR",
       "headquarters": "Roubaix, France",
       "parentCompany": "None (independent; listed on Euronext Paris)",
-      "ownership": "Listed company majority-controlled by the founding Klaba family (about 81% of capital after a buyback offer closed in January 2025; partly reduced by a December 2025 share sale). KKR and TowerBrook hold minority stakes. Octave Klaba became Chairman and CEO in October 2025.",
+      "ownership": "Listed company majority-controlled by the founding Klaba family (74.27% of capital and 74.54% of voting rights at 23 October 2026, down from about 81% after the buyback offer of January 2025, following share placements in December 2025 and October 2026); free float about 23.5%. Octave Klaba became Chairman and CEO in October 2025.",
       "classification": "eu-hq",
       "classificationNote": "French listed company controlled by its founding family.",
       "categories": [
@@ -2656,11 +2672,12 @@
         "Dedicated server and hosting providers"
       ],
       "sources": [
-        "https://corporate.ovhcloud.com/en/newsroom/news/ovh-partners-kkr-and-towerbrook-further-global-expansion/",
+        "https://corporate.ovhcloud.com/en/investor-relations/shareholders-and-governance/",
         "https://live.euronext.com/en/products/equities/company-news/2025-12-05-ovhcloud-sale-shares-deep-code-sas",
-        "https://bdif.amf-france.org/back/api/v1/documents/2024/224C2704/80A928C312F8E25A4183820EFA356B0A939DE9FEEC075680BB7E362F0A876159.pdf"
+        "https://bdif.amf-france.org/back/api/v1/documents/2024/224C2704/80A928C312F8E25A4183820EFA356B0A939DE9FEEC075680BB7E362F0A876159.pdf",
+        "https://corporate.ovhcloud.com/en/newsroom/news/octave-klaba-chairman-ceo/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "paessler",
@@ -2669,7 +2686,7 @@
       "countryCode": "DE",
       "headquarters": "Nuremberg, Germany",
       "parentCompany": "Turn/River Capital (United States), investor since 2024",
-      "ownership": "In May 2024 San Francisco-based private equity firm Turn/River Capital made a strategic investment in Paessler AG; some reports describe it as a majority stake, while Paessler's release does not state the size.",
+      "ownership": "In May 2024 San Francisco-based private equity firm Turn/River Capital made a strategic investment in Paessler AG (now Paessler GmbH); some reports describe it as a majority stake, while Paessler's release does not state the size.",
       "classification": "mixed",
       "classificationNote": "German HQ and development, but a US private equity firm holds a significant (reportedly majority) stake.",
       "categories": [
@@ -2680,7 +2697,8 @@
       "products": [
         "PRTG Network Monitor",
         "PRTG Hosted Monitor",
-        "PRTG Enterprise Monitor"
+        "PRTG Enterprise Monitor",
+        "UVexplorer"
       ],
       "deployment": [
         "On-premises",
@@ -2697,7 +2715,7 @@
         "https://paessler.com/press/pressreleases/paessler-secures-strategic-investment-from-turn-river-capital",
         "https://orrick.com/News/2024/05/IT-and-OT-Monitoring-Turn-River-Capital-Makes-Strategic-Investment-in-Paessler-AG"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "pexip",
@@ -2735,7 +2753,7 @@
         "https://live.euronext.com/en/products/equities/company-news/2026-03-27-pexip-holding-asa-annual-report-2025",
         "https://investor.pexip.com/hubfs/investor-resources/reports-and-presentations/2026/AGM-2026/2025-Pexip-Annual-Report.pdf"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "plusserver",
@@ -2775,7 +2793,7 @@
         "https://www.bcpartners.com/?p=1496",
         "https://www.unquote.com/dach/news/3029833/plusserver-owner-bc-partners-seeks-sale-via-jefferies-as-loan-maturity-looms"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "posteo",
@@ -2806,10 +2824,9 @@
         "Consumer and small-business email services such as Gmail or Outlook.com"
       ],
       "sources": [
-        "https://posteo.de/en/site/legal_notice",
-        "https://posteo.de/en/site/impressum"
+        "https://posteo.de/en/site/legal_notice"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "proton",
@@ -2855,7 +2872,7 @@
         "https://techcrunch.com/2024/06/17/privacy-app-maker-proton-transitions-to-non-profit-foundation-structure/embed/",
         "https://startupticker.ch/en/news/proton-founders-establish-foundation-as-primary-shareholder"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "proxmox",
@@ -2897,7 +2914,7 @@
         "https://proxmox.com/en/about/company-details/media-kit",
         "https://proxmox.com/en/news/press-releases/10-years-of-proxmox"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "retarus",
@@ -2937,7 +2954,7 @@
         "https://www.retarus.com/wp-content/uploads/2026/03/2026_retarus_ESG-Report_260304.pdf",
         "https://en.wikipedia.org/wiki/Retarus"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "rhebo",
@@ -2976,7 +2993,7 @@
         "https://cms.law/en/deu/news-information/cms-advises-everfield-on-the-proposed-acquisition-of-ot-security-specialist-rhebo",
         "https://www.aquiline.com/portfolio/everfield"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "rohde-schwarz-networks-cybersecurity",
@@ -3027,7 +3044,7 @@
         "https://www.dutchitchannel.nl/news/763649/rohde-schwarz-presenteert-ge%C3%AFntegreerd-it-portfolio-en-schijfencryptie",
         "https://rs-nc.rohde-schwarz.com/en/company/profile"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "safetica",
@@ -3067,7 +3084,7 @@
         "https://www.e15.cz/byznys/tomek-k-odchodu-safeticy-do-usa-nechceme-si-tu-dal-podrezavat-perspektivu-firmy-1421823",
         "https://forbes.cz/kyberbezpecnost-po-cesku-na-ai-expanzi-do-usa-dostava-safetica-4-miliony-dolaru/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "scaleway",
@@ -3076,7 +3093,7 @@
       "countryCode": "FR",
       "headquarters": "Paris, France",
       "parentCompany": "iliad Group (France)",
-      "ownership": "Cloud and AI subsidiary of the French telecom group iliad. In July 2026 Scaleway agreed to acquire French HPC specialist Qarnot.",
+      "ownership": "Cloud and AI subsidiary of the French telecom group iliad. In July 2026 Scaleway acquired French HPC specialist Qarnot.",
       "classification": "european-subsidiary",
       "classificationNote": "Operating company is a subsidiary of the French iliad Group.",
       "categories": [
@@ -3109,7 +3126,7 @@
         "https://www-uploads.scaleway.com/Press_Release_Scaleway_Qarnot_ENG_46780f6c89.pdf",
         "https://www.telecomtv.com/content/ai/iliad-s-scaleway-bangs-the-digital-sovereignty-drum-56463/amp/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "secunet",
@@ -3154,7 +3171,7 @@
         "https://www.secunet.com/en/about-us/company",
         "https://www.secunet.com/fileadmin/user_upload/02_Downloads/IR/Finanzpublikationen/2026/Gesch%C3%A4ftsbericht_2025/Jahresabschluss_2025_e.pdf"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "securepoint",
@@ -3163,7 +3180,7 @@
       "countryCode": "DE",
       "headquarters": "Luneburg, Germany",
       "parentCompany": "Maxburg continuation fund (Germany), led by Accel-KKR (United States)",
-      "ownership": "In June 2026 a single-asset continuation fund of Munich private equity firm Maxburg, with US private equity firm Accel-KKR as lead investor, took over Securepoint from the founders and Maxburg's earlier fund; regulatory approval was pending at announcement",
+      "ownership": "In June 2026 a single-asset continuation fund of Munich private equity firm Maxburg, with US private equity firm Accel-KKR as lead investor, agreed to take over Securepoint from the founders and Maxburg's earlier fund; the transaction closed on 30 September 2026",
       "classification": "mixed",
       "classificationNote": "German company managed by a German PE firm, but the vehicle's lead investor is a US private equity firm.",
       "categories": [
@@ -3198,10 +3215,12 @@
         "Backup for SMBs"
       ],
       "sources": [
+        "https://accel-kkr.com/accel-kkr-acts-as-lead-investor-in-maxburgs-continuation-fund-to-support-securepoints-next-phase-of-growth",
         "https://www.taylorwessing.com/en/insights-and-events/news/media-centre/press-releases/2026/06/taylor-wessing-advises-founding-partners-of-securepoint",
-        "https://www.pplaw.com/en/transactions/poellath-advises-maxburg-closing-accel-kkr-led-continuation-fund-support-next-growth"
+        "https://www.pplaw.com/en/transactions/poellath-advises-maxburg-closing-accel-kkr-led-continuation-fund-support-next-growth",
+        "https://www.goodwinlaw.com/en/news-and-events/news/2026/11/announcements-privateequity-ares-acquisition-financing-securepoint"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "sekoia-io",
@@ -3240,7 +3259,7 @@
         "https://www.essential-business.pt/2025/04/09/bright-pixel-in-e26-million-investment-round-for-french-cybersecurity-company-sekoia/",
         "https://www.gide.com/en/news-insights/gide-conseil-de-sekoia-io-dans-le-cadre-de-sa-levee-de-fonds-de-serie-b-de-26-millions-deuros/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "sep",
@@ -3279,7 +3298,7 @@
         "https://cms.law/en/deu/news-information/cms-advises-bip-on-the-acquisition-of-a-majority-stake-in-sep-ag",
         "https://bip.lu/wp-content/uploads/BIP-Press-Release-SEP_GER_FINAL.pdf"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "siemens-industrial-security",
@@ -3323,7 +3342,7 @@
         "https://www.siemens.com/en-us/products/scalance/s-industrial-security-appliance",
         "https://www.geartechnology.com/siemens-software-automatically-identifies-vulnerable-production-assets"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "signicat",
@@ -3360,11 +3379,11 @@
         "Electronic signature services"
       ],
       "sources": [
-        "https://www.nordiccapital.com/news-views/press-releases/nordic-capital-acquires-digital-identity-pioneer-signicat/",
+        "https://www.nordiccapital.com/insights/press-releases/nordic-capital-acquires-digital-identity-pioneer-signicat/",
         "https://www.nordiccapital.com/insights/press-releases/nordic-capital-backed-signicat-climbs-financial-times-statista-s-europe-s-long-term-growth-champions-ranking-for-third-consecutive-year/",
         "https://helpx.adobe.com/document-cloud/digital-identity/signicat.html"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "sophos",
@@ -3409,7 +3428,7 @@
         "https://www.thomabravo.com/companies/sophos",
         "https://www.channelweb.co.uk/news/4011635/thoma-bravo%E2%80%99-sophos-acquisition-crosses-line-following-cycle-blip"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "ssh-communications-security",
@@ -3458,7 +3477,7 @@
         "https://www.placera.se/pressmeddelanden/ssh-communications-security-ssh-communications-security-corporations-annual-report-2025-has-been-published-20260312",
         "https://financialreports.eu/filings/ssh-communications-security/governance-information/2026/32903009/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "stackfield",
@@ -3492,7 +3511,7 @@
         "https://munich-startup.de/news/stackfield-investment-nordwind-growth",
         "https://www.lobbyregister.bundestag.de/suche/R007875/72881"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "stackit",
@@ -3528,7 +3547,7 @@
         "https://stackit.com/en/facts",
         "https://schwarz-digits.de/en/presse/archive/2026/digital-sovereignty-bsi-and-schwarz-digits-enter-into-strategic-partnership"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "stamus-networks",
@@ -3567,7 +3586,7 @@
         "https://go.stamus-networks.com/contact-us",
         "https://www.stamus-networks.com/about-us"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "stormshield",
@@ -3614,7 +3633,7 @@
         "https://www.cyber.airbus.com/en",
         "https://digital-skills-jobs.europa.eu/en/community/networking/organisations/stormshield"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "suse",
@@ -3658,7 +3677,7 @@
         "https://elvingerhoss.lu/news/categories/selected-deals/elvinger-hoss-prussen-advised-eqt-private-equity-voluntary-purchase",
         "https://www.phoronix.com/news/SUSE-Possibly-For-Sale-2026"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "t-cloud-public",
@@ -3696,7 +3715,7 @@
         "https://www.t-cloud-public.com/en/blog/product-news/t-cloud-public-new-name-for-open-telekom-cloud",
         "https://heise.de/-11171710"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "teamviewer",
@@ -3739,7 +3758,7 @@
         "https://www.permira.com/portfolio/our-portfolio/teamviewer",
         "https://theprint.in/tech/teamviewer-acquires-london-based-1e-in-720-million-deal/2396052"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "thales-cybersecurity",
@@ -3787,7 +3806,7 @@
         "https://ibsintelligence.com/?p=549279",
         "https://www.thalesgroup.com/en/news-centre/press-releases/thales-launches-imperva-aws-help-organizations-protect-applications-and"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "the-document-foundation",
@@ -3822,7 +3841,7 @@
         "https://listarchives.tdf.io/i/OE8JLluT_lODezKdy1MrYI8G",
         "https://lwn.net/Articles/1066418/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "threema",
@@ -3862,7 +3881,7 @@
         "https://heise.de/-11138748",
         "https://www.privacyguides.org/news/2026/01/16/another-private-equity-firm-acquires-threema/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "tresorit",
@@ -3899,7 +3918,7 @@
         "https://tresorit.com/blog/end-to-end-encrypted-collaboration-company-tresorit-acquired-by-swiss-post-to-further-its-mission-of-protecting-privacy",
         "https://tresorit.com/about-us"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "tuta",
@@ -3941,7 +3960,7 @@
         "https://tuta.com/privacy-policy",
         "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/tutanota"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "univention",
@@ -3979,7 +3998,7 @@
         "https://www.univention.com/imprint/",
         "https://web.archive.org/web/20260712023455/https://www.univention.com/blog-en/2026/06/univention-makes-nubus-the-brand-for-identity-access-management/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "upcloud",
@@ -4018,7 +4037,7 @@
         "https://www.castren.fi/cases/inventure-investment-in-upcloud/",
         "https://www.solita.fi/news/solita-partners-with-upcloud-to-strengthen-europes-digital-sovereignty/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "utimaco",
@@ -4063,7 +4082,7 @@
         "https://privateequitywire.com/news/sgt-capital-acquires-utimaco",
         "https://www.bloomberg.com/news/articles/2021-08-13/eqt-sells-cybersecurity-firm-utimaco-to-sgt-in-500-million-deal"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "vates",
@@ -4102,7 +4121,7 @@
         "https://www.startupresearcher.com/news/vates-raises-30-million-in-first-funding-round",
         "https://vates.tech/de/ueber-vates"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "veracrypt",
@@ -4138,7 +4157,7 @@
         "https://veracrypt.io/en/Authors.html",
         "https://www.ossir.org/paris/supports/2016/2016-05-10/VeraCrypt-IDRIX-presentation.pdf"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "wallix",
@@ -4183,7 +4202,7 @@
         "https://live.euronext.com/en/products/equities/company-news/2026-03-19-second-half-operating-margin-close-10-positive-full-year",
         "https://www.abcbourse.com/marches/descriptif-du-programme-de-rachat-d-actions_697853"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "wazuh",
@@ -4225,7 +4244,7 @@
         "https://wazuh.com/blog/wazuh-and-cloud-carib-join-forces-to-enhance-soc-services/",
         "https://www.noze.it/en/insights/wazuh-open-source/"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "wire",
@@ -4265,7 +4284,7 @@
         "https://www.cipiopartners.com/news/2026-08-04-uniting-capital-and-innovation-to-strengthen-digital-independence",
         "https://techcrunch.com/2019/11/13/messaging-app-wire-confirms-8-2m-raise-responds-to-privacy-concerns-after-moving-holding-company-to-the-us"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "withsecure",
@@ -4274,9 +4293,9 @@
       "countryCode": "FI",
       "headquarters": "Helsinki, Finland",
       "parentCompany": "Diana BidCo Oy (consortium of funds advised by CVC Capital Partners and Risto Siilasmaa)",
-      "ownership": "About 93% held since November 2025 by Diana BidCo Oy, a vehicle of a consortium formed by funds advised by CVC Capital Partners (European private equity) and WithSecure founder Risto Siilasmaa; the offeror stated its aim to delist the shares from Nasdaq Helsinki",
+      "ownership": "Wholly owned since 26 March 2026 by Diana BidCo Oy, a vehicle of a consortium formed by funds advised by CVC Capital Partners (European private equity) and WithSecure founder Risto Siilasmaa; after the 2025 tender offer (about 93%) and a squeeze-out, the shares were delisted from Nasdaq Helsinki in March 2026",
       "classification": "eu-hq",
-      "classificationNote": "HQ in Finland; the 2025 take-private was led by European private equity firm CVC together with the Finnish founder, so control remains European (the bid vehicle sits under a Luxembourg holding).",
+      "classificationNote": "HQ in Finland; the 2025-2026 take-private was led by European private equity firm CVC together with the Finnish founder, so control remains European (the bid vehicle sits under a Luxembourg holding).",
       "categories": [
         "Cybersecurity",
         "Endpoint Security",
@@ -4305,9 +4324,11 @@
       "sources": [
         "https://www.investegate.co.uk/announcement/mfn/f-secure-oyj--0eie/withsecure-corporation-notice-pursuant-to-th-/9224552",
         "https://mfn.se/a/withsecure/final-result-diana-bidco-oy-has-secured-93-1-of-the-shares-in-withsecure-corporation-diana-bidco-oy-completes-the-tender-offer-and-commences-a-subsequent-offer-period-until-3-november-2025",
-        "https://www.investegate.co.uk/announcement/mfn/f-secure-oyj--0eie/inside-information-a-consortium-formed-by-cv-/9036817"
+        "https://www.investegate.co.uk/announcement/mfn/f-secure-oyj--0eie/inside-information-a-consortium-formed-by-cv-/9036817",
+        "https://www.withsecure.com/en/recommended-cash-tender-offer/the-arbitral-tribunal-confirmed-diana-bidco-oys-redemption-right-over-the-minority-shares/",
+        "https://www.investegate.co.uk/announcement/mfn/f-secure-oyj--0eie/diana-bidco-oy-has-gained-title-to-the-minori-/9494379"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "xwiki-cryptpad",
@@ -4346,7 +4367,7 @@
         "https://cryptpad.org/about",
         "https://web.archive.org/web/20250221083538/https://fosdem.org/2025/events/attachments/fosdem-2025-4601-20-years-of-hacking-the-funding-of-xwiki-and-cryptpad/slides/237318/FOSDEM-25_oKohxQK.pdf"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "yeswehack",
@@ -4386,7 +4407,7 @@
         "https://webdisclosure.com/article/wendel-investissement-epa-mf-wendel-growth-invests-in-cybersecurity-firm-yeswehack-8OPnQtRk1xQ",
         "https://en.wikipedia.org/wiki/YesWeHack"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "yubico",
@@ -4428,7 +4449,7 @@
         "https://investors.yubico.com/sv/yubico-establishes-singapore-as-third-global-headquarters-accelerating-asia-pacific-growth/",
         "https://www.placera.se/pressmeddelanden/yubico-jerrod-chong-appointed-ceo-of-yubico-20260504"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "zabbix",
@@ -4464,7 +4485,7 @@
         "https://www.zabbix.com/pr/pr280",
         "https://assets.zabbix.com/files/company/Zabbix-Alexei-Vladishev-bio.pdf"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "id": "zammad",
@@ -4499,7 +4520,7 @@
         "https://docs.zammad.org/en/latest/about/zammad.html",
         "https://zammad.com/media/pages/company/press/cf32d36080-1698589020/presse-kit_en.pdf"
       ],
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     }
   ],
   "watchlist": [
@@ -4510,7 +4531,7 @@
       "year": 2025,
       "newOwnerCountry": "United States",
       "source": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-hornetsecurity",
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "name": "Vade",
@@ -4519,7 +4540,7 @@
       "year": 2025,
       "newOwnerCountry": "United States",
       "source": "https://www.bankinfosecurity.com/hornetsecurity-buys-vade-to-fuel-strength-in-france-germany-a-24523",
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "name": "Nozomi Networks",
@@ -4528,7 +4549,7 @@
       "year": 2026,
       "newOwnerCountry": "Japan",
       "source": "https://www.businesswire.com/news/home/20260128042624/en/Mitsubishi-Electric-Completes-Full-Acquisition-of-Nozomi-Networks",
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "name": "Zivver",
@@ -4537,7 +4558,7 @@
       "year": 2025,
       "newOwnerCountry": "United States",
       "source": "https://www.kiteworks.com/company/press-releases/kiteworks-acquires-zivver-expanding-private-data-network-with-zero-knowledge-encryption/",
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "name": "Tessian",
@@ -4546,7 +4567,7 @@
       "year": 2023,
       "newOwnerCountry": "United States",
       "source": "https://www.proofpoint.com/au/newsroom/press-releases/proofpoint-closes-acquisition-tessian",
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "name": "Boxcryptor (Secomba)",
@@ -4555,7 +4576,7 @@
       "year": 2022,
       "newOwnerCountry": "United States",
       "source": "https://www.storagenewsletter.com/?p=256535",
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "name": "Avast",
@@ -4564,7 +4585,7 @@
       "year": 2022,
       "newOwnerCountry": "United States",
       "source": "https://investor.gendigital.com/news/news-details/2022/NortonLifeLock-Completes-Merger-with-Avast/default.aspx",
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "name": "PrimeKey",
@@ -4573,7 +4594,7 @@
       "year": 2021,
       "newOwnerCountry": "United States",
       "source": "https://www.keyfactor.com/press-releases/keyfactor-primekey-finalize-merger",
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "name": "Avira",
@@ -4582,7 +4603,7 @@
       "year": 2021,
       "newOwnerCountry": "United States",
       "source": "https://www.sec.gov/Archives/edgar/data/849399/000084939921000010/nlok-20210402.htm",
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "name": "Veeam",
@@ -4591,7 +4612,7 @@
       "year": 2020,
       "newOwnerCountry": "United States",
       "source": "https://www.veeam.com/company/press-release/insight-partners-completes-acquisition-of-cloud-data-management-leader-veeam-for-a-value-of-5-billion-dollars.html",
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "name": "Sentryo",
@@ -4600,7 +4621,7 @@
       "year": 2019,
       "newOwnerCountry": "United States",
       "source": "https://blogs.cisco.com/news/securing-the-internet-of-things-cisco-announces-intent-to-acquire-sentryo",
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "name": "Skype",
@@ -4609,7 +4630,7 @@
       "year": 2011,
       "newOwnerCountry": "United States",
       "source": "https://news.microsoft.com/2011/10/13/microsoft-officially-welcomes-skype",
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "name": "Wunderlist (6Wunderkinder)",
@@ -4618,7 +4639,7 @@
       "year": 2015,
       "newOwnerCountry": "United States",
       "source": "https://www.windowscentral.com/wunderlist-will-official-shut-down-may-6-2020",
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "name": "Mojang (Minecraft)",
@@ -4627,7 +4648,7 @@
       "year": 2014,
       "newOwnerCountry": "United States",
       "source": "https://news.microsoft.com/2014/09/15/minecraft-to-join-microsoft/",
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     },
     {
       "name": "ownCloud",
@@ -4636,7 +4657,7 @@
       "year": 2023,
       "newOwnerCountry": "United States",
       "source": "https://www.pplaw.com/en/transactions/poellath-advises-shareholders-owncloud-merger-kiteworks",
-      "lastVerified": "2026-11-12"
+      "lastVerified": "2026-12-06"
     }
   ]
 }

@@ -2,6 +2,27 @@
   "_comment": "The 'What's new' page (updates.html). Newest entries are shown first. Each entry: date (YYYY-MM-DD), title and text per language code; English is used where a language is missing. Text may contain links relative to the site root, e.g. <a href=\"alternatives.html\">.",
   "updates": [
     {
+      "date": "2026-12-06",
+      "title": {
+        "en": "Database review: all 110 companies checked",
+        "de": "Datenbank-Überprüfung: alle 110 Unternehmen geprüft",
+        "fr": "Revue de la base : les 110 entreprises vérifiées",
+        "es": "Revisión de la base: las 110 empresas comprobadas",
+        "it": "Revisione del database: verificate tutte le 110 aziende",
+        "pl": "Przegląd bazy: sprawdzono wszystkie 110 firm",
+        "nl": "Databasecontrole: alle 110 bedrijven nagelopen"
+      },
+      "text": {
+        "en": "We checked every company in the <a href=\"alternatives.html\">database</a> again against official sources: ownership, headquarters, products, websites and source links. Ownership details were updated for WithSecure (now fully owned by CVC and its founder and delisted), OVHcloud, Atos (renamed Atos Group), Securepoint (sale completed), Exoscale and Clavister, and product lines for Checkmk, HarfangLab, Detectify, Intigriti, Nevis and Paessler. No company moved under non-European control. Dead or moved source links were replaced.",
+        "de": "Wir haben jedes Unternehmen in der <a href=\"alternatives.html\">Datenbank</a> erneut anhand offizieller Quellen geprüft: Eigentümer, Hauptsitz, Produkte, Websites und Quellenlinks. Aktualisiert wurden die Eigentumsangaben zu WithSecure (jetzt vollständig im Besitz von CVC und dem Gründer, nicht mehr börsennotiert), OVHcloud, Atos (umbenannt in Atos Group), Securepoint (Verkauf abgeschlossen), Exoscale und Clavister sowie die Produktlinien von Checkmk, HarfangLab, Detectify, Intigriti, Nevis und Paessler. Kein Unternehmen ist unter nichteuropäische Kontrolle geraten. Tote oder verschobene Quellenlinks wurden ersetzt.",
+        "fr": "Nous avons de nouveau vérifié chaque entreprise de la <a href=\"alternatives.html\">base de données</a> à partir de sources officielles : actionnariat, siège, produits, sites web et liens vers les sources. L’actionnariat a été mis à jour pour WithSecure (désormais entièrement détenu par CVC et son fondateur, et retiré de la cote), OVHcloud, Atos (rebaptisé Atos Group), Securepoint (vente finalisée), Exoscale et Clavister, ainsi que les gammes de produits de Checkmk, HarfangLab, Detectify, Intigriti, Nevis et Paessler. Aucune entreprise n’est passée sous contrôle non européen. Les liens morts ou déplacés ont été remplacés.",
+        "es": "Hemos vuelto a comprobar cada empresa de la <a href=\"alternatives.html\">base de datos</a> con fuentes oficiales: propiedad, sede, productos, sitios web y enlaces a fuentes. Se ha actualizado la propiedad de WithSecure (ahora totalmente en manos de CVC y su fundador, y excluida de bolsa), OVHcloud, Atos (renombrada Atos Group), Securepoint (venta completada), Exoscale y Clavister, así como las líneas de productos de Checkmk, HarfangLab, Detectify, Intigriti, Nevis y Paessler. Ninguna empresa ha pasado a control no europeo. Se han sustituido los enlaces muertos o trasladados.",
+        "it": "Abbiamo verificato di nuovo ogni azienda del <a href=\"alternatives.html\">database</a> su fonti ufficiali: proprietà, sede, prodotti, siti web e link alle fonti. Sono stati aggiornati gli assetti proprietari di WithSecure (ora interamente controllata da CVC e dal fondatore, e uscita dalla borsa), OVHcloud, Atos (ora Atos Group), Securepoint (vendita completata), Exoscale e Clavister, oltre alle linee di prodotto di Checkmk, HarfangLab, Detectify, Intigriti, Nevis e Paessler. Nessuna azienda è passata sotto controllo non europeo. I link morti o spostati sono stati sostituiti.",
+        "pl": "Ponownie sprawdziliśmy każdą firmę w <a href=\"alternatives.html\">bazie danych</a> na podstawie oficjalnych źródeł: właścicieli, siedzibę, produkty, strony internetowe i linki do źródeł. Zaktualizowano dane o właścicielach WithSecure (obecnie w całości należy do CVC i założyciela, wycofana z giełdy), OVHcloud, Atos (obecnie Atos Group), Securepoint (sprzedaż zakończona), Exoscale i Clavister, a także linie produktów Checkmk, HarfangLab, Detectify, Intigriti, Nevis i Paessler. Żadna firma nie przeszła pod kontrolę spoza Europy. Martwe lub przeniesione linki do źródeł zostały zastąpione.",
+        "nl": "We hebben elk bedrijf in de <a href=\"alternatives.html\">database</a> opnieuw gecontroleerd aan de hand van officiële bronnen: eigendom, hoofdkantoor, producten, websites en bronlinks. De eigendomsgegevens zijn bijgewerkt voor WithSecure (nu volledig in handen van CVC en de oprichter, en van de beurs gehaald), OVHcloud, Atos (nu Atos Group), Securepoint (verkoop afgerond), Exoscale en Clavister, en de productlijnen voor Checkmk, HarfangLab, Detectify, Intigriti, Nevis en Paessler. Geen enkel bedrijf is onder niet-Europese zeggenschap gekomen. Dode of verplaatste bronlinks zijn vervangen."
+      }
+    },
+    {
       "date": "2026-12-03",
       "title": {
         "en": "Twelve guides to European alternatives",
