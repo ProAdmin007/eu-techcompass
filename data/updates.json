@@ -4,6 +4,27 @@
     {
       "date": "2026-12-06",
       "title": {
+        "en": "Two new guides: CDN and DDoS protection, and mobile device management",
+        "de": "Zwei neue Leitfäden: CDN und DDoS-Schutz sowie Mobile Device Management",
+        "fr": "Deux nouveaux guides : CDN et protection DDoS, et gestion des appareils mobiles",
+        "es": "Dos nuevas guías: CDN y protección DDoS, y gestión de dispositivos móviles",
+        "it": "Due nuove guide: CDN e protezione DDoS, e gestione dei dispositivi mobili",
+        "pl": "Dwa nowe poradniki: CDN i ochrona przed DDoS oraz zarządzanie urządzeniami mobilnymi",
+        "nl": "Twee nieuwe gidsen: CDN en DDoS-bescherming, en mobile device management"
+      },
+      "text": {
+        "en": "New guides to European alternatives for <a href=\"guide-cdn-waf-ddos.html\">Cloudflare and Akamai</a> (content delivery, web application firewalls and DDoS protection) and for <a href=\"guide-mobile-device-management.html\">Intune, Jamf and Ivanti</a> (mobile device management and mobile threat defence). Nine companies were added to the <a href=\"alternatives.html\">database</a>: Link11, bunny.net, CDN77, BunkerWeb, Relution, baramundi, Matrix42, Cortado and Pradeo. Miradore, Wandera and Secusmart were added to the list of European companies that came under non-European control.",
+        "de": "Neue Leitfäden zu europäischen Alternativen für <a href=\"guide-cdn-waf-ddos.html\">Cloudflare und Akamai</a> (Content Delivery, Web Application Firewalls und DDoS-Schutz) und für <a href=\"guide-mobile-device-management.html\">Intune, Jamf und Ivanti</a> (Mobile Device Management und Mobile Threat Defense). Neun Unternehmen wurden in die <a href=\"alternatives.html\">Datenbank</a> aufgenommen: Link11, bunny.net, CDN77, BunkerWeb, Relution, baramundi, Matrix42, Cortado und Pradeo. Miradore, Wandera und Secusmart wurden in die Liste europäischer Unternehmen aufgenommen, die unter nichteuropäische Kontrolle geraten sind.",
+        "fr": "Nouveaux guides des alternatives européennes à <a href=\"guide-cdn-waf-ddos.html\">Cloudflare et Akamai</a> (diffusion de contenu, pare-feu applicatifs web et protection DDoS) et à <a href=\"guide-mobile-device-management.html\">Intune, Jamf et Ivanti</a> (gestion des appareils mobiles et défense contre les menaces mobiles). Neuf entreprises ont été ajoutées à la <a href=\"alternatives.html\">base de données</a> : Link11, bunny.net, CDN77, BunkerWeb, Relution, baramundi, Matrix42, Cortado et Pradeo. Miradore, Wandera et Secusmart ont été ajoutées à la liste des entreprises européennes passées sous contrôle non européen.",
+        "es": "Nuevas guías sobre alternativas europeas a <a href=\"guide-cdn-waf-ddos.html\">Cloudflare y Akamai</a> (distribución de contenidos, cortafuegos de aplicaciones web y protección DDoS) y a <a href=\"guide-mobile-device-management.html\">Intune, Jamf e Ivanti</a> (gestión de dispositivos móviles y defensa frente a amenazas móviles). Se han añadido nueve empresas a la <a href=\"alternatives.html\">base de datos</a>: Link11, bunny.net, CDN77, BunkerWeb, Relution, baramundi, Matrix42, Cortado y Pradeo. Miradore, Wandera y Secusmart se han añadido a la lista de empresas europeas que pasaron a control no europeo.",
+        "it": "Nuove guide alle alternative europee per <a href=\"guide-cdn-waf-ddos.html\">Cloudflare e Akamai</a> (content delivery, web application firewall e protezione DDoS) e per <a href=\"guide-mobile-device-management.html\">Intune, Jamf e Ivanti</a> (mobile device management e mobile threat defence). Nove aziende sono state aggiunte al <a href=\"alternatives.html\">database</a>: Link11, bunny.net, CDN77, BunkerWeb, Relution, baramundi, Matrix42, Cortado e Pradeo. Miradore, Wandera e Secusmart sono state aggiunte all’elenco delle aziende europee passate sotto controllo non europeo.",
+        "pl": "Nowe poradniki o europejskich alternatywach dla <a href=\"guide-cdn-waf-ddos.html\">Cloudflare i Akamai</a> (dostarczanie treści, zapory aplikacji internetowych i ochrona przed atakami DDoS) oraz dla <a href=\"guide-mobile-device-management.html\">Intune, Jamf i Ivanti</a> (zarządzanie urządzeniami mobilnymi i ochrona urządzeń mobilnych przed zagrożeniami). Do <a href=\"alternatives.html\">bazy danych</a> dodano dziewięć firm: Link11, bunny.net, CDN77, BunkerWeb, Relution, baramundi, Matrix42, Cortado i Pradeo. Miradore, Wandera i Secusmart zostały dodane do listy europejskich firm, które przeszły pod kontrolę spoza Europy.",
+        "nl": "Nieuwe gidsen over Europese alternatieven voor <a href=\"guide-cdn-waf-ddos.html\">Cloudflare en Akamai</a> (content delivery, web application firewalls en DDoS-bescherming) en voor <a href=\"guide-mobile-device-management.html\">Intune, Jamf en Ivanti</a> (mobile device management en mobile threat defence). Er zijn negen bedrijven aan de <a href=\"alternatives.html\">database</a> toegevoegd: Link11, bunny.net, CDN77, BunkerWeb, Relution, baramundi, Matrix42, Cortado en Pradeo. Miradore, Wandera en Secusmart zijn toegevoegd aan de lijst van Europese bedrijven die onder niet-Europese zeggenschap zijn gekomen."
+      }
+    },
+    {
+      "date": "2026-12-06",
+      "title": {
         "en": "Database review: all 110 companies checked",
         "de": "Datenbank-Überprüfung: alle 110 Unternehmen geprüft",
         "fr": "Revue de la base : les 110 entreprises vérifiées",

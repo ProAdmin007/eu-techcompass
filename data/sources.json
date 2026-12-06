@@ -946,6 +946,176 @@
         "Jurisdiction"
       ],
       "summary": "Parent company secunet AG (Essen): income taxes €18.5m in 2025; proposed dividend €16.7m (€2.58 per share). SINA approved by the BSI up to national SECRET. No own manufacturing; partners from Germany or the EU prioritised for security-critical components. Restrictions on eligible customers and regions for products subject to export restrictions, foreign trade regulations and national confidentiality, primarily SINA."
+    },
+    {
+      "id": "cloudflare-outage-2025-11-18",
+      "title": "Cloudflare outage on November 18, 2025",
+      "organisation": "Cloudflare, Inc.",
+      "url": "https://blog.cloudflare.com/18-november-2025-outage/",
+      "published": "2025-11-18",
+      "accessed": "2026-12-06",
+      "type": "Company",
+      "topics": [
+        "Cloud",
+        "Critical infrastructure",
+        "Cybersecurity"
+      ],
+      "summary": "Official post-mortem: from 11:20 UTC a database permissions change caused a Bot Management feature file to double in size, making Cloudflare's proxy fail to deliver core traffic; all systems normal at 17:06 UTC. Not a cyber attack. Described as Cloudflare's worst outage since 2019."
+    },
+    {
+      "id": "cloudflare-outage-2025-12-05",
+      "title": "Cloudflare outage on December 5, 2025",
+      "organisation": "Cloudflare, Inc.",
+      "url": "https://blog.cloudflare.com/5-december-2025-outage/",
+      "published": "2025-12-05",
+      "accessed": "2026-12-06",
+      "type": "Company",
+      "topics": [
+        "Cloud",
+        "Critical infrastructure",
+        "Cybersecurity"
+      ],
+      "summary": "Official post-mortem: from 08:47 to 09:12 UTC about 28% of HTTP traffic served by Cloudflare failed, after changes to WAF request-body parsing, made to mitigate a React Server Components vulnerability, exposed a bug in its older proxy. Not an attack."
+    },
+    {
+      "id": "akamai-outage-2021-07-22",
+      "title": "Akamai Summarizes Service Disruption (RESOLVED)",
+      "organisation": "Akamai Technologies",
+      "url": "https://www.akamai.com/blog/news/akamai-summarizes-service-disruption-resolved",
+      "published": "2021-07-22",
+      "accessed": "2026-12-06",
+      "type": "Company",
+      "topics": [
+        "Cloud",
+        "Critical infrastructure"
+      ],
+      "summary": "From 15:45 UTC on 22 July 2021 a software configuration update triggered a bug in the DNS system of Akamai's Secure Edge content delivery network, disrupting customer sites for up to an hour until the update was rolled back. Not a cyber attack."
+    },
+    {
+      "id": "w3techs-reverse-proxy",
+      "title": "Usage statistics of reverse proxy services for websites",
+      "organisation": "W3Techs (Q-Success)",
+      "url": "https://w3techs.com/technologies/overview/proxy",
+      "published": null,
+      "accessed": "2026-12-06",
+      "type": "Report",
+      "topics": [
+        "Cloud",
+        "Economy",
+        "Sovereignty"
+      ],
+      "summary": "Daily-updated survey. On 5 December 2026: Cloudflare used by 30.8% of all websites surveyed (86.8% share among sites whose reverse proxy is known); Amazon CloudFront 1.8%, Fastly 1.0%, Akamai 0.6%; 64.6% of sites use none of the monitored services."
+    },
+    {
+      "id": "bsi-ddos-mitigation-providers",
+      "title": "Qualifizierte Dienstleister: Liste qualifizierter DDoS-Mitigation-Dienstleister",
+      "organisation": "Bundesamt für Sicherheit in der Informationstechnik (BSI)",
+      "url": "https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Qualifizierte-Dienstleister/qualifizierte-dienstleister_node.html",
+      "published": "2026-05-15",
+      "accessed": "2026-12-06",
+      "type": "Official guidance",
+      "topics": [
+        "Cybersecurity",
+        "Critical infrastructure",
+        "Procurement"
+      ],
+      "summary": "The German federal cyber security agency publishes a list of qualified DDoS mitigation service providers (status 15 May 2026), selected in a multi-stage procedure against published selection criteria, intended in particular for operators of critical infrastructure."
+    },
+    {
+      "id": "cisa-aa23-213a",
+      "title": "Threat Actors Exploiting Ivanti EPMM Vulnerabilities (Cybersecurity Advisory AA23-213A)",
+      "organisation": "Cybersecurity and Infrastructure Security Agency (CISA) and Norwegian National Cyber Security Centre (NCSC-NO)",
+      "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-213a",
+      "published": "2023-08-01",
+      "accessed": "2026-12-06",
+      "type": "Official guidance",
+      "topics": [
+        "Cybersecurity",
+        "Critical infrastructure"
+      ],
+      "summary": "APT actors exploited CVE-2023-35078 in Ivanti Endpoint Manager Mobile (formerly MobileIron Core) as a zero-day from at least April to July 2023, gathering information from several Norwegian organisations; the flaw gives access to personal data and allows configuration changes."
+    },
+    {
+      "id": "nl-kamerbrief-ivanti-epmm-2026",
+      "title": "Kamerstuk 26643 nr. 1462: Incident bij de Autoriteit Persoonsgegevens en de Raad voor de rechtspraak",
+      "organisation": "Dutch State Secretaries for Justice and Security and for the Interior (letter to the House of Representatives)",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-26643-1462.pdf",
+      "published": "2026-02-06",
+      "accessed": "2026-12-06",
+      "type": "Official policy",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "summary": "A vulnerability in Ivanti Endpoint Manager Mobile (EPMM), notified to the NCSC on 29 January 2026, was misused at the Dutch Data Protection Authority and the Council for the Judiciary; names, business email addresses and phone numbers of staff were viewed."
+    },
+    {
+      "id": "ec-mobile-infrastructure-2026",
+      "title": "Commission responds to cyber-attack on its central mobile infrastructure",
+      "organisation": "European Commission (press release IP/26/342)",
+      "url": "https://ec.europa.eu/commission/presscorner/detail/en/ip_26_342",
+      "published": "2026-02-06",
+      "accessed": "2026-12-06",
+      "type": "Official policy",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "summary": "On 30 January 2026 the Commission's central infrastructure for managing mobile devices identified traces of a cyber-attack that may have exposed staff names and mobile numbers; the incident was contained within nine hours and no compromise of devices was detected."
+    },
+    {
+      "id": "blackberry-secusmart-2014",
+      "title": "BlackBerry Completes Acquisition of German Anti-Eavesdropping Firm Secusmart",
+      "organisation": "SecurityWeek",
+      "url": "https://www.securityweek.com/blackberry-completes-acquisition-german-anti-eavesdropping-firm",
+      "published": "2014-12-19",
+      "accessed": "2026-12-06",
+      "type": "News",
+      "topics": [
+        "Sovereignty",
+        "Cybersecurity"
+      ],
+      "summary": "BlackBerry completed its acquisition of Secusmart GmbH, a German provider of high-security voice and data encryption used for classified communications by German officials, after regulatory approval; the deal was announced in July 2014."
+    },
+    {
+      "id": "jamf-wandera-2021",
+      "title": "Jamf Completes Acquisition of Wandera",
+      "organisation": "Jamf (press release)",
+      "url": "https://www.jamf.com/resources/press-releases/jamf-completes-acquisition-of-wandera/",
+      "published": "2021-07-01",
+      "accessed": "2026-12-06",
+      "type": "Company",
+      "topics": [
+        "Sovereignty",
+        "Cybersecurity"
+      ],
+      "summary": "US-based Jamf completed its acquisition of Wandera, a zero trust cloud security and mobile threat defence provider."
+    },
+    {
+      "id": "goto-miradore-2022",
+      "title": "GoTo completes deal to acquire leading mobile device management company Miradore",
+      "organisation": "GoTo (official blog)",
+      "url": "https://www.goto.com/blog/goto-acquires-miradore",
+      "published": "2022-09-28",
+      "accessed": "2026-12-06",
+      "type": "Company",
+      "topics": [
+        "Sovereignty",
+        "Cybersecurity"
+      ],
+      "summary": "US-based GoTo completed its acquisition of the cloud-based device management provider Miradore, founded in 2006."
+    },
+    {
+      "id": "teamviewer-mdm-ivanti",
+      "title": "TeamViewer Mobile Device Management add-on",
+      "organisation": "TeamViewer (product page)",
+      "url": "https://www.teamviewer.com/en/products/remote/add-ons/mobile-device-management/",
+      "published": null,
+      "accessed": "2026-12-06",
+      "type": "Company",
+      "topics": [
+        "Sovereignty",
+        "Cybersecurity"
+      ],
+      "summary": "TeamViewer describes its Mobile Device Management add-on as an integration powered by Ivanti."
     }
   ]
 }

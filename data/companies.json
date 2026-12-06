@@ -256,6 +256,49 @@
       "lastVerified": "2026-12-06"
     },
     {
+      "id": "baramundi",
+      "name": "baramundi software",
+      "country": "Germany",
+      "countryCode": "DE",
+      "headquarters": "Augsburg, Germany",
+      "parentCompany": "WITTENSTEIN SE (Igersheim, Germany)",
+      "ownership": "Wholly owned since 2017 by WITTENSTEIN SE, a family-owned, unlisted German mechatronics group; converted from AG to GmbH in 2023",
+      "classification": "european-subsidiary",
+      "classificationNote": "Augsburg-based software company that is a wholly owned subsidiary of a German family-owned industrial group.",
+      "categories": [
+        "Cybersecurity",
+        "Endpoint Security",
+        "Infrastructure"
+      ],
+      "description": "German vendor of unified endpoint management software (founded 2000) for Windows, macOS, Linux and mobile devices, including software distribution, patch and vulnerability management and mobile device management.",
+      "products": [
+        "baramundi Management Suite",
+        "baramundi Mobile Devices",
+        "baramundi Management Suite as a Service"
+      ],
+      "deployment": [
+        "On-premises",
+        "Private cloud",
+        "Hybrid"
+      ],
+      "openSource": "No",
+      "onPremises": "Yes",
+      "cloud": "Optional",
+      "website": "https://www.baramundi.com",
+      "evaluating": [
+        "Unified endpoint management such as Microsoft Intune / Configuration Manager or Ivanti",
+        "Mobile device management (MDM)",
+        "Patch and vulnerability management"
+      ],
+      "sources": [
+        "https://www.wittenstein-group.com/int-en/press/article/investment-in-the-future",
+        "https://www.wittenstein.de/fileadmin/06-Downloads/WITTENSTEIN-SE/Unternehmensprofil/wse-company-profile-2025-08-en.pdf",
+        "https://www.baramundi.com/en/company/history/",
+        "https://www.baramundi.com/en-gb/mobile-device-management/"
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
       "id": "bareos",
       "name": "Bareos",
       "country": "Germany",
@@ -339,6 +382,92 @@
       "lastVerified": "2026-12-06"
     },
     {
+      "id": "bunkerweb-bunkerity",
+      "name": "BunkerWeb (Bunkerity)",
+      "country": "France",
+      "countryCode": "FR",
+      "headquarters": "Agen, France",
+      "parentCompany": "None (independent)",
+      "ownership": "Bunkerity SAS (RCS Agen 902 545 128, share capital €75,000) is privately held; CEO Florian Pitance. Shareholders not publicly disclosed.",
+      "classification": "eu-hq",
+      "classificationNote": "French company that develops the BunkerWeb open-source WAF; shareholder structure not published.",
+      "categories": [
+        "Cybersecurity",
+        "Network Security",
+        "Open Source"
+      ],
+      "description": "BunkerWeb is an open-source web application firewall built on NGINX (AGPLv3), with bot protection and rate limiting; Bunkerity sells a PRO edition, support and a managed cloud service.",
+      "products": [
+        "BunkerWeb (community, AGPLv3)",
+        "BunkerWeb PRO",
+        "BunkerWeb Cloud"
+      ],
+      "deployment": [
+        "On-premises",
+        "Private cloud",
+        "Public cloud / SaaS"
+      ],
+      "openSource": "Partly",
+      "onPremises": "Yes",
+      "cloud": "Optional",
+      "website": "https://www.bunkerweb.io",
+      "evaluating": [
+        "Web application firewalls (WAF/WAAP)",
+        "Open-source WAF and reverse proxies"
+      ],
+      "sources": [
+        "https://www.bunkerweb.io/legal-notice",
+        "https://github.com/bunkerity/bunkerweb",
+        "https://docs.bunkerweb.io/1.6.4/about/"
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "id": "bunny-net",
+      "name": "bunny.net (BunnyWay)",
+      "country": "Slovenia",
+      "countryCode": "SI",
+      "headquarters": "Ljubljana, Slovenia",
+      "parentCompany": "None (independent)",
+      "ownership": "BunnyWay d.o.o. is privately held and led by founder and CEO Dejan Grofelnik Pelzel; bootstrapped until a USD 6 million round in 2022 led by Runa Capital with Slovenian investor Capital Genetics (stakes not disclosed).",
+      "classification": "eu-hq",
+      "classificationNote": "Slovenian company led by its founder; investor stakes are not publicly disclosed.",
+      "categories": [
+        "Cloud",
+        "Infrastructure",
+        "Cybersecurity",
+        "Network Security"
+      ],
+      "description": "Slovenian edge platform offering a self-service CDN, object storage, video streaming and DNS, with Bunny Shield adding WAF, rate limiting, bot detection and DDoS mitigation.",
+      "products": [
+        "bunny CDN",
+        "Bunny Shield (WAF, DDoS, bot detection)",
+        "Edge Storage",
+        "Stream",
+        "Bunny DNS"
+      ],
+      "deployment": [
+        "Public cloud / SaaS"
+      ],
+      "openSource": "No",
+      "onPremises": "No",
+      "cloud": "Yes",
+      "website": "https://bunny.net",
+      "evaluating": [
+        "Content delivery networks (CDN)",
+        "Cloud WAF / WAAP",
+        "DDoS protection services",
+        "Video streaming platforms"
+      ],
+      "sources": [
+        "https://bunny.net/privacy/",
+        "https://bunny.net/blog/series-a-funding-announcement",
+        "https://techcrunch.com/2022/10/04/slovenias-bunny-net-raises-a-6m-round-to-offer-a-developer-friendly-cdn",
+        "https://bunny.net/blog/from-preview-to-proven-bunny-shield-enters-general-availability/"
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
       "id": "canonical",
       "name": "Canonical (Ubuntu)",
       "country": "United Kingdom",
@@ -382,6 +511,48 @@
         "https://find-and-update.company-information.service.gov.uk/company/06870835",
         "https://find-and-update.company-information.service.gov.uk/company/06870835/persons-with-significant-control",
         "https://forums.theregister.com/forum/all/2025/10/30/canonical_ceo_mark_shuttleworth_ipo/"
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "id": "cdn77",
+      "name": "CDN77 (DataCamp)",
+      "country": "Czech Republic",
+      "countryCode": "CZ",
+      "headquarters": "Prague, Czech Republic (contracting entity DataCamp Limited, London, United Kingdom)",
+      "parentCompany": "None (independent)",
+      "ownership": "Founded in 2011 by Zdeněk Cendra, who is CEO and majority owner. In September 2026 CVC agreed, through its Strategic Opportunities platform, to acquire a minority stake (first external investment; subject to regulatory approvals).",
+      "classification": "eu-hq",
+      "classificationNote": "Prague-based and controlled by its Czech founder; customer contracts are concluded with DataCamp Limited, a UK company, with DataCamp s.r.o. (Prague) as EU contact point.",
+      "categories": [
+        "Cloud",
+        "Infrastructure",
+        "Network Security"
+      ],
+      "description": "Czech content delivery network focused on video and high-volume delivery, with 235 points of presence, DDoS protection, signed URLs, media processing and cloud computing.",
+      "products": [
+        "CDN77 Content Delivery",
+        "Video streaming and on-the-fly encoding",
+        "DDoS protection",
+        "Cloud computing"
+      ],
+      "deployment": [
+        "Public cloud / SaaS"
+      ],
+      "openSource": "No",
+      "onPremises": "No",
+      "cloud": "Yes",
+      "website": "https://www.cdn77.com",
+      "evaluating": [
+        "Content delivery networks (CDN)",
+        "Video delivery platforms",
+        "DDoS protection services"
+      ],
+      "sources": [
+        "https://www.cvc.com/media/news/2026/cdn77-agrees-partnership-with-cvc-for-the-next-stage-of-its-infrastructure-growth/",
+        "https://www.cdn77.com/legal/terms-and-conditions/dsa-policy",
+        "https://www.cdn77.com/",
+        "https://therecursive.com/czech-cdn77-sells-miniority-stake-to-cvc-surpassing-unicorn-level-valuation"
       ],
       "lastVerified": "2026-12-06"
     },
@@ -620,6 +791,42 @@
         "https://find-and-update.company-information.service.gov.uk/company/08644931/persons-with-significant-control",
         "https://find-and-update.company-information.service.gov.uk/company/05513718/persons-with-significant-control",
         "https://find-and-update.company-information.service.gov.uk/company/08627499/persons-with-significant-control"
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "id": "cortado",
+      "name": "Cortado Mobile Solutions",
+      "country": "Germany",
+      "countryCode": "DE",
+      "headquarters": "Berlin, Germany",
+      "parentCompany": "Cortado Holding AG (Berlin)",
+      "ownership": "Subsidiary of Berlin-based Cortado Holding AG, which also owns ThinPrint and ezeep; holding board led by Carsten Mickeleit; shareholders not publicly disclosed",
+      "classification": "eu-hq",
+      "classificationNote": "German operating company within a Berlin holding; no non-European owner identified, but the shareholder structure is not published.",
+      "categories": [
+        "Cybersecurity",
+        "Endpoint Security",
+        "Cloud"
+      ],
+      "description": "Berlin-based provider of cloud mobile device management for Apple and Android devices, hosted in Germany and aimed at small and mid-sized organisations and the public sector.",
+      "products": [
+        "Cortado MDM"
+      ],
+      "deployment": [
+        "Public cloud / SaaS"
+      ],
+      "openSource": "No",
+      "onPremises": "No",
+      "cloud": "Yes",
+      "website": "https://www.cortado.com",
+      "evaluating": [
+        "Cloud mobile device management (MDM) such as Microsoft Intune or Jamf"
+      ],
+      "sources": [
+        "https://www.cortado.com/en/imprint/",
+        "https://www.cortado-holding.com/",
+        "https://www.cortado.com/en/"
       ],
       "lastVerified": "2026-12-06"
     },
@@ -1878,7 +2085,8 @@
         "Public cloud",
         "Private cloud",
         "Colocation",
-        "CDN"
+        "CDN",
+        "DDoS IP Protection"
       ],
       "deployment": [
         "Public cloud / SaaS",
@@ -1897,6 +2105,48 @@
         "https://www.leaseweb.com/en/press/releases/senior-leadership-transition",
         "https://www.dutchitchannel.nl/news/599119/svenja-de-vos-en-lex-boost-benoemd-tot-co-ceos-van-leaseweb-global",
         "https://www.newswire.com/newsroom/en/ocom-group-nominated-as-fastest-growing-company-for-technology-fast50-benelux-1257533"
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "id": "link11",
+      "name": "Link11",
+      "country": "Germany",
+      "countryCode": "DE",
+      "headquarters": "Frankfurt am Main, Germany",
+      "parentCompany": "None (independent)",
+      "ownership": "Privately held GmbH managed by Jens-Philipp Jung and Karsten Desler; Dutch IT investor Pride Capital Partners, an investor since 2019, took a minority stake as part of a €26.5 million financing in December 2023. Pride Capital described the two founders as majority shareholders in February 2024.",
+      "classification": "eu-hq",
+      "classificationNote": "German HQ and founder control; the minority investor is Dutch. Acquired DOSarrest (Canada, 2021) and Reblaze (Israel, 2024), now merged into the Link11 brand.",
+      "categories": [
+        "Cybersecurity",
+        "Network Security",
+        "Cloud"
+      ],
+      "description": "German provider of a web application and API protection (WAAP) platform combining WAF, API security, bot management and DDoS protection, plus a secure CDN, operated from its own cloud.",
+      "products": [
+        "Link11 WAAP (WAF, API security, bot management)",
+        "Link11 DDoS Protection",
+        "Link11 Secure CDN"
+      ],
+      "deployment": [
+        "Public cloud / SaaS"
+      ],
+      "openSource": "No",
+      "onPremises": "No",
+      "cloud": "Yes",
+      "website": "https://www.link11.com",
+      "evaluating": [
+        "DDoS protection services",
+        "Cloud WAF / WAAP",
+        "Bot management",
+        "Content delivery networks (CDN)"
+      ],
+      "sources": [
+        "https://www.link11.com/en/imprint/",
+        "https://www.lw.com/en/news/2023/12/latham-advises-link11-on-financing",
+        "https://www.prnewswire.com/il/news-releases/link11-brings-three-brands-together-on-one-platform-with-new-branding-302441824.html",
+        "https://www.dutchitchannel.nl/news/421188/pride-capital-partners-ondersteunt-overname-reblaze-technologies"
       ],
       "lastVerified": "2026-12-06"
     },
@@ -1938,6 +2188,51 @@
         "https://mailbox.org/en/legal-information",
         "https://www.mailbox.org/en/news/spin-out-mailboxorg-separate-limited-liability-company-gmbh",
         "https://mailbox.org/en/news/jutta-horstmann-joins-heinleins-leadership-team-co-ceo/"
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "id": "matrix42",
+      "name": "Matrix42",
+      "country": "Germany",
+      "countryCode": "DE",
+      "headquarters": "Frankfurt am Main, Germany",
+      "parentCompany": "Corten Capital (London, United Kingdom)",
+      "ownership": "Majority owned since July 2021 by London-based private equity firm Corten Capital, which bought the stake from EMERAM; acquired Finnish service-management vendor Efecte in 2024",
+      "classification": "eu-hq",
+      "classificationNote": "German HQ and management; the majority owner is a UK (European, non-EU) private equity firm. Its documentation states that cloud environments are hosted on Microsoft Azure.",
+      "categories": [
+        "Cybersecurity",
+        "Endpoint Security",
+        "Infrastructure",
+        "Cloud"
+      ],
+      "description": "German vendor of unified endpoint management (client management with Empirum and mobile management with Silverback), endpoint security and IT service management software.",
+      "products": [
+        "Matrix42 Unified Endpoint Management",
+        "Matrix42 Silverback (mobile)",
+        "Matrix42 Enterprise Service Management",
+        "Efecte"
+      ],
+      "deployment": [
+        "On-premises",
+        "Public cloud / SaaS",
+        "Hybrid"
+      ],
+      "openSource": "No",
+      "onPremises": "Optional",
+      "cloud": "Optional",
+      "website": "https://www.matrix42.com",
+      "evaluating": [
+        "Unified endpoint management such as Microsoft Intune or Ivanti",
+        "Mobile device management (MDM)",
+        "IT service management platforms"
+      ],
+      "sources": [
+        "https://www.matrix42.com/en/imprint",
+        "https://emeram.com/en/presse-news/investment-company-emeram-sells-its-portfolio-company-matrix42-corten-capital",
+        "https://www.cortencapital.com/",
+        "https://docs.matrix42.com/en_US/3655519_matrix42-companion-privacy-policy"
       ],
       "lastVerified": "2026-12-06"
     },
@@ -2656,7 +2951,8 @@
         "Hosted Private Cloud",
         "Bare Metal servers",
         "Web hosting",
-        "SecNumCloud-qualified cloud"
+        "SecNumCloud-qualified cloud",
+        "Anti-DDoS (included with all services)"
       ],
       "deployment": [
         "Public cloud / SaaS",
@@ -2829,6 +3125,45 @@
       "lastVerified": "2026-12-06"
     },
     {
+      "id": "pradeo",
+      "name": "Pradeo",
+      "country": "France",
+      "countryCode": "FR",
+      "headquarters": "Montpellier, France",
+      "parentCompany": "None (independent)",
+      "ownership": "Privately held French SAS (Pradeo Security Systems) led by co-founder and president Clement Saad; early investors included regional funds; shareholder list not published",
+      "classification": "eu-hq",
+      "classificationNote": "French HQ and management; no non-European owner identified, but the shareholder structure is not published.",
+      "categories": [
+        "Cybersecurity",
+        "Endpoint Security"
+      ],
+      "description": "French mobile security vendor providing mobile threat defence for Android and iOS, a secure private app store and mobile application security testing, integrating with third-party MDM platforms.",
+      "products": [
+        "Pradeo Mobile Threat Defense",
+        "Pradeo Secure Private Store",
+        "Pradeo Application Security Testing",
+        "Pradeo In-App Protection"
+      ],
+      "deployment": [
+        "Public cloud / SaaS"
+      ],
+      "openSource": "No",
+      "onPremises": "No",
+      "cloud": "Yes",
+      "website": "https://www.pradeo.com",
+      "evaluating": [
+        "Mobile threat defence such as Lookout or Zimperium",
+        "Mobile application security testing"
+      ],
+      "sources": [
+        "https://www.pradeo.com/fr/mentions-legales/",
+        "https://www.pradeo.com/",
+        "https://www.cfnews.net/L-actualite/Capital-innovation-developpement/Operations/Amorcage/Pradeo-securise-son-amorcage-142746"
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
       "id": "proton",
       "name": "Proton",
       "country": "Switzerland",
@@ -2913,6 +3248,44 @@
         "https://www.proxmox.com/legal",
         "https://proxmox.com/en/about/company-details/media-kit",
         "https://proxmox.com/en/news/press-releases/10-years-of-proxmox"
+      ],
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "id": "relution",
+      "name": "Relution",
+      "country": "Germany",
+      "countryCode": "DE",
+      "headquarters": "Stuttgart, Germany",
+      "parentCompany": "MWAY GROUP GmbH (Stuttgart)",
+      "ownership": "Relution GmbH (founded 2021) is part of the Stuttgart-based MWAY GROUP; founder Volker Hahn is managing director. A new holding, Relution Group GmbH, was registered in 2025; shareholdings are not published",
+      "classification": "eu-hq",
+      "classificationNote": "German HQ, with development and support in Stuttgart; the known owner (MWAY GROUP) is German. Exact shareholdings are not published.",
+      "categories": [
+        "Cybersecurity",
+        "Endpoint Security",
+        "Infrastructure"
+      ],
+      "description": "German mobile device and unified endpoint management platform for Apple, Android, Windows and other devices, widely used by schools, public administrations and businesses.",
+      "products": [
+        "Relution MDM / UEM"
+      ],
+      "deployment": [
+        "On-premises",
+        "Public cloud / SaaS"
+      ],
+      "openSource": "No",
+      "onPremises": "Optional",
+      "cloud": "Optional",
+      "website": "https://relution.io",
+      "evaluating": [
+        "Mobile device management (MDM) such as Microsoft Intune, Jamf or Workspace ONE",
+        "Unified endpoint management for schools and public administration"
+      ],
+      "sources": [
+        "https://relution.io/en/imprint/",
+        "https://relution.io/en/relution/",
+        "https://www.northdata.com/Relution+Group+GmbH"
       ],
       "lastVerified": "2026-12-06"
     },
@@ -3782,7 +4155,8 @@
         "CipherTrust Data Security Platform",
         "SafeNet Trusted Access",
         "Imperva Application Security (WAF, API, bot protection)",
-        "Imperva Data Security"
+        "Imperva Data Security",
+        "Imperva DDoS Protection"
       ],
       "deployment": [
         "On-premises",
@@ -4305,7 +4679,8 @@
       "products": [
         "WithSecure Elements (EPP/EDR/XDR)",
         "WithSecure Elements Exposure Management",
-        "WithSecure Co-Monitoring / MDR"
+        "WithSecure Co-Monitoring / MDR",
+        "WithSecure Elements Mobile Protection"
       ],
       "deployment": [
         "Public cloud / SaaS",
@@ -4657,6 +5032,33 @@
       "year": 2023,
       "newOwnerCountry": "United States",
       "source": "https://www.pplaw.com/en/transactions/poellath-advises-shareholders-owncloud-merger-kiteworks",
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "name": "Miradore",
+      "origin": "Finland",
+      "event": "Finnish cloud mobile device management provider acquired by GoTo (United States, formerly LogMeIn); announced July 2022 and completed 28 September 2022.",
+      "year": 2022,
+      "newOwnerCountry": "United States",
+      "source": "https://www.goto.com/blog/goto-acquires-miradore",
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "name": "Wandera",
+      "origin": "United Kingdom",
+      "event": "London-founded mobile threat defence and zero trust access provider acquired by Jamf (United States) for about USD 400 million; announced May 2021 and completed 1 July 2021.",
+      "year": 2021,
+      "newOwnerCountry": "United States",
+      "source": "https://www.jamf.com/resources/press-releases/jamf-completes-acquisition-of-wandera/",
+      "lastVerified": "2026-12-06"
+    },
+    {
+      "name": "Secusmart",
+      "origin": "Germany",
+      "event": "German secure-phone encryption specialist used for German government communications; acquisition by BlackBerry (Canada) announced July 2014 and completed 19 December 2014 after German regulatory approval. It remains part of BlackBerry's secure communications business.",
+      "year": 2014,
+      "newOwnerCountry": "Canada",
+      "source": "https://www.securityweek.com/blackberry-completes-acquisition-german-anti-eavesdropping-firm",
       "lastVerified": "2026-12-06"
     }
   ]

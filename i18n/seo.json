@@ -100,6 +100,16 @@
     "updates.html": {
       "title": "What's New: Guides, Tools and Corrections",
       "description": "A dated list of changes to EU Tech Compass: new guides to European alternatives, tool improvements, database updates, source checks and corrections."
+    },
+    "guide-cdn-waf-ddos.html": {
+      "title": "European Alternatives to Cloudflare and Akamai",
+      "description": "European alternatives to Cloudflare and Akamai for CDN, WAF and DDoS protection: concentration risk, TLS termination, caching and how providers differ.",
+      "summary": "Content delivery, web application firewalls, DDoS protection and bot management from European providers."
+    },
+    "guide-mobile-device-management.html": {
+      "title": "European Alternatives to Intune and Jamf",
+      "description": "European mobile device management and mobile threat defence for mid-sized organisations: why the MDM server matters, what to compare and how to switch.",
+      "summary": "Mobile device management and mobile threat defence: UEM suites, mobile-first MDM and security add-ons."
     }
   },
   "de": {
@@ -202,6 +212,16 @@
     "updates.html": {
       "title": "Neuigkeiten: Leitfäden, Werkzeuge, Korrekturen",
       "description": "Datierte Liste der Änderungen an EU Tech Compass: neue Leitfäden zu europäischen Alternativen, verbesserte Werkzeuge, Datenbank-Updates und Korrekturen."
+    },
+    "guide-cdn-waf-ddos.html": {
+      "title": "Europäische Alternativen zu Cloudflare & Akamai",
+      "description": "Europäische Alternativen zu Cloudflare und Akamai für CDN, WAF und DDoS-Schutz: Konzentrationsrisiko, TLS-Terminierung, Caching und Anbieterunterschiede.",
+      "summary": "Content Delivery, Web Application Firewalls, DDoS-Schutz und Bot Management von europäischen Anbietern."
+    },
+    "guide-mobile-device-management.html": {
+      "title": "Europäische Alternativen zu Intune und Jamf",
+      "description": "Europäisches Mobile Device Management und Mobile Threat Defense für den Mittelstand: warum der MDM-Server zählt, Vergleichskriterien und sicherer Wechsel.",
+      "summary": "Mobile Device Management und Mobile Threat Defense: UEM-Suiten, mobil ausgerichtetes MDM und Sicherheits-Add-ons."
     }
   },
   "fr": {
@@ -304,6 +324,16 @@
     "updates.html": {
       "title": "Nouveautés : guides, outils et corrections",
       "description": "Liste datée des changements sur EU Tech Compass : nouveaux guides des alternatives européennes, outils améliorés, mises à jour de la base et corrections."
+    },
+    "guide-cdn-waf-ddos.html": {
+      "title": "Alternatives européennes à Cloudflare, Akamai",
+      "description": "Alternatives européennes à Cloudflare et Akamai pour CDN, WAF et protection DDoS : concentration, terminaison TLS, cache et différences entre fournisseurs.",
+      "summary": "Diffusion de contenu, pare-feu applicatifs web, protection DDoS et gestion des bots par des fournisseurs européens."
+    },
+    "guide-mobile-device-management.html": {
+      "title": "Alternatives européennes à Intune et Jamf",
+      "description": "Gestion des appareils mobiles et défense contre les menaces mobiles européennes pour les ETI : rôle du serveur MDM, quoi comparer et comment migrer.",
+      "summary": "Gestion des appareils mobiles et défense contre les menaces mobiles : suites UEM, MDM centrés sur le mobile et modules de sécurité."
     }
   },
   "es": {
@@ -406,6 +436,16 @@
     "updates.html": {
       "title": "Novedades: guías, herramientas y correcciones",
       "description": "Lista fechada de los cambios en EU Tech Compass: nuevas guías de alternativas europeas, mejoras de herramientas, actualizaciones de la base y correcciones."
+    },
+    "guide-cdn-waf-ddos.html": {
+      "title": "Alternativas europeas a Cloudflare y Akamai",
+      "description": "Alternativas europeas a Cloudflare y Akamai para CDN, WAF y protección DDoS: riesgo de concentración, terminación TLS, caché y diferencias entre proveedores.",
+      "summary": "Distribución de contenidos, cortafuegos de aplicaciones web, protección DDoS y gestión de bots de proveedores europeos."
+    },
+    "guide-mobile-device-management.html": {
+      "title": "Alternativas europeas a Intune y Jamf",
+      "description": "Gestión de dispositivos móviles y defensa frente a amenazas móviles europeas para medianas empresas: por qué importa el servidor MDM y qué comparar.",
+      "summary": "Gestión de dispositivos móviles y defensa frente a amenazas móviles: suites UEM, MDM móvil y complementos de seguridad."
     }
   },
   "it": {
@@ -508,6 +548,16 @@
     "updates.html": {
       "title": "Novità: guide, strumenti e correzioni",
       "description": "Elenco datato delle modifiche a EU Tech Compass: nuove guide alle alternative europee, strumenti migliorati, aggiornamenti del database e correzioni."
+    },
+    "guide-cdn-waf-ddos.html": {
+      "title": "Alternative europee a Cloudflare e Akamai",
+      "description": "Alternative europee a Cloudflare e Akamai per CDN, WAF e protezione DDoS: rischio di concentrazione, terminazione TLS, caching e come differiscono i fornitori.",
+      "summary": "Content delivery, web application firewall, protezione DDoS e gestione dei bot da fornitori europei."
+    },
+    "guide-mobile-device-management.html": {
+      "title": "Alternative europee a Intune e Jamf",
+      "description": "Mobile device management e mobile threat defence europei per organizzazioni medie: perché il server MDM è importante, cosa confrontare e come cambiare.",
+      "summary": "Mobile device management e mobile threat defence: suite UEM, MDM orientati al mobile e componenti di sicurezza."
     }
   },
   "pl": {
@@ -610,6 +660,16 @@
     "updates.html": {
       "title": "Co nowego: poradniki, narzędzia, poprawki",
       "description": "Datowana lista zmian w EU Tech Compass: nowe poradniki o europejskich alternatywach, ulepszone narzędzia, aktualizacje bazy danych i poprawki."
+    },
+    "guide-cdn-waf-ddos.html": {
+      "title": "Europejskie alternatywy dla Cloudflare i Akamai",
+      "description": "Europejskie alternatywy dla Cloudflare i Akamai w zakresie CDN, WAF i ochrony przed DDoS: ryzyko koncentracji, terminacja TLS, buforowanie i różnice.",
+      "summary": "Dostarczanie treści, zapory aplikacji internetowych, ochrona przed DDoS i zarządzanie botami od europejskich dostawców."
+    },
+    "guide-mobile-device-management.html": {
+      "title": "Europejskie alternatywy dla Intune i Jamf",
+      "description": "Europejskie zarządzanie urządzeniami mobilnymi i ochrona przed zagrożeniami dla średnich firm: znaczenie serwera MDM, co porównać i jak przejść.",
+      "summary": "Zarządzanie urządzeniami mobilnymi i ochrona przed zagrożeniami: pakiety UEM, MDM dla urządzeń mobilnych i dodatki bezpieczeństwa."
     }
   },
   "nl": {
@@ -712,6 +772,16 @@
     "updates.html": {
       "title": "Wat is er nieuw: gidsen, tools en correcties",
       "description": "Gedateerde lijst van wijzigingen op EU Tech Compass: nieuwe gidsen over Europese alternatieven, verbeterde tools, database-updates en correcties."
+    },
+    "guide-cdn-waf-ddos.html": {
+      "title": "Europese alternatieven voor Cloudflare & Akamai",
+      "description": "Europese alternatieven voor Cloudflare en Akamai voor CDN, WAF en DDoS-bescherming: concentratierisico, TLS-terminatie, caching en hoe aanbieders verschillen.",
+      "summary": "Content delivery, web application firewalls, DDoS-bescherming en botbeheer van Europese aanbieders."
+    },
+    "guide-mobile-device-management.html": {
+      "title": "Europese alternatieven voor Intune en Jamf",
+      "description": "Europees mobile device management en mobile threat defence voor middelgrote organisaties: waarom de MDM-server telt, wat u vergelijkt en hoe u overstapt.",
+      "summary": "Mobile device management en mobile threat defence: UEM-suites, mobile-first MDM en beveiligingsuitbreidingen."
     }
   }
 }

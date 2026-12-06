@@ -532,9 +532,11 @@ def render_guide_table(file: str, ui: dict, lang: str) -> str:
     G, T, V = ui["guides"], ui["companies"], ui["values"]
     en = ' lang="en"' if lang != DEFAULT_LANG else ""
     rows = []
+    # A guide may list the products that matter for its topic (data/guides.json "products"); otherwise the first three.
+    override = next(g for g in GUIDES if g["file"] == file).get("products", {})
     for c in guide_companies(file):
         cls = c.get("classification", "mixed")
-        products = "; ".join(c.get("products", [])[:3])
+        products = "; ".join(override.get(c["id"]) or c.get("products", [])[:3])
         rows.append(
             f'<tr><th scope="row"><a href="alternatives.html#c-{esc(c["id"])}">{esc(c["name"])}</a></th>'
             f'<td>{esc(ui["countries"].get(c.get("country", ""), c.get("country", "")))}</td>'
@@ -556,9 +558,12 @@ def render_guide_table(file: str, ui: dict, lang: str) -> str:
 def render_guide_cards(seo: dict, lang: str, exclude: str = "") -> str:
     """Linked cards to the topic guides (overview on the database page, 'more guides' on each guide)."""
     cards = []
-    for f in GUIDE_FILES:
-        if f == exclude:
-            continue
+    files = GUIDE_FILES
+    if exclude:
+        # "More guides": the twelve guides that follow this one (wrapping around), so the grid fills evenly.
+        i = GUIDE_FILES.index(exclude)
+        files = (GUIDE_FILES[i + 1:] + GUIDE_FILES[:i])[:12]
+    for f in files:
         entry = seo.get(lang, {}).get(f) or seo.get(DEFAULT_LANG, {}).get(f) or {}
         href = f if exists(lang, f) else ("../" if lang != DEFAULT_LANG else "") + f
         cards.append(f'<a class="card card-accent" href="{href}"><h3>{esc(entry.get("title", f))}</h3>'

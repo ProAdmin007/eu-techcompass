@@ -1,23 +1,23 @@
 # EU Tech Compass
 
-> Choose European Tech. An independent, multilingual reference on buying European IT and cybersecurity: why procurement choices matter for digital sovereignty and economic resilience, a sourced database of 110 European technology companies, and practical procurement guidance. All content is licensed CC BY 4.0.
+> Choose European Tech. An independent, multilingual reference on buying European IT and cybersecurity: why procurement choices matter for digital sovereignty and economic resilience, a sourced database of 119 European technology companies, and practical procurement guidance. All content is licensed CC BY 4.0.
 
 Key facts:
 - Website: https://eu-techcompass.eu/ (English is the default; also available in Deutsch, Français, Español, Italiano, Polski, Nederlands).
-- Company database: 110 European technology companies, last updated 2026-12-06. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
-- Categories: Cybersecurity (54), Cloud (46), Open Source (43), Infrastructure (28), Encryption (26), Collaboration (25), Network Security (20), Identity (16), Endpoint Security (14), Email (14), Monitoring (13), Hosting (11), OT Security (8), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
+- Company database: 119 European technology companies, last updated 2026-12-06. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
+- Categories: Cybersecurity (62), Cloud (51), Open Source (44), Infrastructure (33), Encryption (26), Collaboration (25), Network Security (24), Endpoint Security (19), Identity (16), Email (14), Monitoring (13), Hosting (11), OT Security (8), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
 - Classification by ownership:
-  - EU/EEA headquartered: 59
-  - Part of a European group: 18
+  - EU/EEA headquartered: 67
+  - Part of a European group: 19
   - Mixed / international ownership: 16
   - European headquartered (non-EU): 9
   - European open-source project: 8
-- Every factual claim cites a source; 66 sources are listed with publication and access dates.
+- Every factual claim cites a source; 78 sources are listed with publication and access dates.
 - Inclusion is not an endorsement. Always verify current ownership with the supplier.
 - Editorial independence: funded by advertising and donations; no paid listings; vendors cannot sponsor the site; advertising has no influence on content, inclusion or order.
 - When citing, please link to the page used, for example https://eu-techcompass.eu/alternatives.html.
 
-## Companies (110)
+## Companies (119)
 
 Source page: https://eu-techcompass.eu/alternatives.html
 
@@ -117,6 +117,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Verified against: https://www.arubacloud.com/infrastructures.aspx; https://www.datacentermap.com/c/aruba-s-p-a/; https://www.lanazione.it/arezzo/cronaca/il-sindaco-vagnoli-e-il-vice-sindaco-caporali-a-roma-a-portare-il-saluto-dellamministrazione-allinaugurazione-dellyper-cloud-data-center-di-aruba-yz8vl4cn
 - Last verified: 2026-12-06
 
+### baramundi software
+
+- Country: Germany (headquarters: Augsburg, Germany)
+- Classification: Part of a European group. Augsburg-based software company that is a wholly owned subsidiary of a German family-owned industrial group.
+- Parent company: WITTENSTEIN SE (Igersheim, Germany)
+- Ownership: Wholly owned since 2017 by WITTENSTEIN SE, a family-owned, unlisted German mechatronics group; converted from AG to GmbH in 2023
+- Categories: Cybersecurity, Endpoint Security, Infrastructure
+- Description: German vendor of unified endpoint management software (founded 2000) for Windows, macOS, Linux and mobile devices, including software distribution, patch and vulnerability management and mobile device management.
+- Products: baramundi Management Suite; baramundi Mobile Devices; baramundi Management Suite as a Service
+- Deployment: On-premises; Private cloud; Hybrid
+- Open source: No; on-premises: Yes; cloud: Optional
+- European option to consider when evaluating: Unified endpoint management such as Microsoft Intune / Configuration Manager or Ivanti; Mobile device management (MDM); Patch and vulnerability management
+- Website: https://www.baramundi.com
+- Verified against: https://www.wittenstein-group.com/int-en/press/article/investment-in-the-future; https://www.wittenstein.de/fileadmin/06-Downloads/WITTENSTEIN-SE/Unternehmensprofil/wse-company-profile-2025-08-en.pdf; https://www.baramundi.com/en/company/history/; https://www.baramundi.com/en-gb/mobile-device-management/
+- Last verified: 2026-12-06
+
 ### Bareos
 
 - Country: Germany (headquarters: Cologne, Germany)
@@ -149,6 +165,38 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Verified against: https://www.zf.ro/business-hi-tech/exclusiv-zf-bitdefender-una-dintre-cele-succes-companii-it-pornita-23188666; https://cursdeguvernare.ro/british-vitruvian-partners-bought-30-of-bitdefender.html; https://www.revenuememo.com/p/who-owns-bitdefender
 - Last verified: 2026-12-06
 
+### BunkerWeb (Bunkerity)
+
+- Country: France (headquarters: Agen, France)
+- Classification: EU/EEA headquartered. French company that develops the BunkerWeb open-source WAF; shareholder structure not published.
+- Parent company: None (independent)
+- Ownership: Bunkerity SAS (RCS Agen 902 545 128, share capital €75,000) is privately held; CEO Florian Pitance. Shareholders not publicly disclosed.
+- Categories: Cybersecurity, Network Security, Open Source
+- Description: BunkerWeb is an open-source web application firewall built on NGINX (AGPLv3), with bot protection and rate limiting; Bunkerity sells a PRO edition, support and a managed cloud service.
+- Products: BunkerWeb (community, AGPLv3); BunkerWeb PRO; BunkerWeb Cloud
+- Deployment: On-premises; Private cloud; Public cloud / SaaS
+- Open source: Partly; on-premises: Yes; cloud: Optional
+- European option to consider when evaluating: Web application firewalls (WAF/WAAP); Open-source WAF and reverse proxies
+- Website: https://www.bunkerweb.io
+- Verified against: https://www.bunkerweb.io/legal-notice; https://github.com/bunkerity/bunkerweb; https://docs.bunkerweb.io/1.6.4/about/
+- Last verified: 2026-12-06
+
+### bunny.net (BunnyWay)
+
+- Country: Slovenia (headquarters: Ljubljana, Slovenia)
+- Classification: EU/EEA headquartered. Slovenian company led by its founder; investor stakes are not publicly disclosed.
+- Parent company: None (independent)
+- Ownership: BunnyWay d.o.o. is privately held and led by founder and CEO Dejan Grofelnik Pelzel; bootstrapped until a USD 6 million round in 2022 led by Runa Capital with Slovenian investor Capital Genetics (stakes not disclosed).
+- Categories: Cloud, Infrastructure, Cybersecurity, Network Security
+- Description: Slovenian edge platform offering a self-service CDN, object storage, video streaming and DNS, with Bunny Shield adding WAF, rate limiting, bot detection and DDoS mitigation.
+- Products: bunny CDN; Bunny Shield (WAF, DDoS, bot detection); Edge Storage; Stream; Bunny DNS
+- Deployment: Public cloud / SaaS
+- Open source: No; on-premises: No; cloud: Yes
+- European option to consider when evaluating: Content delivery networks (CDN); Cloud WAF / WAAP; DDoS protection services; Video streaming platforms
+- Website: https://bunny.net
+- Verified against: https://bunny.net/privacy/; https://bunny.net/blog/series-a-funding-announcement; https://techcrunch.com/2022/10/04/slovenias-bunny-net-raises-a-6m-round-to-offer-a-developer-friendly-cdn; https://bunny.net/blog/from-preview-to-proven-bunny-shield-enters-general-availability/
+- Last verified: 2026-12-06
+
 ### Canonical (Ubuntu)
 
 - Country: United Kingdom (headquarters: London, United Kingdom)
@@ -163,6 +211,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Enterprise Linux distributions such as Red Hat Enterprise Linux; Desktop operating systems such as Windows or macOS; Private cloud platforms such as VMware
 - Website: https://canonical.com
 - Verified against: https://find-and-update.company-information.service.gov.uk/company/06870835; https://find-and-update.company-information.service.gov.uk/company/06870835/persons-with-significant-control; https://forums.theregister.com/forum/all/2025/10/30/canonical_ceo_mark_shuttleworth_ipo/
+- Last verified: 2026-12-06
+
+### CDN77 (DataCamp)
+
+- Country: Czech Republic (headquarters: Prague, Czech Republic (contracting entity DataCamp Limited, London, United Kingdom))
+- Classification: EU/EEA headquartered. Prague-based and controlled by its Czech founder; customer contracts are concluded with DataCamp Limited, a UK company, with DataCamp s.r.o. (Prague) as EU contact point.
+- Parent company: None (independent)
+- Ownership: Founded in 2011 by Zdeněk Cendra, who is CEO and majority owner. In September 2026 CVC agreed, through its Strategic Opportunities platform, to acquire a minority stake (first external investment; subject to regulatory approvals).
+- Categories: Cloud, Infrastructure, Network Security
+- Description: Czech content delivery network focused on video and high-volume delivery, with 235 points of presence, DDoS protection, signed URLs, media processing and cloud computing.
+- Products: CDN77 Content Delivery; Video streaming and on-the-fly encoding; DDoS protection; Cloud computing
+- Deployment: Public cloud / SaaS
+- Open source: No; on-premises: No; cloud: Yes
+- European option to consider when evaluating: Content delivery networks (CDN); Video delivery platforms; DDoS protection services
+- Website: https://www.cdn77.com
+- Verified against: https://www.cvc.com/media/news/2026/cdn77-agrees-partnership-with-cvc-for-the-next-stage-of-its-infrastructure-growth/; https://www.cdn77.com/legal/terms-and-conditions/dsa-policy; https://www.cdn77.com/; https://therecursive.com/czech-cdn77-sells-miniority-stake-to-cvc-surpassing-unicorn-level-valuation
 - Last verified: 2026-12-06
 
 ### Checkmk
@@ -259,6 +323,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Office and collaboration suites such as Microsoft 365 or Google Workspace
 - Website: https://www.collaboraonline.com
 - Verified against: https://find-and-update.company-information.service.gov.uk/company/08644931/persons-with-significant-control; https://find-and-update.company-information.service.gov.uk/company/05513718/persons-with-significant-control; https://find-and-update.company-information.service.gov.uk/company/08627499/persons-with-significant-control
+- Last verified: 2026-12-06
+
+### Cortado Mobile Solutions
+
+- Country: Germany (headquarters: Berlin, Germany)
+- Classification: EU/EEA headquartered. German operating company within a Berlin holding; no non-European owner identified, but the shareholder structure is not published.
+- Parent company: Cortado Holding AG (Berlin)
+- Ownership: Subsidiary of Berlin-based Cortado Holding AG, which also owns ThinPrint and ezeep; holding board led by Carsten Mickeleit; shareholders not publicly disclosed
+- Categories: Cybersecurity, Endpoint Security, Cloud
+- Description: Berlin-based provider of cloud mobile device management for Apple and Android devices, hosted in Germany and aimed at small and mid-sized organisations and the public sector.
+- Products: Cortado MDM
+- Deployment: Public cloud / SaaS
+- Open source: No; on-premises: No; cloud: Yes
+- European option to consider when evaluating: Cloud mobile device management (MDM) such as Microsoft Intune or Jamf
+- Website: https://www.cortado.com
+- Verified against: https://www.cortado.com/en/imprint/; https://www.cortado-holding.com/; https://www.cortado.com/en/
 - Last verified: 2026-12-06
 
 ### Cryptomator (Skymatic)
@@ -749,12 +829,28 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Ownership: Leaseweb Global B.V. is part of the Amsterdam-based OCOM group led by co-founder Con Zwinkels; in 2025 co-CEOs Svenja de Vos and Lex Boost took over Leaseweb's management.
 - Categories: Hosting, Cloud, Infrastructure
 - Description: Provides dedicated servers, public and private cloud, colocation and CDN services from data centres in Europe, North America and Asia-Pacific.
-- Products: Dedicated servers; Public cloud; Private cloud; Colocation; CDN
+- Products: Dedicated servers; Public cloud; Private cloud; Colocation; CDN; DDoS IP Protection
 - Deployment: Public cloud / SaaS; Private cloud; Hybrid
 - Open source: No; on-premises: No; cloud: Yes
 - European option to consider when evaluating: Hyperscale public cloud (IaaS); Dedicated server and colocation providers
 - Website: https://www.leaseweb.com
 - Verified against: https://www.leaseweb.com/en/press/releases/senior-leadership-transition; https://www.dutchitchannel.nl/news/599119/svenja-de-vos-en-lex-boost-benoemd-tot-co-ceos-van-leaseweb-global; https://www.newswire.com/newsroom/en/ocom-group-nominated-as-fastest-growing-company-for-technology-fast50-benelux-1257533
+- Last verified: 2026-12-06
+
+### Link11
+
+- Country: Germany (headquarters: Frankfurt am Main, Germany)
+- Classification: EU/EEA headquartered. German HQ and founder control; the minority investor is Dutch. Acquired DOSarrest (Canada, 2021) and Reblaze (Israel, 2024), now merged into the Link11 brand.
+- Parent company: None (independent)
+- Ownership: Privately held GmbH managed by Jens-Philipp Jung and Karsten Desler; Dutch IT investor Pride Capital Partners, an investor since 2019, took a minority stake as part of a €26.5 million financing in December 2023. Pride Capital described the two founders as majority shareholders in February 2024.
+- Categories: Cybersecurity, Network Security, Cloud
+- Description: German provider of a web application and API protection (WAAP) platform combining WAF, API security, bot management and DDoS protection, plus a secure CDN, operated from its own cloud.
+- Products: Link11 WAAP (WAF, API security, bot management); Link11 DDoS Protection; Link11 Secure CDN
+- Deployment: Public cloud / SaaS
+- Open source: No; on-premises: No; cloud: Yes
+- European option to consider when evaluating: DDoS protection services; Cloud WAF / WAAP; Bot management; Content delivery networks (CDN)
+- Website: https://www.link11.com
+- Verified against: https://www.link11.com/en/imprint/; https://www.lw.com/en/news/2023/12/latham-advises-link11-on-financing; https://www.prnewswire.com/il/news-releases/link11-brings-three-brands-together-on-one-platform-with-new-branding-302441824.html; https://www.dutchitchannel.nl/news/421188/pride-capital-partners-ondersteunt-overname-reblaze-technologies
 - Last verified: 2026-12-06
 
 ### mailbox (mailbox.org)
@@ -771,6 +867,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Office and collaboration suites such as Microsoft 365 or Google Workspace; Business email services
 - Website: https://mailbox.org
 - Verified against: https://mailbox.org/en/legal-information; https://www.mailbox.org/en/news/spin-out-mailboxorg-separate-limited-liability-company-gmbh; https://mailbox.org/en/news/jutta-horstmann-joins-heinleins-leadership-team-co-ceo/
+- Last verified: 2026-12-06
+
+### Matrix42
+
+- Country: Germany (headquarters: Frankfurt am Main, Germany)
+- Classification: EU/EEA headquartered. German HQ and management; the majority owner is a UK (European, non-EU) private equity firm. Its documentation states that cloud environments are hosted on Microsoft Azure.
+- Parent company: Corten Capital (London, United Kingdom)
+- Ownership: Majority owned since July 2021 by London-based private equity firm Corten Capital, which bought the stake from EMERAM; acquired Finnish service-management vendor Efecte in 2024
+- Categories: Cybersecurity, Endpoint Security, Infrastructure, Cloud
+- Description: German vendor of unified endpoint management (client management with Empirum and mobile management with Silverback), endpoint security and IT service management software.
+- Products: Matrix42 Unified Endpoint Management; Matrix42 Silverback (mobile); Matrix42 Enterprise Service Management; Efecte
+- Deployment: On-premises; Public cloud / SaaS; Hybrid
+- Open source: No; on-premises: Optional; cloud: Optional
+- European option to consider when evaluating: Unified endpoint management such as Microsoft Intune or Ivanti; Mobile device management (MDM); IT service management platforms
+- Website: https://www.matrix42.com
+- Verified against: https://www.matrix42.com/en/imprint; https://emeram.com/en/presse-news/investment-company-emeram-sells-its-portfolio-company-matrix42-corten-capital; https://www.cortencapital.com/; https://docs.matrix42.com/en_US/3655519_matrix42-companion-privacy-policy
 - Last verified: 2026-12-06
 
 ### Murena (/e/OS)
@@ -1053,7 +1165,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Ownership: Listed company majority-controlled by the founding Klaba family (74.27% of capital and 74.54% of voting rights at 23 October 2026, down from about 81% after the buyback offer of January 2025, following share placements in December 2025 and October 2026); free float about 23.5%. Octave Klaba became Chairman and CEO in October 2025.
 - Categories: Cloud, Hosting, Infrastructure
 - Description: Operates public cloud, private cloud, bare-metal servers and web hosting from its own data centres, mainly in Europe, with SecNumCloud-qualified offerings for regulated workloads.
-- Products: Public Cloud; Hosted Private Cloud; Bare Metal servers; Web hosting; SecNumCloud-qualified cloud
+- Products: Public Cloud; Hosted Private Cloud; Bare Metal servers; Web hosting; SecNumCloud-qualified cloud; Anti-DDoS (included with all services)
 - Deployment: Public cloud / SaaS; Private cloud; Hybrid
 - Open source: No; on-premises: No; cloud: Yes
 - European option to consider when evaluating: Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud; Dedicated server and hosting providers
@@ -1125,6 +1237,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Verified against: https://posteo.de/en/site/legal_notice
 - Last verified: 2026-12-06
 
+### Pradeo
+
+- Country: France (headquarters: Montpellier, France)
+- Classification: EU/EEA headquartered. French HQ and management; no non-European owner identified, but the shareholder structure is not published.
+- Parent company: None (independent)
+- Ownership: Privately held French SAS (Pradeo Security Systems) led by co-founder and president Clement Saad; early investors included regional funds; shareholder list not published
+- Categories: Cybersecurity, Endpoint Security
+- Description: French mobile security vendor providing mobile threat defence for Android and iOS, a secure private app store and mobile application security testing, integrating with third-party MDM platforms.
+- Products: Pradeo Mobile Threat Defense; Pradeo Secure Private Store; Pradeo Application Security Testing; Pradeo In-App Protection
+- Deployment: Public cloud / SaaS
+- Open source: No; on-premises: No; cloud: Yes
+- European option to consider when evaluating: Mobile threat defence such as Lookout or Zimperium; Mobile application security testing
+- Website: https://www.pradeo.com
+- Verified against: https://www.pradeo.com/fr/mentions-legales/; https://www.pradeo.com/; https://www.cfnews.net/L-actualite/Capital-innovation-developpement/Operations/Amorcage/Pradeo-securise-son-amorcage-142746
+- Last verified: 2026-12-06
+
 ### Proton
 
 - Country: Switzerland (headquarters: Plan-les-Ouates (Geneva), Switzerland)
@@ -1155,6 +1283,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Server virtualisation platforms such as VMware vSphere or Microsoft Hyper-V; Backup software
 - Website: https://www.proxmox.com
 - Verified against: https://www.proxmox.com/legal; https://proxmox.com/en/about/company-details/media-kit; https://proxmox.com/en/news/press-releases/10-years-of-proxmox
+- Last verified: 2026-12-06
+
+### Relution
+
+- Country: Germany (headquarters: Stuttgart, Germany)
+- Classification: EU/EEA headquartered. German HQ, with development and support in Stuttgart; the known owner (MWAY GROUP) is German. Exact shareholdings are not published.
+- Parent company: MWAY GROUP GmbH (Stuttgart)
+- Ownership: Relution GmbH (founded 2021) is part of the Stuttgart-based MWAY GROUP; founder Volker Hahn is managing director. A new holding, Relution Group GmbH, was registered in 2025; shareholdings are not published
+- Categories: Cybersecurity, Endpoint Security, Infrastructure
+- Description: German mobile device and unified endpoint management platform for Apple, Android, Windows and other devices, widely used by schools, public administrations and businesses.
+- Products: Relution MDM / UEM
+- Deployment: On-premises; Public cloud / SaaS
+- Open source: No; on-premises: Optional; cloud: Optional
+- European option to consider when evaluating: Mobile device management (MDM) such as Microsoft Intune, Jamf or Workspace ONE; Unified endpoint management for schools and public administration
+- Website: https://relution.io
+- Verified against: https://relution.io/en/imprint/; https://relution.io/en/relution/; https://www.northdata.com/Relution+Group+GmbH
 - Last verified: 2026-12-06
 
 ### Retarus
@@ -1485,7 +1629,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Ownership: Listed on Euronext Paris; French State about 26.6% and Dassault Aviation about 26.6% (bound by a shareholders' agreement), free float about 44% (as of 30 June 2026)
 - Categories: Cybersecurity, Encryption, Identity, Cloud
 - Description: French aerospace, defence and digital-security group. Its cybersecurity portfolio includes hardware security modules, data encryption and key management, access management and, through Imperva, application and API security.
-- Products: Luna HSM; CipherTrust Data Security Platform; SafeNet Trusted Access; Imperva Application Security (WAF, API, bot protection); Imperva Data Security
+- Products: Luna HSM; CipherTrust Data Security Platform; SafeNet Trusted Access; Imperva Application Security (WAF, API, bot protection); Imperva Data Security; Imperva DDoS Protection
 - Deployment: On-premises; Appliance; Public cloud / SaaS; Hybrid
 - Open source: No; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: Hardware security modules (HSM); Encryption and key management; Web application and API protection (WAAP); Access management / MFA
@@ -1693,7 +1837,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Ownership: Wholly owned since 26 March 2026 by Diana BidCo Oy, a vehicle of a consortium formed by funds advised by CVC Capital Partners (European private equity) and WithSecure founder Risto Siilasmaa; after the 2025 tender offer (about 93%) and a squeeze-out, the shares were delisted from Nasdaq Helsinki in March 2026
 - Categories: Cybersecurity, Endpoint Security, Cloud
 - Description: Finnish vendor of business security software and services, formed in 2022 when F-Secure's corporate business was separated and renamed. Provides endpoint protection, XDR, exposure management and co-security services, largely through partners.
-- Products: WithSecure Elements (EPP/EDR/XDR); WithSecure Elements Exposure Management; WithSecure Co-Monitoring / MDR
+- Products: WithSecure Elements (EPP/EDR/XDR); WithSecure Elements Exposure Management; WithSecure Co-Monitoring / MDR; WithSecure Elements Mobile Protection
 - Deployment: Public cloud / SaaS; Hybrid
 - Open source: No; on-premises: Optional; cloud: Yes
 - European option to consider when evaluating: EDR/XDR platforms; Endpoint protection platforms (EPP); Exposure and vulnerability management; Managed detection and response (MDR)
@@ -1790,15 +1934,18 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - ownCloud (Germany (Nuremberg), 2023): US-based Kiteworks announced a combination with ownCloud and Regensburg-based DRACOON in November 2023, bringing both German file-sharing vendors under Kiteworks. New owner country: United States. Source: https://www.pplaw.com/en/transactions/poellath-advises-shareholders-owncloud-merger-kiteworks
 - Avast (Czech Republic, 2022): Merged into NortonLifeLock (United States, renamed Gen Digital); completed 12 September 2022. New owner country: United States. Source: https://investor.gendigital.com/news/news-details/2022/NortonLifeLock-Completes-Merger-with-Avast/default.aspx
 - Boxcryptor (Secomba) (Germany, 2022): Dropbox (United States) acquired the key technology and IP assets of Boxcryptor from Secomba GmbH, announced November 2022; the standalone Boxcryptor service was discontinued. New owner country: United States. Source: https://www.storagenewsletter.com/?p=256535
+- Miradore (Finland, 2022): Finnish cloud mobile device management provider acquired by GoTo (United States, formerly LogMeIn); announced July 2022 and completed 28 September 2022. New owner country: United States. Source: https://www.goto.com/blog/goto-acquires-miradore
 - Avira (Germany, 2021): Acquired by NortonLifeLock (United States, now Gen Digital) from Investcorp; completed 8 January 2021. New owner country: United States. Source: https://www.sec.gov/Archives/edgar/data/849399/000084939921000010/nlok-20210402.htm
 - PrimeKey (Sweden, 2021): Merged into Keyfactor (United States, backed by Insight Partners) under the Keyfactor brand; finalised 30 June / 1 July 2021 after Swedish national-security review. New owner country: United States. Source: https://www.keyfactor.com/press-releases/keyfactor-primekey-finalize-merger
+- Wandera (United Kingdom, 2021): London-founded mobile threat defence and zero trust access provider acquired by Jamf (United States) for about USD 400 million; announced May 2021 and completed 1 July 2021. New owner country: United States. Source: https://www.jamf.com/resources/press-releases/jamf-completes-acquisition-of-wandera/
 - Veeam (Switzerland, 2020): Acquired by Insight Partners (United States) for about USD 5 billion, completed 2 March 2020; the company subsequently became a US-based company with US leadership. New owner country: United States. Source: https://www.veeam.com/company/press-release/insight-partners-completes-acquisition-of-cloud-data-management-leader-veeam-for-a-value-of-5-billion-dollars.html
 - Sentryo (France, 2019): Lyon-based OT security start-up acquired by Cisco (United States); announced June 2019, completed August 2019; its technology became Cisco Cyber Vision. New owner country: United States. Source: https://blogs.cisco.com/news/securing-the-internet-of-things-cisco-announces-intent-to-acquire-sentryo
 - Wunderlist (6Wunderkinder) (Germany (Berlin), 2015): Microsoft acquired Berlin-based 6Wunderkinder, maker of Wunderlist, in June 2015 and shut the app down on 6 May 2020 in favour of Microsoft To Do. New owner country: United States. Source: https://www.windowscentral.com/wunderlist-will-official-shut-down-may-6-2020
 - Mojang (Minecraft) (Sweden (Stockholm), 2014): Microsoft agreed in September 2014 to acquire Stockholm-based Mojang and the Minecraft franchise for USD 2.5 billion. New owner country: United States. Source: https://news.microsoft.com/2014/09/15/minecraft-to-join-microsoft/
+- Secusmart (Germany, 2014): German secure-phone encryption specialist used for German government communications; acquisition by BlackBerry (Canada) announced July 2014 and completed 19 December 2014 after German regulatory approval. It remains part of BlackBerry's secure communications business. New owner country: Canada. Source: https://www.securityweek.com/blackberry-completes-acquisition-german-anti-eavesdropping-firm
 - Skype (Luxembourg / Estonia, 2011): Luxembourg-based Skype Global (software developed largely in Estonia) acquired by Microsoft (United States) for USD 8.5 billion; completed 13 October 2011. New owner country: United States. Source: https://news.microsoft.com/2011/10/13/microsoft-officially-welcomes-skype
 
-## Sources (66)
+## Sources (78)
 
 Source page: https://eu-techcompass.eu/sources.html
 
@@ -1868,3 +2015,15 @@ Source page: https://eu-techcompass.eu/sources.html
 - Sophos UTM EOL: 3 actions to take before June 30, 2026. Sophos (partner news). Published None, accessed 2026-11-12. https://www.sophos.com/de-de/partner-news/sophos-utm-eol-3-actions-to-take-before-june-30-2026
 - secunet Security Networks AG — Geschäftsbericht 2025 (annual report, IFRS consolidated financial statements). secunet Security Networks AG. Published 2026, accessed 2026-11-13. https://www.secunet.com/fileadmin/user_upload/02_Downloads/IR/Finanzpublikationen/2026/Gesch%C3%A4ftsbericht_2025/Gesch%C3%A4ftsbericht_2025_d.pdf
 - secunet Security Networks AG — Annual Financial Statements 2025 (HGB) and combined management report. secunet Security Networks AG. Published 2026, accessed 2026-11-13. https://www.secunet.com/fileadmin/user_upload/02_Downloads/IR/Finanzpublikationen/2026/Gesch%C3%A4ftsbericht_2025/Jahresabschluss_2025_e.pdf
+- Cloudflare outage on November 18, 2025. Cloudflare, Inc.. Published 2025-11-18, accessed 2026-12-06. https://blog.cloudflare.com/18-november-2025-outage/
+- Cloudflare outage on December 5, 2025. Cloudflare, Inc.. Published 2025-12-05, accessed 2026-12-06. https://blog.cloudflare.com/5-december-2025-outage/
+- Akamai Summarizes Service Disruption (RESOLVED). Akamai Technologies. Published 2021-07-22, accessed 2026-12-06. https://www.akamai.com/blog/news/akamai-summarizes-service-disruption-resolved
+- Usage statistics of reverse proxy services for websites. W3Techs (Q-Success). Published None, accessed 2026-12-06. https://w3techs.com/technologies/overview/proxy
+- Qualifizierte Dienstleister: Liste qualifizierter DDoS-Mitigation-Dienstleister. Bundesamt für Sicherheit in der Informationstechnik (BSI). Published 2026-05-15, accessed 2026-12-06. https://www.bsi.bund.de/DE/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Qualifizierte-Dienstleister/qualifizierte-dienstleister_node.html
+- Threat Actors Exploiting Ivanti EPMM Vulnerabilities (Cybersecurity Advisory AA23-213A). Cybersecurity and Infrastructure Security Agency (CISA) and Norwegian National Cyber Security Centre (NCSC-NO). Published 2023-08-01, accessed 2026-12-06. https://www.cisa.gov/news-events/cybersecurity-advisories/aa23-213a
+- Kamerstuk 26643 nr. 1462: Incident bij de Autoriteit Persoonsgegevens en de Raad voor de rechtspraak. Dutch State Secretaries for Justice and Security and for the Interior (letter to the House of Representatives). Published 2026-02-06, accessed 2026-12-06. https://zoek.officielebekendmakingen.nl/kst-26643-1462.pdf
+- Commission responds to cyber-attack on its central mobile infrastructure. European Commission (press release IP/26/342). Published 2026-02-06, accessed 2026-12-06. https://ec.europa.eu/commission/presscorner/detail/en/ip_26_342
+- BlackBerry Completes Acquisition of German Anti-Eavesdropping Firm Secusmart. SecurityWeek. Published 2014-12-19, accessed 2026-12-06. https://www.securityweek.com/blackberry-completes-acquisition-german-anti-eavesdropping-firm
+- Jamf Completes Acquisition of Wandera. Jamf (press release). Published 2021-07-01, accessed 2026-12-06. https://www.jamf.com/resources/press-releases/jamf-completes-acquisition-of-wandera/
+- GoTo completes deal to acquire leading mobile device management company Miradore. GoTo (official blog). Published 2022-09-28, accessed 2026-12-06. https://www.goto.com/blog/goto-acquires-miradore
+- TeamViewer Mobile Device Management add-on. TeamViewer (product page). Published None, accessed 2026-12-06. https://www.teamviewer.com/en/products/remote/add-ons/mobile-device-management/

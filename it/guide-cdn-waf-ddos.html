@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alternative europee a Cloudflare e Akamai | EU Tech Compass</title>
+<meta name="description" content="Alternative europee a Cloudflare e Akamai per CDN, WAF e protezione DDoS: rischio di concentrazione, terminazione TLS, caching e come differiscono i fornitori.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://queue.simpleanalyticscdn.com; style-src 'self'; script-src 'self' https://scripts.simpleanalyticscdn.com https://queue.simpleanalyticscdn.com; connect-src 'self' https://scripts.simpleanalyticscdn.com https://queue.simpleanalyticscdn.com; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#003399">
+<link rel="canonical" href="https://eu-techcompass.eu/it/guide-cdn-waf-ddos.html">
+<meta name="google-adsense-account" content="ca-pub-1409938663369323">
+<link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/guide-cdn-waf-ddos.html">
+<link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/guide-cdn-waf-ddos.html">
+<link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/guide-cdn-waf-ddos.html">
+<link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/guide-cdn-waf-ddos.html">
+<link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/guide-cdn-waf-ddos.html">
+<link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/guide-cdn-waf-ddos.html">
+<link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/guide-cdn-waf-ddos.html">
+<link rel="alternate" hreflang="x-default" href="https://eu-techcompass.eu/guide-cdn-waf-ddos.html">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="it_IT">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:site_name" content="EU Tech Compass">
+<meta property="og:title" content="Alternative europee a Cloudflare e Akamai">
+<meta property="og:description" content="Alternative europee a Cloudflare e Akamai per CDN, WAF e protezione DDoS: rischio di concentrazione, terminazione TLS, caching e come differiscono i fornitori.">
+<meta property="og:url" content="https://eu-techcompass.eu/it/guide-cdn-waf-ddos.html">
+<meta property="og:image" content="https://eu-techcompass.eu/assets/img/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css?v=9f87e1466b">
+<script src="../assets/js/i18n/en.js?v=b578824f02"></script>
+<script src="../assets/js/i18n/it.js?v=04ce7c76db"></script>
+<script src="../assets/js/main.js?v=6f13bd9a08"></script>
+<!-- BEGIN:3p -->
+<script data-detect-404="true" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+<!-- END:3p -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://eu-techcompass.eu/#organization","name":"EU Tech Compass","url":"https://eu-techcompass.eu/","logo":"https://eu-techcompass.eu/assets/img/og-image.png","slogan":"Choose European Tech","email":"info@eu-techcompass.eu","sameAs":["https://github.com/ProAdmin007/eu-techcompass"]},{"@type":"WebSite","@id":"https://eu-techcompass.eu/#website","url":"https://eu-techcompass.eu/","name":"EU Tech Compass","inLanguage":["en","de","fr","es","it","pl","nl"],"publisher":{"@id":"https://eu-techcompass.eu/#organization"}},{"@type":"WebPage","@id":"https://eu-techcompass.eu/it/guide-cdn-waf-ddos.html#webpage","url":"https://eu-techcompass.eu/it/guide-cdn-waf-ddos.html","name":"Alternative europee a Cloudflare e Akamai","description":"Alternative europee a Cloudflare e Akamai per CDN, WAF e protezione DDoS: rischio di concentrazione, terminazione TLS, caching e come differiscono i fornitori.","inLanguage":"it","isPartOf":{"@id":"https://eu-techcompass.eu/#website"},"publisher":{"@id":"https://eu-techcompass.eu/#organization"},"license":"https://creativecommons.org/licenses/by/4.0/","dateModified":"2026-12-06","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://eu-techcompass.eu/it/"},{"@type":"ListItem","position":2,"name":"Alternative","item":"https://eu-techcompass.eu/it/alternatives.html"},{"@type":"ListItem","position":3,"name":"Alternative europee a Cloudflare e Akamai","item":"https://eu-techcompass.eu/it/guide-cdn-waf-ddos.html"}]},"mainEntity":{"@type":"ItemList","numberOfItems":9,"itemListElement":[{"@type":"ListItem","position":1,"item":{"@type":"Organization","name":"Myra Security","url":"https://www.myrasecurity.com","address":{"@type":"PostalAddress","addressCountry":"DE"},"description":"German provider of cloud-based DDoS protection, web application firewall, CDN and secure DNS, operated from its own infrastructure in Germany and Europe."}},{"@type":"ListItem","position":2,"item":{"@type":"Organization","name":"Link11","url":"https://www.link11.com","address":{"@type":"PostalAddress","addressCountry":"DE"},"description":"German provider of a web application and API protection (WAAP) platform combining WAF, API security, bot management and DDoS protection, plus a secure CDN, operated from its own cloud."}},{"@type":"ListItem","position":3,"item":{"@type":"Organization","name":"bunny.net (BunnyWay)","url":"https://bunny.net","address":{"@type":"PostalAddress","addressCountry":"SI"},"description":"Slovenian edge platform offering a self-service CDN, object storage, video streaming and DNS, with Bunny Shield adding WAF, rate limiting, bot detection and DDoS mitigation."}},{"@type":"ListItem","position":4,"item":{"@type":"Organization","name":"CDN77 (DataCamp)","url":"https://www.cdn77.com","address":{"@type":"PostalAddress","addressCountry":"CZ"},"description":"Czech content delivery network focused on video and high-volume delivery, with 235 points of presence, DDoS protection, signed URLs, media processing and cloud computing."}},{"@type":"ListItem","position":5,"item":{"@type":"Organization","name":"Airlock (Ergon Informatik)","url":"https://www.airlock.com","address":{"@type":"PostalAddress","addressCountry":"CH"},"description":"Airlock is the security product line of Swiss software company Ergon, combining a web application and API firewall with customer identity and access management; an IAM-as-a-Service offering launched in 2026."}},{"@type":"ListItem","position":6,"item":{"@type":"Organization","name":"BunkerWeb (Bunkerity)","url":"https://www.bunkerweb.io","address":{"@type":"PostalAddress","addressCountry":"FR"},"description":"BunkerWeb is an open-source web application firewall built on NGINX (AGPLv3), with bot protection and rate limiting; Bunkerity sells a PRO edition, support and a managed cloud service."}},{"@type":"ListItem","position":7,"item":{"@type":"Organization","name":"OVHcloud","url":"https://www.ovhcloud.com","address":{"@type":"PostalAddress","addressCountry":"FR"},"description":"Operates public cloud, private cloud, bare-metal servers and web hosting from its own data centres, mainly in Europe, with SecNumCloud-qualified offerings for regulated workloads."}},{"@type":"ListItem","position":8,"item":{"@type":"Organization","name":"Leaseweb","url":"https://www.leaseweb.com","address":{"@type":"PostalAddress","addressCountry":"NL"},"description":"Provides dedicated servers, public and private cloud, colocation and CDN services from data centres in Europe, North America and Asia-Pacific."}},{"@type":"ListItem","position":9,"item":{"@type":"Organization","name":"Thales (Cyber & Digital)","url":"https://cpl.thalesgroup.com","address":{"@type":"PostalAddress","addressCountry":"FR"},"description":"French aerospace, defence and digital-security group. Its cybersecurity portfolio includes hardware security modules, data encryption and key management, access management and, through Imperva, application and API security."}}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://eu-techcompass.eu/it/"},{"@type":"ListItem","position":2,"name":"Alternative","item":"https://eu-techcompass.eu/it/alternatives.html"},{"@type":"ListItem","position":3,"name":"Alternative europee a Cloudflare e Akamai","item":"https://eu-techcompass.eu/it/guide-cdn-waf-ddos.html"}]}]}</script>
+</head>
+<body>
+<!-- BEGIN:header -->
+<a class="skip-link" href="#main">Vai al contenuto principale</a>
+<div class="lang-bar">
+  <div class="container">
+    <nav class="lang-switch" aria-label="Lingua"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" class="lang-icon"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><ul><li><a href="../guide-cdn-waf-ddos.html" hreflang="en" lang="en" data-lang="en"><span class="lang-code" aria-hidden="true">EN</span><span class="lang-name">English</span></a></li><li><a href="../de/guide-cdn-waf-ddos.html" hreflang="de" lang="de" data-lang="de"><span class="lang-code" aria-hidden="true">DE</span><span class="lang-name">Deutsch</span></a></li><li><a href="../fr/guide-cdn-waf-ddos.html" hreflang="fr" lang="fr" data-lang="fr"><span class="lang-code" aria-hidden="true">FR</span><span class="lang-name">Français</span></a></li><li><a href="../es/guide-cdn-waf-ddos.html" hreflang="es" lang="es" data-lang="es"><span class="lang-code" aria-hidden="true">ES</span><span class="lang-name">Español</span></a></li><li><a href="../it/guide-cdn-waf-ddos.html" hreflang="it" lang="it" data-lang="it" aria-current="true"><span class="lang-code" aria-hidden="true">IT</span><span class="lang-name">Italiano</span></a></li><li><a href="../pl/guide-cdn-waf-ddos.html" hreflang="pl" lang="pl" data-lang="pl"><span class="lang-code" aria-hidden="true">PL</span><span class="lang-name">Polski</span></a></li><li><a href="../nl/guide-cdn-waf-ddos.html" hreflang="nl" lang="nl" data-lang="nl"><span class="lang-code" aria-hidden="true">NL</span><span class="lang-name">Nederlands</span></a></li></ul></nav>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9" fill="#003399"/><circle cx="32.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="32.50" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="7.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="13.75" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="7.50" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="13.75" r="1.9" fill="#FFCC00"/><path d="M20 12.5l6 2.4v4.6c0 4-2.6 6.9-6 8-3.4-1.1-6-4-6-8v-4.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg><span>EU Tech Compass<small>Choose European Tech</small></span></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-icon" aria-hidden="true"></span>Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Principale">
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="why-europe.html">Perché l’Europa</a></li>
+        <li><a href="cybersecurity.html">Cybersicurezza</a></li>
+        <li><a href="alternatives.html">Alternative</a></li>
+        <li><a href="procurement.html">Acquisti</a></li>
+        <li><a href="sovereignty.html">Test di sovranità</a></li>
+        <li><a href="sources.html">Fonti</a></li>
+        <li><a href="about.html">Chi siamo</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<!-- END:header -->
+
+<main id="main">
+  <section class="page-hero" aria-labelledby="page-title">
+    <div class="container">
+      <p class="eyebrow"><a href="alternatives.html#guides">Guide</a></p>
+      <h1 id="page-title">Alternative europee a Cloudflare e Akamai</h1>
+      <p class="lead">CDN, web application firewall e protezione DDoS si trovano davanti ai vostri siti web e vedono ogni richiesta. Questa guida spiega perché questa posizione è importante, che cosa confrontare, compresi WAF e caching, e in che cosa differiscono i fornitori europei.</p>
+      <ul class="toc" aria-label="In questa pagina">
+        <li><a href="#why">Perché è importante</a></li>
+        <li><a href="#compare">Che cosa confrontare</a></li>
+        <li><a href="#options">Opzioni europee</a></li>
+        <li><a href="#switching">Come effettuare il passaggio</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="why" aria-labelledby="why-title">
+    <div class="container narrow">
+      <h2 id="why-title">Perché questa scelta è importante</h2>
+<p>Content delivery network, web application firewall (WAF) e protezione DDoS gestiscono ogni richiesta prima che raggiunga i vostri server. Il mercato è molto concentrato: nel dicembre 2026 W3Techs ha rilevato Cloudflare come reverse proxy per il 30,8% di tutti i siti web che analizza, ovvero l’86,8% di quelli il cui reverse proxy è noto.<a class="cite" href="sources.html#src-w3techs-reverse-proxy" aria-label="Fonte 1">1</a> La concentrazione trasforma il guasto di un singolo fornitore in un disservizio diffuso. Il 18 novembre 2025 una modifica dei permessi di un database ha fatto raddoppiare le dimensioni di un file di configurazione di Bot Management, e la rete di Cloudflare non è riuscita a instradare il traffico principale dalle 11:20 UTC fino al pieno ripristino alle 17:06; Cloudflare lo ha definito il suo peggior disservizio dal 2019.<a class="cite" href="sources.html#src-cloudflare-outage-2025-11-18" aria-label="Fonte 2">2</a> Il 5 dicembre 2025 una modifica al modo in cui il suo WAF analizza le richieste ha causato circa 25 minuti di errori per circa il 28% del traffico HTTP servito da Cloudflare.<a class="cite" href="sources.html#src-cloudflare-outage-2025-12-05" aria-label="Fonte 3">3</a> Nel luglio 2021 un aggiornamento di configurazione ha interrotto fino a un’ora i siti sulla rete edge di Akamai.<a class="cite" href="sources.html#src-akamai-outage-2021-07-22" aria-label="Fonte 4">4</a> Nessuno di questi incidenti è stato un attacco.</p><p>La posizione significa anche visibilità. Per mettere in cache i contenuti e ispezionare le richieste, un reverse proxy di norma termina il TLS: detiene i certificati dei vostri domini e vede il traffico decifrato, compresi login, contenuti dei moduli e payload delle API. Un fornitore soggetto al diritto statunitense può essere obbligato a divulgare i dati in suo possesso, custodia o controllo, indipendentemente da dove siano conservati.<a class="cite" href="sources.html#src-us-18-usc-2713" aria-label="Fonte 5">5</a> Chiedete a ogni fornitore dove il traffico viene decifrato e dove sono conservati i log.</p><p>La normativa va nella stessa direzione. La NIS2 elenca i fornitori di content delivery network tra le infrastrutture digitali nell’allegato I e impone ai soggetti essenziali e importanti di gestire la continuità operativa e la sicurezza della catena di approvvigionamento (art. 21, paragrafo 2, lettere c) e d)).<a class="cite" href="sources.html#src-nis2-directive" aria-label="Fonte 6">6</a> In Germania il BSI pubblica un elenco di fornitori qualificati di mitigazione DDoS, selezionati in base a criteri pubblici, aggiornato da ultimo il 15 maggio 2026.<a class="cite" href="sources.html#src-bsi-ddos-mitigation-providers" aria-label="Fonte 7">7</a></p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="compare" aria-labelledby="compare-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="compare-title">Che cosa confrontare</h2>
+        <p class="lead">La sovranità è un criterio tra gli altri. Sicurezza, funzionalità, costi e assistenza restano decisivi per stabilire se un prodotto è adatto.</p>
+      </div>
+      <div class="grid grid-3">
+        <div class="card"><h3>Copertura e capacità</h3><p>Dove si trovano i punti di presenza e i centri di scrubbing, quanto traffico di attacco la rete è in grado di assorbire e se è forte dove si trovano i vostri utenti.</p></div>
+        <div class="card"><h3>Profondità del WAF</h3><p>Regole gestite per la OWASP Top 10, regole personalizzate, protezione delle API, gestione dei bot e una modalità di solo logging, per calibrare le regole prima che blocchino.</p></div>
+        <div class="card"><h3>Caching</h3><p>Gestione del cache-control, velocità di purge, origin shielding e logica edge. Il transparent caching, in cui gli operatori di rete mettono in cache i contenuti più richiesti senza coinvolgere il proprietario del sito, è un prodotto distinto per gli ISP; alla maggior parte delle organizzazioni serve una CDN di tipo reverse proxy.</p></div>
+        <div class="card"><h3>TLS e giurisdizione</h3><p>Dove viene terminato il TLS e dove sono conservati i log, se le chiavi private possono restare presso di voi e con quale entità giuridica stipulate il contratto.</p></div>
+        <div class="card"><h3>Always-on o on demand</h3><p>Proxy permanente, oppure traffico deviato tramite DNS o BGP solo durante un attacco? Verificate i tempi di mitigazione e la protezione oltre ai siti web.</p></div>
+        <div class="card"><h3>Resilienza e uscita</h3><p>Mantenete il DNS sotto il vostro controllo e sappiate come aggirare il fornitore, o passare a una seconda CDN, quando è il fornitore stesso a guastarsi.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="options" aria-labelledby="options-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="options-title">Opzioni europee a confronto</h2>
+        <p class="lead">Una selezione dalla banca dati. Ogni nome rimanda al profilo completo con assetto proprietario e fonti.</p>
+      </div>
+<!-- BEGIN:guide-companies -->
+<div class="table-wrap">
+  <table class="guide-table">
+    <caption class="visually-hidden">Opzioni europee a confronto: paese, tipo di proprietà, prodotti principali e modalità di installazione</caption>
+    <thead><tr><th scope="col">Azienda</th><th scope="col">Paese</th><th scope="col">Tipo di proprietà</th><th scope="col">Prodotti principali</th><th scope="col">Open source</th><th scope="col">On-premises</th><th scope="col">Cloud</th></tr></thead>
+    <tbody>
+      <tr><th scope="row"><a href="alternatives.html#c-myra-security">Myra Security</a></th><td>Germania</td><td><span class="class-badge class-eu-hq">Sede nell’UE/SEE</span></td><td lang="en">Myra DDoS Protection; Myra Web Application Firewall; Myra CDN</td><td>No</td><td>No</td><td>Sì</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-link11">Link11</a></th><td>Germania</td><td><span class="class-badge class-eu-hq">Sede nell’UE/SEE</span></td><td lang="en">Link11 WAAP (WAF, API security, bot management); Link11 DDoS Protection; Link11 Secure CDN</td><td>No</td><td>No</td><td>Sì</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-bunny-net">bunny.net (BunnyWay)</a></th><td>Slovenia</td><td><span class="class-badge class-eu-hq">Sede nell’UE/SEE</span></td><td lang="en">bunny CDN; Bunny Shield (WAF, DDoS, bot detection); Edge Storage</td><td>No</td><td>No</td><td>Sì</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-cdn77">CDN77 (DataCamp)</a></th><td>Repubblica Ceca</td><td><span class="class-badge class-eu-hq">Sede nell’UE/SEE</span></td><td lang="en">CDN77 Content Delivery; Video streaming and on-the-fly encoding; DDoS protection</td><td>No</td><td>No</td><td>Sì</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-airlock-ergon">Airlock (Ergon Informatik)</a></th><td>Svizzera</td><td><span class="class-badge class-european-hq">Sede in Europa (extra-UE)</span></td><td lang="en">Airlock Gateway (WAF); Airlock IAM; Airlock Microgateway</td><td>No</td><td>Sì</td><td>Opzionale</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-bunkerweb-bunkerity">BunkerWeb (Bunkerity)</a></th><td>Francia</td><td><span class="class-badge class-eu-hq">Sede nell’UE/SEE</span></td><td lang="en">BunkerWeb (community, AGPLv3); BunkerWeb PRO; BunkerWeb Cloud</td><td>In parte</td><td>Sì</td><td>Opzionale</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-ovhcloud">OVHcloud</a></th><td>Francia</td><td><span class="class-badge class-eu-hq">Sede nell’UE/SEE</span></td><td lang="en">Anti-DDoS (included with all services); Bare Metal servers; Public Cloud</td><td>No</td><td>No</td><td>Sì</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-leaseweb">Leaseweb</a></th><td>Paesi Bassi</td><td><span class="class-badge class-european-subsidiary">Parte di un gruppo europeo</span></td><td lang="en">CDN; DDoS IP Protection; Dedicated servers</td><td>No</td><td>No</td><td>Sì</td></tr>
+      <tr><th scope="row"><a href="alternatives.html#c-thales-cybersecurity">Thales (Cyber &amp; Digital)</a></th><td>Francia</td><td><span class="class-badge class-eu-hq">Sede nell’UE/SEE</span></td><td lang="en">Imperva Application Security (WAF, API, bot protection); Imperva DDoS Protection</td><td>No</td><td>Sì</td><td>Opzionale</td></tr>
+    </tbody>
+  </table>
+</div>
+<p class="note">Generato dalla <a href="alternatives.html">banca dati delle alternative europee</a>. Selezionate il nome di un’azienda per il profilo completo con assetto proprietario e fonti. L’inclusione non costituisce una raccomandazione: verificate sempre in autonomia l’assetto proprietario attuale e l’idoneità.</p>
+<!-- END:guide-companies -->
+      <div class="narrow mt-2">
+        <h3 id="differences">In che cosa differiscono le opzioni</h3>
+<p><strong>Piattaforme di sicurezza integrate.</strong> <a href="alternatives.html#c-myra-security">Myra Security</a> (Germania) unisce protezione DDoS, WAF, CDN e DNS, gestiti dalla propria infrastruttura in Germania e in Europa. <a href="alternatives.html#c-link11">Link11</a> (Germania) offre una piattaforma WAAP con WAF, sicurezza delle API, gestione dei bot e protezione DDoS, dopo aver riunito nel 2025 le aziende acquisite DOSarrest e Reblaze in un unico marchio. Entrambe sono molto più piccole delle piattaforme statunitensi: se i vostri utenti sono distribuiti nel mondo, verificate la copertura di rete fuori dall’Europa.</p><p><strong>Content delivery network.</strong> <a href="alternatives.html#c-bunny-net">bunny.net</a> (Slovenia) è una CDN self-service con storage, video e DNS; il suo componente aggiuntivo Bunny Shield fornisce WAF, rate limiting, rilevamento dei bot e mitigazione DDoS. <a href="alternatives.html#c-cdn77">CDN77</a> (Repubblica Ceca) gestisce una grande rete orientata al video e alla distribuzione di grandi volumi, con protezione DDoS e URL firmati ma senza un WAF dichiarato; i contratti con i clienti sono stipulati con la sua società britannica DataCamp Limited.</p><p><strong>Hosting con protezione integrata.</strong> <a href="alternatives.html#c-ovhcloud">OVHcloud</a> (Francia) include una protezione anti-DDoS a livello di rete in ogni prodotto, e <a href="alternatives.html#c-leaseweb">Leaseweb</a> (Paesi Bassi) offre una CDN e la protezione DDoS degli indirizzi IP insieme al suo hosting. Sono rilevanti soprattutto se i vostri server sono già ospitati lì.</p><p><strong>WAF gestiti in proprio.</strong> <a href="alternatives.html#c-airlock-ergon">Airlock</a> (Svizzera) fornisce un WAF e un API gateway per uso on-premises o in cloud, abbinati alla gestione delle identità. <a href="alternatives.html#c-bunkerweb-bunkerity">BunkerWeb</a> (Francia) è un WAF open source basato su NGINX, con edizioni PRO e cloud a pagamento di Bunkerity. Un WAF gestito in proprio mantiene in casa le chiavi e il traffico decifrato, ma da solo non può assorbire grandi attacchi volumetrici: abbinatelo quindi a una protezione DDoS di rete.</p><p><strong>Gruppo europeo, prodotto sviluppato negli Stati Uniti.</strong> <a href="alternatives.html#c-thales-cybersecurity">Thales</a> (Francia) vende le soluzioni di Imperva per la sicurezza delle applicazioni e la protezione da bot e DDoS. Imperva è un’azienda con sede negli Stati Uniti acquisita da Thales nel dicembre 2023: chiedete quindi dove viene gestito il servizio e con quale entità stipulate il contratto.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="switching" aria-labelledby="switching-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="switching-title">Come effettuare il passaggio: un percorso pratico</h2>
+        <p class="lead">Sfruttate i momenti naturali, come i nuovi acquisti e i rinnovi contrattuali. Evitate di sostituire sistemi funzionanti senza un valido motivo.</p>
+      </div>
+      <div class="dep-map dep-map-3">
+        <div class="dep-step"><strong>Mappate ciò che si trova all’edge</strong><span>Elencate domini, record DNS, certificati, regole WAF e per i bot, redirect e funzioni edge.</span></div>
+        <div class="dep-step"><strong>Separate le esigenze</strong><span>CDN, WAF e protezione DDoS non devono per forza provenire da un unico fornitore; una CDN più un WAF gestito in proprio, oppure la protezione DDoS dell’hosting più una CDN, possono bastare.</span></div>
+        <div class="dep-step"><strong>Calibrate il WAF prima di bloccare</strong><span>Ricostruite le regole invece di copiarle, eseguitele in modalità di solo logging e correggete prima i falsi positivi.</span></div>
+        <div class="dep-step"><strong>Tenete il DNS nelle vostre mani</strong><span>Gestite il DNS autoritativo in modo indipendente o con un fornitore secondario, e abbassate i TTL con largo anticipo rispetto al passaggio.</span></div>
+        <div class="dep-step"><strong>Spostate un hostname alla volta</strong><span>Iniziate con le risorse statiche o con un sito a basso rischio e confrontate cache hit ratio, latenza e tassi di errore prima di spostare altro.</span></div>
+        <div class="dep-step"><strong>Pianificate l’aggiramento</strong><span>Documentate e testate come instradare il traffico aggirando il fornitore durante un suo disservizio, e concordate un runbook DDoS.</span></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="next" aria-labelledby="next-title">
+    <div class="container">
+      <div class="callout">
+        <span class="callout-title" id="next-title">Prima di decidere</span>
+        <p>Usate la <a href="sovereignty.html">valutazione della sovranità</a> per capire quanto peso merita la sovranità per questo sistema, e la <a href="procurement.html#checklist">checklist per gli acquisti</a> per porre ai fornitori le domande giuste su proprietà, giurisdizione, operatività e uscita.</p>
+      </div>
+      <h2 class="mt-2" id="more-guides">Altre guide</h2>
+<!-- BEGIN:guide-more -->
+<div class="grid grid-3">
+<a class="card card-accent" href="guide-mobile-device-management.html"><h3>Alternative europee a Intune e Jamf</h3><p class="text-muted">Mobile device management e mobile threat defence: suite UEM, MDM orientati al mobile e componenti di sicurezza.</p></a>
+<a class="card card-accent" href="guide-microsoft-365.html"><h3>Alternative europee a Microsoft 365</h3><p class="text-muted">Ufficio, email, file e chat: suite integrate, componenti in self-hosting e workplace in hosting.</p></a>
+<a class="card card-accent" href="guide-teams-slack.html"><h3>Alternative europee a Teams e Slack</h3><p class="text-muted">Chat di team, messaggistica sicura e videoconferenze, dagli standard aperti al video in self-hosting.</p></a>
+<a class="card card-accent" href="guide-cloud-aws-azure.html"><h3>Alternative europee ad AWS e Azure</h3><p class="text-muted">Cloud pubblico, cloud sovrano per dati regolamentati, calcolo per sviluppatori e storage S3.</p></a>
+<a class="card card-accent" href="guide-endpoint-security.html"><h3>Alternative europee a CrowdStrike</h3><p class="text-muted">Protezione degli endpoint, EDR/XDR e rilevamento gestito da fornitori europei.</p></a>
+<a class="card card-accent" href="guide-firewalls.html"><h3>Alternative europee a Fortinet e Palo Alto</h3><p class="text-muted">Firewall di nuova generazione, open source, ad alta affidabilità e industriali di fornitori europei.</p></a>
+<a class="card card-accent" href="guide-siem-soc.html"><h3>Alternative europee a Splunk e Sentinel</h3><p class="text-muted">SIEM, network detection e servizi SOC gestiti che mantengono i dati di sicurezza in Europa.</p></a>
+<a class="card card-accent" href="guide-identity-pam.html"><h3>Alternative europee a Okta e CyberArk</h3><p class="text-muted">Directory, identità dei clienti, gestione degli accessi privilegiati e chiavi di sicurezza hardware.</p></a>
+<a class="card card-accent" href="guide-vpn-remote-access.html"><h3>VPN, ZTNA e accesso remoto: soluzioni europee</h3><p class="text-muted">VPN di accesso remoto, accesso zero trust, manutenzione remota OT e strumenti di assistenza remota.</p></a>
+<a class="card card-accent" href="guide-email.html"><h3>Alternative europee a Outlook e Gmail</h3><p class="text-muted">Email aziendale in hosting, posta cifrata, server compatibili con Exchange e sicurezza dell’email.</p></a>
+<a class="card card-accent" href="guide-vmware.html"><h3>Alternative europee a VMware vSphere</h3><p class="text-muted">Hypervisor open source, cloud privato e piattaforme Kubernetes per il vostro data center.</p></a>
+<a class="card card-accent" href="guide-backup.html"><h3>Alternative europee per backup e ripristino</h3><p class="text-muted">Software di backup e storage S3 da cui ripristinare senza il cloud o il server delle licenze di un fornitore.</p></a>
+</div>
+<!-- END:guide-more -->
+    </div>
+  </section>
+</main>
+
+<!-- BEGIN:footer -->
+<div class="page-meta"><div class="container"><p>Ultimo aggiornamento: <time datetime="2026-12-06">6 dicembre 2026</time><span aria-hidden="true"> · </span><a href="updates.html">Novità</a></p></div></div>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9" fill="#003399"/><circle cx="32.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="32.50" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="7.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="13.75" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="7.50" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="13.75" r="1.9" fill="#FFCC00"/><path d="M20 12.5l6 2.4v4.6c0 4-2.6 6.9-6 8-3.4-1.1-6-4-6-8v-4.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>EU Tech Compass</p>
+        <p>Una risorsa informativa indipendente sull’approvvigionamento europeo di IT e cybersicurezza e sulla sovranità digitale, finanziata da pubblicità e donazioni.</p>
+        <p>Non affiliata alle istituzioni dell’Unione europea né ad alcuna delle aziende elencate.</p>
+      </div>
+      <div>
+        <h2>Esplora</h2>
+        <ul>
+          <li><a href="why-europe.html">Perché l’Europa</a></li>
+          <li><a href="cybersecurity.html">Cybersicurezza</a></li>
+          <li><a href="cybersecurity.html#critical-infrastructure">OT e infrastrutture critiche</a></li>
+          <li><a href="alternatives.html">Alternative europee</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Strumenti</h2>
+        <ul>
+          <li><a href="procurement.html#checklist">Checklist per gli acquisti</a></li>
+          <li><a href="sovereignty.html">Valutazione della sovranità</a></li>
+          <li><a href="firewall-example.html">Esempio pratico: dove va il budget per la sicurezza</a></li>
+          <li><a href="why-europe.html#myths">Argomenti ricorrenti</a></li>
+          <li><a href="procurement.html#regulation">Politiche e regolamentazione</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Questo sito</h2>
+        <ul>
+          <li><a href="about.html">Chi siamo e metodologia</a></li>
+          <li><a href="sources.html">Fonti</a></li>
+          <li><a href="updates.html">Novità</a></li>
+          <li><a href="about.html#corrections">Segnala una correzione</a></li>
+          <li><a href="about.html#privacy">Privacy e cookie</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Testi con licenza CC BY 4.0 · Codice con licenza MIT</p>
+      <p>Solo a scopo informativo: non costituisce consulenza legale né in materia di appalti.</p>
+      <p>Tradotto dall’inglese. In caso di dubbio, fa fede la versione inglese.</p>
+    </div>
+    <p class="footer-support"><a class="kofi-link" href="https://ko-fi.com/proadmin007"><span aria-hidden="true">☕</span> Sostenete questo sito su Ko-fi</a></p>
+  </div>
+</footer>
+<!-- END:footer -->
+</body>
+</html>
