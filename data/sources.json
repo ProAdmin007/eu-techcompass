@@ -1595,6 +1595,600 @@
         "Sovereignty"
       ],
       "summary": "Cohere (Canada) and Aleph Alpha (Germany) signed a definitive business combination agreement; the combined company will operate as Cohere with headquarters in Berlin and Toronto, subject to final regulatory approval."
+    },
+    {
+      "id": "fcc-covered-list-foreign-routers-2026",
+      "title": "Public Notice DA 26-278: Public Safety and Homeland Security Bureau adds foreign-produced routers to the Covered List",
+      "organisation": "US Federal Communications Commission",
+      "url": "https://docs.fcc.gov/public/attachments/DA-26-278A1.txt",
+      "published": "2026-03-23",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Cybersecurity",
+        "Critical infrastructure",
+        "Jurisdiction"
+      ],
+      "summary": "Adds 'routers produced in a foreign country, except routers which have been granted a Conditional Approval by DoW or DHS' to the FCC Covered List, based on a White House-convened National Security Determination citing Volt, Flax and Salt Typhoon; applies by place of production regardless of the producer's nationality, so it also affects European-made routers sold in the US."
+    },
+    {
+      "id": "dod-1260h-list-2025",
+      "title": "Notice of Availability of Designation of Chinese Military Companies (Section 1260H list)",
+      "organisation": "US Department of Defense (Federal Register)",
+      "url": "https://www.govinfo.gov/content/pkg/FR-2025-01-07/html/2025-00070.htm",
+      "published": "2025-01-07",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Cybersecurity",
+        "Jurisdiction"
+      ],
+      "summary": "Lists Quectel Wireless Solutions Co., Ltd., the largest cellular IoT module maker, among entities designated as 'Chinese military companies'; Quectel denies military ties."
+    },
+    {
+      "id": "fbi-flax-typhoon-botnet-2024",
+      "title": "People's Republic of China-Linked Actors Compromise Routers and IoT Devices for Botnet Operations (JCSA-20240918-001)",
+      "organisation": "FBI, Cyber National Mission Force and NSA",
+      "url": "https://www.ic3.gov/CSA/2024/240918.pdf",
+      "published": "2024-09-18",
+      "accessed": "2026-12-11",
+      "type": "Official guidance",
+      "topics": [
+        "Cybersecurity",
+        "Critical infrastructure"
+      ],
+      "summary": "Joint advisory: a PRC-based company (Integrity Tech) controlled a botnet of over 260,000 compromised SOHO routers, firewalls, NAS and IoT devices (June 2024), with victims in Europe among other regions; many devices were still vendor-supported. Shows that router security risk is not limited to Chinese-made devices."
+    },
+    {
+      "id": "bsi-tr-03148",
+      "title": "BSI TR-03148: Secure Broadband Router",
+      "organisation": "German Federal Office for Information Security (BSI)",
+      "url": "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Standards-und-Zertifizierung/Technische-Richtlinien/TR-nach-Thema-sortiert/tr03148/tr-03148.html",
+      "published": null,
+      "accessed": "2026-12-11",
+      "type": "Official guidance",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "summary": "German technical guideline with minimum security requirements for consumer/SOHO broadband routers and a test specification; basis for the BSI IT security label for routers."
+    },
+    {
+      "id": "de-bundestag-huawei-zte-5g-2026",
+      "title": "Ausschluss kritischer Komponenten von Huawei und ZTE (hib 267/2026)",
+      "organisation": "German Bundestag (Parliament news service)",
+      "url": "https://www.bundestag.de/presse/hib/kurzmeldungen-1161490",
+      "published": "2026-04-01",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Cybersecurity",
+        "Critical infrastructure",
+        "Sovereignty"
+      ],
+      "summary": "Government answer: public-law contracts with Telekom, Vodafone and Telefonica require no critical Huawei/ZTE components in 5G core networks by end-2026 and replacement of critical Huawei/ZTE network-management functions in access and transport networks by end-2029."
+    },
+    {
+      "id": "nl-kamervragen-chinese-netwerkapparatuur-2024",
+      "title": "Antwoord op Kamervragen over 'Veiligheidsregio gebruikte jarenlang Chinese apparatuur ondanks spionagerisico's' (Aanhangsel 2023-2024, nr. 1233)",
+      "organisation": "Dutch Minister of Justice and Security (Tweede Kamer)",
+      "url": "https://zoek.officielebekendmakingen.nl/ah-tk-20232024-1233.pdf",
+      "published": "2024-03-13",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Cybersecurity",
+        "Procurement",
+        "Critical infrastructure"
+      ],
+      "summary": "Dutch government: using hardware from countries with an offensive cyber programme against the Netherlands can add risk but is 'not by definition' risky; the role of routers and switches in the network and whether the supplier's home country obliges cooperation with its government are relevant; national-security risks must be assessed in every procurement (Rajkowski motions policy)."
+    },
+    {
+      "id": "safenet-launch-2026",
+      "title": "Europe Needs Digital Independence in Networks and Routers: SAFENet Launches",
+      "organisation": "SAFENet (devolo, FRITZ!, LANCOM, TDT) via news aktuell",
+      "url": "https://www.presseportal.de/pm/58562/6294203",
+      "published": "2026-06-15",
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Sovereignty",
+        "Procurement",
+        "Cybersecurity"
+      ],
+      "summary": "Industry alliance of European router makers asks for supply-chain transparency, trustworthy public procurement and an EU 'Router and Network Technology Security Toolbox' modelled on the 5G Toolbox; cites an Innovate Europe Foundation study claiming Chinese manufacturers control just under 40% of the router market (industry claim, methodology not published)."
+    },
+    {
+      "id": "fcc-router-fact-sheet-2026",
+      "title": "FACT SHEET: FCC Updates Covered List to Include Foreign-Made Consumer Routers, Prohibiting Approval of New Models",
+      "organisation": "US Federal Communications Commission",
+      "url": "https://docs.fcc.gov/public/attachments/DOC-420034A1.txt",
+      "published": "2026-03-23",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Cybersecurity",
+        "Critical infrastructure"
+      ],
+      "summary": "States that the Covered List update does not affect consumers' continued use of routers they already have, nor prevent retailers from selling, importing or marketing previously approved router models."
+    },
+    {
+      "id": "inseego-nokia-fwa-2026",
+      "title": "Inseego Completes Acquisition of Nokia's Fixed Wireless Access Business",
+      "organisation": "Inseego Corp.",
+      "url": "https://inseego.com/company/press-releases/inseego-completes-acquisition-nokias-fixed-wireless-access/",
+      "published": "2026-10-01",
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Sovereignty",
+        "Economy"
+      ],
+      "summary": "Inseego (United States, Nasdaq: INSG) completed its acquisition of Nokia's fixed wireless access CPE business, first announced on 30 April 2026; Nokia received Inseego shares (about 11%) and warrants."
+    },
+    {
+      "id": "advent-u-blox-2025",
+      "title": "Advent completes acquisition of u-blox",
+      "organisation": "Advent International",
+      "url": "https://adventinternational.com/news/advent-completes-acquisition-of-u-blox",
+      "published": "2025-11-26",
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Sovereignty",
+        "Economy"
+      ],
+      "summary": "Advent International (United States) completed its public tender offer for Swiss positioning and wireless module maker u-blox, taking the company private."
+    },
+    {
+      "id": "eipc-2026-market-data",
+      "title": "EIPC Winter Conference 2026 Review: The Keynote Sessions",
+      "organisation": "I-Connect007 (report on the EIPC Winter Conference; data presented by Dieter Weiss)",
+      "url": "https://iconnect007.com/article/148759/eipc-winter-conference-2026-review-the-keynote-sessions/148756/ein",
+      "published": "2026-02-11",
+      "accessed": "2026-12-11",
+      "type": "News",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "2025 estimates of world PCB market share: China 60%, Korea 11.4%, Taiwan 9.9%, North America 3.9%, Europe 1.97% (USD 1.891 billion)."
+    },
+    {
+      "id": "pcim-european-pcb-crisis-2024",
+      "title": "What's driving the European PCB industry crisis?",
+      "organisation": "PCIM News (Mesago Messe Frankfurt)",
+      "url": "https://news.pcim.mesago.com/european-pcb-industry-crisis-a-bb7293096ca632378b998846d6e9f9ac/",
+      "published": "2024-10-30",
+      "accessed": "2026-12-11",
+      "type": "News",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Europe's share of global PCB production fell from 16% in 2000 to 2.3% in 2022; Asia produces about 90% of PCBs; the number of European PCB makers fell from 555 to fewer than 180."
+    },
+    {
+      "id": "ipc-securing-eu-electronics-2024",
+      "title": "Sharp Decline in European Electronics Manufacturing Jeopardizes Strategic EU Priorities (IPC report 'Securing Europe's Electronics Ecosystem')",
+      "organisation": "IPC (Global Electronics Association)",
+      "url": "https://www.electronics.org/news-release/sharp-decline-european-electronics-manufacturing-jeopardizes-strategic-eu-priorities",
+      "published": "2024-06-10",
+      "accessed": "2026-12-11",
+      "type": "Report",
+      "topics": [
+        "Economy",
+        "Sovereignty"
+      ],
+      "summary": "Despite the adoption of the European Chips Act, IPC projects the EU's share of global PCB production to fall to 1.7% by 2035, with European PCB output meeting only 11% of European demand (down from 17.5%); calls for revitalising electronics manufacturing 'beyond chips'."
+    },
+    {
+      "id": "ipc-defence-electronics-2025",
+      "title": "European Defence Industry Faces Critical Need for Electronics Made in Europe (report 'Securing the Electronics Value Chain')",
+      "organisation": "IPC with DECISION Etudes & Conseil",
+      "url": "https://www.electronics.org/news-release/european-defence-industry-faces-critical-need-electronics-made-europe-according-new-0",
+      "published": "2025-03-17",
+      "accessed": "2026-12-11",
+      "type": "Report",
+      "topics": [
+        "Economy",
+        "Critical infrastructure"
+      ],
+      "summary": "Just 6% of global defence-related PCBs are produced in Europe; Europe's share of global electronics production fell to 11.6% in 2023."
+    },
+    {
+      "id": "wurth-schopfheim-closure-2024",
+      "title": "Würth Elektronik schließt Werk in Schopfheim",
+      "organisation": "Stuttgarter Zeitung",
+      "url": "https://www.stuttgarter-zeitung.de/wirtschaft/tochter-des-handelskonzerns-wuerth-wuerth-elektronik-schliesst-werk-in-schopfheim-79132997.html",
+      "published": "2024-10-07",
+      "accessed": "2026-12-11",
+      "type": "News",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Würth Elektronik announced the end of PCB production at its Schopfheim plant (more than 300 jobs), citing falling orders and orders moving to China among other reasons."
+    },
+    {
+      "id": "evertiq-unimicron-germany-liquidation-2026",
+      "title": "Unimicron Germany enters voluntary liquidation",
+      "organisation": "Evertiq",
+      "url": "https://evertiq.com/news/2026-11-03-unimicron-germany-enters-voluntary-liquidation",
+      "published": "2026-11-03",
+      "accessed": "2026-12-11",
+      "type": "News",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Taiwanese-owned Unimicron Germany (Geldern) was dissolved on 1 November 2026; production will be wound down and end in the first half of 2027."
+    },
+    {
+      "id": "evertiq-precoplat-capacity-2026",
+      "title": "German PCB maker warns of shrinking European capacity",
+      "organisation": "Evertiq",
+      "url": "https://evertiq.com/news/2026-11-20-german-pcb-maker-warns-of-shrinking-european-capacity",
+      "published": "2026-11-20",
+      "accessed": "2026-12-11",
+      "type": "News",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Precoplat cites the Unimicron Geldern closure and the November 2026 Kubatronik insolvency as further losses of European PCB capacity."
+    },
+    {
+      "id": "ats-worldwide",
+      "title": "AT&S Worldwide",
+      "organisation": "AT&S Austria Technologie & Systemtechnik AG",
+      "url": "https://ats.net/en/company/ats-worldwide/",
+      "published": null,
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Lists six production sites with staff numbers: Leoben (2,177) and Fehring (433) in Austria; Chongqing (4,971) and Shanghai (3,488) in China; Nanjangud (1,146) in India; Kulim (3,101) in Malaysia. About 83% of site staff are in Asia (EU Tech Compass calculation)."
+    },
+    {
+      "id": "schweizer-agm-2026",
+      "title": "Schweizer Highlights Strategic Progress and Financial Stabilization at AGM",
+      "organisation": "I-Connect007",
+      "url": "https://iconnect007.com/article/151028/schweizer-highlights-strategic-progress-and-financial-stabilization-at-agm/151025/pcb",
+      "published": "2026-08-03",
+      "accessed": "2026-12-11",
+      "type": "News",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Schweizer Electronic's 2025 consolidated revenue was EUR 173.1 million, of which EUR 117.2 million came from trading business with strategic partners."
+    },
+    {
+      "id": "evertiq-wus-schweizer-2017",
+      "title": "Strategic Partner WUS increases stake into Schweizer",
+      "organisation": "Evertiq",
+      "url": "https://evertiq.com/news/41408",
+      "published": "2017-04-14",
+      "accessed": "2026-12-11",
+      "type": "News",
+      "topics": [
+        "Economy",
+        "Jurisdiction"
+      ],
+      "summary": "WUS Printed Circuit (Kunshan) raised its stake in Schweizer Electronic AG to 19.74% and WUS Printed Circuit Co. (Taiwan) acquired 10.16%, subject to antitrust approval."
+    },
+    {
+      "id": "wurth-pcb-portfolio",
+      "title": "Leiterplatten: Technologie- und Serviceportfolio",
+      "organisation": "Würth Elektronik",
+      "url": "https://www.we-online.com/de/produkte/leiterplatten/technologie-und-serviceportfo",
+      "published": null,
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Würth Elektronik makes PCBs in Germany and sources large, price-sensitive series through its Asia Production team and a network of partners with more than 20 certified production sites (page still lists Schopfheim, where PCB production has ended)."
+    },
+    {
+      "id": "ncab-sourcing",
+      "title": "Sourcing",
+      "organisation": "NCAB Group",
+      "url": "https://www.ncabgroup.com/sourcing/",
+      "published": null,
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "NCAB states that it does not own any factories; its PCBs come from partner factories in China, Taiwan, South Korea, Southeast Asia, North America and Europe."
+    },
+    {
+      "id": "usi-asteelflash-2020",
+      "title": "ASE Technology Holding's Subsidiary USI Shanghai Acquires Asteelflash",
+      "organisation": "I-Connect007",
+      "url": "https://iconnect007.com/article/125489/ase-technology-holdings-subsidiary-usi-shanghai-acquires-asteelflash/125492/pcb",
+      "published": "2020-12-03",
+      "accessed": "2026-12-11",
+      "type": "News",
+      "topics": [
+        "Economy",
+        "Jurisdiction"
+      ],
+      "summary": "Universal Scientific Industrial (Shanghai), a subsidiary of ASE Technology Holding (Taiwan), completed the acquisition of the French EMS group Asteelflash."
+    },
+    {
+      "id": "bain-somacis-2024",
+      "title": "Bain Capital to acquire Somacis",
+      "organisation": "Bain Capital",
+      "url": "https://baincapital.com/news/bain-capital-acquire-somacis",
+      "published": "2024-08-07",
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy",
+        "Jurisdiction"
+      ],
+      "summary": "Bain Capital (United States) agreed to acquire a controlling stake in the Italian PCB manufacturer Somacis from Chequers Capital."
+    },
+    {
+      "id": "clearstream-katek-squeeze-out-2026",
+      "title": "KATEK SE: squeeze-out (registered shares announcement)",
+      "organisation": "Clearstream",
+      "url": "https://www.clearstream.com/clearstream-en/res-library/settlement/registered-shares-announcements/rs26012-5019954",
+      "published": "2026",
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Gives 25 March 2026 as the effective and compensation-payment date of the squeeze-out of KATEK SE minority shareholders in favour of Kontron Acquisition GmbH."
+    },
+    {
+      "id": "kontron-ennoconn-2026",
+      "title": "Kontron AG: All conditions of the mandatory tender offer of Ennoconn Corporation are met",
+      "organisation": "Kontron AG (EQS release via OTS)",
+      "url": "https://www.ots.at/presseaussendung/EQS_20260810_EQS0012/eqs-news-kontron-ag-all-conditions-of-the-mandatory-tender-offer-of-ennoconn-corporation-are-met-settlement-will-take-place-shortly",
+      "published": "2026-08-10",
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy",
+        "Jurisdiction"
+      ],
+      "summary": "Ennoconn (Taiwan) holds 48.36% of the shares in Kontron AG after its mandatory offer and will not hold a majority of the voting rights."
+    },
+    {
+      "id": "ttm-stg-ilfa-2026",
+      "title": "TTM Technologies, Inc. to acquire privately held Swiss Technology Group and ILFA",
+      "organisation": "TTM Technologies",
+      "url": "https://investors.ttm.com/news-events/press-releases/detail/406/ttm-technologies-inc-to-acquire-privately-held",
+      "published": "2026-06-17",
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy",
+        "Jurisdiction"
+      ],
+      "summary": "TTM (United States) announced all-cash acquisitions of Swiss Technology Group (GS Swiss and Hofstetter; sites in Switzerland and Germany) and ILFA (Germany)."
+    },
+    {
+      "id": "ttm-q3-2026-results",
+      "title": "TTM Technologies third quarter 2026 results (Form 8-K, Exhibit 99.1)",
+      "organisation": "TTM Technologies",
+      "url": "https://investors.ttm.com/sec-filings/all-sec-filings/content/0001193125-26-428263/d282109dex991.htm",
+      "published": "2026-10-22",
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "TTM states it has completed the acquisition of Swiss Technology Group and expects the ILFA acquisition to close during the fourth quarter of 2026."
+    },
+    {
+      "id": "evertiq-ilfa-closing-2026",
+      "title": "TTM Technologies completes acquisition of ILFA",
+      "organisation": "Evertiq",
+      "url": "https://evertiq.com/news/2026-11-04-ttm-technologies-completes-acquisition-of-ilfa",
+      "published": "2026-11-04",
+      "accessed": "2026-12-11",
+      "type": "News",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Reports, citing an ILFA press release, that TTM's acquisition of the Hanover PCB maker ILFA has closed."
+    },
+    {
+      "id": "ksg-company",
+      "title": "Company",
+      "organisation": "KSG GmbH",
+      "url": "https://www.ksg-pcb.com/en/company/",
+      "published": null,
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Family-owned PCB manufacturer with production in Gornsdorf (Germany) and Gars am Kamp (Austria)."
+    },
+    {
+      "id": "evertiq-elvia-latour-2026",
+      "title": "Latour Capital to acquire French PCB maker Elvia Electronics",
+      "organisation": "Evertiq",
+      "url": "https://evertiq.com/news/2026-11-04-latour-capital-to-acquire-french-pcb-maker-elvia-electronics",
+      "published": "2026-11-04",
+      "accessed": "2026-12-11",
+      "type": "News",
+      "topics": [
+        "Economy",
+        "Critical infrastructure"
+      ],
+      "summary": "Latour Capital (France) signed an agreement to acquire Elvia Electronics from a Tikehau-managed fund; Elvia has three production sites in France (Coutances, Châteaubourg, Puiseaux) serving defence, space, aerospace, energy and industrial markets."
+    },
+    {
+      "id": "exception-pcb-website",
+      "title": "Exception PCB",
+      "organisation": "Exception PCB Solutions",
+      "url": "https://www.exceptionpcb.com/",
+      "published": null,
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "UK PCB manufacturer in Tewkesbury producing HDI, flex, rigid-flex and RF boards, from prototypes to production."
+    },
+    {
+      "id": "exception-pcb-uk-ownership-2025",
+      "title": "Exception PCB returns to UK ownership",
+      "organisation": "Evertiq",
+      "url": "https://evertiq.com/news/2025-08-05-exception-pcb-returns-to-uk-ownership",
+      "published": "2025-08-05",
+      "accessed": "2026-12-11",
+      "type": "News",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Wright Industries acquired Exception PCB from Asian ownership and placed it in the UK-based Connexion Technologies group."
+    },
+    {
+      "id": "eurocircuits-avedon-2026",
+      "title": "Eurocircuits enters strategic partnership with Avedon Capital Partners",
+      "organisation": "Eurocircuits",
+      "url": "https://www.eurocircuits.com/?p=32232",
+      "published": "2026-01-28",
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Eurocircuits (Belgium) has production facilities in Germany, Hungary and India (PCB Power) and specialises in prototypes and small series; Avedon Capital Partners and the founders form a new holding company."
+    },
+    {
+      "id": "contag-website",
+      "title": "CONTAG AG",
+      "organisation": "CONTAG AG",
+      "url": "https://www.contag.de",
+      "published": null,
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Berlin PCB manufacturer offering express production of prototypes and small series."
+    },
+    {
+      "id": "cicor-half-year-2025",
+      "title": "Half Year Report 2025: The Cicor Group",
+      "organisation": "Cicor Technologies",
+      "url": "https://report.cicor.com/hy2025/?p=513",
+      "published": "2025",
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Describes Cicor's EMS and advanced-substrates business; the Boudry (Switzerland) site produces flexible, rigid and rigid-flex PCBs from prototypes to high-reliability series."
+    },
+    {
+      "id": "cicor-shareholders-2025",
+      "title": "Annual Report 2025: Group Structure and Shareholders",
+      "organisation": "Cicor Technologies",
+      "url": "https://report.cicor.com/ar25/?p=1145",
+      "published": "2026",
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy",
+        "Jurisdiction"
+      ],
+      "summary": "At 31 December 2025, OEP 80 B.V. (Amsterdam) held 40.28% of Cicor shares; beneficial owner OEP VIII GP, L.L.C., Wilmington, USA."
+    },
+    {
+      "id": "kitron-about",
+      "title": "About Kitron",
+      "organisation": "Kitron ASA",
+      "url": "https://www.kitron.com/about-kitron",
+      "published": null,
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Kitron operates in Norway, Sweden, Denmark, Lithuania, Germany, Poland, the Czech Republic, India, China, Malaysia and the USA."
+    },
+    {
+      "id": "scanfil-annual-report-2025",
+      "title": "Scanfil Annual Report 2025",
+      "organisation": "Scanfil plc",
+      "url": "https://www.sttinfo.fi/ir-files/69819303/71913623/15552/Scanfil_Annual_Report_2025.pdf",
+      "published": "2026",
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Scanfil has 12 production plants, including a plant in Suzhou, China."
+    },
+    {
+      "id": "zollner-locations",
+      "title": "Locations",
+      "organisation": "Zollner Elektronik AG",
+      "url": "https://www.zollner-electronics.com/en/about-us/locations",
+      "published": null,
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "26 locations worldwide: nine in Germany and 17 in Switzerland, Hungary, Romania, Tunisia, China, Thailand, Singapore, India, Costa Rica and the USA."
+    },
+    {
+      "id": "zollner-home",
+      "title": "Zollner Elektronik AG",
+      "organisation": "Zollner Elektronik AG",
+      "url": "https://www.zollner-electronics.com/en/",
+      "published": null,
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "Zollner Elektronik AG describes itself as a 100% family-owned company."
+    },
+    {
+      "id": "hanza-bmk-2025",
+      "title": "HANZA acquires BMK in Germany, becomes Europe's largest listed contract manufacturer",
+      "organisation": "HANZA AB (press release via Placera)",
+      "url": "https://www.placera.se/pressmeddelanden/hanza-hanza-acquires-bmk-in-germany-becomes-europes-largest-listed-contract-manufacturer-20251015",
+      "published": "2025-10-15",
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "HANZA agreed to acquire BMK (Augsburg); HANZA has manufacturing clusters in Sweden, Finland, the Baltics, Central Europe and Germany."
+    },
+    {
+      "id": "evertiq-hanza-bmk-2026",
+      "title": "HANZA completes acquisition of German EMS provider BMK",
+      "organisation": "Evertiq",
+      "url": "https://evertiq.com/news/2026-01-07-hanza-completes-acquisition-of-german-ems-provider-bmk",
+      "published": "2026-01-07",
+      "accessed": "2026-12-11",
+      "type": "News",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "HANZA completed its acquisition of BMK in January 2026."
+    },
+    {
+      "id": "note-ems",
+      "title": "NOTE",
+      "organisation": "NOTE AB",
+      "url": "https://www.note-ems.com/en/",
+      "published": null,
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy"
+      ],
+      "summary": "EMS provider with sites in Sweden, Finland, England, Estonia, Bulgaria and China."
     }
   ]
 }

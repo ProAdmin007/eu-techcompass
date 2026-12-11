@@ -50,6 +50,7 @@ PAGES = [
     ("netherlands-public-sector.html", "0.8"),
     ("cloud-sovereignty-framework.html", "0.8"),
     ("cloud-exit-plan.html", "0.8"),
+    ("european-electronics-manufacturing.html", "0.8"),
     ("search.html", "0.3"),
 ]
 # Topic guides ("European alternatives to ..."): editorial text per language in guide-*.html, with a comparison
@@ -110,7 +111,7 @@ LANGUAGES = [
 DEFAULT_LANG = "en"
 
 CATEGORIES = [
-    "Cybersecurity", "Network Security", "OT Security", "SIEM", "Endpoint Security", "Identity", "PAM",
+    "Cybersecurity", "Network Security", "Networking Hardware", "OT Security", "SIEM", "Endpoint Security", "Identity", "PAM",
     "Encryption", "Cloud", "Hosting", "Collaboration", "Email", "Operating Systems", "Infrastructure",
     "Monitoring", "Backup", "Open Source",
 ]
@@ -320,6 +321,7 @@ def footer(ui: dict, kofi: str = "", ads: bool = False) -> str:
           <li><a href="alternatives.html">{esc(t['alternatives'])}</a></li>
           <li><a href="cloud-sovereignty-framework.html">{esc(t['sealFramework'])}</a></li>
           <li><a href="netherlands-public-sector.html">{esc(t['nlPublic'])}</a></li>
+          <li><a href="european-electronics-manufacturing.html">{esc(t['hardware'])}</a></li>
         </ul>
       </div>
       <div>

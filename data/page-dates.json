@@ -1,10 +1,10 @@
 {
  "about.html": {
-  "hash": "6e7b3b877c75ab61",
+  "hash": "5971dad44ba71ae4",
   "date": "2026-12-11"
  },
  "alternatives.html": {
-  "hash": "983d33ee4c5cbeb2",
+  "hash": "707a868c2cf8cdf7",
   "date": "2026-12-11"
  },
  "cloud-exit-plan.html": {
@@ -20,11 +20,11 @@
   "date": "2026-11-12"
  },
  "de/about.html": {
-  "hash": "087bb983c8e22687",
+  "hash": "bc390e8a1855d61d",
   "date": "2026-12-11"
  },
  "de/alternatives.html": {
-  "hash": "dc908835cd46ce98",
+  "hash": "d4a5ca897e57817d",
   "date": "2026-12-11"
  },
  "de/cloud-exit-plan.html": {
@@ -39,20 +39,24 @@
   "hash": "35fa5ddd12d16358",
   "date": "2026-11-12"
  },
+ "de/european-electronics-manufacturing.html": {
+  "hash": "fce8e67fa5e69c7d",
+  "date": "2026-12-11"
+ },
  "de/firewall-example.html": {
   "hash": "ff99eee07c1c2d7d",
   "date": "2026-11-13"
  },
  "de/guide-ai-assistants.html": {
-  "hash": "c748b91e5c13bcd7",
+  "hash": "29755eb2a7464424",
   "date": "2026-12-11"
  },
  "de/guide-backup.html": {
-  "hash": "b7808bf483e8b2fd",
+  "hash": "7d9c929bf1d75586",
   "date": "2026-12-11"
  },
  "de/guide-cdn-waf-ddos.html": {
-  "hash": "776d57b27fcf7e05",
+  "hash": "ec14e54febd47745",
   "date": "2026-12-11"
  },
  "de/guide-cloud-aws-azure.html": {
@@ -60,23 +64,23 @@
   "date": "2026-12-11"
  },
  "de/guide-email.html": {
-  "hash": "6b13fe3558e78922",
+  "hash": "d0aa15002b18dcc5",
   "date": "2026-12-11"
  },
  "de/guide-endpoint-security.html": {
-  "hash": "3a36e49385c70ec0",
+  "hash": "4217faff7fe2d253",
   "date": "2026-12-11"
  },
  "de/guide-file-sharing.html": {
-  "hash": "f0a96d9341e55b02",
+  "hash": "478c7da364f93e65",
   "date": "2026-12-11"
  },
  "de/guide-firewalls.html": {
-  "hash": "b8e7600091694144",
+  "hash": "2753f865ce7fb8e5",
   "date": "2026-12-11"
  },
  "de/guide-identity-pam.html": {
-  "hash": "e4f7ccda3b4b2120",
+  "hash": "df2b211620b16d33",
   "date": "2026-12-11"
  },
  "de/guide-microsoft-365.html": {
@@ -84,11 +88,15 @@
   "date": "2026-12-06"
  },
  "de/guide-mobile-device-management.html": {
-  "hash": "8644b4976a420072",
+  "hash": "b97d908804663842",
+  "date": "2026-12-11"
+ },
+ "de/guide-routers-modems.html": {
+  "hash": "5f2e08e17b8c5f2c",
   "date": "2026-12-11"
  },
  "de/guide-siem-soc.html": {
-  "hash": "6aaf0f1746d1ef60",
+  "hash": "a003b79416313294",
   "date": "2026-12-11"
  },
  "de/guide-teams-slack.html": {
@@ -96,15 +104,15 @@
   "date": "2026-12-06"
  },
  "de/guide-vmware.html": {
-  "hash": "a1189982803af9f0",
+  "hash": "435b7726c14ea313",
   "date": "2026-12-11"
  },
  "de/guide-vpn-remote-access.html": {
-  "hash": "740c660f24047225",
+  "hash": "7aff4817411e6c47",
   "date": "2026-12-11"
  },
  "de/index.html": {
-  "hash": "6771e4deb4d1c011",
+  "hash": "9b152a79fee1f5a2",
   "date": "2026-12-11"
  },
  "de/netherlands-public-sector.html": {
@@ -120,7 +128,7 @@
   "date": "2026-12-11"
  },
  "de/sources.html": {
-  "hash": "26dfaf70d2d17f20",
+  "hash": "e39a0cf8e0f4cef7",
   "date": "2026-12-11"
  },
  "de/sovereignty.html": {
@@ -128,7 +136,7 @@
   "date": "2026-12-11"
  },
  "de/updates.html": {
-  "hash": "f04e22b3a4267a8c",
+  "hash": "f08c37cbe3cb0390",
   "date": "2026-12-11"
  },
  "de/why-europe.html": {
@@ -136,11 +144,11 @@
   "date": "2026-11-12"
  },
  "es/about.html": {
-  "hash": "c276cb6cfcdea2ad",
+  "hash": "207c98791387f1af",
   "date": "2026-12-11"
  },
  "es/alternatives.html": {
-  "hash": "fe8717182aca28cd",
+  "hash": "f9b222bde402244d",
   "date": "2026-12-11"
  },
  "es/cloud-exit-plan.html": {
@@ -155,20 +163,24 @@
   "hash": "3c01862cd1733435",
   "date": "2026-11-12"
  },
+ "es/european-electronics-manufacturing.html": {
+  "hash": "3ffb1d6335d9964a",
+  "date": "2026-12-11"
+ },
  "es/firewall-example.html": {
   "hash": "ae07ad2286746050",
   "date": "2026-11-13"
  },
  "es/guide-ai-assistants.html": {
-  "hash": "76b440b56f5fc896",
+  "hash": "456e5a7e2e6e8ab1",
   "date": "2026-12-11"
  },
  "es/guide-backup.html": {
-  "hash": "1ce8bae8fdcd407b",
+  "hash": "dcefa000591d9b0f",
   "date": "2026-12-11"
  },
  "es/guide-cdn-waf-ddos.html": {
-  "hash": "32648968e24be344",
+  "hash": "c58eb2d492d8479d",
   "date": "2026-12-11"
  },
  "es/guide-cloud-aws-azure.html": {
@@ -176,23 +188,23 @@
   "date": "2026-12-11"
  },
  "es/guide-email.html": {
-  "hash": "a5ad6e49b0e12f84",
+  "hash": "6734c5095269e09a",
   "date": "2026-12-11"
  },
  "es/guide-endpoint-security.html": {
-  "hash": "6081691baa84f9a3",
+  "hash": "bf0d2cc222bc6e2e",
   "date": "2026-12-11"
  },
  "es/guide-file-sharing.html": {
-  "hash": "ae4e975cd0b4b197",
+  "hash": "5f41ba4ee991f201",
   "date": "2026-12-11"
  },
  "es/guide-firewalls.html": {
-  "hash": "e80141fcb47d5e73",
+  "hash": "0914d12027d31d5f",
   "date": "2026-12-11"
  },
  "es/guide-identity-pam.html": {
-  "hash": "d599fd2d45974f73",
+  "hash": "8ee89daacda976f9",
   "date": "2026-12-11"
  },
  "es/guide-microsoft-365.html": {
@@ -200,11 +212,15 @@
   "date": "2026-12-06"
  },
  "es/guide-mobile-device-management.html": {
-  "hash": "8107ba4699ca54f7",
+  "hash": "a4d166f787ecccf3",
+  "date": "2026-12-11"
+ },
+ "es/guide-routers-modems.html": {
+  "hash": "bf159adfd7693327",
   "date": "2026-12-11"
  },
  "es/guide-siem-soc.html": {
-  "hash": "7a4fb173cf5f9e69",
+  "hash": "70219875c3c18ef6",
   "date": "2026-12-11"
  },
  "es/guide-teams-slack.html": {
@@ -212,15 +228,15 @@
   "date": "2026-12-06"
  },
  "es/guide-vmware.html": {
-  "hash": "13dcd29dd3b483ce",
+  "hash": "38a3e56973f37dcf",
   "date": "2026-12-11"
  },
  "es/guide-vpn-remote-access.html": {
-  "hash": "c1a3dab9481331b6",
+  "hash": "f6b334bc7c3488b3",
   "date": "2026-12-11"
  },
  "es/index.html": {
-  "hash": "58b2b673c58a2b9a",
+  "hash": "b9f8363ac295d360",
   "date": "2026-12-11"
  },
  "es/netherlands-public-sector.html": {
@@ -236,7 +252,7 @@
   "date": "2026-12-11"
  },
  "es/sources.html": {
-  "hash": "01f46a0d56b8e9e2",
+  "hash": "14c9e1006fd29a73",
   "date": "2026-12-11"
  },
  "es/sovereignty.html": {
@@ -244,23 +260,27 @@
   "date": "2026-12-11"
  },
  "es/updates.html": {
-  "hash": "b6fa0915038e5029",
+  "hash": "8064cf27751d6e28",
   "date": "2026-12-11"
  },
  "es/why-europe.html": {
   "hash": "20de927838c7d216",
   "date": "2026-11-12"
  },
+ "european-electronics-manufacturing.html": {
+  "hash": "5dc1018af6cacc65",
+  "date": "2026-12-11"
+ },
  "firewall-example.html": {
   "hash": "e7f09e0780a442cd",
   "date": "2026-11-13"
  },
  "fr/about.html": {
-  "hash": "502dca89c6968a71",
+  "hash": "9016e33ab3f5925d",
   "date": "2026-12-11"
  },
  "fr/alternatives.html": {
-  "hash": "bc8ac38a2e64457d",
+  "hash": "03324fac3eb73684",
   "date": "2026-12-11"
  },
  "fr/cloud-exit-plan.html": {
@@ -275,20 +295,24 @@
   "hash": "a95adedf4b66c091",
   "date": "2026-11-19"
  },
+ "fr/european-electronics-manufacturing.html": {
+  "hash": "40d8d62491d4e3ab",
+  "date": "2026-12-11"
+ },
  "fr/firewall-example.html": {
   "hash": "16ecb7777a7f5970",
   "date": "2026-11-13"
  },
  "fr/guide-ai-assistants.html": {
-  "hash": "d8bbf7d7967c9a28",
+  "hash": "465a057b460c420e",
   "date": "2026-12-11"
  },
  "fr/guide-backup.html": {
-  "hash": "c36fb0dee93ad0ea",
+  "hash": "6c5cc7201f5093c0",
   "date": "2026-12-11"
  },
  "fr/guide-cdn-waf-ddos.html": {
-  "hash": "708bffa7236ec9cb",
+  "hash": "e98fc1b3222a3094",
   "date": "2026-12-11"
  },
  "fr/guide-cloud-aws-azure.html": {
@@ -296,23 +320,23 @@
   "date": "2026-12-11"
  },
  "fr/guide-email.html": {
-  "hash": "4b06243914fe1ebb",
+  "hash": "4bbfee06bb4a1724",
   "date": "2026-12-11"
  },
  "fr/guide-endpoint-security.html": {
-  "hash": "29022f8311c22752",
+  "hash": "fe479abfdd5128dd",
   "date": "2026-12-11"
  },
  "fr/guide-file-sharing.html": {
-  "hash": "8c283514a6eafd4a",
+  "hash": "e32cb47c9976ce2b",
   "date": "2026-12-11"
  },
  "fr/guide-firewalls.html": {
-  "hash": "067c76e5569f572e",
+  "hash": "56d880602922c91e",
   "date": "2026-12-11"
  },
  "fr/guide-identity-pam.html": {
-  "hash": "fc4badf0b945f8a4",
+  "hash": "88f3c3e1d153b61d",
   "date": "2026-12-11"
  },
  "fr/guide-microsoft-365.html": {
@@ -320,11 +344,15 @@
   "date": "2026-12-06"
  },
  "fr/guide-mobile-device-management.html": {
-  "hash": "4b37e4aaf01076cb",
+  "hash": "0f221916b00b8ac8",
+  "date": "2026-12-11"
+ },
+ "fr/guide-routers-modems.html": {
+  "hash": "26409ed69d58194a",
   "date": "2026-12-11"
  },
  "fr/guide-siem-soc.html": {
-  "hash": "d6475259314654c5",
+  "hash": "1dfd67213f482aa7",
   "date": "2026-12-11"
  },
  "fr/guide-teams-slack.html": {
@@ -332,15 +360,15 @@
   "date": "2026-12-06"
  },
  "fr/guide-vmware.html": {
-  "hash": "ea7ee7f6ccb6cf0d",
+  "hash": "9491c1af46b3ff98",
   "date": "2026-12-11"
  },
  "fr/guide-vpn-remote-access.html": {
-  "hash": "eb4fc4ca195ae21a",
+  "hash": "58688f3b65c7025b",
   "date": "2026-12-11"
  },
  "fr/index.html": {
-  "hash": "1f7c50fabda69b8b",
+  "hash": "959d93fb2e9aa8ef",
   "date": "2026-12-11"
  },
  "fr/netherlands-public-sector.html": {
@@ -356,7 +384,7 @@
   "date": "2026-12-11"
  },
  "fr/sources.html": {
-  "hash": "3cb9d77ea5cdb7a6",
+  "hash": "d4217d9f1bc94283",
   "date": "2026-12-11"
  },
  "fr/sovereignty.html": {
@@ -364,7 +392,7 @@
   "date": "2026-12-11"
  },
  "fr/updates.html": {
-  "hash": "252bc6ae5426dd91",
+  "hash": "153bfc5ef705f3e4",
   "date": "2026-12-11"
  },
  "fr/why-europe.html": {
@@ -372,15 +400,15 @@
   "date": "2026-11-19"
  },
  "guide-ai-assistants.html": {
-  "hash": "6c7263c4f39fef77",
+  "hash": "0d5fb9b94f316e20",
   "date": "2026-12-11"
  },
  "guide-backup.html": {
-  "hash": "2d2984d84444a2c2",
+  "hash": "ae043065751e49c9",
   "date": "2026-12-11"
  },
  "guide-cdn-waf-ddos.html": {
-  "hash": "9b7e1316180d0541",
+  "hash": "4c48a78dbfbf11fd",
   "date": "2026-12-11"
  },
  "guide-cloud-aws-azure.html": {
@@ -388,23 +416,23 @@
   "date": "2026-12-11"
  },
  "guide-email.html": {
-  "hash": "0624b1bf84359c9e",
+  "hash": "9751478274151b8e",
   "date": "2026-12-11"
  },
  "guide-endpoint-security.html": {
-  "hash": "15b0b94715418f86",
+  "hash": "86b810335d59d1ce",
   "date": "2026-12-11"
  },
  "guide-file-sharing.html": {
-  "hash": "4751071b85dc44d0",
+  "hash": "3c0ee3c39d4d33d8",
   "date": "2026-12-11"
  },
  "guide-firewalls.html": {
-  "hash": "17655ef0610234e5",
+  "hash": "834c13c41fd7ec19",
   "date": "2026-12-11"
  },
  "guide-identity-pam.html": {
-  "hash": "5d7431bc9bd1e994",
+  "hash": "33a0d58e6c9c4b94",
   "date": "2026-12-11"
  },
  "guide-microsoft-365.html": {
@@ -412,11 +440,15 @@
   "date": "2026-12-06"
  },
  "guide-mobile-device-management.html": {
-  "hash": "5d91db3dc1068b1d",
+  "hash": "5b58b3c7f0394689",
+  "date": "2026-12-11"
+ },
+ "guide-routers-modems.html": {
+  "hash": "673b1e974c2785a6",
   "date": "2026-12-11"
  },
  "guide-siem-soc.html": {
-  "hash": "63260235f3efd6b5",
+  "hash": "5e481f1fe46c3615",
   "date": "2026-12-11"
  },
  "guide-teams-slack.html": {
@@ -424,23 +456,23 @@
   "date": "2026-12-06"
  },
  "guide-vmware.html": {
-  "hash": "1e99e192df7373e5",
+  "hash": "c65c5d64f424ab13",
   "date": "2026-12-11"
  },
  "guide-vpn-remote-access.html": {
-  "hash": "a0428c2b42d5c979",
+  "hash": "6e7c97273e84b583",
   "date": "2026-12-11"
  },
  "index.html": {
-  "hash": "c5df9c3f0c0647f5",
+  "hash": "985cdf5b83ea44ff",
   "date": "2026-12-11"
  },
  "it/about.html": {
-  "hash": "4ff214d09fd10c0a",
+  "hash": "44010f7e93b22088",
   "date": "2026-12-11"
  },
  "it/alternatives.html": {
-  "hash": "872468cf13961da3",
+  "hash": "64b46acd493c24f8",
   "date": "2026-12-11"
  },
  "it/cloud-exit-plan.html": {
@@ -455,20 +487,24 @@
   "hash": "ae61040a18b66bd3",
   "date": "2026-11-12"
  },
+ "it/european-electronics-manufacturing.html": {
+  "hash": "4d86ec28320dbc9d",
+  "date": "2026-12-11"
+ },
  "it/firewall-example.html": {
   "hash": "05861812c6bac508",
   "date": "2026-11-13"
  },
  "it/guide-ai-assistants.html": {
-  "hash": "c4ef9b63dd4f9e4f",
+  "hash": "b97a6bd3b65fbcae",
   "date": "2026-12-11"
  },
  "it/guide-backup.html": {
-  "hash": "35426cf9c28064bf",
+  "hash": "042aebfbb3d5862d",
   "date": "2026-12-11"
  },
  "it/guide-cdn-waf-ddos.html": {
-  "hash": "451d833cee2e21a4",
+  "hash": "5cd813712e6e91da",
   "date": "2026-12-11"
  },
  "it/guide-cloud-aws-azure.html": {
@@ -476,23 +512,23 @@
   "date": "2026-12-11"
  },
  "it/guide-email.html": {
-  "hash": "a62f1400bf7a523d",
+  "hash": "a040619838e41e0e",
   "date": "2026-12-11"
  },
  "it/guide-endpoint-security.html": {
-  "hash": "2eb6ea1a87c3cd33",
+  "hash": "e97c3bd321494d09",
   "date": "2026-12-11"
  },
  "it/guide-file-sharing.html": {
-  "hash": "65bbcd9ad2c44867",
+  "hash": "e5d67abea7daeeca",
   "date": "2026-12-11"
  },
  "it/guide-firewalls.html": {
-  "hash": "c190aee0a0976bcb",
+  "hash": "70335517a2a68703",
   "date": "2026-12-11"
  },
  "it/guide-identity-pam.html": {
-  "hash": "c6f3c646578056da",
+  "hash": "8496e16972d72f6e",
   "date": "2026-12-11"
  },
  "it/guide-microsoft-365.html": {
@@ -500,11 +536,15 @@
   "date": "2026-12-06"
  },
  "it/guide-mobile-device-management.html": {
-  "hash": "565fc3d5f2cd0e4d",
+  "hash": "40942e63f6c3e3e5",
+  "date": "2026-12-11"
+ },
+ "it/guide-routers-modems.html": {
+  "hash": "1fde09dfd968f85b",
   "date": "2026-12-11"
  },
  "it/guide-siem-soc.html": {
-  "hash": "29e770744d6156fc",
+  "hash": "311bc0fc4f061099",
   "date": "2026-12-11"
  },
  "it/guide-teams-slack.html": {
@@ -512,15 +552,15 @@
   "date": "2026-12-06"
  },
  "it/guide-vmware.html": {
-  "hash": "50f492199cfe41eb",
+  "hash": "60ec0ef8aa0f3223",
   "date": "2026-12-11"
  },
  "it/guide-vpn-remote-access.html": {
-  "hash": "feb6c28058d71d34",
+  "hash": "6ad2b2ee09273880",
   "date": "2026-12-11"
  },
  "it/index.html": {
-  "hash": "2e25e15061275a97",
+  "hash": "2b367f65a9394d7d",
   "date": "2026-12-11"
  },
  "it/netherlands-public-sector.html": {
@@ -536,7 +576,7 @@
   "date": "2026-12-11"
  },
  "it/sources.html": {
-  "hash": "7e4cf61271a2557b",
+  "hash": "dde9ab05aa44c85d",
   "date": "2026-12-11"
  },
  "it/sovereignty.html": {
@@ -544,7 +584,7 @@
   "date": "2026-12-11"
  },
  "it/updates.html": {
-  "hash": "8dde85f1b4fd83f8",
+  "hash": "b6d9083b79a805e7",
   "date": "2026-12-11"
  },
  "it/why-europe.html": {
@@ -556,11 +596,11 @@
   "date": "2026-12-11"
  },
  "nl/about.html": {
-  "hash": "8e7f6da0f34b30e3",
+  "hash": "f4cb734772392506",
   "date": "2026-12-11"
  },
  "nl/alternatives.html": {
-  "hash": "3a54914fd0a4a373",
+  "hash": "9bbda0aaab6b66ac",
   "date": "2026-12-11"
  },
  "nl/cloud-exit-plan.html": {
@@ -575,20 +615,24 @@
   "hash": "409bbd6a5160394d",
   "date": "2026-11-18"
  },
+ "nl/european-electronics-manufacturing.html": {
+  "hash": "2f3c91eb4fd165ee",
+  "date": "2026-12-11"
+ },
  "nl/firewall-example.html": {
   "hash": "7f980bb1cc4ea307",
   "date": "2026-11-18"
  },
  "nl/guide-ai-assistants.html": {
-  "hash": "a001b754820a256f",
+  "hash": "38f48986d3fc1e4c",
   "date": "2026-12-11"
  },
  "nl/guide-backup.html": {
-  "hash": "35052b1ca810837c",
+  "hash": "0630c8ed95cdb025",
   "date": "2026-12-11"
  },
  "nl/guide-cdn-waf-ddos.html": {
-  "hash": "e96495df9d162e32",
+  "hash": "51c165a1e5c8293a",
   "date": "2026-12-11"
  },
  "nl/guide-cloud-aws-azure.html": {
@@ -596,23 +640,23 @@
   "date": "2026-12-11"
  },
  "nl/guide-email.html": {
-  "hash": "51d437a3a980bf95",
+  "hash": "8a42fc736587b494",
   "date": "2026-12-11"
  },
  "nl/guide-endpoint-security.html": {
-  "hash": "edc8f8336f353d2d",
+  "hash": "f4f243dad5d796ae",
   "date": "2026-12-11"
  },
  "nl/guide-file-sharing.html": {
-  "hash": "a12450f962b7fbdd",
+  "hash": "a64a4d560d1cc192",
   "date": "2026-12-11"
  },
  "nl/guide-firewalls.html": {
-  "hash": "73dc36c4a6d8e4bc",
+  "hash": "eb5398224574bf5b",
   "date": "2026-12-11"
  },
  "nl/guide-identity-pam.html": {
-  "hash": "cf5d52392e5205df",
+  "hash": "268ce925b453dbe1",
   "date": "2026-12-11"
  },
  "nl/guide-microsoft-365.html": {
@@ -620,11 +664,15 @@
   "date": "2026-12-06"
  },
  "nl/guide-mobile-device-management.html": {
-  "hash": "a7e7c8f9c9f02e40",
+  "hash": "c5bb8f1326e3704e",
+  "date": "2026-12-11"
+ },
+ "nl/guide-routers-modems.html": {
+  "hash": "91ffa450e468edb1",
   "date": "2026-12-11"
  },
  "nl/guide-siem-soc.html": {
-  "hash": "d61f3b55db0943a2",
+  "hash": "3c703bb35ceba439",
   "date": "2026-12-11"
  },
  "nl/guide-teams-slack.html": {
@@ -632,15 +680,15 @@
   "date": "2026-12-06"
  },
  "nl/guide-vmware.html": {
-  "hash": "f984802259aa9b96",
+  "hash": "823c10790609cc1e",
   "date": "2026-12-11"
  },
  "nl/guide-vpn-remote-access.html": {
-  "hash": "1b0e7184666245bd",
+  "hash": "890b8db99436d6ac",
   "date": "2026-12-11"
  },
  "nl/index.html": {
-  "hash": "d1f799108ad26752",
+  "hash": "95e62d533fa3ba39",
   "date": "2026-12-11"
  },
  "nl/netherlands-public-sector.html": {
@@ -656,7 +704,7 @@
   "date": "2026-12-11"
  },
  "nl/sources.html": {
-  "hash": "5327ae7fd0c5a24b",
+  "hash": "da532f1f9c70925d",
   "date": "2026-12-11"
  },
  "nl/sovereignty.html": {
@@ -664,7 +712,7 @@
   "date": "2026-12-11"
  },
  "nl/updates.html": {
-  "hash": "29297cecb6b34a13",
+  "hash": "05544a3676611322",
   "date": "2026-12-11"
  },
  "nl/why-europe.html": {
@@ -672,11 +720,11 @@
   "date": "2026-11-18"
  },
  "pl/about.html": {
-  "hash": "39e48d99e97dae0a",
+  "hash": "41ee537dbcfd18e4",
   "date": "2026-12-11"
  },
  "pl/alternatives.html": {
-  "hash": "87d930480c5915bb",
+  "hash": "378fda357e2a483c",
   "date": "2026-12-11"
  },
  "pl/cloud-exit-plan.html": {
@@ -691,20 +739,24 @@
   "hash": "73c6a6393a07a0c9",
   "date": "2026-11-12"
  },
+ "pl/european-electronics-manufacturing.html": {
+  "hash": "89a54ab10990868a",
+  "date": "2026-12-11"
+ },
  "pl/firewall-example.html": {
   "hash": "03e7e398c1f47631",
   "date": "2026-11-13"
  },
  "pl/guide-ai-assistants.html": {
-  "hash": "d8d9afaec01054a0",
+  "hash": "a4e35fe8416327fd",
   "date": "2026-12-11"
  },
  "pl/guide-backup.html": {
-  "hash": "544952523e552882",
+  "hash": "47f9817e51a2631f",
   "date": "2026-12-11"
  },
  "pl/guide-cdn-waf-ddos.html": {
-  "hash": "90258660896fb7f0",
+  "hash": "6a5aa835bcf172c7",
   "date": "2026-12-11"
  },
  "pl/guide-cloud-aws-azure.html": {
@@ -712,23 +764,23 @@
   "date": "2026-12-11"
  },
  "pl/guide-email.html": {
-  "hash": "c95c62672038fcf3",
+  "hash": "24e06b34eed81763",
   "date": "2026-12-11"
  },
  "pl/guide-endpoint-security.html": {
-  "hash": "9248cf5446d39635",
+  "hash": "afebf74898c7205d",
   "date": "2026-12-11"
  },
  "pl/guide-file-sharing.html": {
-  "hash": "6ebf63eb4adf536f",
+  "hash": "384ca58dffaf11e2",
   "date": "2026-12-11"
  },
  "pl/guide-firewalls.html": {
-  "hash": "a95759179939b564",
+  "hash": "0c6cb797e5fc9e87",
   "date": "2026-12-11"
  },
  "pl/guide-identity-pam.html": {
-  "hash": "f4d5b8b2c4526c9d",
+  "hash": "ed907551ef7e03d3",
   "date": "2026-12-11"
  },
  "pl/guide-microsoft-365.html": {
@@ -736,11 +788,15 @@
   "date": "2026-12-06"
  },
  "pl/guide-mobile-device-management.html": {
-  "hash": "e72a59f308cac079",
+  "hash": "f727114bd3f3454c",
+  "date": "2026-12-11"
+ },
+ "pl/guide-routers-modems.html": {
+  "hash": "ae9f77771b4b7a71",
   "date": "2026-12-11"
  },
  "pl/guide-siem-soc.html": {
-  "hash": "f1e70a5807ff33ac",
+  "hash": "037c301ce24546b0",
   "date": "2026-12-11"
  },
  "pl/guide-teams-slack.html": {
@@ -748,15 +804,15 @@
   "date": "2026-12-06"
  },
  "pl/guide-vmware.html": {
-  "hash": "22a8fa2aaa25064a",
+  "hash": "ad160647b4fb2639",
   "date": "2026-12-11"
  },
  "pl/guide-vpn-remote-access.html": {
-  "hash": "36b2dd1425bee6c1",
+  "hash": "33515bd7c74ac0a5",
   "date": "2026-12-11"
  },
  "pl/index.html": {
-  "hash": "4a20b032afadd71e",
+  "hash": "7c0e41083534c0b0",
   "date": "2026-12-11"
  },
  "pl/netherlands-public-sector.html": {
@@ -772,7 +828,7 @@
   "date": "2026-12-11"
  },
  "pl/sources.html": {
-  "hash": "6b1362d8faabc52b",
+  "hash": "a27dd729f148ccc0",
   "date": "2026-12-11"
  },
  "pl/sovereignty.html": {
@@ -780,7 +836,7 @@
   "date": "2026-12-11"
  },
  "pl/updates.html": {
-  "hash": "b11851aa1e5fb3d2",
+  "hash": "fb6c1bb23a2d43a1",
   "date": "2026-12-11"
  },
  "pl/why-europe.html": {
@@ -796,7 +852,7 @@
   "date": "2026-12-11"
  },
  "sources.html": {
-  "hash": "21b9539a8f59e532",
+  "hash": "debd4b9e11f5bf62",
   "date": "2026-12-11"
  },
  "sovereignty.html": {
@@ -804,7 +860,7 @@
   "date": "2026-12-11"
  },
  "updates.html": {
-  "hash": "04a2143e6f64b4c4",
+  "hash": "10225f36797c65cd",
   "date": "2026-12-11"
  },
  "why-europe.html": {

@@ -844,3 +844,18 @@ main { position: relative; }
 .compare-table td { min-width: 14rem; }
 .compare-dialog-foot { margin: .9rem 0 0; }
 @media print { .compare-tray, .compare-toggle, .header-search { display: none !important; } }
+
+/* ---------- Main navigation as separate tiles ---------- */
+.site-nav ul { gap: .35rem; }
+.site-nav a {
+  border: 1px solid var(--border); background: var(--surface);
+  font-size: .9rem; line-height: 1.2; padding: .45rem .7rem;
+}
+.site-nav a:hover { border-color: var(--accent); background: var(--grey-100); }
+.site-nav a[aria-current="page"] { border-color: var(--accent); }
+@media (min-width: 1241px) {
+  .site-nav ul { flex-wrap: nowrap; gap: .25rem; }
+  .site-nav a { padding: .4rem .5rem; font-size: .86rem; white-space: nowrap; }
+  .header-search { margin-left: 0; }
+}
+@media (max-width: 1240px) { .site-nav ul { gap: .4rem; } .site-nav a { padding: .7rem .9rem; } }

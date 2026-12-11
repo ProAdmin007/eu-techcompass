@@ -35,6 +35,8 @@ var LANG_KEY = 'every-it-euro-lang';
     }
   }
   if (!target || target === 'en') return;
+  // Only redirect when a translation of this page exists (the build lists translations as hreflang alternates).
+  if (!document.querySelector('link[rel="alternate"][hreflang="' + target + '"]')) return;
   var file = window.location.pathname.split('/').pop();
   window.location.replace(target + '/' + file + window.location.search + window.location.hash);
 })();

@@ -135,6 +135,16 @@
       "title": "European Alternatives to OpenAI and Copilot",
       "description": "European generative AI for organisations: model developers, EU-hosted open-weight models and self-hosted assistants, with data use, AI Act and exit.",
       "summary": "Mistral, DeepL, EU-hosted open models and self-hosted AI assistants."
+    },
+    "guide-routers-modems.html": {
+      "title": "European routers, modems and cellular gateways",
+      "description": "European routers, modems and cellular gateways: who owns them, where they are made, why chipsets matter and what to ask suppliers before you buy.",
+      "summary": "Home and business routers, industrial cellular gateways and European cellular chips."
+    },
+    "european-electronics-manufacturing.html": {
+      "title": "How European is your hardware? PCBs and EMS",
+      "description": "Europe makes about 2% of the world's circuit boards. Who still makes and assembles them here, who owns them, and what hardware buyers should ask suppliers.",
+      "summary": "Where the boards in your routers, servers and IoT devices are made, and what to ask."
     }
   },
   "de": {
@@ -272,6 +282,16 @@
       "title": "Suche",
       "description": "Durchsuchen Sie alle Seiten, Leitfäden und Unternehmensprofile von EU Tech Compass, dem unabhängigen Leitfaden zu europäischen IT- und Sicherheitsalternativen.",
       "summary": "Die Website durchsuchen"
+    },
+    "guide-routers-modems.html": {
+      "title": "Europäische Router, Modems, Mobilfunk-Gateways",
+      "description": "Europäische Router, Modems und Mobilfunk-Gateways: wem sie gehören, wo sie gefertigt werden, warum Chipsätze zählen und was Sie Anbieter fragen sollten.",
+      "summary": "Router für Zuhause und Unternehmen, industrielle Mobilfunk-Gateways und europäische Mobilfunk-Chips."
+    },
+    "european-electronics-manufacturing.html": {
+      "title": "Wie europäisch ist Ihre Hardware? PCB und EMS",
+      "description": "Europa fertigt etwa 2 % der Leiterplatten weltweit. Wer sie hier noch herstellt und bestückt, wem die Werke gehören und was Hardware-Käufer fragen sollten.",
+      "summary": "Wo die Leiterplatten in Ihren Routern, Servern und IoT-Geräten entstehen und was Sie fragen sollten."
     }
   },
   "fr": {
@@ -409,6 +429,16 @@
       "title": "Recherche",
       "description": "Recherchez dans les pages, guides et profils d’entreprise d’EU Tech Compass, le guide indépendant des alternatives européennes en IT et cybersécurité.",
       "summary": "Rechercher sur le site"
+    },
+    "guide-routers-modems.html": {
+      "title": "Routeurs, modems et passerelles européens",
+      "description": "Routeurs, modems et passerelles cellulaires européens : propriétaires, lieux de fabrication, rôle des chipsets et questions à poser aux fournisseurs.",
+      "summary": "Routeurs pour la maison et l’entreprise, passerelles cellulaires industrielles et puces cellulaires européennes."
+    },
+    "european-electronics-manufacturing.html": {
+      "title": "Votre matériel est-il européen ? PCB et EMS",
+      "description": "L’Europe fabrique environ 2 % des circuits imprimés du monde. Qui les fabrique et les assemble encore ici, à qui sont les usines, que demander aux fournisseurs.",
+      "summary": "Où sont fabriquées les cartes de vos routeurs, serveurs et objets connectés, et que demander."
     }
   },
   "es": {
@@ -546,6 +576,16 @@
       "title": "Buscar",
       "description": "Busque en todas las páginas, guías y perfiles de empresas de EU Tech Compass, la guía independiente de alternativas europeas de TI y ciberseguridad.",
       "summary": "Buscar en el sitio web"
+    },
+    "guide-routers-modems.html": {
+      "title": "Routers, módems y pasarelas celulares europeos",
+      "description": "Routers, módems y pasarelas celulares europeos: quién los posee, dónde se fabrican, por qué importan los chipsets y qué preguntar a los proveedores.",
+      "summary": "Routers domésticos y empresariales, pasarelas celulares industriales y chips celulares europeos."
+    },
+    "european-electronics-manufacturing.html": {
+      "title": "¿Cuán europeo es su hardware? PCB y EMS",
+      "description": "Europa fabrica alrededor del 2 % de las placas de circuito del mundo. Quién las fabrica y ensambla aún aquí, de quién son y qué deben preguntar los compradores.",
+      "summary": "Dónde se fabrican las placas de sus routers, servidores y dispositivos IoT, y qué preguntar."
     }
   },
   "it": {
@@ -683,6 +723,16 @@
       "title": "Cerca",
       "description": "Cercate in ogni pagina, guida e profilo aziendale di EU Tech Compass, la guida indipendente alle alternative europee per l’IT e la cybersicurezza.",
       "summary": "Cerca nel sito"
+    },
+    "guide-routers-modems.html": {
+      "title": "Router, modem e gateway cellulari europei",
+      "description": "Router, modem e gateway cellulari europei: chi li possiede, dove sono prodotti, perché contano i chipset e che cosa chiedere ai fornitori prima di acquistare.",
+      "summary": "Router per casa e ufficio, gateway cellulari industriali e chip cellulari europei."
+    },
+    "european-electronics-manufacturing.html": {
+      "title": "Quanto è europeo l’hardware? PCB ed EMS",
+      "description": "L’Europa produce circa il 2% dei circuiti stampati mondiali. Chi li produce e assembla ancora qui, chi ne è proprietario e che cosa chiedere ai fornitori.",
+      "summary": "Dove sono prodotti i circuiti di router, server e dispositivi IoT, e che cosa chiedere."
     }
   },
   "pl": {
@@ -820,6 +870,16 @@
       "title": "Wyszukiwanie",
       "description": "Przeszukaj wszystkie strony, poradniki i profile firm w EU Tech Compass, niezależnym przewodniku po europejskich alternatywach IT i cyberbezpieczeństwa.",
       "summary": "Przeszukaj serwis"
+    },
+    "guide-routers-modems.html": {
+      "title": "Europejskie routery, modemy i bramy komórkowe",
+      "description": "Europejskie routery, modemy i bramy komórkowe: kto jest ich właścicielem, gdzie powstają, dlaczego liczą się chipsety i o co pytać dostawców przed zakupem.",
+      "summary": "Routery domowe i firmowe, przemysłowe bramy komórkowe i europejskie układy komórkowe."
+    },
+    "european-electronics-manufacturing.html": {
+      "title": "Na ile europejski jest Twój sprzęt? PCB i EMS",
+      "description": "Europa produkuje ok. 2% światowych płytek drukowanych. Kto jeszcze je tu wytwarza i montuje, do kogo należą i o co kupujący sprzęt powinni pytać dostawców.",
+      "summary": "Gdzie powstają płytki w Twoich routerach, serwerach i urządzeniach IoT i o co pytać."
     }
   },
   "nl": {
@@ -957,6 +1017,16 @@
       "title": "Zoeken",
       "description": "Doorzoek elke pagina, gids en elk bedrijfsprofiel op EU Tech Compass, de onafhankelijke gids voor Europese alternatieven op het gebied van IT en cybersecurity.",
       "summary": "Doorzoek de website"
+    },
+    "guide-routers-modems.html": {
+      "title": "Europese routers, modems en mobiele gateways",
+      "description": "Europese routers, modems en mobiele gateways: wie de eigenaar is, waar ze worden gemaakt, waarom chipsets ertoe doen en wat u leveranciers vraagt.",
+      "summary": "Routers voor thuis en zakelijk gebruik, industriële mobiele gateways en Europese mobiele chips."
+    },
+    "european-electronics-manufacturing.html": {
+      "title": "Hoe Europees is uw hardware? PCB's en EMS",
+      "description": "Europa maakt ongeveer 2% van de printplaten ter wereld. Wie ze hier nog maakt en assembleert, wie de eigenaar is en wat hardware-inkopers moeten vragen.",
+      "summary": "Waar de printplaten in uw routers, servers en IoT-apparaten worden gemaakt, en wat u kunt vragen."
     }
   }
 }

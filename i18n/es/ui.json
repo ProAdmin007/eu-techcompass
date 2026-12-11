@@ -45,7 +45,8 @@
     "rss": "Canal RSS",
     "exitPlan": "Plan de salida de la nube",
     "sealFramework": "Marco de Soberanía de la Nube de la UE",
-    "nlPublic": "Para organismos públicos neerlandeses"
+    "nlPublic": "Para organismos públicos neerlandeses",
+    "hardware": "¿Qué tan europeo es su hardware?"
   },
   "citeLabel": "Fuente {n}",
   "companies": {
@@ -95,6 +96,7 @@
   "categories": {
     "Cybersecurity": "Ciberseguridad",
     "Network Security": "Seguridad de red",
+    "Networking Hardware": "Hardware de red",
     "OT Security": "Seguridad OT",
     "SIEM": "SIEM",
     "Endpoint Security": "Seguridad de endpoints",
@@ -138,6 +140,7 @@
     "Italy": "Italia",
     "Japan": "Japón",
     "Latvia": "Letonia",
+    "Lithuania": "Lituania",
     "Luxembourg": "Luxemburgo",
     "Luxembourg / Estonia": "Luxemburgo / Estonia",
     "Netherlands": "Países Bajos",
@@ -146,6 +149,7 @@
     "Romania": "Rumanía",
     "Slovakia": "Eslovaquia",
     "Slovenia": "Eslovenia",
+    "Spain": "España",
     "Sweden": "Suecia",
     "Sweden (Stockholm)": "Suecia (Estocolmo)",
     "Switzerland": "Suiza",

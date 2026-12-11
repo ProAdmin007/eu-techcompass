@@ -7,9 +7,16 @@
   <description>Un recurso informativo independiente sobre la contratación europea de TI y ciberseguridad y sobre la soberanía digital, financiado mediante publicidad y donaciones.</description>
   <language>es</language>
   <item>
-    <title>Planes de salida, niveles SEAL, IA y política neerlandesa, además de búsqueda y comparación</title>
+    <title>Routers, módems y hasta qué punto es europeo su hardware</title>
     <link>https://eu-techcompass.eu/es/updates.html#u-2026-12-11</link>
     <guid isPermaLink="false">https://eu-techcompass.eu/#es-u-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Una nueva guía sobre &lt;a href=&quot;https://eu-techcompass.eu/es/guide-routers-modems.html&quot;&gt;routers, módems y pasarelas celulares europeos&lt;/a&gt; aborda las restricciones estadounidenses a los routers, el Reglamento de Ciberresiliencia y qué preguntar a los proveedores. Se han añadido doce empresas a la &lt;a href=&quot;https://eu-techcompass.eu/es/alternatives.html&quot;&gt;base de datos&lt;/a&gt; en la nueva categoría Hardware de red, y u-blox, Cinterion y el negocio de acceso inalámbrico fijo de Nokia a los cambios de propiedad a vigilar. Un artículo de contexto explica &lt;a href=&quot;https://eu-techcompass.eu/es/european-electronics-manufacturing.html&quot;&gt;hasta qué punto es europeo realmente su hardware&lt;/a&gt;: dónde se fabrican y ensamblan las placas de circuito impreso y quién es el propietario de las fábricas. El menú principal es ahora más fácil de leer.</description>
+  </item>
+  <item>
+    <title>Planes de salida, niveles SEAL, IA y política neerlandesa, además de búsqueda y comparación</title>
+    <link>https://eu-techcompass.eu/es/updates.html#u-2026-12-11-2</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#es-u-2026-12-11-2</guid>
     <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
     <description>Cuatro páginas nuevas: una guía práctica para redactar un &lt;a href=&quot;https://eu-techcompass.eu/es/cloud-exit-plan.html&quot;&gt;plan de salida de la nube&lt;/a&gt; con una lista de verificación de 22 preguntas, una explicación del &lt;a href=&quot;https://eu-techcompass.eu/es/cloud-sovereignty-framework.html&quot;&gt;Marco de Soberanía de la Nube de la Comisión Europea y sus niveles SEAL&lt;/a&gt;, una guía de &lt;a href=&quot;https://eu-techcompass.eu/es/guide-ai-assistants.html&quot;&gt;alternativas europeas a OpenAI y Copilot&lt;/a&gt; y una panorámica de las &lt;a href=&quot;https://eu-techcompass.eu/es/netherlands-public-sector.html&quot;&gt;normas de soberanía digital para los organismos públicos neerlandeses&lt;/a&gt;. Mistral AI, DeepL, LightOn y Langdock se han añadido a la &lt;a href=&quot;https://eu-techcompass.eu/es/alternatives.html&quot;&gt;base de datos&lt;/a&gt;, y Silo AI y Aleph Alpha a los cambios de propiedad a vigilar. Ahora puede &lt;a href=&quot;https://eu-techcompass.eu/es/search.html&quot;&gt;buscar en todo el sitio web&lt;/a&gt;, comparar hasta tres empresas en paralelo en la base de datos y seguir los cambios mediante un &lt;a href=&quot;https://eu-techcompass.eu/es/feed.xml&quot;&gt;canal RSS&lt;/a&gt;. La página &lt;a href=&quot;https://eu-techcompass.eu/es/about.html#how-we-work&quot;&gt;Acerca de&lt;/a&gt; explica ahora quién gestiona el sitio web y cómo se elabora y se verifica el contenido.</description>
   </item>

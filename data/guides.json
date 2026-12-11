@@ -264,6 +264,35 @@
           "Nextcloud Hub"
         ]
       }
+    },
+    {
+      "file": "guide-routers-modems.html",
+      "companies": [
+        "sagemcom",
+        "nokia-fixed-networks-cpe",
+        "rohde-schwarz-networks-cybersecurity",
+        "teldat",
+        "mikrotik",
+        "teltonika-networks",
+        "insys-icom",
+        "westermo",
+        "welotec",
+        "mb-connect-line",
+        "genua",
+        "nordic-semiconductor",
+        "sequans",
+        "fritz"
+      ],
+      "products": {
+        "rohde-schwarz-networks-cybersecurity": [
+          "LANCOM SD-WAN gateways and routers",
+          "LANCOM switches and Wi-Fi 7 access points"
+        ],
+        "genua": [
+          "genubox remote maintenance",
+          "genucrypt VPN"
+        ]
+      }
     }
   ]
 }
