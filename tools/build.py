@@ -47,6 +47,10 @@ PAGES = [
     ("about.html", "0.5"),
     ("firewall-example.html", "0.8"),
     ("updates.html", "0.5"),
+    ("netherlands-public-sector.html", "0.8"),
+    ("cloud-sovereignty-framework.html", "0.8"),
+    ("cloud-exit-plan.html", "0.8"),
+    ("search.html", "0.3"),
 ]
 # Topic guides ("European alternatives to ..."): editorial text per language in guide-*.html, with a comparison
 # table generated from data/companies.json. The list and the companies per guide are in data/guides.json.
@@ -54,7 +58,8 @@ GUIDES: list[dict] = json.loads((ROOT / "data/guides.json").read_text(encoding="
 GUIDE_FILES = [g["file"] for g in GUIDES]
 PAGES += [(f, "0.8") for f in GUIDE_FILES]
 # The main navigation is the "nav" map in i18n/en/ui.json; pages not in it are linked from content and footer.
-EXTRA_PAGES = ["404.html"]  # English only: GitHub Pages serves the root 404.html for every missing URL.
+EXTRA_PAGES = ["404.html"]
+NOINDEX = {"search.html"}  # in every language, but not in the sitemap or the search index (meta robots noindex)  # English only: GitHub Pages serves the root 404.html for every missing URL.
 
 # "Last updated" dates. A page's date changes only when the content of its <main> changes (not when a
 # CSS/JS version or the header/footer changes). data/page-dates.json stores a short hash and the date per page;
@@ -128,6 +133,9 @@ LOGO = (
     + '<path d="M20 12.5l6 2.4v4.6c0 4-2.6 6.9-6 8-3.4-1.1-6-4-6-8v-4.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/>'
     "</svg>"
 )
+SEARCH_ICON = ('<svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false">'
+               '<circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/>'
+               '<path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>')
 GLOBE = (
     '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" class="lang-icon"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/>'
     '<path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>'
@@ -268,6 +276,7 @@ def header(file: str, lang: str, prefix: str, ui: dict, langs: list[tuple]) -> s
 {switch}<header class="site-header">
   <div class="container header-inner">
     <a class="brand" href="index.html">{LOGO}<span>EU Tech Compass<small>{esc(ui['tagline'])}</small></span></a>
+    <a class="header-search" href="search.html" aria-label="{esc(ui['search']['open'])}">{SEARCH_ICON}</a>
     <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-icon" aria-hidden="true"></span>{esc(ui['menu'])}</button>
     <nav id="site-nav" class="site-nav" aria-label="{esc(ui['mainNavLabel'])}">
       <ul>
@@ -309,6 +318,8 @@ def footer(ui: dict, kofi: str = "", ads: bool = False) -> str:
           <li><a href="cybersecurity.html">{esc(t['cybersecurity'])}</a></li>
           <li><a href="cybersecurity.html#critical-infrastructure">{esc(t['ot'])}</a></li>
           <li><a href="alternatives.html">{esc(t['alternatives'])}</a></li>
+          <li><a href="cloud-sovereignty-framework.html">{esc(t['sealFramework'])}</a></li>
+          <li><a href="netherlands-public-sector.html">{esc(t['nlPublic'])}</a></li>
         </ul>
       </div>
       <div>
@@ -316,6 +327,7 @@ def footer(ui: dict, kofi: str = "", ads: bool = False) -> str:
         <ul>
           <li><a href="procurement.html#checklist">{esc(t['checklist'])}</a></li>
           <li><a href="sovereignty.html">{esc(t['assessment'])}</a></li>
+          <li><a href="cloud-exit-plan.html">{esc(t['exitPlan'])}</a></li>
           <li><a href="firewall-example.html">{esc(t['example'])}</a></li>
           <li><a href="why-europe.html#myths">{esc(t['myths'])}</a></li>
           <li><a href="procurement.html#regulation">{esc(t['regulation'])}</a></li>
@@ -327,6 +339,7 @@ def footer(ui: dict, kofi: str = "", ads: bool = False) -> str:
           <li><a href="about.html">{esc(t['about'])}</a></li>
           <li><a href="sources.html">{esc(t['sources'])}</a></li>
           <li><a href="updates.html">{esc(t['whatsNew'])}</a></li>
+          <li><a href="feed.xml" type="application/rss+xml">{esc(t['rss'])}</a></li>
           <li><a href="about.html#corrections">{esc(t['corrections'])}</a></li>
           <li><a href="about.html#privacy">{esc(t['privacy'])}</a></li>{consent}
         </ul>
@@ -578,9 +591,104 @@ def render_updates(updates: list[dict], lang: str) -> str:
     for u in sorted(updates, key=lambda x: x["date"], reverse=True):
         title = u["title"].get(lang) or u["title"]["en"]
         body = u["text"].get(lang) or u["text"]["en"]
-        out.append(f'<li class="update"><time datetime="{u["date"]}">{esc(format_date(u["date"], lang))}</time>'
+        out.append(f'<li class="update" id="{update_id(u, updates)}"><time datetime="{u["date"]}">{esc(format_date(u["date"], lang))}</time>'
                    f'<h2>{esc(title)}</h2><p>{body}</p></li>')
     return '<ol class="updates">\n' + "\n".join(out) + "\n</ol>"
+
+
+def update_id(u: dict, updates: list[dict]) -> str:
+    """u-YYYY-MM-DD, with -2, -3 … for further entries on the same day (in file order)."""
+    same = [x for x in updates if x["date"] == u["date"]]
+    n = same.index(u) + 1
+    return f"u-{u['date']}" + (f"-{n}" if n > 1 else "")
+
+
+def rss(site_url: str, lang: str, ui: dict, updates: list[dict]) -> str:
+    """RSS 2.0 feed of the "What's new" entries for one language (feed.xml, de/feed.xml, …)."""
+    from email.utils import format_datetime
+    from datetime import datetime, timezone
+    hl = next(h for c, _, h, _ in LANGUAGES if c == lang)
+    page = page_url(site_url, lang, "updates.html")
+    feed = site_url + ("" if lang == DEFAULT_LANG else f"{lang}/") + "feed.xml"
+
+    def absolute(body: str) -> str:
+        def fix(m):
+            target = m.group(2)
+            if re.match(r"^(https?:|mailto:)", target):
+                return m.group(0)
+            path, _, anchor = target.partition("#")
+            use = lang if exists(lang, path) else DEFAULT_LANG
+            return m.group(1) + page_url(site_url, use, path) + (f"#{anchor}" if anchor else "") + m.group(3)
+        return re.sub(r'(href=")([^"]+)(")', fix, body)
+
+    items = []
+    for u in sorted(updates, key=lambda x: x["date"], reverse=True)[:30]:
+        title = u["title"].get(lang) or u["title"]["en"]
+        body = absolute(u["text"].get(lang) or u["text"]["en"])
+        uid = update_id(u, updates)
+        when = format_datetime(datetime.fromisoformat(u["date"]).replace(hour=9, tzinfo=timezone.utc))
+        items.append(f"""  <item>
+    <title>{esc(title)}</title>
+    <link>{page}#{uid}</link>
+    <guid isPermaLink="false">{site_url}#{lang}-{uid}</guid>
+    <pubDate>{when}</pubDate>
+    <description>{esc(body)}</description>
+  </item>""")
+    return f"""<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>{esc(BRAND + " – " + ui["footer"]["whatsNew"])}</title>
+  <link>{page}</link>
+  <atom:link href="{feed}" rel="self" type="application/rss+xml"/>
+  <description>{esc(ui["footer"]["intro"])}</description>
+  <language>{hl}</language>
+{chr(10).join(items)}
+</channel>
+</rss>
+"""
+
+
+def feed_link(text: str, lang: str, ui: dict, site_url: str) -> str:
+    feed = site_url + ("" if lang == DEFAULT_LANG else f"{lang}/") + "feed.xml"
+    text = re.sub(r'<link rel="alternate" type="application/rss\+xml"[^>]*>\n', "", text)
+    tag = f'<link rel="alternate" type="application/rss+xml" title="{esc(BRAND + " – " + ui["footer"]["whatsNew"])}" href="{feed}">\n'
+    return re.sub(r'(<link rel="canonical" href="[^"]*">\n)', lambda m: m.group(1) + tag, text, count=1)
+
+
+def og_image(site_url: str, lang: str, file: str) -> str:
+    """A page-specific social image (tools/og_images.py) when one exists, else the site image."""
+    rel = f"assets/img/og/{lang}/{file.removesuffix('.html')}.png"
+    return site_url + (rel if (ROOT / rel).exists() else "assets/img/og-image.png")
+
+
+def search_index(outputs: dict[str, str], lang: str, companies: list[dict], ui: dict) -> str:
+    """Small JSON index for search.html: every page (title, description, headings, text) and every company."""
+    pages = []
+    for f, _ in PAGES:
+        if f in NOINDEX:
+            continue
+        rel = page_path(lang, f) if exists(lang, f) else f
+        text = outputs.get(rel)
+        if not text:
+            continue
+        title = html.unescape(re.search(r"<title>(.*?)</title>", text).group(1)).split(" | ")[0]
+        m = re.search(r'<meta name="description" content="([^"]*)"', text)
+        main = re.search(r"<main[^>]*>(.*?)</main>", text, re.S).group(1)
+        main = re.sub(r"<!-- BEGIN:(companies|filters|watchlist|sources|guide-companies|guide-more|guides) -->.*?<!-- END:\1 -->", " ", main, flags=re.S)
+        heads = [html.unescape(re.sub(r"<[^>]+>", "", h)).strip() for h in re.findall(r"<h[23][^>]*>(.*?)</h[23]>", main, re.S)]
+        body = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", main, flags=re.S)))
+        body = re.sub(r"\[\d+\]", "", re.sub(r"\s+", " ", body)).strip()
+        url = f if (lang == DEFAULT_LANG or exists(lang, f)) else "../" + f
+        pages.append({"u": url, "t": title, "d": html.unescape(m.group(1)) if m else "", "h": " · ".join(h for h in heads if h)[:600], "x": body[:4000]})
+    comps = []
+    for c in companies:
+        url = "alternatives.html" if (lang == DEFAULT_LANG or exists(lang, "alternatives.html")) else "../alternatives.html"
+        comps.append({"u": f"{url}#c-{c['id']}", "t": c["name"],
+                      "d": c.get("description", ""),
+                      "c": ui["countries"].get(c.get("country", ""), c.get("country", "")),
+                      "k": " ".join([ui["categories"].get(x, x) for x in c.get("categories", [])] + c.get("categories", [])
+                                    + c.get("products", []) + [c.get("parentCompany", "")])})
+    return json.dumps({"pages": pages, "companies": comps}, ensure_ascii=False, separators=(",", ":")) + "\n"
 
 
 def render_watchlist(items: list[dict], ui: dict, lang: str) -> str:
@@ -792,7 +900,7 @@ def apply_site_url(text: str, file: str, lang: str, site_url: str, langs: list[t
     url = page_url(site_url, lang, file)
     text = re.sub(r'(<link rel="canonical" href=")[^"]*(")', lambda m: m.group(1) + url + m.group(2), text)
     text = re.sub(r'(<meta property="og:url" content=")[^"]*(")', lambda m: m.group(1) + url + m.group(2), text)
-    text = re.sub(r'(<meta property="og:image" content=")[^"]*(")', lambda m: m.group(1) + site_url + "assets/img/og-image.png" + m.group(2), text)
+    text = re.sub(r'(<meta property="og:image" content=")[^"]*(")', lambda m: m.group(1) + og_image(site_url, lang, file) + m.group(2), text)
     # hreflang alternates and og:locale, regenerated after the canonical link.
     text = re.sub(r'<link rel="alternate" hreflang="[^"]*" href="[^"]*">\n', "", text)
     text = re.sub(r'<meta property="og:locale(?::alternate)?" content="[^"]*">\n', "", text)
@@ -809,6 +917,8 @@ def sitemap(site_url: str, langs: list[tuple], dates: dict) -> str:
     today = date.today().isoformat()
     urls = []
     for f, prio in PAGES:
+        if f in NOINDEX:
+            continue
         alts = "".join(
             f'\n    <xhtml:link rel="alternate" hreflang="{h}" href="{page_url(site_url, c, f)}"/>' for c, _, h, _ in langs if exists(c, f)
         ) if len(langs) > 1 else ""
@@ -1101,10 +1211,12 @@ def main() -> int:
     updates = (load_json(UPDATES_FILE) or {}).get("updates", [])
 
     outputs: dict[str, str] = {}
+    uis: dict[str, dict] = {}
     for lang, *_ in langs:
         ui = ui_en if lang == DEFAULT_LANG else load_ui(lang, ui_en)
         if not ui:
             continue
+        uis[lang] = ui
         if not (ROOT / "assets/js/i18n" / f"{lang}.js").exists():
             warnings.append(f"assets/js/i18n/{lang}.js: missing (English tool texts used)")
         prefix = "" if lang == DEFAULT_LANG else "../"
@@ -1154,6 +1266,7 @@ def main() -> int:
                 text = re.sub(r'<base href="[^"]*">', f'<base href="{base_path}">', text)
             else:
                 text = apply_site_url(text, f, lang, site_url, langs)
+                text = feed_link(text, lang, ui, site_url)
                 text = apply_adsense(text, adsense_client)
                 text, title, desc = apply_seo(text, f, lang, seo, rel)
                 text = structured_data(text, f, lang, title, desc, site_url, ui, langs,
@@ -1189,6 +1302,11 @@ def main() -> int:
     cmeta = (cdata or {}).get("meta") or {}
     gen["llms.txt"] = llms_txt(site_url, repo_url, companies, sources, cmeta, ui_en, seo, langs)
     gen["llms-full.txt"] = llms_full_txt(site_url, companies, watchlist, sources, cmeta, ui_en, langs)
+    for lang, *_ in langs:
+        ui = uis.get(lang, ui_en)
+        pre = "" if lang == DEFAULT_LANG else f"{lang}/"
+        gen[pre + "feed.xml"] = rss(site_url, lang, ui, updates)
+        gen[pre + "search-index.json"] = search_index(outputs, lang, companies, ui)
     if config.get("indexNowKey"):
         gen[config["indexNowKey"] + ".txt"] = config["indexNowKey"]
     if adsense_client:

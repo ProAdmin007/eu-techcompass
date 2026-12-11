@@ -91,7 +91,33 @@ window.EveryItEuroStringsEn = {
   /* Company database filters (alternatives.html) */
   alternatives: {
     showingAll: 'Showing all {total} entries',
-    showingSome: 'Showing {shown} of {total} entries'
+    showingSome: 'Showing {shown} of {total} entries',
+    /* "Compare companies" (up to three side by side) */
+    compareAdd: 'Compare',
+    compareSelected: '{count} of {max} selected',
+    compareMax: 'You can compare up to {max} companies. Remove one first.',
+    compareButton: 'Compare side by side',
+    compareClear: 'Clear',
+    compareTitle: 'Compare companies',
+    compareClose: 'Close',
+    compareRemove: 'Remove {name}',
+    compareAspect: 'Aspect',
+    compareOwnershipType: 'Ownership type',
+    compareHeadquarters: 'Headquarters',
+    compareCategories: 'Categories',
+    compareLink: 'Link to this comparison',
+    compareHint: 'Select two or three companies with the “Compare” button on their cards.'
+  },
+
+  /* Site search (search.html) */
+  search: {
+    loading: 'Loading the search index…',
+    prompt: 'Type a word or a name to search all pages and companies.',
+    none: 'Nothing found for “{q}”. Try another or shorter word.',
+    results: '{count} results for “{q}”',
+    company: 'Company',
+    page: 'Page',
+    failed: 'The search index could not be loaded. Please try again later.'
   },
 
   /* Technology Sovereignty Assessment (sovereignty.html) */

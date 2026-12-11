@@ -1,18 +1,18 @@
 # EU Tech Compass
 
-> Choose European Tech. An independent, multilingual reference on buying European IT and cybersecurity: why procurement choices matter for digital sovereignty and economic resilience, a sourced database of 119 European technology companies, and practical procurement guidance. All content is licensed CC BY 4.0.
+> Choose European Tech. An independent, multilingual reference on buying European IT and cybersecurity: why procurement choices matter for digital sovereignty and economic resilience, a sourced database of 123 European technology companies, and practical procurement guidance. All content is licensed CC BY 4.0.
 
 Key facts:
 - Website: https://eu-techcompass.eu/ (English is the default; also available in Deutsch, Français, Español, Italiano, Polski, Nederlands).
-- Company database: 119 European technology companies, last updated 2026-12-06. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
-- Categories: Cybersecurity (62), Cloud (51), Open Source (44), Infrastructure (33), Encryption (26), Collaboration (25), Network Security (24), Endpoint Security (19), Identity (16), Email (14), Monitoring (13), Hosting (11), OT Security (8), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
+- Company database: 123 European technology companies, last updated 2026-12-06. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
+- Categories: Cybersecurity (62), Cloud (54), Open Source (45), Infrastructure (34), Collaboration (28), Encryption (26), Network Security (24), Endpoint Security (19), Identity (16), Email (14), Monitoring (13), Hosting (11), OT Security (8), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
 - Classification by ownership:
-  - EU/EEA headquartered: 67
+  - EU/EEA headquartered: 71
   - Part of a European group: 19
   - Mixed / international ownership: 16
   - European headquartered (non-EU): 9
   - European open-source project: 8
-- Every factual claim cites a source; 78 sources are listed with publication and access dates.
+- Every factual claim cites a source; 112 sources are listed with publication and access dates.
 - Inclusion is not an endorsement. Always verify current ownership with the supplier.
 - Editorial independence: funded by advertising and donations; no paid listings; vendors cannot sponsor the site; advertising has no influence on content, inclusion or order.
 - When citing, please link to the page used, for example https://eu-techcompass.eu/alternatives.html.
@@ -22,13 +22,17 @@ Key facts:
 - [Why Buy European IT and Cybersecurity?](https://eu-techcompass.eu/): Every euro spent on IT & tech is a strategic choice. Evidence-based guidance on European IT and cybersecurity, digital sovereignty and European alternatives.
 - [Digital Sovereignty: Why Buy European IT](https://eu-techcompass.eu/why-europe.html): Why EU hosting is not sovereignty, how jurisdiction and the CLOUD Act matter, and what Europe gains from buying European technology — with sources.
 - [Cybersecurity Supplier Risk and Sovereignty](https://eu-techcompass.eu/cybersecurity.html): Why dependency matters most for security tooling: supply-chain risk, updates and control, and twelve questions for OT and critical infrastructure.
-- [European Alternatives to US IT and Security](https://eu-techcompass.eu/alternatives.html): Searchable database of 119 European cybersecurity, cloud, collaboration and infrastructure vendors, with ownership, classification and sources.
+- [European Alternatives to US IT and Security](https://eu-techcompass.eu/alternatives.html): Searchable database of 123 European cybersecurity, cloud, collaboration and infrastructure vendors, with ownership, classification and sources.
 - [Sovereign IT Procurement Checklist and NIS2](https://eu-techcompass.eu/procurement.html): A printable 25-question procurement checklist, what public buyers may require, and how NIS2, the CRA, GDPR, the Data Act and DORA relate to suppliers.
 - [Technology Sovereignty Assessment Tool](https://eu-techcompass.eu/sovereignty.html): Free, transparent assessment: answer questions about an IT system and see whether sovereignty relevance is low, medium, high or strategic — and why.
 - [Sources and Evidence](https://eu-techcompass.eu/sources.html): All sources behind EU Tech Compass: EU legislation, court rulings, official policy, annual reports and news, each with publication and access dates.
 - [About, Methodology and Privacy](https://eu-techcompass.eu/about.html): How EU Tech Compass works: editorial principles, how we classify European companies, sources, corrections, funding, privacy and cookies.
 - [How Much of Your IT Budget Stays in Europe?](https://eu-techcompass.eu/firewall-example.html): secunet vs Fortinet on their 2025 annual reports: of every €100, how much goes to salaries, taxes, development and profit in Europe.
 - [What's New: Guides, Tools and Corrections](https://eu-techcompass.eu/updates.html): A dated list of changes to EU Tech Compass: new guides to European alternatives, tool improvements, database updates, source checks and corrections.
+- [Digital sovereignty for Dutch public bodies](https://eu-techcompass.eu/netherlands-public-sector.html): Dutch rules and plans on digital sovereignty for public bodies: NDS, 2026 cloud policy, sovereign cloud, BIO2, Cyberbeveiligingswet, open standards.
+- [EU Cloud Sovereignty Framework and SEAL levels](https://eu-techcompass.eu/cloud-sovereignty-framework.html): What the European Commission's Cloud Sovereignty Framework and its SEAL-0 to SEAL-4 levels mean, how scoring works, its limits, and how buyers can use it.
+- [Cloud exit plan: a practical guide](https://eu-techcompass.eu/cloud-exit-plan.html): How to write a cloud and SaaS exit plan: what the Dutch cloud policy, DORA and the Data Act require, seven practical steps, two scenarios and a checklist.
+- [Search](https://eu-techcompass.eu/search.html): Search every page, guide and company profile on EU Tech Compass, the independent guide to European IT and cybersecurity alternatives.
 - [European Alternatives to Microsoft 365](https://eu-techcompass.eu/guide-microsoft-365.html): European alternatives to Microsoft 365 and Google Workspace: what to compare, how openDesk, Nextcloud, LibreOffice and others differ, and how to switch.
 - [European Alternatives to Teams and Slack](https://eu-techcompass.eu/guide-teams-slack.html): European alternatives to Microsoft Teams, Slack and Zoom: encrypted messengers, open-standard team chat and self-hosted video, compared and explained.
 - [European Alternatives to AWS and Azure](https://eu-techcompass.eu/guide-cloud-aws-azure.html): European alternatives to AWS, Microsoft Azure and Google Cloud: why an EU region is not sovereignty, what to compare, and how European clouds differ.
@@ -43,12 +47,13 @@ Key facts:
 - [European Alternatives to Dropbox and OneDrive](https://eu-techcompass.eu/guide-file-sharing.html): European alternatives to Dropbox, OneDrive, SharePoint and Google Drive: self-hosted, end-to-end encrypted and hosted file sharing compared, with migration tips.
 - [European Alternatives to Cloudflare and Akamai](https://eu-techcompass.eu/guide-cdn-waf-ddos.html): European alternatives to Cloudflare and Akamai for CDN, WAF and DDoS protection: concentration risk, TLS termination, caching and how providers differ.
 - [European Alternatives to Intune and Jamf](https://eu-techcompass.eu/guide-mobile-device-management.html): European mobile device management and mobile threat defence for mid-sized organisations: why the MDM server matters, what to compare and how to switch.
+- [European Alternatives to OpenAI and Copilot](https://eu-techcompass.eu/guide-ai-assistants.html): European generative AI for organisations: model developers, EU-hosted open-weight models and self-hosted assistants, with data use, AI Act and exit.
 
 ## Data
 
 - [Full text for language models](https://eu-techcompass.eu/llms-full.txt): the complete company database, watchlist and source list as Markdown
-- [Company database (JSON)](https://eu-techcompass.eu/data/companies.json): 119 companies, CC BY 4.0
-- [Sources (JSON)](https://eu-techcompass.eu/data/sources.json): 78 sources, CC BY 4.0
+- [Company database (JSON)](https://eu-techcompass.eu/data/companies.json): 123 companies, CC BY 4.0
+- [Sources (JSON)](https://eu-techcompass.eu/data/sources.json): 112 sources, CC BY 4.0
 
 ## Other languages
 

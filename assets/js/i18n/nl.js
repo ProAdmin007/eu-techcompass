@@ -89,7 +89,33 @@ window.EveryItEuroStrings = {
   /* Company database filters (alternatives.html) */
   alternatives: {
     showingAll: 'Alle vermeldingen worden getoond (totaal: {total})',
-    showingSome: 'Getoonde vermeldingen: {shown} van {total}'
+    showingSome: 'Getoonde vermeldingen: {shown} van {total}',
+    /* "Compare companies" (up to three side by side) */
+    compareAdd: 'Vergelijken',
+    compareSelected: '{count} van {max} geselecteerd',
+    compareMax: 'U kunt maximaal {max} bedrijven vergelijken. Verwijder er eerst een.',
+    compareButton: 'Naast elkaar vergelijken',
+    compareClear: 'Wissen',
+    compareTitle: 'Bedrijven vergelijken',
+    compareClose: 'Sluiten',
+    compareRemove: '{name} verwijderen',
+    compareAspect: 'Aspect',
+    compareOwnershipType: 'Eigendomstype',
+    compareHeadquarters: 'Hoofdkantoor',
+    compareCategories: 'Categorieën',
+    compareLink: 'Link naar deze vergelijking',
+    compareHint: 'Selecteer twee of drie bedrijven met de knop “Vergelijken” op hun kaart.'
+  },
+
+  /* Site search (search.html) */
+  search: {
+    loading: 'Zoekindex wordt geladen…',
+    prompt: 'Typ een woord of naam om alle pagina’s en bedrijven te doorzoeken.',
+    none: 'Niets gevonden voor “{q}”. Probeer een ander of korter woord.',
+    results: '{count} resultaten voor “{q}”',
+    company: 'Bedrijf',
+    page: 'Pagina',
+    failed: 'De zoekindex kon niet worden geladen. Probeer het later opnieuw.'
   },
 
   /* Technology Sovereignty Assessment (sovereignty.html) */

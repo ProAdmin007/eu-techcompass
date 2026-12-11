@@ -1116,6 +1116,485 @@
         "Cybersecurity"
       ],
       "summary": "TeamViewer describes its Mobile Device Management add-on as an integration powered by Ivanti."
+    },
+    {
+      "id": "nl-nds-kamerbrief-2025",
+      "title": "Kamerstuk 26643 nr. 1366: Aanbiedingsbrief Nederlandse Digitaliseringsstrategie (NDS)",
+      "organisation": "Dutch State Secretary for the Interior and Kingdom Relations (letter to the House of Representatives)",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-26643-1366.pdf",
+      "published": "2025-07-04",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Sovereignty",
+        "Cloud"
+      ],
+      "summary": "Presents the NDS, drawn up with VNG, IPO, Unie van Waterschappen and public service providers, with six priorities: cloud; data; AI; citizens and businesses central; digital resilience and autonomy of government; digital craftsmanship and a modern working environment."
+    },
+    {
+      "id": "nl-nds-investment-2025",
+      "title": "Tijd voor digitale versnelling: extra investeringen noodzakelijk",
+      "organisation": "Rijksoverheid (Dutch government)",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/11/18/tijd-voor-digitale-versnelling-extra-investeringen-noodzakelijk",
+      "published": "2025-11-18",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Economy",
+        "Sovereignty"
+      ],
+      "summary": "First estimate that at least EUR 1 billion extra per year is needed for digitalisation until 2030 if a next cabinet wants to take real steps; a detailed investment agenda was to follow in Q2 2026."
+    },
+    {
+      "id": "nl-vision-autonomy-news",
+      "title": "Nieuwe visie legt fundament voor een autonome en soevereine digitale overheid",
+      "organisation": "Rijksoverheid (Dutch government)",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/12/12/nieuwe-visie-legt-fundament-voor-een-autonome-en-soevereine-digitale-overheid",
+      "published": "2025-12-12",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Sovereignty",
+        "Cloud"
+      ],
+      "summary": "Council of Ministers adopts the Visie digitale autonomie en soevereiniteit van de overheid; defines autonomy (choosing technology, switching suppliers, in-house expertise) and sovereignty (most sensitive data under Dutch or European law); lists lines such as a stricter cloud policy, bundled procurement, open standards and open source."
+    },
+    {
+      "id": "nl-verzamelbrief-dec-2025",
+      "title": "Kamerstuk 26643 nr. 1450: Verzamelbrief digitalisering (December 2025)",
+      "organisation": "Dutch State Secretary for the Interior and Kingdom Relations (letter to the House of Representatives)",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-26643-1450.pdf",
+      "published": "2025-12-18",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Sovereignty"
+      ],
+      "summary": "States that the intergovernmental vision on digital autonomy and sovereignty was adopted by the Council of Ministers on 12 December 2025 and is attached as annex 2."
+    },
+    {
+      "id": "nl-rijkscloudbeleid-2026",
+      "title": "Kamerstuk 26643 nr. 1541: Herziening rijksbreed cloudbeleid",
+      "organisation": "Dutch State Secretary for Economic Affairs and Climate (letter to the House of Representatives)",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-26643-1541.pdf",
+      "published": "2026-07-03",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Cloud",
+        "Sovereignty",
+        "Jurisdiction"
+      ],
+      "summary": "Revised central government cloud policy adopted on 3 July 2026: applies to central government except Defence and the High Councils of State; mandatory detailed exit plan; EEA-only storage and processing plus encryption in public cloud; suppliers under non-EU/EEA jurisdiction advised against for core tasks of critical and essential entities; public cloud advised against for email and document management; four-year transition; no extra funding."
+    },
+    {
+      "id": "nl-rijkscloudbeleid-qa-2026",
+      "title": "Aanhangsel Handelingen II 2026-2027, nr. 168: Antwoord op vragen van het lid Kathmann over het herziene rijksbrede cloudbeleid 2026",
+      "organisation": "Dutch State Secretary for Economic Affairs and Climate (answers to parliamentary questions)",
+      "url": "https://zoek.officielebekendmakingen.nl/ah-tk-20262027-168.pdf",
+      "published": "2026-09-29",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Cloud",
+        "Sovereignty"
+      ],
+      "summary": "Email and documents may only be processed in public cloud if continuity would otherwise be at risk (established independently), a risk analysis and exit plan have been made and tested, and the minister has approved in agreement with the minister responsible for digitalisation."
+    },
+    {
+      "id": "nl-sovereign-cloud-letter-2026",
+      "title": "Kamerstuk 26643 nr. 1537: Stand van zaken verkenning soevereine overheidscloud",
+      "organisation": "Dutch State Secretary for the Interior and Kingdom Relations (letter to the House of Representatives)",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-26643-1537.pdf",
+      "published": "2026-07-01",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Cloud",
+        "Sovereignty"
+      ],
+      "summary": "Preferred direction (approved by the OBDO on 11 June 2026): a new sovereign government cloud service under central direction, housed where possible in government data centres; open-source container platform following the Haven standard; proof of concept; first applications could be hosted by end 2026 at the latest if positive; funding still to be worked out."
+    },
+    {
+      "id": "nl-sovereign-cloud-note-2026",
+      "title": "Notitie: Verkenning Overheidsbrede Soevereine Clouddiensten (versie 1.0)",
+      "organisation": "Programma NDS Cloud (Dutch Ministry of the Interior and Kingdom Relations)",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1263102.pdf",
+      "published": "2026-06-11",
+      "accessed": "2026-12-11",
+      "type": "Report",
+      "topics": [
+        "Cloud",
+        "Sovereignty"
+      ],
+      "summary": "Uses the European Commission's Cloud Sovereignty Framework and its SEAL levels; sets a SEAL4 target for the government-wide cloud service, with the caveat that hardware and low-level software depend on global supply chains; focus first on an open-source container platform."
+    },
+    {
+      "id": "nl-digital-policy-letter-sep-2026",
+      "title": "Kamerstuk 26643 R: Brief over het digitaliseringsbeleid (Eerste Kamer)",
+      "organisation": "Dutch State Secretary for Economic Affairs - Digital Economy and Sovereignty (letter to the Senate)",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-26643-R.pdf",
+      "published": "2026-09-21",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Sovereignty",
+        "Cloud",
+        "Procurement"
+      ],
+      "summary": "No additional funds for the NDS investment agenda, so ambitions are scaled down; without extra central funding the sovereign government cloud cannot go into production but can be prepared; exploration of a national OSPO; promise of an overview of the room for digital autonomy within procurement rules."
+    },
+    {
+      "id": "nl-cyberbeveiligingswet",
+      "title": "Wet van 8 juli 2026 (Cyberbeveiligingswet), Stb. 2026, 187",
+      "organisation": "Kingdom of the Netherlands (Staatsblad)",
+      "url": "https://zoek.officielebekendmakingen.nl/stb-2026-187.pdf",
+      "published": "2026-07-08",
+      "accessed": "2026-12-11",
+      "type": "Legislation",
+      "topics": [
+        "Regulation",
+        "Cybersecurity",
+        "Critical infrastructure"
+      ],
+      "summary": "Dutch implementation of NIS2. Essential entities include ministries, qualifying central-government independent administrative bodies (ZBOs), provinces, municipalities, water boards and qualifying joint arrangements under the Wet gemeenschappelijke regelingen."
+    },
+    {
+      "id": "nl-cbw-news-2026",
+      "title": "Cyberbeveiligingswet en Wet weerbaarheid kritieke entiteiten vanaf 15 augustus 2026 van kracht",
+      "organisation": "Rijksoverheid (Dutch government)",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2026/07/07/cyberbeveiligingswet-en-wet-weerbaarheid-kritieke-entiteiten-vanaf-15-augustus-2026-van-kracht",
+      "published": "2026-07-07",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Regulation",
+        "Cybersecurity"
+      ],
+      "summary": "Both laws enter into force on 15 August 2026; the Cbw implements NIS2 and replaces the Wbni; about 8,000 organisations in 18 sectors including government; registration with the NCSC is mandatory from 15 August."
+    },
+    {
+      "id": "nl-cbw-regeling-overheid",
+      "title": "Cyberbeveiligingsregeling sector overheid, Stcrt. 2026, 27679",
+      "organisation": "Dutch State Secretary for the Interior and Kingdom Relations (Staatscourant)",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-27679.pdf",
+      "published": "2026-08-05",
+      "accessed": "2026-12-11",
+      "type": "Legislation",
+      "topics": [
+        "Regulation",
+        "Cybersecurity"
+      ],
+      "summary": "Applies to essential entities in the government sector except water boards; requires ISO/IEC 27001:2023 and at least the relevant BIO2 v1.3 government measures (except 5.32.01 to 5.34.01); RDI supervises ministries, provinces, municipalities, joint arrangements and ZBOs."
+    },
+    {
+      "id": "nl-bio2-v13",
+      "title": "Baseline Informatiebeveiliging Overheid 2 (BIO2), versie 1.3, Stcrt. 2026, 7416",
+      "organisation": "Dutch Ministry of the Interior and Kingdom Relations / CIP (Staatscourant)",
+      "url": "https://zoek.officielebekendmakingen.nl/stcrt-2026-7416.pdf",
+      "published": "2026-03-02",
+      "accessed": "2026-12-11",
+      "type": "Official guidance",
+      "topics": [
+        "Cybersecurity",
+        "Regulation"
+      ],
+      "summary": "BIO2 builds on ISO/IEC 27001:2023 and 27002:2022; mandatory via the Cbw for entities in the government sector, and mandatory self-regulation by OBDO decision for other government entities and for matters outside the Cbw."
+    },
+    {
+      "id": "forum-standaardisatie-ptolu",
+      "title": "Het 'Pas toe of leg uit'-beleid",
+      "organisation": "Forum Standaardisatie",
+      "url": "https://www.forumstandaardisatie.nl/pas-toe-leg-uit-beleid",
+      "published": null,
+      "accessed": "2026-12-11",
+      "type": "Official guidance",
+      "topics": [
+        "Procurement",
+        "Sovereignty"
+      ],
+      "summary": "Municipalities, provinces, central government, water boards and implementing agencies must apply or request listed open standards for ICT of at least EUR 50,000 and report deviations in the annual report; for other public organisations it is urgent advice; some standards (HTTPS, HSTS, DigiToegankelijk) are statutory."
+    },
+    {
+      "id": "nl-open-tenzij-2020",
+      "title": "Kamerstuk 26643 nr. 676: Vrijgeven broncode overheidssoftware ('open, tenzij')",
+      "organisation": "Dutch State Secretary for the Interior and Kingdom Relations (letter to the House of Representatives)",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-26643-676.pdf",
+      "published": "2020-04-17",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Sovereignty"
+      ],
+      "summary": "Policy line 'open, tenzij': public bodies are called on to release the source code of software they develop or commission unless there are well-founded reasons not to (e.g. national or public security), weighing costs and benefits."
+    },
+    {
+      "id": "nl-motions-votes-2025",
+      "title": "Handelingen II 2024-2025, nr. 64, item 14: Stemmingen moties Migraties van overheids-ICT naar het buitenland",
+      "organisation": "House of Representatives of the Netherlands (Tweede Kamer)",
+      "url": "https://zoek.officielebekendmakingen.nl/h-tk-20242025-64-14.pdf",
+      "published": "2025-03-18",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Cloud",
+        "Sovereignty",
+        "Jurisdiction"
+      ],
+      "summary": "Record of the 18 March 2025 votes: motions 26643 nrs. 1315, 1316, 1317, 1318 (unanimous), 1319, 1320, 1321 (unanimous) and 1323 adopted."
+    },
+    {
+      "id": "nl-motion-1315",
+      "title": "Kamerstuk 26643 nr. 1315: Motie van het lid Kathmann c.s.",
+      "organisation": "House of Representatives of the Netherlands (Tweede Kamer)",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-26643-1315.pdf",
+      "published": "2025-03-13",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Cloud",
+        "Jurisdiction"
+      ],
+      "summary": "Asks the government to stop migrating government ICT to cloud services of American tech giants unless continuity of services is independently shown to be at risk, the State Secretary for Digitalisation has approved, and parliament is informed."
+    },
+    {
+      "id": "nl-motion-1320",
+      "title": "Kamerstuk 26643 nr. 1320: Motie van het lid Six Dijkstra c.s.",
+      "organisation": "House of Representatives of the Netherlands (Tweede Kamer)",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-26643-1320.pdf",
+      "published": "2025-03-13",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Cloud",
+        "Jurisdiction",
+        "Sovereignty"
+      ],
+      "summary": "Asks the government to adopt the objective that the continuity of Dutch digital government does not depend directly on parties from the United States, and to translate it into departmental policy."
+    },
+    {
+      "id": "ec-cloud-sovereignty-framework",
+      "title": "Cloud Sovereignty Framework, Version 1.2.1 - Oct. 2025",
+      "organisation": "European Commission, Directorate-General for Digital Services (DIGIT)",
+      "url": "https://commission.europa.eu/document/09579818-64a6-4dd5-9577-446ab6219113_en",
+      "published": "2025-10-20",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Cloud",
+        "Sovereignty",
+        "Procurement"
+      ],
+      "summary": "Defines eight Sovereignty Objectives (SOV-1 to SOV-8) with scoring weights (15/10/10/15/20/15/10/5%), SEAL-0 to SEAL-4 used as minimum assurance levels per objective (tenders below the minimum are rejected), and a Sovereignty Score used as an award criterion in the Commission's cloud tender."
+    },
+    {
+      "id": "ec-csf-implementation-guidance",
+      "title": "Cloud Sovereignty Framework - Implementation guidance",
+      "organisation": "European Commission, Directorate-General for Digital Services (DIGIT)",
+      "url": "https://commission.europa.eu/document/download/2ad80a48-166f-4c77-a513-80c53ca2a128_en",
+      "published": null,
+      "accessed": "2026-12-11",
+      "type": "Official guidance",
+      "topics": [
+        "Cloud",
+        "Sovereignty",
+        "Procurement"
+      ],
+      "summary": "Published after the Cloud III DPS tender (2026): overall SEAL is the lowest level reached in any objective, SEAL prevails over the score, SEAL-2 was the minimum in the tender, 43 questions were used, and assessment relied on self-assessment and self-declaration; notes SEAL-4 is 'not today relevant' given chip and hardware dependencies."
+    },
+    {
+      "id": "ec-sovereign-cloud-framework-explained",
+      "title": "Sovereign Cloud Framework explained",
+      "organisation": "European Commission",
+      "url": "https://commission.europa.eu/news-and-media/news/sovereign-cloud-framework-explained-2026-06-01_en",
+      "published": "2026-06-01",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Cloud",
+        "Sovereignty",
+        "Procurement"
+      ],
+      "summary": "Explains the two complementary measures (SEAL levels and an overall score based on 48 criteria in eight categories) and encourages all organisations, public and private, to consult and use the framework."
+    },
+    {
+      "id": "ec-sovereign-cloud-procurement-2026",
+      "title": "Commission advances cloud sovereignty through strategic procurement",
+      "organisation": "European Commission",
+      "url": "https://commission.europa.eu/news-and-media/news/commission-advances-cloud-sovereignty-through-strategic-procurement-2026-04-17_en",
+      "published": "2026-04-17",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Cloud",
+        "Sovereignty",
+        "Procurement"
+      ],
+      "summary": "Award of the sovereign cloud tender to four providers for up to EUR 180 million over 6 years; providers needed to reach SEAL-2 to be eligible; the Commission will publish an updated version of the framework and applies the criteria to its own digital services."
+    },
+    {
+      "id": "nl-kamerbrief-cloudmarkt-2026",
+      "title": "Kamerbrief over de heterogeniteit van de cloudmarkt en appreciatie manifest Open Cloud Alliantie (Kamerstuk 26643, nr. 1542)",
+      "organisation": "Tweede Kamer der Staten-Generaal / Staatssecretaris van Economische Zaken en Klimaat",
+      "url": "https://zoek.officielebekendmakingen.nl/kst-26643-1542.html",
+      "published": "2026-07-03",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Cloud",
+        "Sovereignty",
+        "Procurement"
+      ],
+      "summary": "States the Commission's Cloud Sovereignty Framework 'kan potentieel een goede basis bieden' for assessing providers, while the cabinet sees the proposed CADA, with a tiered sovereignty framework public bodies would have to apply, as the primary regulatory framework."
+    },
+    {
+      "id": "nl-rijksbreed-cloudbeleid-2026",
+      "title": "Herziening rijksbreed cloudbeleid 2026 (attachment to Kamerstuk 26643 nr. 1541)",
+      "organisation": "Dutch government (State Secretary for Economic Affairs and Climate, with the State Secretary for the Interior)",
+      "url": "https://zoek.officielebekendmakingen.nl/blg-1264434.pdf",
+      "published": "2026-07-03",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Cloud",
+        "Sovereignty",
+        "Procurement"
+      ],
+      "summary": "Revised central government cloud policy: applies to all central government except Defence and the High Councils of State (ZBOs expected to follow); for 'material' cloud use a documented, self-tested exit plan is mandatory, covering a planned exit and a disruptive interruption, reviewed annually (12 months for existing use); four-year transition for existing use; storage and processing within the EEA and Switzerland; email and documents not in public cloud unless three conditions are met."
+    },
+    {
+      "id": "eba-third-party-risk-2026",
+      "title": "EBA publishes its final Guidelines on the management of third-party risk, delivering a more proportionate and consistent framework aligned with DORA",
+      "organisation": "European Banking Authority",
+      "url": "https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-final-guidelines-management-third-party-risk-delivering-more-proportionate-and",
+      "published": "2026-09-18",
+      "accessed": "2026-12-11",
+      "type": "Official guidance",
+      "topics": [
+        "Regulation"
+      ],
+      "summary": "Final EBA guidelines on third-party risk for non-ICT services cover the full lifecycle of arrangements including documentation and exit strategies, with a two-year transitional period; the EBA's guidelines page states they will repeal the 2019 Guidelines on outsourcing arrangements once applicable."
+    },
+    {
+      "id": "eu-ai-act",
+      "title": "Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act)",
+      "organisation": "European Parliament and Council of the EU (Official Journal of the EU)",
+      "url": "https://eur-lex.europa.eu/eli/reg/2024/1689/oj",
+      "published": "2024-07-12",
+      "accessed": "2026-12-11",
+      "type": "Legislation",
+      "topics": [
+        "Regulation"
+      ],
+      "summary": "Art. 113: entry into force on the twentieth day after publication (1 August 2024); prohibitions (Chapters I-II) apply from 2 February 2025 and obligations for general-purpose AI models (Chapter V) from 2 August 2025. High-risk dates were later amended (see the Commission page)."
+    },
+    {
+      "id": "ec-ai-act-framework",
+      "title": "AI Act: regulatory framework on artificial intelligence",
+      "organisation": "European Commission",
+      "url": "https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai",
+      "published": null,
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Regulation"
+      ],
+      "summary": "Commission overview of the AI Act timeline: entry into force 1 August 2024, prohibitions from 2 February 2025, general-purpose AI rules from 2 August 2025, general application from 2 August 2026; after the AI Omnibus (in force 27 July 2026) high-risk rules for Annex III areas apply from 2 December 2027 and for AI in regulated products from 2 August 2028."
+    },
+    {
+      "id": "nl-nds-2025",
+      "title": "Nederland versnelt met vernieuwde Digitaliseringsstrategie",
+      "organisation": "Rijksoverheid (Government of the Netherlands)",
+      "url": "https://www.rijksoverheid.nl/actueel/nieuws/2025/07/04/nederland-versnelt-met-vernieuwde-digitaliseringsstrategie",
+      "published": "2025-07-04",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Sovereignty",
+        "Cloud"
+      ],
+      "summary": "Announces the Dutch Digitalisation Strategy (NDS) with six government-wide priorities, including cloud, data, the responsible use of AI and digital resilience and autonomy; for AI it aims for an infrastructure with good data, open language models from the Netherlands and/or the EU, talent and computing power."
+    },
+    {
+      "id": "tno-gpt-nl",
+      "title": "GPT-NL",
+      "organisation": "TNO (Netherlands Organisation for Applied Scientific Research)",
+      "url": "https://www.tno.nl/en/digital/artificial-intelligence/gpt-nl/",
+      "published": null,
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Sovereignty"
+      ],
+      "summary": "Project page: TNO, SURF and the Netherlands Forensic Institute (NFI) build GPT-NL, a Dutch language model funded with €13.5 million via RVO on behalf of the Ministry of Economic Affairs; source code open source, model weights under a controlled licence, lawful data supply chain."
+    },
+    {
+      "id": "nltimes-gpt-nl-pilot",
+      "title": "Dutch government agencies pilot homegrown AI model GPT-NL",
+      "organisation": "NL Times",
+      "url": "https://nltimes.nl/2026/02/26/dutch-government-agencies-pilot-homegrown-ai-model-gpt-nl",
+      "published": "2026-02-26",
+      "accessed": "2026-12-11",
+      "type": "News",
+      "topics": [
+        "Sovereignty"
+      ],
+      "summary": "Reports that four government agencies, TNO and the NFI are testing first versions of GPT-NL; access is for organisations only, and the weights will be available under a controlled licence."
+    },
+    {
+      "id": "garante-openai-2024",
+      "title": "ChatGPT: the Italian Data Protection Authority closes its investigation",
+      "organisation": "Garante per la protezione dei dati personali (Italy)",
+      "url": "https://www.garanteprivacy.it/home/docweb/-/docweb-display/print/10085432",
+      "published": "2024-12-20",
+      "accessed": "2026-12-11",
+      "type": "Official policy",
+      "topics": [
+        "Regulation",
+        "Jurisdiction"
+      ],
+      "summary": "The Garante fined OpenAI €15 million (decision of 2 November 2024), finding among other things that it processed users' personal data to train ChatGPT without an adequate legal basis; the page notes that the Tribunal of Rome upheld OpenAI's appeal (judgment published 18 March 2026)."
+    },
+    {
+      "id": "mistral-help-training",
+      "title": "Do you use my user data to train your artificial intelligence models?",
+      "organisation": "Mistral AI (Help Center)",
+      "url": "https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models",
+      "published": null,
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Cloud"
+      ],
+      "summary": "Mistral states that inputs and outputs of its free and Pro consumer plans are used for training unless users opt out, while Team and Enterprise plans and the paid API are not used for training."
+    },
+    {
+      "id": "amd-silo-ai-2024",
+      "title": "AMD Completes Acquisition of Silo AI to Accelerate Development and Deployment of AI Models on AMD Hardware",
+      "organisation": "AMD",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1210/amd-completes-acquisition-of-silo-ai",
+      "published": "2024-08-12",
+      "accessed": "2026-12-11",
+      "type": "Company",
+      "topics": [
+        "Economy",
+        "Sovereignty"
+      ],
+      "summary": "AMD completed its all-cash acquisition of Helsinki-based Silo AI, described as the largest private AI lab in Europe, for about USD 665 million."
+    },
+    {
+      "id": "tnw-cohere-aleph-alpha-2026",
+      "title": "Cohere and Aleph Alpha sign, with headquarters in Berlin and Toronto",
+      "organisation": "The Next Web",
+      "url": "https://thenextweb.com/news/cohere-aleph-alpha-definitive-agreement-transatlantic-sovereign-ai",
+      "published": "2026-09-16",
+      "accessed": "2026-12-11",
+      "type": "News",
+      "topics": [
+        "Economy",
+        "Sovereignty"
+      ],
+      "summary": "Cohere (Canada) and Aleph Alpha (Germany) signed a definitive business combination agreement; the combined company will operate as Cohere with headquarters in Berlin and Toronto, subject to final regulatory approval."
     }
   ]
 }

@@ -41,7 +41,11 @@
     "kofi": "Support this site on Ko-fi",
     "cookieSettings": "Cookie settings",
     "lastUpdated": "Last updated:",
-    "whatsNew": "What's new"
+    "whatsNew": "What's new",
+    "rss": "RSS feed",
+    "exitPlan": "Cloud exit plan",
+    "sealFramework": "EU Cloud Sovereignty Framework",
+    "nlPublic": "For Dutch public bodies"
   },
   "citeLabel": "Source {n}",
   "companies": {
@@ -195,5 +199,8 @@
     "type": "Ownership type",
     "mainProducts": "Main products",
     "tableNote": "Generated from the <a href=\"alternatives.html\">European alternatives database</a>. Select a company name for its full profile with ownership details and sources. Inclusion is not an endorsement: always check current ownership and suitability yourself."
+  },
+  "search": {
+    "open": "Search this website"
   }
 }

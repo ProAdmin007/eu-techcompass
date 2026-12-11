@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Plan de sortie du cloud : guide pratique | EU Tech Compass</title>
+<meta name="description" content="Plan de sortie cloud et SaaS : exigences de la politique cloud néerlandaise, de DORA et du Data Act, sept étapes, deux scénarios et une liste de contrôle.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://queue.simpleanalyticscdn.com; style-src 'self'; script-src 'self' https://scripts.simpleanalyticscdn.com https://queue.simpleanalyticscdn.com; connect-src 'self' https://scripts.simpleanalyticscdn.com https://queue.simpleanalyticscdn.com; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#003399">
+<link rel="canonical" href="https://eu-techcompass.eu/fr/cloud-exit-plan.html">
+<meta name="google-adsense-account" content="ca-pub-1409938663369323">
+<link rel="alternate" type="application/rss+xml" title="EU Tech Compass – Nouveautés" href="https://eu-techcompass.eu/fr/feed.xml">
+<link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/cloud-exit-plan.html">
+<link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/cloud-exit-plan.html">
+<link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/cloud-exit-plan.html">
+<link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/cloud-exit-plan.html">
+<link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/cloud-exit-plan.html">
+<link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/cloud-exit-plan.html">
+<link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/cloud-exit-plan.html">
+<link rel="alternate" hreflang="x-default" href="https://eu-techcompass.eu/cloud-exit-plan.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="pl_PL">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:site_name" content="EU Tech Compass">
+<meta property="og:title" content="Plan de sortie du cloud : guide pratique">
+<meta property="og:description" content="Plan de sortie cloud et SaaS : exigences de la politique cloud néerlandaise, de DORA et du Data Act, sept étapes, deux scénarios et une liste de contrôle.">
+<meta property="og:url" content="https://eu-techcompass.eu/fr/cloud-exit-plan.html">
+<meta property="og:image" content="https://eu-techcompass.eu/assets/img/og/fr/cloud-exit-plan.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css?v=b191820c06">
+<script src="../assets/js/i18n/en.js?v=2259ca43d0"></script>
+<script src="../assets/js/i18n/fr.js?v=3f9757ce40"></script>
+<script src="../assets/js/main.js?v=29d8b4a68d"></script>
+<!-- BEGIN:3p -->
+<script data-detect-404="true" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+<!-- END:3p -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://eu-techcompass.eu/#organization","name":"EU Tech Compass","url":"https://eu-techcompass.eu/","logo":"https://eu-techcompass.eu/assets/img/og-image.png","slogan":"Choose European Tech","email":"info@eu-techcompass.eu","sameAs":["https://github.com/ProAdmin007/eu-techcompass"]},{"@type":"WebSite","@id":"https://eu-techcompass.eu/#website","url":"https://eu-techcompass.eu/","name":"EU Tech Compass","inLanguage":["en","de","fr","es","it","pl","nl"],"publisher":{"@id":"https://eu-techcompass.eu/#organization"}},{"@type":"WebPage","@id":"https://eu-techcompass.eu/fr/cloud-exit-plan.html#webpage","url":"https://eu-techcompass.eu/fr/cloud-exit-plan.html","name":"Plan de sortie du cloud : guide pratique","description":"Plan de sortie cloud et SaaS : exigences de la politique cloud néerlandaise, de DORA et du Data Act, sept étapes, deux scénarios et une liste de contrôle.","inLanguage":"fr","isPartOf":{"@id":"https://eu-techcompass.eu/#website"},"publisher":{"@id":"https://eu-techcompass.eu/#organization"},"license":"https://creativecommons.org/licenses/by/4.0/","dateModified":"2026-12-11","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://eu-techcompass.eu/fr/"},{"@type":"ListItem","position":2,"name":"Plan de sortie du cloud : guide pratique","item":"https://eu-techcompass.eu/fr/cloud-exit-plan.html"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Accueil","item":"https://eu-techcompass.eu/fr/"},{"@type":"ListItem","position":2,"name":"Plan de sortie du cloud : guide pratique","item":"https://eu-techcompass.eu/fr/cloud-exit-plan.html"}]}]}</script>
+</head>
+<body>
+<!-- BEGIN:header -->
+<a class="skip-link" href="#main">Aller au contenu principal</a>
+<div class="lang-bar">
+  <div class="container">
+    <nav class="lang-switch" aria-label="Langue"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" class="lang-icon"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><ul><li><a href="../cloud-exit-plan.html" hreflang="en" lang="en" data-lang="en"><span class="lang-code" aria-hidden="true">EN</span><span class="lang-name">English</span></a></li><li><a href="../de/cloud-exit-plan.html" hreflang="de" lang="de" data-lang="de"><span class="lang-code" aria-hidden="true">DE</span><span class="lang-name">Deutsch</span></a></li><li><a href="../fr/cloud-exit-plan.html" hreflang="fr" lang="fr" data-lang="fr" aria-current="true"><span class="lang-code" aria-hidden="true">FR</span><span class="lang-name">Français</span></a></li><li><a href="../es/cloud-exit-plan.html" hreflang="es" lang="es" data-lang="es"><span class="lang-code" aria-hidden="true">ES</span><span class="lang-name">Español</span></a></li><li><a href="../it/cloud-exit-plan.html" hreflang="it" lang="it" data-lang="it"><span class="lang-code" aria-hidden="true">IT</span><span class="lang-name">Italiano</span></a></li><li><a href="../pl/cloud-exit-plan.html" hreflang="pl" lang="pl" data-lang="pl"><span class="lang-code" aria-hidden="true">PL</span><span class="lang-name">Polski</span></a></li><li><a href="../nl/cloud-exit-plan.html" hreflang="nl" lang="nl" data-lang="nl"><span class="lang-code" aria-hidden="true">NL</span><span class="lang-name">Nederlands</span></a></li></ul></nav>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9" fill="#003399"/><circle cx="32.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="32.50" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="7.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="13.75" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="7.50" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="13.75" r="1.9" fill="#FFCC00"/><path d="M20 12.5l6 2.4v4.6c0 4-2.6 6.9-6 8-3.4-1.1-6-4-6-8v-4.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg><span>EU Tech Compass<small>Choose European Tech</small></span></a>
+    <a class="header-search" href="search.html" aria-label="Rechercher sur ce site"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-icon" aria-hidden="true"></span>Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Navigation principale">
+      <ul>
+        <li><a href="index.html">Accueil</a></li>
+        <li><a href="why-europe.html">Pourquoi l’Europe</a></li>
+        <li><a href="cybersecurity.html">Cybersécurité</a></li>
+        <li><a href="alternatives.html">Alternatives</a></li>
+        <li><a href="procurement.html">Achats</a></li>
+        <li><a href="sovereignty.html">Test de souveraineté</a></li>
+        <li><a href="sources.html">Sources</a></li>
+        <li><a href="about.html">À propos</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<!-- END:header -->
+
+<main id="main">
+<section class="page-hero" aria-labelledby="page-title">
+<div class="container">
+<p class="eyebrow">Continuité</p>
+<h1 id="page-title">Plan de sortie du cloud : un guide pratique</h1>
+<p class="lead">Un plan de sortie décrit comment quitter un service cloud ou SaaS : selon votre propre calendrier, ou lorsque le service s’arrête brutalement. Pour certaines organisations, il est désormais obligatoire. Pour toutes les autres, c’est un moyen peu coûteux de garder des options ouvertes.</p>
+<ul class="toc" aria-label="Sur cette page">
+<li><a href="#why">Pourquoi un plan de sortie</a></li>
+<li><a href="#rules">Ce qu’exigent les règles</a></li>
+<li><a href="#steps">Sept étapes</a></li>
+<li><a href="#scenarios">Sortie planifiée ou interruption soudaine</a></li>
+<li><a href="#checklist">Liste de contrôle</a></li>
+<li><a href="#related">Pages associées</a></li>
+</ul>
+</div>
+</section>
+<section class="section" id="why" aria-labelledby="why-title">
+<div class="container">
+<div class="section-head">
+<h2 id="why-title">Pourquoi un plan de sortie</h2>
+<p class="lead">La plupart des contrats contiennent une clause de sortie. Bien moins d’organisations savent combien de temps prendrait une sortie, ce qu’elle coûterait, ou comment elles continueraient à travailler si un service s’arrêtait demain.</p>
+</div>
+<div class="grid grid-3">
+<div class="card">
+<h3>Concentration</h3>
+<p>La politique cloud révisée du gouvernement néerlandais constate que le marché du cloud public se concentre de plus en plus entre les mains d’un petit groupe de fournisseurs, ce qui peut réduire l’influence sur les choix technologiques et accroître la dépendance.<a class="cite" href="sources.html#src-nl-rijksbreed-cloudbeleid-2026" aria-label="Source 1">1</a> Plus vous confiez de services à un même fournisseur, plus chaque sortie devient difficile.</p>
+</div>
+<div class="card">
+<h3>Juridiction</h3>
+<p>Un centre de données dans l’UE ne règle pas la question du droit applicable au fournisseur. Des injonctions de pays tiers peuvent entrer en conflit avec le droit de l’UE et affecter la confidentialité ou la disponibilité. Voir le <a href="guide-cloud-aws-azure.html">guide cloud</a> et l’<a href="sovereignty.html">évaluation de souveraineté</a>.</p>
+</div>
+<div class="card">
+<h3>Prix et conditions</h3>
+<p>Les modèles de licence, les offres groupées et les prix changent, généralement au moment du renouvellement. Sans alternative crédible, votre position de négociation est faible et le coût du maintien est fixé par le fournisseur.</p>
+</div>
+<div class="card">
+<h3>Défaillance ou changement du fournisseur</h3>
+<p>Insolvabilité, rachat, arrêt d’un produit ou retrait d’un marché. En 2022, Fortinet et Cisco ont suspendu leurs ventes, leur support et leurs services en Russie.<a class="cite" href="sources.html#src-fortinet-russia-2022" aria-label="Source 2">2</a><a class="cite" href="sources.html#src-cisco-russia-2022" aria-label="Source 3">3</a> Un client, où qu’il se trouve, peut se retrouver dans la même situation à la suite de sanctions, de contrôles à l’exportation ou d’un changement de stratégie.</p>
+</div>
+<div class="card">
+<h3>Interruption soudaine</h3>
+<p>Les grands fournisseurs tombent aussi en panne. Une mise à jour défectueuse de CrowdStrike en juillet 2024 a touché environ 8,5 millions d’appareils Windows,<a class="cite" href="sources.html#src-crowdstrike-outage-microsoft" aria-label="Source 4">4</a> et une panne de Cloudflare le 18 novembre 2025 a perturbé le trafic principal pendant plusieurs heures.<a class="cite" href="sources.html#src-cloudflare-outage-2025-11-18" aria-label="Source 5">5</a> Il ne s’agissait pas de sorties, mais ces incidents montrent à quelle vitesse une dépendance partagée peut arrêter le travail.</p>
+</div>
+<div class="card card-accent">
+<h3>Stratégie ou plan</h3>
+<p>Une <strong>stratégie de sortie</strong> indique quand vous partiriez et vers quoi. Un <strong>plan de sortie</strong> est la procédure testée : étapes, responsables, délais, données et dépendances. Les autorités de contrôle demandent de plus en plus le second.</p>
+</div>
+</div>
+</div>
+</section>
+<section class="section section-alt" id="rules" aria-labelledby="rules-title">
+<div class="container">
+<div class="section-head">
+<p class="eyebrow">Politique et réglementation</p>
+<h2 id="rules-title">Ce qu’exigent les règles, et pour qui</h2>
+<p class="lead">La planification de la sortie est obligatoire pour certaines organisations et constitue une bonne pratique pour toutes les autres. Aucune de ces règles n’impose de choisir un fournisseur européen.</p>
+</div>
+<div class="table-wrap">
+<table>
+<caption class="visually-hidden">Règles qui imposent ou encouragent la planification de la sortie du cloud, à qui elles s’appliquent et ce qu’elles exigent</caption>
+<thead><tr><th scope="col">Règle</th><th scope="col">S’applique à</th><th scope="col">Exigence de sortie</th></tr></thead>
+<tbody>
+<tr><th scope="row">Politique cloud révisée du gouvernement néerlandais (3 juillet 2026)</th><td>Organisations de l’administration centrale néerlandaise, à l’exception de la Défense et des Hauts Collèges de l’État ; les ZBO sont censés la suivre ; il est conseillé aux autres organismes publics de l’appliquer</td><td>Plan de sortie testé pour l’usage matériel du cloud, pour une sortie planifiée et pour une interruption perturbatrice<a class="cite" href="sources.html#src-nl-rijksbreed-cloudbeleid-2026" aria-label="Source 1">1</a></td></tr>
+<tr><th scope="row">DORA, règlement (UE) 2022/2554, art. 28, paragraphe 8, et art. 30, paragraphe 3, point f)</th><td>Entités financières relevant de DORA</td><td>Stratégies de sortie et plans de sortie testés pour les services TIC qui soutiennent des fonctions critiques ou importantes<a class="cite" href="sources.html#src-dora" aria-label="Source 6">6</a></td></tr>
+<tr><th scope="row">Data Act, règlement (UE) 2023/2854, chapitre VI (art. 23 à 31)</th><td>Obligations pour les fournisseurs de cloud et d’autres services de traitement de données ; droits pour tout client, public ou privé</td><td>Conditions de changement de fournisseur dans le contrat ; frais de changement interdits à partir du 12 janvier 2027<a class="cite" href="sources.html#src-data-act" aria-label="Source 7">7</a></td></tr>
+<tr><th scope="row">NIS2, directive (UE) 2022/2555, art. 21</th><td>Entités essentielles et importantes, selon la transposition nationale</td><td>Pas de plan de sortie explicite, mais la sécurité de la chaîne d’approvisionnement et la continuité des activités doivent faire partie de la gestion des risques<a class="cite" href="sources.html#src-nis2-directive" aria-label="Source 8">8</a></td></tr>
+<tr><th scope="row">Orientations de l’ABE sur les risques liés aux tiers (services non TIC)</th><td>Établissements supervisés par l’ABE, pour les services non TIC</td><td>Couvrent les stratégies de sortie ; adoptées en septembre 2026, avec une période transitoire de deux ans. Les services TIC relèvent de DORA<a class="cite" href="sources.html#src-eba-third-party-risk-2026" aria-label="Source 9">9</a></td></tr>
+</tbody>
+</table>
+</div>
+<div class="grid grid-2 mt-2">
+<article class="card card-accent">
+<h3>Administration centrale néerlandaise : Rijksbreed cloudbeleid 2026</h3>
+<p>Adoptée le 3 juillet 2026, cette politique couvre le cloud acheté auprès de fournisseurs externes, y compris le SaaS fonctionnant sur un cloud public ou une infrastructure partagée.<a class="cite" href="sources.html#src-nl-rijkscloudbeleid-2026" aria-label="Source 10">10</a><a class="cite" href="sources.html#src-nl-rijksbreed-cloudbeleid-2026" aria-label="Source 1">1</a> Pour un usage <strong>matériel</strong> du cloud (cloud public utilisé pour des tâches primaires ou essentielles, ou pour le traitement à grande échelle de données personnelles), un plan de sortie documenté et testé par l’organisation elle-même est obligatoire. Il doit couvrir deux scénarios :</p>
+<ul>
+<li><strong>Sortie planifiée :</strong> comment le service passe à un autre fournisseur ou en interne sans perturbation imprévue, les conditions préalables critiques et le délai minimal nécessaire.</li>
+<li><strong>Interruption perturbatrice :</strong> comment les processus critiques se poursuivent si le service devient soudainement indisponible, et ce qui doit déjà être en place, comme une sauvegarde en dehors de l’environnement cloud.</li>
+</ul>
+<p>Les deux scénarios couvrent la suppression des données chez le fournisseur et sont réexaminés chaque année. Les usages matériels existants disposent de 12 mois à compter de l’adoption pour se doter d’un plan de sortie ; les autres nouvelles exigences bénéficient d’une période de transition de quatre ans.<a class="cite" href="sources.html#src-nl-rijksbreed-cloudbeleid-2026" aria-label="Source 1">1</a> Les plans sont notifiés au CISO Rijk, mais la responsabilité reste celle de l’organisation.<a class="cite" href="sources.html#src-nl-rijkscloudbeleid-qa-2026" aria-label="Source 11">11</a></p>
+<p class="note">La politique limite aussi le stockage et le traitement à l’EEE et à la Suisse, impose le chiffrement des données non publiques, déconseille le cloud public pour la messagerie et les documents, et déconseille aux entités critiques et essentielles de dépendre, pour leurs tâches essentielles, de fournisseurs relevant en partie d’une juridiction hors UE/EEE. Elle vise à limiter la dépendance envers les fournisseurs et à recourir à des solutions souveraines ou européennes « lorsque c’est possible » ; elle ne fixe aucune préférence générale.<a class="cite" href="sources.html#src-nl-rijksbreed-cloudbeleid-2026" aria-label="Source 1">1</a><a class="cite" href="sources.html#src-nl-rijkscloudbeleid-2026" aria-label="Source 10">10</a> Ce n’est pas une règle générale « acheter européen » : le gouvernement se montre réservé quant à une préférence européenne générale dans les marchés publics.<a class="cite" href="sources.html#src-nl-kamerbrief-cloudmarkt-2026" aria-label="Source 12">12</a> Voir la <a href="netherlands-public-sector.html">présentation du secteur public néerlandais</a>.</p>
+</article>
+<article class="card">
+<h3>Entités financières : DORA</h3>
+<p>Depuis le 17 janvier 2025, les entités financières doivent disposer de stratégies de sortie pour les services TIC qui soutiennent des fonctions critiques ou importantes, afin de pouvoir sortir « sans perturber leurs activités », le respect des obligations réglementaires ou le service aux clients. Les plans de sortie doivent être « complets, documentés » et « suffisamment testés et réexaminés périodiquement », avec des alternatives identifiées et des plans de transition. Les contrats doivent prévoir une période de transition adéquate obligatoire (art. 30, paragraphe 3, point f)).<a class="cite" href="sources.html#src-dora" aria-label="Source 6">6</a></p>
+<h3>Tout client du cloud : le Data Act</h3>
+<p>Depuis le 12 septembre 2025, les contrats doivent permettre au client de changer de fournisseur ou de revenir sur site : un préavis de deux mois au maximum, une période de transition de 30 jours au maximum (jusqu’à sept mois si le fournisseur justifie une impossibilité technique), un soutien à la stratégie de sortie du client, une liste complète des données exportables, au moins 30 jours pour récupérer les données, puis leur effacement. Jusqu’au 12 janvier 2027, les frais de changement sont limités aux coûts directs du fournisseur ; à partir de cette date, ils sont interdits.<a class="cite" href="sources.html#src-data-act" aria-label="Source 7">7</a><a class="cite" href="sources.html#src-data-act-commission-page" aria-label="Source 13">13</a> Les services en grande partie développés sur mesure pour un seul client sont partiellement exemptés, y compris de l’interdiction des frais.<a class="cite" href="sources.html#src-data-act" aria-label="Source 7">7</a></p>
+<p class="note">Le Data Act rend la sortie possible. Il ne planifie pas votre sortie : formats, intégrations, compétences et destination restent de votre responsabilité.</p>
+</article>
+</div>
+<div class="callout callout-yellow mt-2">
+<span class="callout-title">Une bonne pratique pour tous les autres</span>
+<p>NIS2 impose aux entités essentielles et importantes de couvrir « la continuité des activités, par exemple la gestion des sauvegardes et la reprise des activités, et la gestion des crises » ainsi que « la sécurité de la chaîne d’approvisionnement ».<a class="cite" href="sources.html#src-nis2-directive" aria-label="Source 8">8</a> Un plan de sortie pour les services cloud critiques est un moyen concret de démontrer les deux. Toutes les autres organisations peuvent appliquer les mêmes étapes à plus petite échelle. Ce site ne constitue pas un conseil juridique.</p>
+</div>
+</div>
+</section>
+<section class="section" id="steps" aria-labelledby="steps-title">
+<div class="container">
+<div class="section-head">
+<h2 id="steps-title">Rédiger le plan : sept étapes</h2>
+<p class="lead">Commencez par les services dont la perte arrêterait le cœur de l’activité. Pour les services à faible impact, une page suffit.</p>
+</div>
+<div class="dep-map dep-map-4">
+<div class="dep-step"><strong>1. Inventorier et classer</strong><span>Recensez tous les services cloud et SaaS, y compris ceux intégrés à d’autres produits et ceux achetés en dehors de la DSI. Classez chacun selon les processus qui s’arrêtent sans lui, la sensibilité des données et la dépendance, par exemple avec l’<a href="sovereignty.html">évaluation de souveraineté</a>.</span></div>
+<div class="dep-step"><strong>2. Cartographier les données et les formats</strong><span>Quelles données, métadonnées, configurations, journaux, identités et quel code faudrait-il emporter ? Dans quel format, en quel volume, combien de temps prendrait le transfert et combien coûterait-il ? Testez un export maintenant, pas à la fin du contrat.</span></div>
+<div class="dep-step"><strong>3. L’inscrire dans le contrat</strong><span>Droits et formats d’export, assistance à la transition, délai de récupération, confirmation de suppression, clauses de changement de contrôle et de résiliation, séquestre le cas échéant. Les contrats signés avant l’entrée en application du Data Act peuvent ne pas contenir de conditions de changement de fournisseur ; la politique néerlandaise exige que la restitution des données soit explicitement convenue dans les contrats existants.<a class="cite" href="sources.html#src-nl-rijksbreed-cloudbeleid-2026" aria-label="Source 1">1</a> Voir la <a href="procurement.html#checklist">liste de contrôle pour les achats</a>.</span></div>
+<div class="dep-step"><strong>4. Concevoir pour la portabilité</strong><span>Conteneurs, infrastructure as code, stockage compatible S3, standards d’identité ouverts (SAML, OpenID Connect, SCIM) et clés détenues par le client. Un service managé propriétaire peut être le bon choix, mais faites-en un choix conscient, avec une porte de sortie connue. La portabilité a un coût : moins de services natifs peut signifier plus de travail pour votre propre équipe.</span></div>
+<div class="dep-step"><strong>5. Identifier des alternatives</strong><span>Désignez au moins une destination réaliste par service critique : un autre fournisseur, un fournisseur européen ou une solution interne. Vérifiez la capacité, les certifications, la juridiction et les compétences. « Aucune alternative » est un constat à documenter et à réexaminer, pas une hypothèse.</span></div>
+<div class="dep-step"><strong>6. Tester</strong><span>Exportez et restaurez un jeu de données représentatif chez l’alternative et mesurez le temps nécessaire. Organisez un exercice sur table simulant la perte soudaine du service. DORA et la politique néerlandaise exigent tous deux des plans testés.<a class="cite" href="sources.html#src-dora" aria-label="Source 6">6</a><a class="cite" href="sources.html#src-nl-rijksbreed-cloudbeleid-2026" aria-label="Source 1">1</a></span></div>
+<div class="dep-step"><strong>7. Déclencheurs et gouvernance</strong><span>Définissez des déclencheurs : changement de contrôle, modification significative des prix ou des licences, manquements répétés aux niveaux de service, sanctions ou évolutions juridiques, incident grave, fin de vie. Désignez un responsable et un décideur, réexaminez le plan au moins une fois par an et conservez-le à un endroit accessible pendant une panne.</span></div>
+</div>
+</div>
+</section>
+<section class="section section-alt" id="scenarios" aria-labelledby="scenarios-title">
+<div class="container">
+<div class="section-head">
+<h2 id="scenarios-title">Deux scénarios, deux types de préparation</h2>
+<p class="lead">Une sortie planifiée repose surtout sur les clauses contractuelles et sur le temps. Une interruption soudaine repose sur ce que vous avez déjà copié et organisé, car les droits contractuels sont de peu d’aide si le fournisseur ne peut pas ou ne veut pas s’exécuter.</p>
+</div>
+<div class="grid grid-2">
+<div class="card card-accent">
+<h3>Sortie planifiée</h3>
+<p>Vous décidez de partir : à la fin d’un contrat, après un changement de prix ou pour des raisons stratégiques.</p>
+<ul class="check-list">
+<li>Connaître les délais de préavis, de transition et de récupération prévus au contrat</li>
+<li>Prévoir le budget pour faire fonctionner deux environnements en parallèle</li>
+<li>Planifier le transfert des données : volumes, bande passante, validation et bascule</li>
+<li>Reconstruire les intégrations, l’identité, la supervision et les sauvegardes à destination</li>
+<li>Récupérer toutes les données à temps et obtenir une confirmation de suppression</li>
+<li>Informer les utilisateurs et, si nécessaire, votre autorité de contrôle</li>
+</ul>
+</div>
+<div class="card card-yellow">
+<h3>Interruption soudaine</h3>
+<p>Le service est indisponible, l’accès est bloqué ou le fournisseur cesse son activité, et il n’y a pas de temps pour une sortie négociée.</p>
+<ul class="check-list">
+<li>Une sauvegarde des données critiques en dehors de l’environnement et des comptes du fournisseur, lisible sans le fournisseur (voir le <a href="guide-backup.html">guide sur la sauvegarde</a>)</li>
+<li>Des copies hors ligne des procédures d’exploitation, des listes de contacts et des identifiants d’urgence</li>
+<li>Un niveau de service minimal défini et des solutions de contournement manuelles pour les processus critiques</li>
+<li>Une solution de repli organisée à l’avance : capacité de réserve ou accord avec un fournisseur alternatif</li>
+<li>Un accès d’administration qui ne dépend pas du service défaillant</li>
+<li>Des règles claires sur qui déclare l’urgence et quand basculer</li>
+</ul>
+</div>
+</div>
+<p class="note mt-2">Les suites collaboratives sont un angle mort fréquent : messagerie, fichiers et identité sont souvent chez un seul fournisseur. Voir le <a href="guide-microsoft-365.html">guide Microsoft 365 et Google Workspace</a>.</p>
+</div>
+</section>
+<section class="section" id="checklist" aria-labelledby="checklist-title">
+<div class="container narrow">
+<div class="section-head">
+<p class="eyebrow">Imprimable</p>
+<h2 id="checklist-title">Liste de contrôle du plan de sortie du cloud</h2>
+<p class="lead">22 questions auxquelles répondre pour chaque service cloud ou SaaS critique. Utilisez-la pour rédiger, réexaminer ou auditer un plan de sortie.</p>
+<p class="print-only">Source : EU Tech Compass — Liste de contrôle du plan de sortie du cloud. Sous licence CC BY 4.0.</p>
+</div>
+<div class="btn-row no-print">
+<button type="button" class="btn btn-blue" data-print hidden>Imprimer ou enregistrer en PDF</button>
+<button type="button" class="btn btn-ghost" data-checklist-copy hidden>Copier au format Markdown</button>
+<button type="button" class="btn btn-ghost" data-checklist-reset hidden>Décocher toutes les cases</button>
+</div>
+<p class="no-print"><span class="checklist-progress" data-checklist-progress></span>
+<span class="note" role="status" data-checklist-status></span></p>
+<div id="checklist-root">
+<div class="checklist-group">
+<h3>Périmètre et classification</h3>
+<ul class="checklist">
+<li><label><input type="checkbox" name="e1"><span><span class="q">Le service figure-t-il dans l’inventaire, avec un responsable désigné ?</span><span class="why">Y compris le SaaS acheté en dehors de la DSI et les services intégrés à d’autres produits.</span></span></label></li>
+<li><label><input type="checkbox" name="e2"><span><span class="q">Avons-nous classé sa criticité et la sensibilité de ses données ?</span><span class="why">Quels processus s’arrêtent s’il disparaît, et combien de temps peuvent-ils rester arrêtés ?</span></span></label></li>
+<li><label><input type="checkbox" name="e3"><span><span class="q">Savons-nous quelles règles s’appliquent ?</span><span class="why">Politique cloud du gouvernement néerlandais, DORA, NIS2, règles sectorielles, et droits du client au titre du Data Act.</span></span></label></li>
+</ul>
+</div>
+<div class="checklist-group">
+<h3>Données et portabilité</h3>
+<ul class="checklist">
+<li><label><input type="checkbox" name="e4"><span><span class="q">Pouvons-nous exporter toutes les données, métadonnées, configurations et journaux ?</span><span class="why">Pas seulement les données principales : aussi l’historique, les droits d’accès et les pistes d’audit.</span></span></label></li>
+<li><label><input type="checkbox" name="e5"><span><span class="q">Les formats d’export sont-ils documentés et ouverts ?</span><span class="why">Un autre produit peut-il les lire sans l’aide de l’ancien fournisseur ?</span></span></label></li>
+<li><label><input type="checkbox" name="e6"><span><span class="q">Connaissons-nous le volume de données, la durée et le coût du transfert ?</span><span class="why">Le déplacement de grands jeux de données peut prendre des semaines.</span></span></label></li>
+<li><label><input type="checkbox" name="e7"><span><span class="q">Avons-nous testé un export au cours de l’année écoulée ?</span><span class="why">La documentation seule ne constitue pas une preuve.</span></span></label></li>
+</ul>
+</div>
+<div class="checklist-group">
+<h3>Contrat</h3>
+<ul class="checklist">
+<li><label><input type="checkbox" name="e8"><span><span class="q">Le contrat couvre-t-il le préavis, la transition et l’assistance au changement de fournisseur ?</span><span class="why">Le Data Act fixe des conditions minimales ; vérifiez explicitement les contrats plus anciens.</span></span></label></li>
+<li><label><input type="checkbox" name="e9"><span><span class="q">Existe-t-il un délai de récupération des données et une confirmation de suppression ?</span><span class="why">Au moins 30 jours pour récupérer les données en vertu du Data Act.</span></span></label></li>
+<li><label><input type="checkbox" name="e10"><span><span class="q">Le changement de contrôle et les droits de résiliation sont-ils couverts ?</span><span class="why">Que se passe-t-il si le fournisseur est racheté ou quitte le marché ?</span></span></label></li>
+<li><label><input type="checkbox" name="e11"><span><span class="q">Connaissons-nous le coût total d’une sortie ?</span><span class="why">Fonctionnement en parallèle, travaux de migration, reformation et nouvelles licences, pas seulement les frais de changement.</span></span></label></li>
+</ul>
+</div>
+<div class="checklist-group">
+<h3>Conception technique</h3>
+<ul class="checklist">
+<li><label><input type="checkbox" name="e12"><span><span class="q">Chaque service propriétaire est-il un choix conscient, avec une porte de sortie connue ?</span><span class="why">Documentez ce qui le remplacerait.</span></span></label></li>
+<li><label><input type="checkbox" name="e13"><span><span class="q">Maîtrisons-nous les clés de chiffrement et les identités d’administration ?</span><span class="why">Un blocage chez un fournisseur ne doit pas vous bloquer partout.</span></span></label></li>
+<li><label><input type="checkbox" name="e14"><span><span class="q">Une sauvegarde est-elle conservée en dehors de l’environnement du fournisseur ?</span><span class="why">Dans un compte et un lieu distincts, de préférence chez un autre fournisseur.</span></span></label></li>
+</ul>
+</div>
+<div class="checklist-group">
+<h3>Alternatives et tests</h3>
+<ul class="checklist">
+<li><label><input type="checkbox" name="e15"><span><span class="q">Au moins une alternative réaliste a-t-elle été identifiée ?</span><span class="why">Un autre fournisseur, un fournisseur européen ou une solution interne.</span></span></label></li>
+<li><label><input type="checkbox" name="e16"><span><span class="q">La capacité, les certifications et la juridiction de l’alternative ont-elles été vérifiées ?</span><span class="why">Une alternative soumise à la même dépendance ne réduit pas le risque.</span></span></label></li>
+<li><label><input type="checkbox" name="e17"><span><span class="q">Le plan a-t-il été testé ?</span><span class="why">Un test d’export et de restauration, un exercice sur table, ou les deux.</span></span></label></li>
+<li><label><input type="checkbox" name="e18"><span><span class="q">Connaissons-nous le délai minimal d’une sortie planifiée ?</span><span class="why">Comparez-le aux délais de préavis et de transition prévus au contrat.</span></span></label></li>
+</ul>
+</div>
+<div class="checklist-group">
+<h3>Déclencheurs et gouvernance</h3>
+<ul class="checklist">
+<li><label><input type="checkbox" name="e19"><span><span class="q">Les déclencheurs de sortie sont-ils définis ?</span><span class="why">Changement de contrôle, modification des prix ou des licences, manquements, sanctions, incidents, fin de vie.</span></span></label></li>
+<li><label><input type="checkbox" name="e20"><span><span class="q">Sait-on clairement qui décide d’activer le plan ?</span><span class="why">Aussi bien pour une sortie planifiée que pour une urgence.</span></span></label></li>
+<li><label><input type="checkbox" name="e21"><span><span class="q">Le plan est-il réexaminé au moins une fois par an et après chaque changement important ?</span><span class="why">Les nouvelles intégrations accroissent discrètement la dépendance.</span></span></label></li>
+<li><label><input type="checkbox" name="e22"><span><span class="q">Le plan est-il accessible pendant une panne ?</span><span class="why">Pas seulement stocké dans le service qu’il décrit.</span></span></label></li>
+</ul>
+</div>
+</div>
+</div>
+</section>
+<section class="section section-alt" id="related" aria-labelledby="related-title">
+<div class="container">
+<div class="section-head">
+<h2 id="related-title">Pages associées</h2>
+</div>
+<div class="grid grid-3">
+<a class="card card-accent" href="procurement.html#checklist"><h3>Liste de contrôle pour les achats</h3><p class="text-muted">25 questions sur la propriété, la juridiction, l’exploitabilité et la sortie à poser aux fournisseurs.</p></a>
+<a class="card card-accent" href="sovereignty.html"><h3>Évaluation de souveraineté</h3><p class="text-muted">Repérez les systèmes où la dépendance compte le plus.</p></a>
+<a class="card card-accent" href="cloud-sovereignty-framework.html"><h3>EU Cloud Sovereignty Framework</h3><p class="text-muted">Les objectifs de souveraineté et les niveaux SEAL de la Commission pour les services cloud.</p></a>
+<a class="card card-accent" href="netherlands-public-sector.html"><h3>Secteur public néerlandais</h3><p class="text-muted">Politique cloud, achats et souveraineté aux Pays-Bas.</p></a>
+<a class="card card-accent" href="guide-cloud-aws-azure.html"><h3>Alternatives européennes à AWS et Azure</h3><p class="text-muted">Les fournisseurs cloud européens comparés, avec une démarche de migration.</p></a>
+<a class="card card-accent" href="guide-backup.html"><h3>Sauvegarde et reprise après sinistre</h3><p class="text-muted">Indépendance de la restauration, immuabilité et stockage en dehors de votre fournisseur principal.</p></a>
+</div>
+</div>
+</section>
+</main>
+
+<!-- BEGIN:footer -->
+<div class="page-meta"><div class="container"><p>Dernière mise à jour : <time datetime="2026-12-11">11 décembre 2026</time><span aria-hidden="true"> · </span><a href="updates.html">Nouveautés</a></p></div></div>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9" fill="#003399"/><circle cx="32.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="32.50" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="7.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="13.75" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="7.50" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="13.75" r="1.9" fill="#FFCC00"/><path d="M20 12.5l6 2.4v4.6c0 4-2.6 6.9-6 8-3.4-1.1-6-4-6-8v-4.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>EU Tech Compass</p>
+        <p>Une ressource d’information indépendante sur les achats informatiques et de cybersécurité européens et sur la souveraineté numérique, financée par la publicité et les dons.</p>
+        <p>Sans lien avec les institutions de l’Union européenne ni avec aucune des entreprises répertoriées.</p>
+      </div>
+      <div>
+        <h2>Explorer</h2>
+        <ul>
+          <li><a href="why-europe.html">Pourquoi l’Europe</a></li>
+          <li><a href="cybersecurity.html">Cybersécurité</a></li>
+          <li><a href="cybersecurity.html#critical-infrastructure">OT et infrastructures critiques</a></li>
+          <li><a href="alternatives.html">Alternatives européennes</a></li>
+          <li><a href="cloud-sovereignty-framework.html">EU Cloud Sovereignty Framework</a></li>
+          <li><a href="netherlands-public-sector.html">Pour les organismes publics néerlandais</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Outils</h2>
+        <ul>
+          <li><a href="procurement.html#checklist">Liste de contrôle pour les achats</a></li>
+          <li><a href="sovereignty.html">Évaluation de souveraineté</a></li>
+          <li><a href="cloud-exit-plan.html">Plan de sortie du cloud</a></li>
+          <li><a href="firewall-example.html">Exemple chiffré : où va votre budget de sécurité</a></li>
+          <li><a href="why-europe.html#myths">Arguments courants</a></li>
+          <li><a href="procurement.html#regulation">Politique et réglementation</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Ce site</h2>
+        <ul>
+          <li><a href="about.html">À propos et méthodologie</a></li>
+          <li><a href="sources.html">Sources</a></li>
+          <li><a href="updates.html">Nouveautés</a></li>
+          <li><a href="feed.xml" type="application/rss+xml">Flux RSS</a></li>
+          <li><a href="about.html#corrections">Signaler une correction</a></li>
+          <li><a href="about.html#privacy">Confidentialité et cookies</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Textes sous licence CC BY 4.0 · Code sous licence MIT</p>
+      <p>À titre d’information uniquement — ne constitue pas un conseil juridique ni un conseil en matière d’achats.</p>
+      <p>Traduit de l’anglais. En cas de doute, la version anglaise fait foi.</p>
+    </div>
+    <p class="footer-support"><a class="kofi-link" href="https://ko-fi.com/proadmin007"><span aria-hidden="true">☕</span> Soutenir ce site sur Ko-fi</a></p>
+  </div>
+</footer>
+<!-- END:footer -->
+</body>
+</html>

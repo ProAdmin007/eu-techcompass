@@ -41,7 +41,11 @@
     "kofi": "Sostenete questo sito su Ko-fi",
     "cookieSettings": "Impostazioni cookie",
     "lastUpdated": "Ultimo aggiornamento:",
-    "whatsNew": "Novità"
+    "whatsNew": "Novità",
+    "rss": "Feed RSS",
+    "exitPlan": "Piano di uscita dal cloud",
+    "sealFramework": "EU Cloud Sovereignty Framework",
+    "nlPublic": "Per gli enti pubblici dei Paesi Bassi"
   },
   "citeLabel": "Fonte {n}",
   "companies": {
@@ -195,5 +199,8 @@
     "type": "Tipo di proprietà",
     "mainProducts": "Prodotti principali",
     "tableNote": "Generato dalla <a href=\"alternatives.html\">banca dati delle alternative europee</a>. Selezionate il nome di un’azienda per il profilo completo con assetto proprietario e fonti. L’inclusione non costituisce una raccomandazione: verificate sempre in autonomia l’assetto proprietario attuale e l’idoneità."
+  },
+  "search": {
+    "open": "Cerca nel sito"
   }
 }

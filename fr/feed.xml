@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>EU Tech Compass – Nouveautés</title>
+  <link>https://eu-techcompass.eu/fr/updates.html</link>
+  <atom:link href="https://eu-techcompass.eu/fr/feed.xml" rel="self" type="application/rss+xml"/>
+  <description>Une ressource d’information indépendante sur les achats informatiques et de cybersécurité européens et sur la souveraineté numérique, financée par la publicité et les dons.</description>
+  <language>fr</language>
+  <item>
+    <title>Plans de sortie, niveaux SEAL, IA et politique néerlandaise, ainsi que recherche et comparaison</title>
+    <link>https://eu-techcompass.eu/fr/updates.html#u-2026-12-11</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#fr-u-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Quatre nouvelles pages : un guide pratique pour rédiger un &lt;a href=&quot;https://eu-techcompass.eu/fr/cloud-exit-plan.html&quot;&gt;plan de sortie du cloud&lt;/a&gt; avec une liste de contrôle de 22 questions, une explication du &lt;a href=&quot;https://eu-techcompass.eu/fr/cloud-sovereignty-framework.html&quot;&gt;Cloud Sovereignty Framework de la Commission européenne et de ses niveaux SEAL&lt;/a&gt;, un guide des &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-ai-assistants.html&quot;&gt;alternatives européennes à OpenAI et Copilot&lt;/a&gt;, et une vue d’ensemble des &lt;a href=&quot;https://eu-techcompass.eu/fr/netherlands-public-sector.html&quot;&gt;règles de souveraineté numérique pour les organismes publics néerlandais&lt;/a&gt;. Mistral AI, DeepL, LightOn et Langdock ont été ajoutés à la &lt;a href=&quot;https://eu-techcompass.eu/fr/alternatives.html&quot;&gt;base de données&lt;/a&gt;, et Silo AI et Aleph Alpha aux changements de propriété à surveiller. Vous pouvez désormais &lt;a href=&quot;https://eu-techcompass.eu/fr/search.html&quot;&gt;effectuer une recherche sur tout le site&lt;/a&gt;, comparer jusqu’à trois entreprises côte à côte dans la base de données et suivre les modifications grâce à un &lt;a href=&quot;https://eu-techcompass.eu/fr/feed.xml&quot;&gt;flux RSS&lt;/a&gt;. La &lt;a href=&quot;https://eu-techcompass.eu/fr/about.html#how-we-work&quot;&gt;page À propos&lt;/a&gt; explique désormais qui gère le site et comment les contenus sont produits et vérifiés.</description>
+  </item>
+  <item>
+    <title>Deux nouveaux guides : CDN et protection DDoS, et gestion des appareils mobiles</title>
+    <link>https://eu-techcompass.eu/fr/updates.html#u-2026-12-06</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#fr-u-2026-12-06</guid>
+    <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Nouveaux guides des alternatives européennes à &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-cdn-waf-ddos.html&quot;&gt;Cloudflare et Akamai&lt;/a&gt; (diffusion de contenu, pare-feu applicatifs web et protection DDoS) et à &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-mobile-device-management.html&quot;&gt;Intune, Jamf et Ivanti&lt;/a&gt; (gestion des appareils mobiles et défense contre les menaces mobiles). Neuf entreprises ont été ajoutées à la &lt;a href=&quot;https://eu-techcompass.eu/fr/alternatives.html&quot;&gt;base de données&lt;/a&gt; : Link11, bunny.net, CDN77, BunkerWeb, Relution, baramundi, Matrix42, Cortado et Pradeo. Miradore, Wandera et Secusmart ont été ajoutées à la liste des entreprises européennes passées sous contrôle non européen.</description>
+  </item>
+  <item>
+    <title>Revue de la base : les 110 entreprises vérifiées</title>
+    <link>https://eu-techcompass.eu/fr/updates.html#u-2026-12-06-2</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#fr-u-2026-12-06-2</guid>
+    <pubDate>Sun, 06 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Nous avons de nouveau vérifié chaque entreprise de la &lt;a href=&quot;https://eu-techcompass.eu/fr/alternatives.html&quot;&gt;base de données&lt;/a&gt; à partir de sources officielles : actionnariat, siège, produits, sites web et liens vers les sources. L’actionnariat a été mis à jour pour WithSecure (désormais entièrement détenu par CVC et son fondateur, et retiré de la cote), OVHcloud, Atos (rebaptisé Atos Group), Securepoint (vente finalisée), Exoscale et Clavister, ainsi que les gammes de produits de Checkmk, HarfangLab, Detectify, Intigriti, Nevis et Paessler. Aucune entreprise n’est passée sous contrôle non européen. Les liens morts ou déplacés ont été remplacés.</description>
+  </item>
+  <item>
+    <title>Douze guides des alternatives européennes</title>
+    <link>https://eu-techcompass.eu/fr/updates.html#u-2026-12-03</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#fr-u-2026-12-03</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Nouveaux guides des alternatives européennes pour &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-microsoft-365.html&quot;&gt;Microsoft 365 et Google Workspace&lt;/a&gt;, &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-teams-slack.html&quot;&gt;Teams et Slack&lt;/a&gt;, &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-cloud-aws-azure.html&quot;&gt;AWS et Azure&lt;/a&gt;, &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-endpoint-security.html&quot;&gt;la sécurité des terminaux&lt;/a&gt;, &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-firewalls.html&quot;&gt;les pare-feu&lt;/a&gt;, &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-siem-soc.html&quot;&gt;le SIEM et le SOC&lt;/a&gt;, &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-identity-pam.html&quot;&gt;la gestion des identités et des accès à privilèges&lt;/a&gt;, &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-vpn-remote-access.html&quot;&gt;le VPN et l’accès à distance&lt;/a&gt;, &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-email.html&quot;&gt;la messagerie&lt;/a&gt;, &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-vmware.html&quot;&gt;VMware&lt;/a&gt;, &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-backup.html&quot;&gt;la sauvegarde&lt;/a&gt; et &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-file-sharing.html&quot;&gt;le partage de fichiers&lt;/a&gt;. Chaque guide explique quoi comparer, en quoi les options européennes diffèrent et comment migrer, avec un tableau comparatif issu de la base de données. Tous les guides sont disponibles en sept langues.</description>
+  </item>
+  <item>
+    <title>Évaluation de souveraineté : que faire du résultat</title>
+    <link>https://eu-techcompass.eu/fr/updates.html#u-2026-12-03-2</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#fr-u-2026-12-03-2</guid>
+    <pubDate>Thu, 03 Dec 2026 09:00:00 +0000</pubDate>
+    <description>L’&lt;a href=&quot;https://eu-techcompass.eu/fr/sovereignty.html&quot;&gt;évaluation de la souveraineté technologique&lt;/a&gt; explique désormais ce que chaque résultat signifie en pratique, présente quatre exemples détaillés que vous pouvez vérifier avec l’outil et répond aux questions fréquentes, par exemple si vos réponses sont enregistrées.</description>
+  </item>
+  <item>
+    <title>Déclaration de confidentialité mise à jour</title>
+    <link>https://eu-techcompass.eu/fr/updates.html#u-2026-11-21</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#fr-u-2026-11-21</guid>
+    <pubDate>Sat, 21 Nov 2026 09:00:00 +0000</pubDate>
+    <description>La &lt;a href=&quot;https://eu-techcompass.eu/fr/about.html#privacy&quot;&gt;déclaration de confidentialité&lt;/a&gt; décrit désormais comment le site est protégé contre les attaques, et précise que le journal des requêtes nécessaire à cette protection est conservé uniquement en mémoire et supprimé en moins d’une heure.</description>
+  </item>
+  <item>
+    <title>Nouvelle adresse et sources vérifiées</title>
+    <link>https://eu-techcompass.eu/fr/updates.html#u-2026-11-19</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#fr-u-2026-11-19</guid>
+    <pubDate>Thu, 19 Nov 2026 09:00:00 +0000</pubDate>
+    <description>Le site a déménagé vers son propre domaine, eu-techcompass.eu, hébergé par OVHcloud en France. Nous avons vérifié chaque lien vers une &lt;a href=&quot;https://eu-techcompass.eu/fr/sources.html&quot;&gt;source&lt;/a&gt; et remplacé ceux qui avaient changé d’adresse ou disparu. Nous avons aussi ajouté un résumé du site en texte brut pour les assistants d’IA et les moteurs de réponse.</description>
+  </item>
+  <item>
+    <title>Version néerlandaise et nouveau nom</title>
+    <link>https://eu-techcompass.eu/fr/updates.html#u-2026-11-18</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#fr-u-2026-11-18</guid>
+    <pubDate>Wed, 18 Nov 2026 09:00:00 +0000</pubDate>
+    <description>Le site est désormais aussi disponible en néerlandais et porte un nouveau nom : EU Tech Compass, avec le slogan « Choose European Tech ».</description>
+  </item>
+  <item>
+    <title>Exemple chiffré : quelle part de votre argent revient en Europe </title>
+    <link>https://eu-techcompass.eu/fr/updates.html#u-2026-11-13</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#fr-u-2026-11-13</guid>
+    <pubDate>Fri, 13 Nov 2026 09:00:00 +0000</pubDate>
+    <description>Un &lt;a href=&quot;https://eu-techcompass.eu/fr/firewall-example.html&quot;&gt;exemple chiffré&lt;/a&gt; compare secunet et Fortinet à partir de leurs comptes annuels publiés : salaires, impôts, développement et bénéfices, ainsi que le coût total sur cinq ans et les risques de dépendance.</description>
+  </item>
+  <item>
+    <title>Lancement en six langues</title>
+    <link>https://eu-techcompass.eu/fr/updates.html#u-2026-11-12</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#fr-u-2026-11-12</guid>
+    <pubDate>Thu, 12 Nov 2026 09:00:00 +0000</pubDate>
+    <description>Première version du site, en anglais, allemand, français, espagnol, italien et polonais. Elle explique &lt;a href=&quot;https://eu-techcompass.eu/fr/why-europe.html&quot;&gt;pourquoi les achats informatiques européens comptent&lt;/a&gt; et contient la &lt;a href=&quot;https://eu-techcompass.eu/fr/alternatives.html&quot;&gt;base de données des alternatives européennes&lt;/a&gt;, la &lt;a href=&quot;https://eu-techcompass.eu/fr/procurement.html#checklist&quot;&gt;liste de contrôle pour les achats&lt;/a&gt;, l’&lt;a href=&quot;https://eu-techcompass.eu/fr/sovereignty.html&quot;&gt;évaluation de souveraineté&lt;/a&gt; et les &lt;a href=&quot;https://eu-techcompass.eu/fr/sources.html&quot;&gt;sources&lt;/a&gt; de chaque affirmation. Notre façon de travailler est décrite dans la &lt;a href=&quot;https://eu-techcompass.eu/fr/about.html#methodology&quot;&gt;méthodologie&lt;/a&gt;.</description>
+  </item>
+</channel>
+</rss>

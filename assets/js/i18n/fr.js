@@ -89,8 +89,35 @@ window.EveryItEuroStrings = {
   /* Company database filters (alternatives.html) */
   alternatives: {
     showingAll: 'Entrées affichées : {total} (toutes)',
-    showingSome: 'Entrées affichées : {shown} sur {total}'
+    showingSome: 'Entrées affichées : {shown} sur {total}',
+    /* "Compare companies" (up to three side by side) */
+    compareAdd: 'Comparer',
+    compareSelected: '{count} sur {max} sélectionnées',
+    compareMax: 'Vous pouvez comparer jusqu’à {max} entreprises. Retirez-en d’abord une.',
+    compareButton: 'Comparer côte à côte',
+    compareClear: 'Effacer',
+    compareTitle: 'Comparer des entreprises',
+    compareClose: 'Fermer',
+    compareRemove: 'Retirer {name}',
+    compareAspect: 'Critère',
+    compareOwnershipType: 'Type de propriété',
+    compareHeadquarters: 'Siège',
+    compareCategories: 'Catégories',
+    compareLink: 'Lien vers cette comparaison',
+    compareHint: 'Sélectionnez deux ou trois entreprises avec le bouton « Comparer » de leur fiche.'
   },
+
+  /* Site search (search.html) */
+  search: {
+    loading: 'Chargement de l’index de recherche…',
+    prompt: 'Saisissez un mot ou un nom pour rechercher dans toutes les pages et entreprises.',
+    none: 'Aucun résultat pour « {q} ». Essayez un autre mot ou un mot plus court.',
+    results: '{count} résultats pour « {q} »',
+    company: 'Entreprise',
+    page: 'Page',
+    failed: 'L’index de recherche n’a pas pu être chargé. Veuillez réessayer plus tard.'
+  },
+
 
   /* Technology Sovereignty Assessment (sovereignty.html) */
   assessment: {

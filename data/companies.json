@@ -955,6 +955,45 @@
       "lastVerified": "2026-12-06"
     },
     {
+      "id": "deepl",
+      "name": "DeepL",
+      "country": "Germany",
+      "countryCode": "DE",
+      "headquarters": "Cologne, Germany",
+      "parentCompany": "None (independent)",
+      "ownership": "DeepL SE (HRB 104617, Cologne) is privately held and led by founder and CEO Jaroslaw Kutylowski. It is venture-backed: the USD 300 million round of May 2024 was led by Index Ventures, with ICONIQ Growth, Teachers' Venture Growth, IVP, Atomico and WiL; Benchmark is also an investor. Stakes are not published.",
+      "classification": "eu-hq",
+      "classificationNote": "German HQ and founder-led; US and other non-European venture investors hold minority stakes of undisclosed size.",
+      "categories": [
+        "Cloud",
+        "Collaboration"
+      ],
+      "description": "Provides AI translation, writing assistance and an API as a cloud service for businesses and public organisations, covering most European languages including Dutch.",
+      "products": [
+        "DeepL Translator",
+        "DeepL Write",
+        "DeepL Voice",
+        "DeepL API"
+      ],
+      "deployment": [
+        "Public cloud / SaaS"
+      ],
+      "openSource": "No",
+      "onPremises": "No",
+      "cloud": "Yes",
+      "website": "https://www.deepl.com",
+      "evaluating": [
+        "Machine translation services such as Google Translate or Microsoft Translator",
+        "AI writing assistants"
+      ],
+      "sources": [
+        "https://www.deepl.com/en/publisher",
+        "https://www.deepl.com/en/press-release/deepl-announces-300-million-investment-at-2-billion-valuation-fueled-by-global-demand-for-ai-language-solutions",
+        "https://www.deepl.com/en/pro-data-security"
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
       "id": "detectify",
       "name": "Detectify",
       "country": "Sweden",
@@ -2065,6 +2104,46 @@
       "lastVerified": "2026-12-06"
     },
     {
+      "id": "langdock",
+      "name": "Langdock",
+      "country": "Germany",
+      "countryCode": "DE",
+      "headquarters": "Berlin, Germany",
+      "parentCompany": "None (independent)",
+      "ownership": "Langdock GmbH (HRB 254499, Berlin) is managed by its co-founders. Its disclosed USD 3 million seed round (April 2024) was led by General Catalyst (United States) and La Famiglia (Germany), with Y Combinator (United States) among other backers. No later round was found; stakes are not published.",
+      "classification": "eu-hq",
+      "classificationNote": "Berlin-based start-up managed by its founders; US investors hold minority stakes of undisclosed size.",
+      "categories": [
+        "Collaboration",
+        "Cloud"
+      ],
+      "description": "Provides a model-agnostic AI workspace with chat, agents, workflows and an API that gives employees access to models from several providers. The standard SaaS runs on Microsoft Azure in the EU; dedicated, own-cloud and on-premises (Kubernetes) deployments are offered for large customers.",
+      "products": [
+        "Langdock Chat",
+        "Langdock Agents",
+        "Langdock Workflows",
+        "Langdock API"
+      ],
+      "deployment": [
+        "Public cloud / SaaS",
+        "Private cloud",
+        "On-premises"
+      ],
+      "openSource": "No",
+      "onPremises": "Optional",
+      "cloud": "Yes",
+      "website": "https://www.langdock.com",
+      "evaluating": [
+        "AI assistants such as ChatGPT Enterprise or Microsoft 365 Copilot"
+      ],
+      "sources": [
+        "https://www.langdock.com/imprint",
+        "https://www.langdock.com/",
+        "https://siliconangle.com/2024/04/19/langdock-reels-3m-llm-agnostic-enterprise-chatbot/"
+      ],
+      "lastVerified": "2026-12-11"
+    },
+    {
       "id": "leaseweb",
       "name": "Leaseweb",
       "country": "Netherlands",
@@ -2107,6 +2186,47 @@
         "https://www.newswire.com/newsroom/en/ocom-group-nominated-as-fastest-growing-company-for-technology-fast50-benelux-1257533"
       ],
       "lastVerified": "2026-12-06"
+    },
+    {
+      "id": "lighton",
+      "name": "LightOn",
+      "country": "France",
+      "countryCode": "FR",
+      "headquarters": "Paris, France",
+      "parentCompany": "None (independent; listed on Euronext Growth Paris)",
+      "ownership": "LightOn SA (RCS Paris 821 100 690) has been listed on Euronext Growth Paris (ALTAI) since 26 November 2024, when it raised about €11.9 million. Its co-founders sit on the board; Jean-Philippe Baert became chief executive in July 2026. No controlling shareholder was identified in public sources.",
+      "classification": "eu-hq",
+      "classificationNote": "French listed company; no non-European controlling shareholder identified.",
+      "categories": [
+        "Collaboration",
+        "Infrastructure"
+      ],
+      "description": "Develops a generative AI platform for searching and working with company documents, with its own open-weight models such as LightOnOCR, deployable on-premises, air-gapped or in European clouds.",
+      "products": [
+        "Paradigm (LightOn Core and LightOn Apps)",
+        "LightOnOCR models",
+        "LightOn API"
+      ],
+      "deployment": [
+        "On-premises",
+        "Private cloud",
+        "Public cloud / SaaS"
+      ],
+      "openSource": "Partly",
+      "onPremises": "Optional",
+      "cloud": "Optional",
+      "website": "https://lighton.ai",
+      "evaluating": [
+        "AI assistants such as ChatGPT Enterprise or Microsoft 365 Copilot",
+        "Enterprise search and retrieval-augmented generation (RAG) platforms"
+      ],
+      "sources": [
+        "https://lighton.ai/legal-notice",
+        "https://www.euronext.com/en/about/media/euronext-press-releases/lighton-lists-euronext-growth",
+        "https://lighton.ai/investors",
+        "https://live.euronext.com/en/products/equities/company-news/2026-07-09-lighton-changes-its-governance-appointment-jean-philippe"
+      ],
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "link11",
@@ -2235,6 +2355,49 @@
         "https://docs.matrix42.com/en_US/3655519_matrix42-companion-privacy-policy"
       ],
       "lastVerified": "2026-12-06"
+    },
+    {
+      "id": "mistral-ai",
+      "name": "Mistral AI",
+      "country": "France",
+      "countryCode": "FR",
+      "headquarters": "Paris, France",
+      "parentCompany": "None (independent)",
+      "ownership": "Mistral AI SAS (Paris) is privately held and venture-backed. ASML (Netherlands) led the €1.7 billion Series C in September 2025 and then held about 11% on a fully diluted basis; Samsung Electronics (South Korea) led the €3 billion Series D in September 2026, co-led by the EQT-managed Scaleup Europe Fund and PSG Equity (United States). Other investors include Bpifrance, a16z, General Catalyst, Lightspeed and NVIDIA. Founder and investor stakes are not published.",
+      "classification": "eu-hq",
+      "classificationNote": "French company; its largest disclosed shareholder after the 2025 round was Dutch ASML. Many non-European investors hold minority stakes of undisclosed size; no non-European controlling shareholder identified.",
+      "categories": [
+        "Cloud",
+        "Open Source"
+      ],
+      "description": "Develops large language models, several released as open weights under the Apache 2.0 licence, and offers them through an API, the Vibe assistant (formerly Le Chat) and enterprise deployments in Mistral's cloud, a private cloud or on-premises.",
+      "products": [
+        "Vibe (formerly Le Chat)",
+        "Mistral API and Studio",
+        "Open-weight models (e.g. Mistral Small 4, Ministral 3)",
+        "Mistral Compute"
+      ],
+      "deployment": [
+        "Public cloud / SaaS",
+        "Private cloud",
+        "On-premises"
+      ],
+      "openSource": "Partly",
+      "onPremises": "Optional",
+      "cloud": "Yes",
+      "website": "https://mistral.ai",
+      "evaluating": [
+        "Generative AI models and APIs such as OpenAI or Google Gemini",
+        "AI assistants such as ChatGPT Enterprise or Microsoft 365 Copilot"
+      ],
+      "sources": [
+        "https://legal.mistral.ai/legal-notice",
+        "https://www.asml.com/en/news/press-releases/2025/asml-mistral-ai-enter-strategic-partnership",
+        "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+        "https://mistral.ai/news/mistral-3/",
+        "https://mistral.ai/products/vibe/"
+      ],
+      "lastVerified": "2026-12-11"
     },
     {
       "id": "murena",
@@ -5060,6 +5223,24 @@
       "newOwnerCountry": "Canada",
       "source": "https://www.securityweek.com/blackberry-completes-acquisition-german-anti-eavesdropping-firm",
       "lastVerified": "2026-12-06"
+    },
+    {
+      "name": "Silo AI",
+      "origin": "Finland",
+      "event": "Helsinki-based AI lab, maker of the open Poro and Viking language models, acquired by AMD (United States) for about USD 665 million; completed 12 August 2024.",
+      "year": 2024,
+      "newOwnerCountry": "United States",
+      "source": "https://ir.amd.com/news-events/press-releases/detail/1210/amd-completes-acquisition-of-silo-ai",
+      "lastVerified": "2026-12-11"
+    },
+    {
+      "name": "Aleph Alpha",
+      "origin": "Germany",
+      "event": "Heidelberg-based AI developer agreed to combine with Cohere (Canada); announced April 2026, definitive agreement signed 16 September 2026. The combined company is to operate as Cohere with headquarters in Toronto and Berlin; closing was subject to regulatory approval and was not confirmed in sources found.",
+      "year": 2026,
+      "newOwnerCountry": "Canada",
+      "source": "https://thenextweb.com/news/cohere-aleph-alpha-definitive-agreement-transatlantic-sovereign-ai",
+      "lastVerified": "2026-12-11"
     }
   ]
 }

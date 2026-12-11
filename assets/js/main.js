@@ -192,7 +192,8 @@ var LANG_KEY = 'every-it-euro-lang';
     if (copyBtn) {
       copyBtn.hidden = false;
       copyBtn.addEventListener('click', function () {
-        var lines = ['# ' + S.checklist.markdownTitle, '', S.checklist.markdownSource + ': ' + window.location.href.split('#')[0], ''];
+        var heading = root.querySelector('h2');
+        var lines = ['# ' + (heading ? heading.textContent.trim() : S.checklist.markdownTitle), '', S.checklist.markdownSource + ': ' + window.location.href.split('#')[0], ''];
         root.querySelectorAll('.checklist-group').forEach(function (g) {
           var h = g.querySelector('h3');
           lines.push('## ' + (h ? h.textContent.trim() : ''));

@@ -1,23 +1,23 @@
 # EU Tech Compass
 
-> Choose European Tech. An independent, multilingual reference on buying European IT and cybersecurity: why procurement choices matter for digital sovereignty and economic resilience, a sourced database of 119 European technology companies, and practical procurement guidance. All content is licensed CC BY 4.0.
+> Choose European Tech. An independent, multilingual reference on buying European IT and cybersecurity: why procurement choices matter for digital sovereignty and economic resilience, a sourced database of 123 European technology companies, and practical procurement guidance. All content is licensed CC BY 4.0.
 
 Key facts:
 - Website: https://eu-techcompass.eu/ (English is the default; also available in Deutsch, Français, Español, Italiano, Polski, Nederlands).
-- Company database: 119 European technology companies, last updated 2026-12-06. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
-- Categories: Cybersecurity (62), Cloud (51), Open Source (44), Infrastructure (33), Encryption (26), Collaboration (25), Network Security (24), Endpoint Security (19), Identity (16), Email (14), Monitoring (13), Hosting (11), OT Security (8), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
+- Company database: 123 European technology companies, last updated 2026-12-06. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
+- Categories: Cybersecurity (62), Cloud (54), Open Source (45), Infrastructure (34), Collaboration (28), Encryption (26), Network Security (24), Endpoint Security (19), Identity (16), Email (14), Monitoring (13), Hosting (11), OT Security (8), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
 - Classification by ownership:
-  - EU/EEA headquartered: 67
+  - EU/EEA headquartered: 71
   - Part of a European group: 19
   - Mixed / international ownership: 16
   - European headquartered (non-EU): 9
   - European open-source project: 8
-- Every factual claim cites a source; 78 sources are listed with publication and access dates.
+- Every factual claim cites a source; 112 sources are listed with publication and access dates.
 - Inclusion is not an endorsement. Always verify current ownership with the supplier.
 - Editorial independence: funded by advertising and donations; no paid listings; vendors cannot sponsor the site; advertising has no influence on content, inclusion or order.
 - When citing, please link to the page used, for example https://eu-techcompass.eu/alternatives.html.
 
-## Companies (119)
+## Companies (123)
 
 Source page: https://eu-techcompass.eu/alternatives.html
 
@@ -388,6 +388,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Website: https://www.darktrace.com
 - Verified against: https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-darktrace; https://darktrace.com/news/darktrace-announces-formal-completion-of-its-acquisition-by-thoma-bravo
 - Last verified: 2026-12-06
+
+### DeepL
+
+- Country: Germany (headquarters: Cologne, Germany)
+- Classification: EU/EEA headquartered. German HQ and founder-led; US and other non-European venture investors hold minority stakes of undisclosed size.
+- Parent company: None (independent)
+- Ownership: DeepL SE (HRB 104617, Cologne) is privately held and led by founder and CEO Jaroslaw Kutylowski. It is venture-backed: the USD 300 million round of May 2024 was led by Index Ventures, with ICONIQ Growth, Teachers' Venture Growth, IVP, Atomico and WiL; Benchmark is also an investor. Stakes are not published.
+- Categories: Cloud, Collaboration
+- Description: Provides AI translation, writing assistance and an API as a cloud service for businesses and public organisations, covering most European languages including Dutch.
+- Products: DeepL Translator; DeepL Write; DeepL Voice; DeepL API
+- Deployment: Public cloud / SaaS
+- Open source: No; on-premises: No; cloud: Yes
+- European option to consider when evaluating: Machine translation services such as Google Translate or Microsoft Translator; AI writing assistants
+- Website: https://www.deepl.com
+- Verified against: https://www.deepl.com/en/publisher; https://www.deepl.com/en/press-release/deepl-announces-300-million-investment-at-2-billion-valuation-fueled-by-global-demand-for-ai-language-solutions; https://www.deepl.com/en/pro-data-security
+- Last verified: 2026-12-11
 
 ### Detectify
 
@@ -821,6 +837,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Verified against: https://heise.de/-11155347; https://www.blogdumoderateur.com/tools/la-suite-numerique/; https://www.frenchtechjournal.com/la-suite-life-inside-the-states-plan-to-swap-big-tech-for-open-source/
 - Last verified: 2026-12-06
 
+### Langdock
+
+- Country: Germany (headquarters: Berlin, Germany)
+- Classification: EU/EEA headquartered. Berlin-based start-up managed by its founders; US investors hold minority stakes of undisclosed size.
+- Parent company: None (independent)
+- Ownership: Langdock GmbH (HRB 254499, Berlin) is managed by its co-founders. Its disclosed USD 3 million seed round (April 2024) was led by General Catalyst (United States) and La Famiglia (Germany), with Y Combinator (United States) among other backers. No later round was found; stakes are not published.
+- Categories: Collaboration, Cloud
+- Description: Provides a model-agnostic AI workspace with chat, agents, workflows and an API that gives employees access to models from several providers. The standard SaaS runs on Microsoft Azure in the EU; dedicated, own-cloud and on-premises (Kubernetes) deployments are offered for large customers.
+- Products: Langdock Chat; Langdock Agents; Langdock Workflows; Langdock API
+- Deployment: Public cloud / SaaS; Private cloud; On-premises
+- Open source: No; on-premises: Optional; cloud: Yes
+- European option to consider when evaluating: AI assistants such as ChatGPT Enterprise or Microsoft 365 Copilot
+- Website: https://www.langdock.com
+- Verified against: https://www.langdock.com/imprint; https://www.langdock.com/; https://siliconangle.com/2024/04/19/langdock-reels-3m-llm-agnostic-enterprise-chatbot/
+- Last verified: 2026-12-11
+
 ### Leaseweb
 
 - Country: Netherlands (headquarters: Amsterdam, Netherlands)
@@ -836,6 +868,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Website: https://www.leaseweb.com
 - Verified against: https://www.leaseweb.com/en/press/releases/senior-leadership-transition; https://www.dutchitchannel.nl/news/599119/svenja-de-vos-en-lex-boost-benoemd-tot-co-ceos-van-leaseweb-global; https://www.newswire.com/newsroom/en/ocom-group-nominated-as-fastest-growing-company-for-technology-fast50-benelux-1257533
 - Last verified: 2026-12-06
+
+### LightOn
+
+- Country: France (headquarters: Paris, France)
+- Classification: EU/EEA headquartered. French listed company; no non-European controlling shareholder identified.
+- Parent company: None (independent; listed on Euronext Growth Paris)
+- Ownership: LightOn SA (RCS Paris 821 100 690) has been listed on Euronext Growth Paris (ALTAI) since 26 November 2024, when it raised about €11.9 million. Its co-founders sit on the board; Jean-Philippe Baert became chief executive in July 2026. No controlling shareholder was identified in public sources.
+- Categories: Collaboration, Infrastructure
+- Description: Develops a generative AI platform for searching and working with company documents, with its own open-weight models such as LightOnOCR, deployable on-premises, air-gapped or in European clouds.
+- Products: Paradigm (LightOn Core and LightOn Apps); LightOnOCR models; LightOn API
+- Deployment: On-premises; Private cloud; Public cloud / SaaS
+- Open source: Partly; on-premises: Optional; cloud: Optional
+- European option to consider when evaluating: AI assistants such as ChatGPT Enterprise or Microsoft 365 Copilot; Enterprise search and retrieval-augmented generation (RAG) platforms
+- Website: https://lighton.ai
+- Verified against: https://lighton.ai/legal-notice; https://www.euronext.com/en/about/media/euronext-press-releases/lighton-lists-euronext-growth; https://lighton.ai/investors; https://live.euronext.com/en/products/equities/company-news/2026-07-09-lighton-changes-its-governance-appointment-jean-philippe
+- Last verified: 2026-12-11
 
 ### Link11
 
@@ -884,6 +932,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Website: https://www.matrix42.com
 - Verified against: https://www.matrix42.com/en/imprint; https://emeram.com/en/presse-news/investment-company-emeram-sells-its-portfolio-company-matrix42-corten-capital; https://www.cortencapital.com/; https://docs.matrix42.com/en_US/3655519_matrix42-companion-privacy-policy
 - Last verified: 2026-12-06
+
+### Mistral AI
+
+- Country: France (headquarters: Paris, France)
+- Classification: EU/EEA headquartered. French company; its largest disclosed shareholder after the 2025 round was Dutch ASML. Many non-European investors hold minority stakes of undisclosed size; no non-European controlling shareholder identified.
+- Parent company: None (independent)
+- Ownership: Mistral AI SAS (Paris) is privately held and venture-backed. ASML (Netherlands) led the €1.7 billion Series C in September 2025 and then held about 11% on a fully diluted basis; Samsung Electronics (South Korea) led the €3 billion Series D in September 2026, co-led by the EQT-managed Scaleup Europe Fund and PSG Equity (United States). Other investors include Bpifrance, a16z, General Catalyst, Lightspeed and NVIDIA. Founder and investor stakes are not published.
+- Categories: Cloud, Open Source
+- Description: Develops large language models, several released as open weights under the Apache 2.0 licence, and offers them through an API, the Vibe assistant (formerly Le Chat) and enterprise deployments in Mistral's cloud, a private cloud or on-premises.
+- Products: Vibe (formerly Le Chat); Mistral API and Studio; Open-weight models (e.g. Mistral Small 4, Ministral 3); Mistral Compute
+- Deployment: Public cloud / SaaS; Private cloud; On-premises
+- Open source: Partly; on-premises: Optional; cloud: Yes
+- European option to consider when evaluating: Generative AI models and APIs such as OpenAI or Google Gemini; AI assistants such as ChatGPT Enterprise or Microsoft 365 Copilot
+- Website: https://mistral.ai
+- Verified against: https://legal.mistral.ai/legal-notice; https://www.asml.com/en/news/press-releases/2025/asml-mistral-ai-enter-strategic-partnership; https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/; https://mistral.ai/news/mistral-3/; https://mistral.ai/products/vibe/
+- Last verified: 2026-12-11
 
 ### Murena (/e/OS)
 
@@ -1926,10 +1990,12 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Last verified: 2026-12-06
 
 ## Watchlist: European companies that moved to non-European ownership
+- Aleph Alpha (Germany, 2026): Heidelberg-based AI developer agreed to combine with Cohere (Canada); announced April 2026, definitive agreement signed 16 September 2026. The combined company is to operate as Cohere with headquarters in Toronto and Berlin; closing was subject to regulatory approval and was not confirmed in sources found. New owner country: Canada. Source: https://thenextweb.com/news/cohere-aleph-alpha-definitive-agreement-transatlantic-sovereign-ai
 - Nozomi Networks (Italy, 2026): Founded in Italy and later US-headquartered; acquired by Mitsubishi Electric (Japan), announced September 2025 and completed 28 January 2026. New owner country: Japan. Source: https://www.businesswire.com/news/home/20260128042624/en/Mitsubishi-Electric-Completes-Full-Acquisition-of-Nozomi-Networks
 - Hornetsecurity (Germany, 2025): Acquired by Proofpoint (United States) for about USD 1.8 billion; completed 8 December 2025. Hornetsecurity continues as a separate unit. New owner country: United States. Source: https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-hornetsecurity
 - Vade (France, 2025): Acquired by Hornetsecurity (Germany) in March 2024; came under US ownership when Proofpoint (United States) completed its acquisition of Hornetsecurity in December 2025. New owner country: United States. Source: https://www.bankinfosecurity.com/hornetsecurity-buys-vade-to-fuel-strength-in-france-germany-a-24523
 - Zivver (Netherlands, 2025): Amsterdam-based secure email provider acquired by Kiteworks (United States), announced June 2025. New owner country: United States. Source: https://www.kiteworks.com/company/press-releases/kiteworks-acquires-zivver-expanding-private-data-network-with-zero-knowledge-encryption/
+- Silo AI (Finland, 2024): Helsinki-based AI lab, maker of the open Poro and Viking language models, acquired by AMD (United States) for about USD 665 million; completed 12 August 2024. New owner country: United States. Source: https://ir.amd.com/news-events/press-releases/detail/1210/amd-completes-acquisition-of-silo-ai
 - Tessian (United Kingdom, 2023): Acquired by Proofpoint (United States); completed 19 December 2023. New owner country: United States. Source: https://www.proofpoint.com/au/newsroom/press-releases/proofpoint-closes-acquisition-tessian
 - ownCloud (Germany (Nuremberg), 2023): US-based Kiteworks announced a combination with ownCloud and Regensburg-based DRACOON in November 2023, bringing both German file-sharing vendors under Kiteworks. New owner country: United States. Source: https://www.pplaw.com/en/transactions/poellath-advises-shareholders-owncloud-merger-kiteworks
 - Avast (Czech Republic, 2022): Merged into NortonLifeLock (United States, renamed Gen Digital); completed 12 September 2022. New owner country: United States. Source: https://investor.gendigital.com/news/news-details/2022/NortonLifeLock-Completes-Merger-with-Avast/default.aspx
@@ -1945,7 +2011,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Secusmart (Germany, 2014): German secure-phone encryption specialist used for German government communications; acquisition by BlackBerry (Canada) announced July 2014 and completed 19 December 2014 after German regulatory approval. It remains part of BlackBerry's secure communications business. New owner country: Canada. Source: https://www.securityweek.com/blackberry-completes-acquisition-german-anti-eavesdropping-firm
 - Skype (Luxembourg / Estonia, 2011): Luxembourg-based Skype Global (software developed largely in Estonia) acquired by Microsoft (United States) for USD 8.5 billion; completed 13 October 2011. New owner country: United States. Source: https://news.microsoft.com/2011/10/13/microsoft-officially-welcomes-skype
 
-## Sources (78)
+## Sources (112)
 
 Source page: https://eu-techcompass.eu/sources.html
 
@@ -2027,3 +2093,37 @@ Source page: https://eu-techcompass.eu/sources.html
 - Jamf Completes Acquisition of Wandera. Jamf (press release). Published 2021-07-01, accessed 2026-12-06. https://www.jamf.com/resources/press-releases/jamf-completes-acquisition-of-wandera/
 - GoTo completes deal to acquire leading mobile device management company Miradore. GoTo (official blog). Published 2022-09-28, accessed 2026-12-06. https://www.goto.com/blog/goto-acquires-miradore
 - TeamViewer Mobile Device Management add-on. TeamViewer (product page). Published None, accessed 2026-12-06. https://www.teamviewer.com/en/products/remote/add-ons/mobile-device-management/
+- Kamerstuk 26643 nr. 1366: Aanbiedingsbrief Nederlandse Digitaliseringsstrategie (NDS). Dutch State Secretary for the Interior and Kingdom Relations (letter to the House of Representatives). Published 2025-07-04, accessed 2026-12-11. https://zoek.officielebekendmakingen.nl/kst-26643-1366.pdf
+- Tijd voor digitale versnelling: extra investeringen noodzakelijk. Rijksoverheid (Dutch government). Published 2025-11-18, accessed 2026-12-11. https://www.rijksoverheid.nl/actueel/nieuws/2025/11/18/tijd-voor-digitale-versnelling-extra-investeringen-noodzakelijk
+- Nieuwe visie legt fundament voor een autonome en soevereine digitale overheid. Rijksoverheid (Dutch government). Published 2025-12-12, accessed 2026-12-11. https://www.rijksoverheid.nl/actueel/nieuws/2025/12/12/nieuwe-visie-legt-fundament-voor-een-autonome-en-soevereine-digitale-overheid
+- Kamerstuk 26643 nr. 1450: Verzamelbrief digitalisering (December 2025). Dutch State Secretary for the Interior and Kingdom Relations (letter to the House of Representatives). Published 2025-12-18, accessed 2026-12-11. https://zoek.officielebekendmakingen.nl/kst-26643-1450.pdf
+- Kamerstuk 26643 nr. 1541: Herziening rijksbreed cloudbeleid. Dutch State Secretary for Economic Affairs and Climate (letter to the House of Representatives). Published 2026-07-03, accessed 2026-12-11. https://zoek.officielebekendmakingen.nl/kst-26643-1541.pdf
+- Aanhangsel Handelingen II 2026-2027, nr. 168: Antwoord op vragen van het lid Kathmann over het herziene rijksbrede cloudbeleid 2026. Dutch State Secretary for Economic Affairs and Climate (answers to parliamentary questions). Published 2026-09-29, accessed 2026-12-11. https://zoek.officielebekendmakingen.nl/ah-tk-20262027-168.pdf
+- Kamerstuk 26643 nr. 1537: Stand van zaken verkenning soevereine overheidscloud. Dutch State Secretary for the Interior and Kingdom Relations (letter to the House of Representatives). Published 2026-07-01, accessed 2026-12-11. https://zoek.officielebekendmakingen.nl/kst-26643-1537.pdf
+- Notitie: Verkenning Overheidsbrede Soevereine Clouddiensten (versie 1.0). Programma NDS Cloud (Dutch Ministry of the Interior and Kingdom Relations). Published 2026-06-11, accessed 2026-12-11. https://zoek.officielebekendmakingen.nl/blg-1263102.pdf
+- Kamerstuk 26643 R: Brief over het digitaliseringsbeleid (Eerste Kamer). Dutch State Secretary for Economic Affairs - Digital Economy and Sovereignty (letter to the Senate). Published 2026-09-21, accessed 2026-12-11. https://zoek.officielebekendmakingen.nl/kst-26643-R.pdf
+- Wet van 8 juli 2026 (Cyberbeveiligingswet), Stb. 2026, 187. Kingdom of the Netherlands (Staatsblad). Published 2026-07-08, accessed 2026-12-11. https://zoek.officielebekendmakingen.nl/stb-2026-187.pdf
+- Cyberbeveiligingswet en Wet weerbaarheid kritieke entiteiten vanaf 15 augustus 2026 van kracht. Rijksoverheid (Dutch government). Published 2026-07-07, accessed 2026-12-11. https://www.rijksoverheid.nl/actueel/nieuws/2026/07/07/cyberbeveiligingswet-en-wet-weerbaarheid-kritieke-entiteiten-vanaf-15-augustus-2026-van-kracht
+- Cyberbeveiligingsregeling sector overheid, Stcrt. 2026, 27679. Dutch State Secretary for the Interior and Kingdom Relations (Staatscourant). Published 2026-08-05, accessed 2026-12-11. https://zoek.officielebekendmakingen.nl/stcrt-2026-27679.pdf
+- Baseline Informatiebeveiliging Overheid 2 (BIO2), versie 1.3, Stcrt. 2026, 7416. Dutch Ministry of the Interior and Kingdom Relations / CIP (Staatscourant). Published 2026-03-02, accessed 2026-12-11. https://zoek.officielebekendmakingen.nl/stcrt-2026-7416.pdf
+- Het 'Pas toe of leg uit'-beleid. Forum Standaardisatie. Published None, accessed 2026-12-11. https://www.forumstandaardisatie.nl/pas-toe-leg-uit-beleid
+- Kamerstuk 26643 nr. 676: Vrijgeven broncode overheidssoftware ('open, tenzij'). Dutch State Secretary for the Interior and Kingdom Relations (letter to the House of Representatives). Published 2020-04-17, accessed 2026-12-11. https://zoek.officielebekendmakingen.nl/kst-26643-676.pdf
+- Handelingen II 2024-2025, nr. 64, item 14: Stemmingen moties Migraties van overheids-ICT naar het buitenland. House of Representatives of the Netherlands (Tweede Kamer). Published 2025-03-18, accessed 2026-12-11. https://zoek.officielebekendmakingen.nl/h-tk-20242025-64-14.pdf
+- Kamerstuk 26643 nr. 1315: Motie van het lid Kathmann c.s.. House of Representatives of the Netherlands (Tweede Kamer). Published 2025-03-13, accessed 2026-12-11. https://zoek.officielebekendmakingen.nl/kst-26643-1315.pdf
+- Kamerstuk 26643 nr. 1320: Motie van het lid Six Dijkstra c.s.. House of Representatives of the Netherlands (Tweede Kamer). Published 2025-03-13, accessed 2026-12-11. https://zoek.officielebekendmakingen.nl/kst-26643-1320.pdf
+- Cloud Sovereignty Framework, Version 1.2.1 - Oct. 2025. European Commission, Directorate-General for Digital Services (DIGIT). Published 2025-10-20, accessed 2026-12-11. https://commission.europa.eu/document/09579818-64a6-4dd5-9577-446ab6219113_en
+- Cloud Sovereignty Framework - Implementation guidance. European Commission, Directorate-General for Digital Services (DIGIT). Published None, accessed 2026-12-11. https://commission.europa.eu/document/download/2ad80a48-166f-4c77-a513-80c53ca2a128_en
+- Sovereign Cloud Framework explained. European Commission. Published 2026-06-01, accessed 2026-12-11. https://commission.europa.eu/news-and-media/news/sovereign-cloud-framework-explained-2026-06-01_en
+- Commission advances cloud sovereignty through strategic procurement. European Commission. Published 2026-04-17, accessed 2026-12-11. https://commission.europa.eu/news-and-media/news/commission-advances-cloud-sovereignty-through-strategic-procurement-2026-04-17_en
+- Kamerbrief over de heterogeniteit van de cloudmarkt en appreciatie manifest Open Cloud Alliantie (Kamerstuk 26643, nr. 1542). Tweede Kamer der Staten-Generaal / Staatssecretaris van Economische Zaken en Klimaat. Published 2026-07-03, accessed 2026-12-11. https://zoek.officielebekendmakingen.nl/kst-26643-1542.html
+- Herziening rijksbreed cloudbeleid 2026 (attachment to Kamerstuk 26643 nr. 1541). Dutch government (State Secretary for Economic Affairs and Climate, with the State Secretary for the Interior). Published 2026-07-03, accessed 2026-12-11. https://zoek.officielebekendmakingen.nl/blg-1264434.pdf
+- EBA publishes its final Guidelines on the management of third-party risk, delivering a more proportionate and consistent framework aligned with DORA. European Banking Authority. Published 2026-09-18, accessed 2026-12-11. https://www.eba.europa.eu/publications-and-media/press-releases/eba-publishes-its-final-guidelines-management-third-party-risk-delivering-more-proportionate-and
+- Regulation (EU) 2024/1689 of the European Parliament and of the Council of 13 June 2024 laying down harmonised rules on artificial intelligence (Artificial Intelligence Act). European Parliament and Council of the EU (Official Journal of the EU). Published 2024-07-12, accessed 2026-12-11. https://eur-lex.europa.eu/eli/reg/2024/1689/oj
+- AI Act: regulatory framework on artificial intelligence. European Commission. Published None, accessed 2026-12-11. https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai
+- Nederland versnelt met vernieuwde Digitaliseringsstrategie. Rijksoverheid (Government of the Netherlands). Published 2025-07-04, accessed 2026-12-11. https://www.rijksoverheid.nl/actueel/nieuws/2025/07/04/nederland-versnelt-met-vernieuwde-digitaliseringsstrategie
+- GPT-NL. TNO (Netherlands Organisation for Applied Scientific Research). Published None, accessed 2026-12-11. https://www.tno.nl/en/digital/artificial-intelligence/gpt-nl/
+- Dutch government agencies pilot homegrown AI model GPT-NL. NL Times. Published 2026-02-26, accessed 2026-12-11. https://nltimes.nl/2026/02/26/dutch-government-agencies-pilot-homegrown-ai-model-gpt-nl
+- ChatGPT: the Italian Data Protection Authority closes its investigation. Garante per la protezione dei dati personali (Italy). Published 2024-12-20, accessed 2026-12-11. https://www.garanteprivacy.it/home/docweb/-/docweb-display/print/10085432
+- Do you use my user data to train your artificial intelligence models?. Mistral AI (Help Center). Published None, accessed 2026-12-11. https://help.mistral.ai/en/articles/347617-do-you-use-my-user-data-to-train-your-artificial-intelligence-models
+- AMD Completes Acquisition of Silo AI to Accelerate Development and Deployment of AI Models on AMD Hardware. AMD. Published 2024-08-12, accessed 2026-12-11. https://ir.amd.com/news-events/press-releases/detail/1210/amd-completes-acquisition-of-silo-ai
+- Cohere and Aleph Alpha sign, with headquarters in Berlin and Toronto. The Next Web. Published 2026-09-16, accessed 2026-12-11. https://thenextweb.com/news/cohere-aleph-alpha-definitive-agreement-transatlantic-sovereign-ai

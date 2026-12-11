@@ -110,6 +110,31 @@
       "title": "European Alternatives to Intune and Jamf",
       "description": "European mobile device management and mobile threat defence for mid-sized organisations: why the MDM server matters, what to compare and how to switch.",
       "summary": "Mobile device management and mobile threat defence: UEM suites, mobile-first MDM and security add-ons."
+    },
+    "search.html": {
+      "title": "Search",
+      "description": "Search every page, guide and company profile on EU Tech Compass, the independent guide to European IT and cybersecurity alternatives.",
+      "summary": "Search the website"
+    },
+    "netherlands-public-sector.html": {
+      "title": "Digital sovereignty for Dutch public bodies",
+      "description": "Dutch rules and plans on digital sovereignty for public bodies: NDS, 2026 cloud policy, sovereign cloud, BIO2, Cyberbeveiligingswet, open standards.",
+      "summary": "What Dutch public bodies must, should and may do on digital sovereignty."
+    },
+    "cloud-sovereignty-framework.html": {
+      "title": "EU Cloud Sovereignty Framework and SEAL levels",
+      "description": "What the European Commission's Cloud Sovereignty Framework and its SEAL-0 to SEAL-4 levels mean, how scoring works, its limits, and how buyers can use it.",
+      "summary": "The Commission's eight sovereignty objectives and SEAL levels, explained for buyers."
+    },
+    "cloud-exit-plan.html": {
+      "title": "Cloud exit plan: a practical guide",
+      "description": "How to write a cloud and SaaS exit plan: what the Dutch cloud policy, DORA and the Data Act require, seven practical steps, two scenarios and a checklist.",
+      "summary": "Write and test an exit plan for cloud and SaaS services, for planned exits and sudden disruption."
+    },
+    "guide-ai-assistants.html": {
+      "title": "European Alternatives to OpenAI and Copilot",
+      "description": "European generative AI for organisations: model developers, EU-hosted open-weight models and self-hosted assistants, with data use, AI Act and exit.",
+      "summary": "Mistral, DeepL, EU-hosted open models and self-hosted AI assistants."
     }
   },
   "de": {
@@ -222,6 +247,31 @@
       "title": "Europäische Alternativen zu Intune und Jamf",
       "description": "Europäisches Mobile Device Management und Mobile Threat Defense für den Mittelstand: warum der MDM-Server zählt, Vergleichskriterien und sicherer Wechsel.",
       "summary": "Mobile Device Management und Mobile Threat Defense: UEM-Suiten, mobil ausgerichtetes MDM und Sicherheits-Add-ons."
+    },
+    "cloud-exit-plan.html": {
+      "title": "Cloud-Ausstiegsplan: ein praktischer Leitfaden",
+      "description": "So erstellen Sie einen Ausstiegsplan für Cloud und SaaS: was niederländische Cloud-Politik, DORA und Data Act verlangen, sieben Schritte und eine Checkliste.",
+      "summary": "Einen Ausstiegsplan für Cloud- und SaaS-Dienste erstellen und testen, für geplante Ausstiege und plötzliche Störungen."
+    },
+    "cloud-sovereignty-framework.html": {
+      "title": "EU Cloud Sovereignty Framework und SEAL-Stufen",
+      "description": "Was das Cloud Sovereignty Framework der EU-Kommission und die Stufen SEAL-0 bis SEAL-4 bedeuten, wie bewertet wird, wo Grenzen liegen und wie Sie es nutzen.",
+      "summary": "Die acht Souveränitätsziele und SEAL-Stufen der Kommission, erklärt für Auftraggeber."
+    },
+    "netherlands-public-sector.html": {
+      "title": "Niederländischer Staat: digitale Souveränität",
+      "description": "Niederländische Regeln und Pläne zur digitalen Souveränität öffentlicher Stellen: NDS, Cloud-Politik 2026, souveräne Cloud, BIO2, Cyberbeveiligingswet.",
+      "summary": "Was niederländische öffentliche Stellen bei digitaler Souveränität tun müssen, sollten und dürfen."
+    },
+    "guide-ai-assistants.html": {
+      "title": "Europäische Alternativen zu OpenAI und Copilot",
+      "description": "Europäische generative KI für Organisationen: Modellentwickler, in der EU gehostete offene Modelle und selbst betriebene Assistenten, mit KI-Verordnung.",
+      "summary": "Mistral, DeepL, in der EU gehostete offene Modelle und selbst betriebene KI-Assistenten."
+    },
+    "search.html": {
+      "title": "Suche",
+      "description": "Durchsuchen Sie alle Seiten, Leitfäden und Unternehmensprofile von EU Tech Compass, dem unabhängigen Leitfaden zu europäischen IT- und Sicherheitsalternativen.",
+      "summary": "Die Website durchsuchen"
     }
   },
   "fr": {
@@ -334,6 +384,31 @@
       "title": "Alternatives européennes à Intune et Jamf",
       "description": "Gestion des appareils mobiles et défense contre les menaces mobiles européennes pour les ETI : rôle du serveur MDM, quoi comparer et comment migrer.",
       "summary": "Gestion des appareils mobiles et défense contre les menaces mobiles : suites UEM, MDM centrés sur le mobile et modules de sécurité."
+    },
+    "cloud-exit-plan.html": {
+      "title": "Plan de sortie du cloud : guide pratique",
+      "description": "Plan de sortie cloud et SaaS : exigences de la politique cloud néerlandaise, de DORA et du Data Act, sept étapes, deux scénarios et une liste de contrôle.",
+      "summary": "Rédiger et tester un plan de sortie pour les services cloud et SaaS, pour une sortie planifiée ou une interruption soudaine."
+    },
+    "cloud-sovereignty-framework.html": {
+      "title": "EU Cloud Sovereignty Framework et niveaux SEAL",
+      "description": "Le Cloud Sovereignty Framework de la Commission européenne et ses niveaux SEAL-0 à SEAL-4 : notation, limites et utilisation par les acheteurs.",
+      "summary": "Les huit objectifs de souveraineté et les niveaux SEAL de la Commission, expliqués pour les acheteurs."
+    },
+    "netherlands-public-sector.html": {
+      "title": "Organismes publics néerlandais et souveraineté",
+      "description": "Souveraineté numérique des organismes publics néerlandais : NDS, politique cloud 2026, cloud souverain, BIO2, Cyberbeveiligingswet, standards ouverts.",
+      "summary": "Ce que les organismes publics néerlandais doivent, devraient et peuvent faire en matière de souveraineté numérique."
+    },
+    "guide-ai-assistants.html": {
+      "title": "Alternatives européennes à OpenAI et Copilot",
+      "description": "IA générative européenne : développeurs de modèles, modèles ouverts hébergés dans l’UE et assistants auto-hébergés, avec données, AI Act et sortie.",
+      "summary": "Mistral, DeepL, modèles ouverts hébergés dans l’UE et assistants d’IA auto-hébergés."
+    },
+    "search.html": {
+      "title": "Recherche",
+      "description": "Recherchez dans les pages, guides et profils d’entreprise d’EU Tech Compass, le guide indépendant des alternatives européennes en IT et cybersécurité.",
+      "summary": "Rechercher sur le site"
     }
   },
   "es": {
@@ -446,6 +521,31 @@
       "title": "Alternativas europeas a Intune y Jamf",
       "description": "Gestión de dispositivos móviles y defensa frente a amenazas móviles europeas para medianas empresas: por qué importa el servidor MDM y qué comparar.",
       "summary": "Gestión de dispositivos móviles y defensa frente a amenazas móviles: suites UEM, MDM móvil y complementos de seguridad."
+    },
+    "cloud-exit-plan.html": {
+      "title": "Plan de salida de la nube: guía práctica",
+      "description": "Cómo redactar un plan de salida de la nube y SaaS: qué exigen la política neerlandesa, DORA y el Reglamento de Datos, siete pasos y una lista de verificación.",
+      "summary": "Redacte y pruebe un plan de salida para servicios en la nube y SaaS, para salidas planificadas e interrupciones repentinas."
+    },
+    "cloud-sovereignty-framework.html": {
+      "title": "Marco de Soberanía de la Nube y niveles SEAL",
+      "description": "Qué significan el Marco de Soberanía de la Nube de la Comisión Europea y sus niveles SEAL-0 a SEAL-4, cómo puntúa, sus límites y cómo puede usarlo el comprador.",
+      "summary": "Los ocho objetivos de soberanía y los niveles SEAL de la Comisión, explicados para compradores."
+    },
+    "netherlands-public-sector.html": {
+      "title": "Soberanía digital en el sector público de NL",
+      "description": "Soberanía digital en el sector público neerlandés: NDS, política de nube 2026, nube soberana, BIO2, Cyberbeveiligingswet y estándares abiertos.",
+      "summary": "Qué deben, deberían y pueden hacer los organismos públicos neerlandeses en materia de soberanía digital."
+    },
+    "guide-ai-assistants.html": {
+      "title": "Alternativas europeas a OpenAI y Copilot",
+      "description": "IA generativa europea para empresas: creadores de modelos, modelos abiertos alojados en la UE y asistentes propios; uso de datos, Reglamento de IA, salida.",
+      "summary": "Mistral, DeepL, modelos abiertos alojados en la UE y asistentes de IA autoalojados."
+    },
+    "search.html": {
+      "title": "Buscar",
+      "description": "Busque en todas las páginas, guías y perfiles de empresas de EU Tech Compass, la guía independiente de alternativas europeas de TI y ciberseguridad.",
+      "summary": "Buscar en el sitio web"
     }
   },
   "it": {
@@ -558,6 +658,31 @@
       "title": "Alternative europee a Intune e Jamf",
       "description": "Mobile device management e mobile threat defence europei per organizzazioni medie: perché il server MDM è importante, cosa confrontare e come cambiare.",
       "summary": "Mobile device management e mobile threat defence: suite UEM, MDM orientati al mobile e componenti di sicurezza."
+    },
+    "cloud-exit-plan.html": {
+      "title": "Piano di uscita dal cloud: una guida pratica",
+      "description": "Come redigere un piano di uscita da cloud e SaaS: cosa richiedono la politica cloud olandese, DORA e il Data Act, sette passaggi, due scenari e una checklist.",
+      "summary": "Redigere e collaudare un piano di uscita per servizi cloud e SaaS, per uscite pianificate e interruzioni improvvise."
+    },
+    "cloud-sovereignty-framework.html": {
+      "title": "EU Cloud Sovereignty Framework e livelli SEAL",
+      "description": "Che cosa significano il Cloud Sovereignty Framework della Commissione europea e i livelli da SEAL-0 a SEAL-4, come funziona il punteggio, i limiti e l’uso.",
+      "summary": "Gli otto obiettivi di sovranità e i livelli SEAL della Commissione, spiegati per gli acquirenti."
+    },
+    "netherlands-public-sector.html": {
+      "title": "Sovranità digitale: enti pubblici olandesi",
+      "description": "Regole e piani olandesi sulla sovranità digitale degli enti pubblici: NDS, politica cloud 2026, cloud sovrano, BIO2, Cyberbeveiligingswet, standard aperti.",
+      "summary": "Che cosa devono, dovrebbero e possono fare gli enti pubblici dei Paesi Bassi in materia di sovranità digitale."
+    },
+    "guide-ai-assistants.html": {
+      "title": "Alternative europee a OpenAI e Copilot",
+      "description": "IA generativa europea per le organizzazioni: sviluppatori di modelli, modelli aperti ospitati nell’UE e assistenti in self-hosting, con uso dei dati e AI Act.",
+      "summary": "Mistral, DeepL, modelli aperti ospitati nell’UE e assistenti di IA in self-hosting."
+    },
+    "search.html": {
+      "title": "Cerca",
+      "description": "Cercate in ogni pagina, guida e profilo aziendale di EU Tech Compass, la guida indipendente alle alternative europee per l’IT e la cybersicurezza.",
+      "summary": "Cerca nel sito"
     }
   },
   "pl": {
@@ -670,6 +795,31 @@
       "title": "Europejskie alternatywy dla Intune i Jamf",
       "description": "Europejskie zarządzanie urządzeniami mobilnymi i ochrona przed zagrożeniami dla średnich firm: znaczenie serwera MDM, co porównać i jak przejść.",
       "summary": "Zarządzanie urządzeniami mobilnymi i ochrona przed zagrożeniami: pakiety UEM, MDM dla urządzeń mobilnych i dodatki bezpieczeństwa."
+    },
+    "cloud-exit-plan.html": {
+      "title": "Plan wyjścia z chmury: praktyczny poradnik",
+      "description": "Jak napisać plan wyjścia z chmury i SaaS: czego wymagają niderlandzka polityka chmurowa, DORA i akt w sprawie danych, siedem kroków i lista kontrolna.",
+      "summary": "Przygotuj i przetestuj plan wyjścia z usług chmurowych i SaaS na wypadek planowego wyjścia i nagłej awarii."
+    },
+    "cloud-sovereignty-framework.html": {
+      "title": "Unijne ramy suwerenności chmury i poziomy SEAL",
+      "description": "Co oznaczają Cloud Sovereignty Framework Komisji Europejskiej i poziomy od SEAL-0 do SEAL-4, jak działa punktacja, jakie są ograniczenia i jak z nich korzystać.",
+      "summary": "Osiem celów suwerenności i poziomy SEAL Komisji objaśnione dla nabywców."
+    },
+    "netherlands-public-sector.html": {
+      "title": "Suwerenność cyfrowa podmiotów publicznych w NL",
+      "description": "Niderlandzkie przepisy i plany dotyczące suwerenności cyfrowej podmiotów publicznych: NDS, polityka chmurowa 2026, suwerenna chmura, BIO2, Cyberbeveiligingswet.",
+      "summary": "Co niderlandzkie podmioty publiczne muszą, powinny i mogą robić w zakresie suwerenności cyfrowej."
+    },
+    "guide-ai-assistants.html": {
+      "title": "Europejskie alternatywy dla OpenAI i Copilot",
+      "description": "Europejska generatywna AI dla organizacji: twórcy modeli, modele z otwartymi wagami hostowane w UE i własni asystenci, a także dane, akt o AI i wyjście.",
+      "summary": "Mistral, DeepL, otwarte modele hostowane w UE i samodzielnie hostowani asystenci AI."
+    },
+    "search.html": {
+      "title": "Wyszukiwanie",
+      "description": "Przeszukaj wszystkie strony, poradniki i profile firm w EU Tech Compass, niezależnym przewodniku po europejskich alternatywach IT i cyberbezpieczeństwa.",
+      "summary": "Przeszukaj serwis"
     }
   },
   "nl": {
@@ -782,6 +932,31 @@
       "title": "Europese alternatieven voor Intune en Jamf",
       "description": "Europees mobile device management en mobile threat defence voor middelgrote organisaties: waarom de MDM-server telt, wat u vergelijkt en hoe u overstapt.",
       "summary": "Mobile device management en mobile threat defence: UEM-suites, mobile-first MDM en beveiligingsuitbreidingen."
+    },
+    "cloud-exit-plan.html": {
+      "title": "Cloud-exitplan: een praktische gids",
+      "description": "Zo stelt u een exitplan op voor cloud- en SaaS-diensten: wat het Rijksbreed cloudbeleid, DORA en de Dataverordening vereisen, zeven stappen en een checklist.",
+      "summary": "Stel een exitplan op voor cloud- en SaaS-diensten en test het, voor geplande exits en plotselinge verstoringen."
+    },
+    "cloud-sovereignty-framework.html": {
+      "title": "EU Cloud Sovereignty Framework en SEAL-niveaus",
+      "description": "Wat het Cloud Sovereignty Framework van de Europese Commissie en de niveaus SEAL-0 tot SEAL-4 betekenen, hoe de score werkt, de grenzen en het nut bij inkoop.",
+      "summary": "De acht soevereiniteitsdoelstellingen en SEAL-niveaus van de Commissie, uitgelegd voor inkopers."
+    },
+    "netherlands-public-sector.html": {
+      "title": "Digitale soevereiniteit: Nederlandse overheid",
+      "description": "Regels en plannen voor digitale soevereiniteit bij Nederlandse overheden: NDS, cloudbeleid 2026, soevereine cloud, BIO2, Cyberbeveiligingswet, open standaarden.",
+      "summary": "Wat Nederlandse overheidsorganisaties moeten, zouden moeten en mogen doen op het gebied van digitale soevereiniteit."
+    },
+    "guide-ai-assistants.html": {
+      "title": "Europese alternatieven voor OpenAI en Copilot",
+      "description": "Europese generatieve AI voor organisaties: modelontwikkelaars, in de EU gehoste open modellen en eigen AI-assistenten, met gegevensgebruik, AI-verordening en exit.",
+      "summary": "Mistral, DeepL, in de EU gehoste open modellen en zelf gehoste AI-assistenten."
+    },
+    "search.html": {
+      "title": "Zoeken",
+      "description": "Doorzoek elke pagina, gids en elk bedrijfsprofiel op EU Tech Compass, de onafhankelijke gids voor Europese alternatieven op het gebied van IT en cybersecurity.",
+      "summary": "Doorzoek de website"
     }
   }
 }

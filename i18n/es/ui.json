@@ -41,7 +41,11 @@
     "kofi": "Apoye este sitio en Ko-fi",
     "cookieSettings": "Configuración de cookies",
     "lastUpdated": "Última actualización:",
-    "whatsNew": "Novedades"
+    "whatsNew": "Novedades",
+    "rss": "Canal RSS",
+    "exitPlan": "Plan de salida de la nube",
+    "sealFramework": "Marco de Soberanía de la Nube de la UE",
+    "nlPublic": "Para organismos públicos neerlandeses"
   },
   "citeLabel": "Fuente {n}",
   "companies": {
@@ -195,5 +199,8 @@
     "type": "Tipo de propiedad",
     "mainProducts": "Productos principales",
     "tableNote": "Generado a partir de la <a href=\"alternatives.html\">base de datos de alternativas europeas</a>. Seleccione el nombre de una empresa para ver su perfil completo con los datos de propiedad y las fuentes. La inclusión no supone una recomendación: compruebe siempre usted mismo la propiedad actual y la idoneidad."
+  },
+  "search": {
+    "open": "Buscar en este sitio web"
   }
 }

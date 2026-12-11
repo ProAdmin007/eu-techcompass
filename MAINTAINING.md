@@ -77,3 +77,11 @@ Issue templates for corrections and new companies are in `.github/ISSUE_TEMPLATE
 ## Publishing
 
 Commit and push to `main`; GitHub Pages publishes within a minute or two. CSS and JavaScript links carry a content hash (`?v=…`) that the build updates, so visitors never get a mix of old and new files.
+
+## Search, RSS, comparison and social images
+
+- **Site search** (`search.html`, `assets/js/search.js`): `tools/build.py` writes `search-index.json` per language (all pages except `NOINDEX` ones, plus every company). It is regenerated on every build; nothing to maintain by hand. Search runs in the browser only.
+- **RSS** (`feed.xml`, `<lang>/feed.xml`): generated from `data/updates.json`. Each entry gets a stable id `u-YYYY-MM-DD` (`-2`, `-3` … for more entries on the same day), used as the item link.
+- **Compare companies** (`assets/js/alternatives.js`): reads the pre-rendered cards, so it needs no data changes. Strings: `alternatives.compare…` in `assets/js/i18n/<lang>.js`.
+- **Social images** (`assets/img/og/<lang>/<page>.png`): run `python tools/og_images.py` after adding a page or changing a title in `i18n/seo.json`, then build. Pages without an image fall back to `assets/img/og-image.png`.
+- **Time-sensitive text**: `cloud-exit-plan.html` says switching charges under the Data Act are limited "until 12 January 2027" and banned from that date — update the wording (all languages) after that date.

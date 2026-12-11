@@ -227,6 +227,43 @@
           "WithSecure Elements Mobile Protection"
         ]
       }
+    },
+    {
+      "file": "guide-ai-assistants.html",
+      "companies": [
+        "mistral-ai",
+        "deepl",
+        "ovhcloud",
+        "scaleway",
+        "ionos",
+        "stackit",
+        "3ds-outscale",
+        "nextcloud",
+        "lighton",
+        "langdock"
+      ],
+      "products": {
+        "ovhcloud": [
+          "AI Endpoints (OpenAI-compatible API for open-weight models)"
+        ],
+        "scaleway": [
+          "Generative APIs (OpenAI-compatible)",
+          "GPU Instances"
+        ],
+        "ionos": [
+          "IONOS AI Model Hub (OpenAI-compatible)"
+        ],
+        "stackit": [
+          "STACKIT AI Model Serving"
+        ],
+        "3ds-outscale": [
+          "LLM as a Service (Mistral models)"
+        ],
+        "nextcloud": [
+          "Nextcloud Assistant",
+          "Nextcloud Hub"
+        ]
+      }
     }
   ]
 }

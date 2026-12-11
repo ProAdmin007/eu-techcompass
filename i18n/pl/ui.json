@@ -41,7 +41,11 @@
     "kofi": "Wesprzyj ten serwis na Ko-fi",
     "cookieSettings": "Ustawienia plików cookie",
     "lastUpdated": "Ostatnia aktualizacja:",
-    "whatsNew": "Co nowego"
+    "whatsNew": "Co nowego",
+    "rss": "Kanał RSS",
+    "exitPlan": "Plan wyjścia z chmury",
+    "sealFramework": "Unijne ramy suwerenności chmury",
+    "nlPublic": "Dla niderlandzkich podmiotów publicznych"
   },
   "citeLabel": "Źródło {n}",
   "companies": {
@@ -195,5 +199,8 @@
     "type": "Rodzaj własności",
     "mainProducts": "Główne produkty",
     "tableNote": "Wygenerowano na podstawie <a href=\"alternatives.html\">bazy europejskich alternatyw</a>. Wybierz nazwę firmy, aby zobaczyć jej pełny profil ze szczegółami dotyczącymi własności i źródłami. Uwzględnienie w zestawieniu nie oznacza rekomendacji: zawsze samodzielnie sprawdzaj aktualną strukturę własności i przydatność rozwiązania."
+  },
+  "search": {
+    "open": "Przeszukaj ten serwis"
   }
 }

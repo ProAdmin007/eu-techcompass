@@ -41,7 +41,11 @@
     "kofi": "Diese Website auf Ko-fi unterstützen",
     "cookieSettings": "Cookie-Einstellungen",
     "lastUpdated": "Zuletzt aktualisiert:",
-    "whatsNew": "Neuigkeiten"
+    "whatsNew": "Neuigkeiten",
+    "rss": "RSS-Feed",
+    "exitPlan": "Cloud-Ausstiegsplan",
+    "sealFramework": "EU Cloud Sovereignty Framework",
+    "nlPublic": "Für niederländische öffentliche Stellen"
   },
   "citeLabel": "Quelle {n}",
   "companies": {
@@ -195,5 +199,8 @@
     "type": "Art der Eigentümerschaft",
     "mainProducts": "Wichtigste Produkte",
     "tableNote": "Erstellt aus der <a href=\"alternatives.html\">Datenbank europäischer Alternativen</a>. Wählen Sie einen Unternehmensnamen, um das vollständige Profil mit Angaben zur Eigentümerschaft und zu den Quellen zu sehen. Die Aufnahme ist keine Empfehlung: Prüfen Sie aktuelle Eigentumsverhältnisse und Eignung immer selbst."
+  },
+  "search": {
+    "open": "Diese Website durchsuchen"
   }
 }

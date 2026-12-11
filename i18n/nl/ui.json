@@ -41,7 +41,11 @@
     "kofi": "Steun deze website op Ko-fi",
     "cookieSettings": "Cookie-instellingen",
     "lastUpdated": "Laatst bijgewerkt:",
-    "whatsNew": "Wat is er nieuw"
+    "whatsNew": "Wat is er nieuw",
+    "rss": "RSS-feed",
+    "exitPlan": "Cloud-exitplan",
+    "sealFramework": "EU Cloud Sovereignty Framework",
+    "nlPublic": "Voor Nederlandse overheidsorganisaties"
   },
   "citeLabel": "Bron {n}",
   "companies": {
@@ -195,5 +199,8 @@
     "type": "Eigendomstype",
     "mainProducts": "Belangrijkste producten",
     "tableNote": "Gegenereerd uit de <a href=\"alternatives.html\">database met Europese alternatieven</a>. Klik op een bedrijfsnaam voor het volledige profiel met eigendomsgegevens en bronnen. Opname is geen aanbeveling: controleer de actuele eigendomssituatie en geschiktheid altijd zelf."
+  },
+  "search": {
+    "open": "Doorzoek deze website"
   }
 }
