@@ -71,6 +71,16 @@ The company database, watchlist and source summaries are **English only** — no
 
 Missing translations never break the site: English is used instead and `python tools/build.py` lists them under *WARNINGS*. Work through that list now and then. An AI assistant such as Claude can do it in one request, for example: *"Fix the translation warnings from tools/build.py"* or *"I changed procurement.html; update the translated pages to match"*. The English version is authoritative.
 
+### Translating changes cheaply (segment workflow)
+
+Translated pages keep the same line structure as the English page. That lets you translate only the lines that changed, instead of whole pages:
+
+1. Before committing the English change: `python tools/tr_extract.py WORKDIR` (compares with `HEAD`; use `--base <ref>` otherwise). It writes `todo-<lang>.json` with only the new or changed lines, plus missing `ui.json` keys and untranslated *What's new* entries. Text already in `tools/translation-memory.json` is skipped.
+2. Translate each `todo-<lang>.json` into `done-<lang>.json`, following `tools/translate-brief.md` (one assistant run per language; a mid-size model is enough).
+3. `python tools/tr_apply.py WORKDIR` checks tags, links and citations, applies the translations and stores them in the translation memory. Then rebuild.
+
+Pages it cannot align (reported as a warning) and new pages still need translating whole.
+
 ## Corrections from others
 
 Issue templates for corrections and new companies are in `.github/ISSUE_TEMPLATE/`. Ask for an official source with every correction.
