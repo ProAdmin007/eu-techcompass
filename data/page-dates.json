@@ -1,39 +1,39 @@
 {
  "about.html": {
-  "hash": "5971dad44ba71ae4",
-  "date": "2026-12-11"
+  "hash": "89ddeb4ea41bda3f",
+  "date": "2026-12-12"
  },
  "alternatives.html": {
   "hash": "707a868c2cf8cdf7",
   "date": "2026-12-11"
  },
  "cloud-exit-plan.html": {
-  "hash": "08dd4edcdad0904b",
-  "date": "2026-12-11"
+  "hash": "84c5ce4871310ee2",
+  "date": "2026-12-12"
  },
  "cloud-sovereignty-framework.html": {
-  "hash": "c80845417edc3f78",
-  "date": "2026-12-11"
+  "hash": "05e5927367cb14b2",
+  "date": "2026-12-12"
  },
  "cybersecurity.html": {
   "hash": "81300748529ddded",
   "date": "2026-11-12"
  },
  "de/about.html": {
-  "hash": "bc390e8a1855d61d",
-  "date": "2026-12-11"
+  "hash": "c84b74f396dff1c1",
+  "date": "2026-12-12"
  },
  "de/alternatives.html": {
   "hash": "d4a5ca897e57817d",
   "date": "2026-12-11"
  },
  "de/cloud-exit-plan.html": {
-  "hash": "4e0451e18952f9a8",
-  "date": "2026-12-11"
+  "hash": "45ba036f80e64470",
+  "date": "2026-12-13"
  },
  "de/cloud-sovereignty-framework.html": {
-  "hash": "5c96d66d791fb1bc",
-  "date": "2026-12-11"
+  "hash": "a64faab8a7f7fdc8",
+  "date": "2026-12-13"
  },
  "de/cybersecurity.html": {
   "hash": "35fa5ddd12d16358",
@@ -116,48 +116,48 @@
   "date": "2026-12-11"
  },
  "de/netherlands-public-sector.html": {
-  "hash": "1c99b677b98bdc6b",
-  "date": "2026-12-11"
+  "hash": "3bc6259a3a0f2c46",
+  "date": "2026-12-13"
  },
  "de/procurement.html": {
-  "hash": "fdcf71c064badc4e",
-  "date": "2026-12-11"
+  "hash": "0df2290a79dff5d3",
+  "date": "2026-12-13"
  },
  "de/search.html": {
   "hash": "5d02f55d7ca7f1d2",
   "date": "2026-12-11"
  },
  "de/sources.html": {
-  "hash": "e39a0cf8e0f4cef7",
-  "date": "2026-12-11"
+  "hash": "925da9daf105405c",
+  "date": "2026-12-12"
  },
  "de/sovereignty.html": {
-  "hash": "c61cc2d5e41952d1",
-  "date": "2026-12-11"
+  "hash": "2575b58ffaba590d",
+  "date": "2026-12-13"
  },
  "de/updates.html": {
-  "hash": "f08c37cbe3cb0390",
-  "date": "2026-12-11"
+  "hash": "6651a28477bcc15a",
+  "date": "2026-12-13"
  },
  "de/why-europe.html": {
   "hash": "dcf93b22e00da8f1",
   "date": "2026-11-12"
  },
  "es/about.html": {
-  "hash": "207c98791387f1af",
-  "date": "2026-12-11"
+  "hash": "905c4561569db4da",
+  "date": "2026-12-12"
  },
  "es/alternatives.html": {
   "hash": "f9b222bde402244d",
   "date": "2026-12-11"
  },
  "es/cloud-exit-plan.html": {
-  "hash": "c77f459a1d13d189",
-  "date": "2026-12-11"
+  "hash": "1ffc329d56ea125a",
+  "date": "2026-12-13"
  },
  "es/cloud-sovereignty-framework.html": {
-  "hash": "871ff850a7460b1b",
-  "date": "2026-12-11"
+  "hash": "27a414ffd07c5f74",
+  "date": "2026-12-13"
  },
  "es/cybersecurity.html": {
   "hash": "3c01862cd1733435",
@@ -240,28 +240,28 @@
   "date": "2026-12-11"
  },
  "es/netherlands-public-sector.html": {
-  "hash": "e680a51668f90319",
-  "date": "2026-12-11"
+  "hash": "07a4d6bc33f82fb0",
+  "date": "2026-12-13"
  },
  "es/procurement.html": {
-  "hash": "8dbe240186658e0d",
-  "date": "2026-12-11"
+  "hash": "a9e49e42b52b266d",
+  "date": "2026-12-13"
  },
  "es/search.html": {
   "hash": "76c93c0766cdca10",
   "date": "2026-12-11"
  },
  "es/sources.html": {
-  "hash": "14c9e1006fd29a73",
-  "date": "2026-12-11"
+  "hash": "f7d0bb343f26b261",
+  "date": "2026-12-12"
  },
  "es/sovereignty.html": {
-  "hash": "052fffbf901bd553",
-  "date": "2026-12-11"
+  "hash": "7bef98be7126c85a",
+  "date": "2026-12-13"
  },
  "es/updates.html": {
-  "hash": "8064cf27751d6e28",
-  "date": "2026-12-11"
+  "hash": "7867c2fe00aa19ec",
+  "date": "2026-12-13"
  },
  "es/why-europe.html": {
   "hash": "20de927838c7d216",
@@ -276,20 +276,20 @@
   "date": "2026-11-13"
  },
  "fr/about.html": {
-  "hash": "9016e33ab3f5925d",
-  "date": "2026-12-11"
+  "hash": "cdf0b0c9dcb81425",
+  "date": "2026-12-12"
  },
  "fr/alternatives.html": {
   "hash": "03324fac3eb73684",
   "date": "2026-12-11"
  },
  "fr/cloud-exit-plan.html": {
-  "hash": "57c345685394f8f5",
-  "date": "2026-12-11"
+  "hash": "99aaea87b49b99ad",
+  "date": "2026-12-13"
  },
  "fr/cloud-sovereignty-framework.html": {
-  "hash": "2c7d1175216a317f",
-  "date": "2026-12-11"
+  "hash": "50eb76523ec0fdb2",
+  "date": "2026-12-13"
  },
  "fr/cybersecurity.html": {
   "hash": "a95adedf4b66c091",
@@ -372,28 +372,28 @@
   "date": "2026-12-11"
  },
  "fr/netherlands-public-sector.html": {
-  "hash": "eed4c16d4b2593fd",
-  "date": "2026-12-11"
+  "hash": "f65a2f1e5fe99b84",
+  "date": "2026-12-13"
  },
  "fr/procurement.html": {
-  "hash": "cdc1f8d894b6c3a6",
-  "date": "2026-12-11"
+  "hash": "7f10ee83cb521f2c",
+  "date": "2026-12-13"
  },
  "fr/search.html": {
   "hash": "4173b1d9cbf46705",
   "date": "2026-12-11"
  },
  "fr/sources.html": {
-  "hash": "d4217d9f1bc94283",
-  "date": "2026-12-11"
+  "hash": "104875c3849a4840",
+  "date": "2026-12-12"
  },
  "fr/sovereignty.html": {
-  "hash": "1de831d9f465bafc",
-  "date": "2026-12-11"
+  "hash": "0fd1e4c4c23c68b6",
+  "date": "2026-12-13"
  },
  "fr/updates.html": {
-  "hash": "153bfc5ef705f3e4",
-  "date": "2026-12-11"
+  "hash": "9e98c5b3f5691152",
+  "date": "2026-12-13"
  },
  "fr/why-europe.html": {
   "hash": "3913c7f9d117fab7",
@@ -468,20 +468,20 @@
   "date": "2026-12-11"
  },
  "it/about.html": {
-  "hash": "44010f7e93b22088",
-  "date": "2026-12-11"
+  "hash": "bbaa50dd6a640da2",
+  "date": "2026-12-12"
  },
  "it/alternatives.html": {
   "hash": "64b46acd493c24f8",
   "date": "2026-12-11"
  },
  "it/cloud-exit-plan.html": {
-  "hash": "539f4913bab7a7c0",
-  "date": "2026-12-11"
+  "hash": "ed6d0a94c25fecdf",
+  "date": "2026-12-13"
  },
  "it/cloud-sovereignty-framework.html": {
-  "hash": "d112848194712b71",
-  "date": "2026-12-11"
+  "hash": "a34a2aa082d0e9b4",
+  "date": "2026-12-13"
  },
  "it/cybersecurity.html": {
   "hash": "ae61040a18b66bd3",
@@ -564,52 +564,52 @@
   "date": "2026-12-11"
  },
  "it/netherlands-public-sector.html": {
-  "hash": "35f61fc2ecfea9d7",
-  "date": "2026-12-11"
+  "hash": "5539f09a353f2a6b",
+  "date": "2026-12-13"
  },
  "it/procurement.html": {
-  "hash": "186d188f222c8109",
-  "date": "2026-12-11"
+  "hash": "51b043fcdd99a44c",
+  "date": "2026-12-13"
  },
  "it/search.html": {
   "hash": "0721d80752c8adf8",
   "date": "2026-12-11"
  },
  "it/sources.html": {
-  "hash": "dde9ab05aa44c85d",
-  "date": "2026-12-11"
+  "hash": "eaf050a84361569d",
+  "date": "2026-12-12"
  },
  "it/sovereignty.html": {
-  "hash": "9eed3e929b147c9e",
-  "date": "2026-12-11"
+  "hash": "2fa35276f1701316",
+  "date": "2026-12-13"
  },
  "it/updates.html": {
-  "hash": "b6d9083b79a805e7",
-  "date": "2026-12-11"
+  "hash": "2ecf2d90b22e79e2",
+  "date": "2026-12-13"
  },
  "it/why-europe.html": {
   "hash": "0dcd9e43757c3eb9",
   "date": "2026-11-12"
  },
  "netherlands-public-sector.html": {
-  "hash": "9d328a70e1b5e4db",
-  "date": "2026-12-11"
+  "hash": "febaa713ab61d8d4",
+  "date": "2026-12-12"
  },
  "nl/about.html": {
-  "hash": "f4cb734772392506",
-  "date": "2026-12-11"
+  "hash": "3db267837e52ff32",
+  "date": "2026-12-12"
  },
  "nl/alternatives.html": {
   "hash": "9bbda0aaab6b66ac",
   "date": "2026-12-11"
  },
  "nl/cloud-exit-plan.html": {
-  "hash": "d1f1ab68850c8083",
-  "date": "2026-12-11"
+  "hash": "c4d4f5d2edc5d890",
+  "date": "2026-12-13"
  },
  "nl/cloud-sovereignty-framework.html": {
-  "hash": "7ecaa19dc52faa16",
-  "date": "2026-12-11"
+  "hash": "f2fe3ffa53812f82",
+  "date": "2026-12-13"
  },
  "nl/cybersecurity.html": {
   "hash": "409bbd6a5160394d",
@@ -692,48 +692,48 @@
   "date": "2026-12-11"
  },
  "nl/netherlands-public-sector.html": {
-  "hash": "83b99285a3e47772",
-  "date": "2026-12-11"
+  "hash": "d7b1061c58d09399",
+  "date": "2026-12-13"
  },
  "nl/procurement.html": {
-  "hash": "90c9a9b0c0e2d25a",
-  "date": "2026-12-11"
+  "hash": "092e1a7578525fd2",
+  "date": "2026-12-13"
  },
  "nl/search.html": {
   "hash": "c9741092530e7dcb",
   "date": "2026-12-11"
  },
  "nl/sources.html": {
-  "hash": "da532f1f9c70925d",
-  "date": "2026-12-11"
+  "hash": "d027c5fb8fe5fa4f",
+  "date": "2026-12-12"
  },
  "nl/sovereignty.html": {
-  "hash": "4f7b819cb35770a5",
-  "date": "2026-12-11"
+  "hash": "22cdaa82566fb728",
+  "date": "2026-12-13"
  },
  "nl/updates.html": {
-  "hash": "05544a3676611322",
-  "date": "2026-12-11"
+  "hash": "64e5aaaedbd23089",
+  "date": "2026-12-13"
  },
  "nl/why-europe.html": {
   "hash": "b4671aa3ff1e060e",
   "date": "2026-11-18"
  },
  "pl/about.html": {
-  "hash": "41ee537dbcfd18e4",
-  "date": "2026-12-11"
+  "hash": "d6db0265aca81b85",
+  "date": "2026-12-12"
  },
  "pl/alternatives.html": {
   "hash": "378fda357e2a483c",
   "date": "2026-12-11"
  },
  "pl/cloud-exit-plan.html": {
-  "hash": "a2ba470109aa434c",
-  "date": "2026-12-11"
+  "hash": "9c6e996433ac356d",
+  "date": "2026-12-13"
  },
  "pl/cloud-sovereignty-framework.html": {
-  "hash": "3191f3f95881e106",
-  "date": "2026-12-11"
+  "hash": "3af79c7826de9710",
+  "date": "2026-12-13"
  },
  "pl/cybersecurity.html": {
   "hash": "73c6a6393a07a0c9",
@@ -816,52 +816,52 @@
   "date": "2026-12-11"
  },
  "pl/netherlands-public-sector.html": {
-  "hash": "2c979e2e995fd796",
-  "date": "2026-12-11"
+  "hash": "9cac8c7f48ba5f8d",
+  "date": "2026-12-13"
  },
  "pl/procurement.html": {
-  "hash": "d53ce42f9294dda9",
-  "date": "2026-12-11"
+  "hash": "19b0d28f18f70461",
+  "date": "2026-12-13"
  },
  "pl/search.html": {
   "hash": "847a6e3ad7c37c89",
   "date": "2026-12-11"
  },
  "pl/sources.html": {
-  "hash": "a27dd729f148ccc0",
-  "date": "2026-12-11"
+  "hash": "ac4376cebd9ec846",
+  "date": "2026-12-12"
  },
  "pl/sovereignty.html": {
-  "hash": "8ebffb115a7597e0",
-  "date": "2026-12-11"
+  "hash": "5090d54faf731456",
+  "date": "2026-12-13"
  },
  "pl/updates.html": {
-  "hash": "fb6c1bb23a2d43a1",
-  "date": "2026-12-11"
+  "hash": "f3180c9f4fa9163a",
+  "date": "2026-12-13"
  },
  "pl/why-europe.html": {
   "hash": "456689c0726de5ee",
   "date": "2026-11-12"
  },
  "procurement.html": {
-  "hash": "7bc027358679eef4",
-  "date": "2026-12-11"
+  "hash": "2a56e5a28cdced6c",
+  "date": "2026-12-12"
  },
  "search.html": {
   "hash": "0c15486599d01b05",
   "date": "2026-12-11"
  },
  "sources.html": {
-  "hash": "debd4b9e11f5bf62",
-  "date": "2026-12-11"
+  "hash": "48cdf88528dfc7f4",
+  "date": "2026-12-12"
  },
  "sovereignty.html": {
-  "hash": "011de21d71e1da6e",
-  "date": "2026-12-11"
+  "hash": "a7bcc2f5bea251e9",
+  "date": "2026-12-12"
  },
  "updates.html": {
-  "hash": "10225f36797c65cd",
-  "date": "2026-12-11"
+  "hash": "768982d47befb265",
+  "date": "2026-12-13"
  },
  "why-europe.html": {
   "hash": "900b7fcfc4fb22dd",

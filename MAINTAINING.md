@@ -51,6 +51,7 @@ No translations are needed: company data is shown in English on every language v
 
 - Edit the English page in the repository root (`why-europe.html`, …). Text between `<!-- BEGIN:… -->` and `<!-- END:… -->` is generated: change the data or `tools/build.py` instead.
 - Cite sources with `[[source-id]]`; the build turns it into a numbered link. New sources go in `data/sources.json`.
+- To keep a copy of a source document (for example a PDF that may move or disappear), put it in `assets/docs/` and add `"archive": "assets/docs/<file>"` to the source. The sources page then shows an "Archived copy" link next to the original URL; the build fails if the file is missing. Only archive documents that may be redistributed, such as official government publications.
 - Make the same change in `de/`, `fr/`, `es/`, `it/` and `pl/` when you can. Until then the translated page simply shows the older text; `python tools/build.py` warns when ids, form values or citations no longer match the English page.
 
 ## "Last updated" and "What's new"

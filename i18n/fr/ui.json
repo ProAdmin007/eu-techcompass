@@ -192,7 +192,8 @@
       "Procurement": "Achats",
       "Sovereignty": "Souveraineté",
       "Economy": "Économie"
-    }
+    },
+    "archive": "Copie archivée (PDF)"
   },
   "ads": {
     "label": "Publicité"

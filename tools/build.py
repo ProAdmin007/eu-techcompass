@@ -422,6 +422,8 @@ def validate_sources(data) -> list[dict]:
         seen.add(sid)
         if not str(s.get("url", "")).startswith("https://"):
             errors.append(f"sources.json: '{sid}' url must use https://")
+        if s.get("archive") and not (ROOT / s["archive"]).is_file():
+            errors.append(f"sources.json: '{sid}' archive file not found: {s['archive']}")
     return sources
 
 
@@ -748,11 +750,15 @@ def render_sources(sources: list[dict], ui: dict, lang: str) -> str:
             pub = s.get("published") or S["notStated"]
             summary = s.get("summary")
             topics = ", ".join(S["topicNames"].get(t, t) for t in s.get("topics", []))
+            # Optional local copy of the document (kept in the repository, e.g. assets/docs/…).
+            prefix = "../" if lang != DEFAULT_LANG else ""
+            archive = (f'\n  <p class="src-archive"><a href="{prefix}{esc(s["archive"])}">{esc(S["archive"])}</a></p>'
+                       if s.get("archive") else "")
             items.append(f"""<li class="source" id="src-{esc(s['id'])}">
   <h3><a href="{esc(s['url'])}" rel="noopener noreferrer">{esc(s['title'])}</a></h3>
   <p class="meta">{esc(s.get('organisation', ''))} · {esc(S['published'])}: {esc(pub)} · {esc(S['accessed'])}: {esc(s.get('accessed', ''))} · {esc(S['topics'])}: {esc(topics)}</p>
   {f"<p{en}>{esc(summary)}</p>" if summary else ''}
-  <p class="src-url">{esc(s['url'])}</p>
+  <p class="src-url">{esc(s['url'])}</p>{archive}
 </li>""")
         gid = esc(g.lower().replace(" ", "-"))
         out.append(f'<section aria-labelledby="g-{gid}">\n<h2 id="g-{gid}">{esc(S["types"].get(g, g))}</h2>\n<ul class="source-list">\n' + "\n".join(items) + "\n</ul>\n</section>")

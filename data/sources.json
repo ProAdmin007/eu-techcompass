@@ -2189,6 +2189,215 @@
         "Economy"
       ],
       "summary": "EMS provider with sites in Sweden, Finland, England, Estonia, Bulgaria and China."
+    },
+    {
+      "id": "acm-handreiking-digitale-autonomie-2026",
+      "title": "Handreiking digitale autonomie: handvatten binnen wet- en regelgeving",
+      "organisation": "Netherlands Authority for Consumers and Markets (ACM)",
+      "url": "https://www.acm.nl/system/files/documents/handreiking-digitale-autonomie.pdf",
+      "published": "2026-10-08",
+      "accessed": "2026-12-12",
+      "type": "Official guidance",
+      "topics": [
+        "Sovereignty",
+        "Procurement",
+        "Regulation",
+        "Cloud"
+      ],
+      "summary": "Guidance (in Dutch) on what competition law, the Data Act, the Digital Markets Act and the Markt en Overheid Act allow: co-operation and joint purchasing for digital autonomy (with four conditions where competition is restricted), joint bids, governments as launching customer, cloud switching and data access rights, gatekeeper interoperability and portability, and making digital autonomy an explicit requirement or award criterion in procurement. Not a binding legal opinion.",
+      "archive": "assets/docs/acm-handreiking-digitale-autonomie-2026.pdf"
+    },
+    {
+      "id": "acm-handreiking-digitale-autonomie-news-2026",
+      "title": "ACM publiceert handreiking over mogelijkheden om digitale autonomie te vergroten",
+      "organisation": "Netherlands Authority for Consumers and Markets (ACM)",
+      "url": "https://www.acm.nl/nl/publicaties/acm-publiceert-handreiking-over-mogelijkheden-om-digitale-autonomie-te-vergroten",
+      "published": "2026-10-08",
+      "accessed": "2026-12-12",
+      "type": "Official guidance",
+      "topics": [
+        "Sovereignty",
+        "Procurement"
+      ],
+      "summary": "Announcement of the guidance; organisations in doubt can contact the ACM, which can give an informal early assessment of a co-operation agreement."
+    },
+    {
+      "id": "acm-position-paper-digital-autonomy-2026",
+      "title": "Position paper: Towards digital autonomy",
+      "organisation": "ACM, AFM, Dutch Data Protection Authority (AP), De Nederlandsche Bank and Dutch Authority for Digital Infrastructure (RDI)",
+      "url": "https://www.acm.nl/en/publications/position-paper-towards-digital-autonomy",
+      "published": "2026-07-10",
+      "accessed": "2026-12-12",
+      "type": "Official guidance",
+      "topics": [
+        "Sovereignty",
+        "Procurement",
+        "Critical infrastructure"
+      ],
+      "summary": "Five Dutch regulators call on organisations to make digital autonomy an explicit quality criterion in tendering, procurement and contract renewal of IT services, to buy jointly more often, and on governments to bundle demand and act as early buyers of European digital services. Not a call for full technological independence."
+    },
+    {
+      "id": "ec-reco-2026-2394-cloud-sccs",
+      "title": "Commission Recommendation (EU) 2026/2394 of 29 October 2026 on non-binding model contractual terms on data access and use and non-binding standard contractual clauses for cloud computing contracts",
+      "organisation": "European Commission (Official Journal of the EU)",
+      "url": "https://eur-lex.europa.eu/eli/reco/2026/2394/oj/eng",
+      "published": "2026-11-06",
+      "accessed": "2026-12-12",
+      "type": "Official guidance",
+      "topics": [
+        "Cloud",
+        "Regulation",
+        "Procurement"
+      ],
+      "summary": "Recommendation under Article 41 of the Data Act (OJ L, 6 November 2026). Annexes II-V contain model contractual terms for data access and use. Annexes VI-XII contain non-binding, adaptable standard contractual clauses for cloud contracts: switching and exit (with a template switching and exit plan), termination, security and business continuity, non-dispersion, liability and non-amendment, plus definitions.",
+      "archive": "assets/docs/eu-recommendation-2026-2394-cloud-sccs.pdf"
+    },
+    {
+      "id": "data-act-faq-v1-4",
+      "title": "Frequently Asked Questions: Data Act, version 1.4",
+      "organisation": "European Commission",
+      "url": "https://digital-strategy.ec.europa.eu/en/library/commission-publishes-frequently-asked-questions-about-data-act",
+      "published": "2026-01-22",
+      "accessed": "2026-12-12",
+      "type": "Official guidance",
+      "topics": [
+        "Regulation",
+        "Cloud"
+      ],
+      "summary": "Commission FAQ on applying the Data Act (version 1.4, a living document). Question 54 confirms that from 12 January 2027 providers may no longer charge for switching, including data egress, but may still bill actual egress costs when services are used in parallel."
+    },
+    {
+      "id": "bsi-c5-2026",
+      "title": "Cloud Computing Compliance Criteria Catalogue – C5:2026",
+      "organisation": "Bundesamt für Sicherheit in der Informationstechnik (BSI), Germany",
+      "url": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/CloudComputing/ComplianceControlsCatalogue/2026/C5_2026.html",
+      "published": "2026-04-07",
+      "accessed": "2026-12-12",
+      "type": "Official guidance",
+      "topics": [
+        "Cloud",
+        "Cybersecurity"
+      ],
+      "summary": "Revised C5 criteria catalogue (version 1.0.0, 7 April 2026), licensed CC BY-ND 4.0. It builds on C5:2020 and the EUCS work, splits criteria into subcriteria with 'additional sharpen' and 'additional complement' criteria, and includes a Portability and Interoperability section.",
+      "archive": "assets/docs/bsi-c5-2026.pdf"
+    },
+    {
+      "id": "bsi-c5-faq",
+      "title": "C5 – FAQ",
+      "organisation": "Bundesamt für Sicherheit in der Informationstechnik (BSI), Germany",
+      "url": "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/C5-FAQ/kriterienkatalog-c5-faq_node.html",
+      "published": null,
+      "accessed": "2026-12-12",
+      "type": "Official guidance",
+      "topics": [
+        "Cloud",
+        "Cybersecurity"
+      ],
+      "summary": "BSI FAQ: C5:2026 has 168 criteria in 17 areas (C5:2020: 121). It applies to type 1 reports dated after, and type 2 periods beginning on or after, 1 June 2027; earlier use is allowed. C5 is a recommendation, but the BSI minimum standard requires federal agencies to request proof of C5 fulfilment from external cloud providers."
+    },
+    {
+      "id": "bsi-c3a",
+      "title": "C3A – Criteria enabling Cloud Computing Autonomy",
+      "organisation": "Bundesamt für Sicherheit in der Informationstechnik (BSI), Germany",
+      "url": "https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/CloudComputing/C3A_Cloud_Computing_Autonomy.html",
+      "published": "2026-04-27",
+      "accessed": "2026-12-12",
+      "type": "Official guidance",
+      "topics": [
+        "Cloud",
+        "Sovereignty",
+        "Jurisdiction"
+      ],
+      "summary": "Criteria catalogue (version 1.0, 27 April 2026, CC BY-ND 4.0) that adopts the structure of the EU Cloud Sovereignty Framework and sets verifiable criteria and additional criteria for SOV-1 to SOV-6, some with EU and German variants. It presupposes C5 compliance and is not binding.",
+      "archive": "assets/docs/bsi-c3a-cloud-computing-autonomy-2026.pdf"
+    },
+    {
+      "id": "bsi-c3a-page",
+      "title": "C3A - Criteria enabling Cloud Computing Autonomy (overview page)",
+      "organisation": "Bundesamt für Sicherheit in der Informationstechnik (BSI), Germany",
+      "url": "https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/C3A/C3A_node.html",
+      "published": null,
+      "accessed": "2026-12-12",
+      "type": "Official guidance",
+      "topics": [
+        "Cloud",
+        "Sovereignty"
+      ],
+      "summary": "BSI page introducing C3A as a non-binding guiding framework based on the EU Cloud Sovereignty Framework and C5:2026. The BSI intends to publish further information on standardising C3A audits and using the audit reports."
+    },
+    {
+      "id": "nl-handreiking-it-sourcing-2025",
+      "title": "Rijksbrede Handreiking IT-sourcing (versie 1.0, 11 oktober 2025)",
+      "organisation": "Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (BZK)",
+      "url": "https://www.digitaleoverheid.nl/wp-content/uploads/sites/8/2026/02/85096-BZK-Rijksbrede-Handreiking-IT-sourcing-TG.pdf",
+      "published": "2025-10-11",
+      "accessed": "2026-12-12",
+      "type": "Official guidance",
+      "topics": [
+        "Sovereignty",
+        "Cloud",
+        "Procurement"
+      ],
+      "summary": "Central government guidance on IT sourcing (version 1.0, final, dated 11 October 2025; published February 2026). It sets out a six-phase sourcing lifecycle modelled on DORA and the EBA guidelines, requires formalised continuity and exit plans that are periodically tested and updated, and keeps the authority for strategic decisions within central government."
+    },
+    {
+      "id": "nl-routekaart-kamerbrief-2026",
+      "title": "Kamerbrief: Aanbieding routekaart digitale autonomie overheid (2026D64465)",
+      "organisation": "Staatssecretaris van Economische Zaken en Klimaat, mede namens de staatssecretaris van BZK (Tweede Kamer)",
+      "url": "https://www.tweedekamer.nl/downloads/document?id=2026D64465",
+      "published": "2026-12-08",
+      "accessed": "2026-12-12",
+      "type": "Official policy",
+      "topics": [
+        "Sovereignty",
+        "Procurement"
+      ],
+      "summary": "Letter of 8 December 2026 presenting the roadmap for digital autonomy of government. It describes the roadmap as guiding but not optional, expects every government organisation to draw up an action plan by the end of 2027, and assumes execution within existing budgets."
+    },
+    {
+      "id": "nl-routekaart-digitale-autonomie-2026",
+      "title": "Routekaart digitale autonomie overheid: Samen weerbaar, wendbaar en betrouwbaar (bijlage 2026D64466)",
+      "organisation": "Rijksoverheid, with co-governments (annex to Tweede Kamer letter 2026D64465)",
+      "url": "https://www.tweedekamer.nl/downloads/document?id=2026D64466",
+      "published": "2026-12-08",
+      "accessed": "2026-12-12",
+      "type": "Official policy",
+      "topics": [
+        "Sovereignty",
+        "Cloud",
+        "Procurement"
+      ],
+      "summary": "Roadmap for 2026-2030 with two phases and four levers. Organisations map critical dependencies, decide per dependency to accept, reduce, spread or replace, and record portability, exit and migration agreements; targets include Toolkit 1.0 and a competence centre (DACC) by 2028 and tested exit or migration solutions for critical services by 2030."
+    },
+    {
+      "id": "vng-handreiking-cloud-2026",
+      "title": "Eisen aan gemeentelijke cloudvoorzieningen: kaderstelling, handreiking, basis-bestek (versie 1.1, december 2026)",
+      "organisation": "Vereniging van Nederlandse Gemeenten (VNG)",
+      "url": "https://vng.nl/sites/default/files/2026-07/handreiking-cloud-voor-gemeenten.pdf",
+      "published": "2026-07-08",
+      "accessed": "2026-12-12",
+      "type": "Official guidance",
+      "topics": [
+        "Sovereignty",
+        "Cloud",
+        "Jurisdiction",
+        "Procurement"
+      ],
+      "summary": "VNG requirements and award criteria for municipal cloud services, first published 8 July 2026; the URL now serves version 1.1 (December 2026, textual corrections only), with a full revision planned for April 2027. Defines sovereignty levels S1-S4 and requirements such as G09 (contractual exit and migration terms) and G11 (EU/EEA jurisdiction including the control plane); explicitly not legally binding."
+    },
+    {
+      "id": "vng-gibit-2025-artikelen",
+      "title": "GIBIT 2025 - Artikelen (Gemeentelijke Inkoopvoorwaarden bij IT)",
+      "organisation": "Vereniging van Nederlandse Gemeenten (VNG)",
+      "url": "https://vng.nl/sites/default/files/2026-03/gibit-2025-artikelen.pdf",
+      "published": "2026-02-12",
+      "accessed": "2026-12-12",
+      "type": "Official guidance",
+      "topics": [
+        "Procurement",
+        "Cloud"
+      ],
+      "summary": "Model IT purchasing terms for Dutch municipalities. Article 29 requires the parties to draw up or update an exit plan on request (as a rule once a year), allows the municipality to have it evaluated, including by simulation, and obliges the supplier to help a new supplier or the municipality take over the service."
     }
   ]
 }

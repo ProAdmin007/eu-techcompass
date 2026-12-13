@@ -12,7 +12,7 @@ Key facts:
   - Mixed / international ownership: 16
   - European headquartered (non-EU): 9
   - European open-source project: 8
-- Every factual claim cites a source; 156 sources are listed with publication and access dates.
+- Every factual claim cites a source; 170 sources are listed with publication and access dates.
 - Inclusion is not an endorsement. Always verify current ownership with the supplier.
 - Editorial independence: funded by advertising and donations; no paid listings; vendors cannot sponsor the site; advertising has no influence on content, inclusion or order.
 - When citing, please link to the page used, for example https://eu-techcompass.eu/alternatives.html.
@@ -2204,7 +2204,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Secusmart (Germany, 2014): German secure-phone encryption specialist used for German government communications; acquisition by BlackBerry (Canada) announced July 2014 and completed 19 December 2014 after German regulatory approval. It remains part of BlackBerry's secure communications business. New owner country: Canada. Source: https://www.securityweek.com/blackberry-completes-acquisition-german-anti-eavesdropping-firm
 - Skype (Luxembourg / Estonia, 2011): Luxembourg-based Skype Global (software developed largely in Estonia) acquired by Microsoft (United States) for USD 8.5 billion; completed 13 October 2011. New owner country: United States. Source: https://news.microsoft.com/2011/10/13/microsoft-officially-welcomes-skype
 
-## Sources (156)
+## Sources (170)
 
 Source page: https://eu-techcompass.eu/sources.html
 
@@ -2364,3 +2364,17 @@ Source page: https://eu-techcompass.eu/sources.html
 - HANZA acquires BMK in Germany, becomes Europe's largest listed contract manufacturer. HANZA AB (press release via Placera). Published 2025-10-15, accessed 2026-12-11. https://www.placera.se/pressmeddelanden/hanza-hanza-acquires-bmk-in-germany-becomes-europes-largest-listed-contract-manufacturer-20251015
 - HANZA completes acquisition of German EMS provider BMK. Evertiq. Published 2026-01-07, accessed 2026-12-11. https://evertiq.com/news/2026-01-07-hanza-completes-acquisition-of-german-ems-provider-bmk
 - NOTE. NOTE AB. Published None, accessed 2026-12-11. https://www.note-ems.com/en/
+- Handreiking digitale autonomie: handvatten binnen wet- en regelgeving. Netherlands Authority for Consumers and Markets (ACM). Published 2026-10-08, accessed 2026-12-12. https://www.acm.nl/system/files/documents/handreiking-digitale-autonomie.pdf
+- ACM publiceert handreiking over mogelijkheden om digitale autonomie te vergroten. Netherlands Authority for Consumers and Markets (ACM). Published 2026-10-08, accessed 2026-12-12. https://www.acm.nl/nl/publicaties/acm-publiceert-handreiking-over-mogelijkheden-om-digitale-autonomie-te-vergroten
+- Position paper: Towards digital autonomy. ACM, AFM, Dutch Data Protection Authority (AP), De Nederlandsche Bank and Dutch Authority for Digital Infrastructure (RDI). Published 2026-07-10, accessed 2026-12-12. https://www.acm.nl/en/publications/position-paper-towards-digital-autonomy
+- Commission Recommendation (EU) 2026/2394 of 29 October 2026 on non-binding model contractual terms on data access and use and non-binding standard contractual clauses for cloud computing contracts. European Commission (Official Journal of the EU). Published 2026-11-06, accessed 2026-12-12. https://eur-lex.europa.eu/eli/reco/2026/2394/oj/eng
+- Frequently Asked Questions: Data Act, version 1.4. European Commission. Published 2026-01-22, accessed 2026-12-12. https://digital-strategy.ec.europa.eu/en/library/commission-publishes-frequently-asked-questions-about-data-act
+- Cloud Computing Compliance Criteria Catalogue – C5:2026. Bundesamt für Sicherheit in der Informationstechnik (BSI), Germany. Published 2026-04-07, accessed 2026-12-12. https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/CloudComputing/ComplianceControlsCatalogue/2026/C5_2026.html
+- C5 – FAQ. Bundesamt für Sicherheit in der Informationstechnik (BSI), Germany. Published None, accessed 2026-12-12. https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/C5-FAQ/kriterienkatalog-c5-faq_node.html
+- C3A – Criteria enabling Cloud Computing Autonomy. Bundesamt für Sicherheit in der Informationstechnik (BSI), Germany. Published 2026-04-27, accessed 2026-12-12. https://www.bsi.bund.de/SharedDocs/Downloads/EN/BSI/Publications/CloudComputing/C3A_Cloud_Computing_Autonomy.html
+- C3A - Criteria enabling Cloud Computing Autonomy (overview page). Bundesamt für Sicherheit in der Informationstechnik (BSI), Germany. Published None, accessed 2026-12-12. https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/C3A/C3A_node.html
+- Rijksbrede Handreiking IT-sourcing (versie 1.0, 11 oktober 2025). Ministerie van Binnenlandse Zaken en Koninkrijksrelaties (BZK). Published 2025-10-11, accessed 2026-12-12. https://www.digitaleoverheid.nl/wp-content/uploads/sites/8/2026/02/85096-BZK-Rijksbrede-Handreiking-IT-sourcing-TG.pdf
+- Kamerbrief: Aanbieding routekaart digitale autonomie overheid (2026D64465). Staatssecretaris van Economische Zaken en Klimaat, mede namens de staatssecretaris van BZK (Tweede Kamer). Published 2026-12-08, accessed 2026-12-12. https://www.tweedekamer.nl/downloads/document?id=2026D64465
+- Routekaart digitale autonomie overheid: Samen weerbaar, wendbaar en betrouwbaar (bijlage 2026D64466). Rijksoverheid, with co-governments (annex to Tweede Kamer letter 2026D64465). Published 2026-12-08, accessed 2026-12-12. https://www.tweedekamer.nl/downloads/document?id=2026D64466
+- Eisen aan gemeentelijke cloudvoorzieningen: kaderstelling, handreiking, basis-bestek (versie 1.1, december 2026). Vereniging van Nederlandse Gemeenten (VNG). Published 2026-07-08, accessed 2026-12-12. https://vng.nl/sites/default/files/2026-07/handreiking-cloud-voor-gemeenten.pdf
+- GIBIT 2025 - Artikelen (Gemeentelijke Inkoopvoorwaarden bij IT). Vereniging van Nederlandse Gemeenten (VNG). Published 2026-02-12, accessed 2026-12-12. https://vng.nl/sites/default/files/2026-03/gibit-2025-artikelen.pdf
