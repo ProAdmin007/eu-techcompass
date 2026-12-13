@@ -33,6 +33,9 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 LANGS = ["de", "fr", "es", "it", "pl", "nl"]
 TM_PATH = ROOT / "tools" / "translation-memory.json"
+# English version each page's translations were last synced to (outside git history).
+# Lets you translate twice before committing; dropped once it equals HEAD.
+SNAP_DIR = ROOT / ".git" / "tr-base"
 
 CITE = re.compile(r'<a class="cite" href="sources\.html#src-([a-z0-9-]+)"[^>]*>\d+</a>')
 ATTR_TEXT = re.compile(r'\s(?:alt|title|aria-label|placeholder)="([^"]*)"')
@@ -113,12 +116,15 @@ def main() -> int:
         return 1
     work = Path(args[0])
     work.mkdir(parents=True, exist_ok=True)
-    base = args[args.index("--base") + 1] if "--base" in args else "HEAD"
+    explicit = "--base" in args
+    base = args[args.index("--base") + 1] if explicit else "HEAD"
     if "--pages" in args:
         pages = args[args.index("--pages") + 1].split(",")
     else:
         r = subprocess.run(["git", "diff", "--name-only", base, "--", "*.html"], cwd=ROOT, capture_output=True, text=True)
         pages = [p for p in r.stdout.split() if "/" not in p]
+        if not explicit and SNAP_DIR.exists():
+            pages += [f.name for f in SNAP_DIR.glob("*.html") if f.name not in pages]
 
     tm = json.loads(TM_PATH.read_text(encoding="utf-8")) if TM_PATH.exists() else {}
     plan = {"base": base, "pages": {}, "json": []}
@@ -127,8 +133,16 @@ def main() -> int:
 
     for page in pages:
         old_text = git_show(base, page)
+        snap = SNAP_DIR / page
+        if not explicit and snap.exists():
+            if snap.read_text(encoding="utf-8") == old_text:
+                snap.unlink()
+            else:
+                old_text = snap.read_text(encoding="utf-8")
         if old_text is None or not (ROOT / page).exists():
             continue
+        (work / "en").mkdir(exist_ok=True)
+        (work / "en" / page).write_text((ROOT / page).read_text(encoding="utf-8"), encoding="utf-8", newline="\n")
         _, old = region(old_text)
         new_lines, new = region((ROOT / page).read_text(encoding="utf-8"))
         a, b = [x[0] for x in old], [x[0] for x in new]

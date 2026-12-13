@@ -4,12 +4,12 @@ Everything behind eu-techcompass.eu is in this repository: the page texts in sev
 
 ## Report an error or propose a company
 
-Open an issue with one of the templates:
+Open an issue in this repository with one of the templates. Reports go through GitHub only, so they stay public and traceable:
 
 - **Correction**: something is wrong or outdated, such as an ownership change, a broken link or a wrong date.
 - **New company**: a European company that is missing from the database.
 
-Always include a link to an official source: a company imprint, annual report, register entry, law or regulator. Facts without a source cannot be published. You can also email info@eu-techcompass.eu.
+Always include a link to an official source: a company imprint, annual report, register entry, law or regulator. Facts without a source cannot be published.
 
 ## Send a change
 

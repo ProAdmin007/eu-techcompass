@@ -36,6 +36,7 @@ Run these **before** committing the English change, because the scripts compare 
 
 - **Citations**: numbered citation links become `[[source-id]]` during extraction; the build numbers them again per page.
 - **Counters**: `<!-- COUNT:x -->` markers are emptied during extraction; the build fills them in.
+- **Translating twice before a commit**: after a successful apply, `tr_apply.py` remembers the English version the translations now match (in `.git/tr-base/`, outside the repository history). The next extract compares against that version instead of `HEAD`, so only the newest changes are sent. The snapshot is dropped automatically once it equals `HEAD`.
 - **Ignored**: injected `<!-- BEGIN:x -->` blocks (header, footer and other generated parts) and blank lines.
 
 ## Limits

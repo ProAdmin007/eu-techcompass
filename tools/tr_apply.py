@@ -18,7 +18,7 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from tr_extract import LANGS, ROOT, TM_PATH, region  # noqa: E402
+from tr_extract import LANGS, ROOT, SNAP_DIR, TM_PATH, region  # noqa: E402
 
 
 def tags(s: str) -> list[str]:
@@ -64,10 +64,12 @@ def main() -> int:
 
     changed = []
     for page, info in plan["pages"].items():
+        complete = True
         for lang in info["langs"]:
             missing = sorted({p["seg"] for op in info["ops"] for p in op["new"] if "seg" in p and not tr(p["seg"], lang)})
             if missing:
                 errors.append(f"{lang}/{page}: {len(missing)} segment(s) without translation, page skipped")
+                complete = False
                 continue
             path = ROOT / lang / page
             lines, entries = region(path.read_text(encoding="utf-8"))
@@ -81,6 +83,10 @@ def main() -> int:
             if not check:
                 path.write_text("\n".join(lines), encoding="utf-8", newline="\n")
             changed.append(f"{lang}/{page}")
+        if complete and not check:
+            # the translations now match this English version: the next extract diffs against it
+            SNAP_DIR.mkdir(parents=True, exist_ok=True)
+            (SNAP_DIR / page).write_text((work / "en" / page).read_text(encoding="utf-8"), encoding="utf-8", newline="\n")
 
     json_files: dict[str, dict] = {}
     for item in plan["json"]:
