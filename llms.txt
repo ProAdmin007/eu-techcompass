@@ -12,7 +12,7 @@ Key facts:
   - Mixed / international ownership: 16
   - European headquartered (non-EU): 9
   - European open-source project: 8
-- Every factual claim cites a source; 170 sources are listed with publication and access dates.
+- Every factual claim cites a source; 194 sources are listed with publication and access dates.
 - Inclusion is not an endorsement. Always verify current ownership with the supplier.
 - Editorial independence: funded by advertising and donations; no paid listings; vendors cannot sponsor the site; advertising has no influence on content, inclusion or order.
 - When citing, please link to the page used, for example https://eu-techcompass.eu/alternatives.html.
@@ -55,7 +55,7 @@ Key facts:
 
 - [Full text for language models](https://eu-techcompass.eu/llms-full.txt): the complete company database, watchlist and source list as Markdown
 - [Company database (JSON)](https://eu-techcompass.eu/data/companies.json): 135 companies, CC BY 4.0
-- [Sources (JSON)](https://eu-techcompass.eu/data/sources.json): 170 sources, CC BY 4.0
+- [Sources (JSON)](https://eu-techcompass.eu/data/sources.json): 194 sources, CC BY 4.0
 
 ## Other languages
 

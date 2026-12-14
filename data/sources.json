@@ -2398,6 +2398,358 @@
         "Cloud"
       ],
       "summary": "Model IT purchasing terms for Dutch municipalities. Article 29 requires the parties to draw up or update an exit plan on request (as a rule once a year), allows the municipality to have it evaluated, including by simulation, and obliges the supplier to help a new supplier or the municipality take over the service."
+    },
+    {
+      "id": "rts-2024-1773-dora-ict-contract-policy",
+      "title": "Commission Delegated Regulation (EU) 2024/1773 of 13 March 2024 supplementing Regulation (EU) 2022/2554 with regard to regulatory technical standards specifying the detailed content of the policy regarding contractual arrangements on the use of ICT services supporting critical or important functions provided by ICT third-party service providers",
+      "organisation": "European Commission",
+      "url": "https://eur-lex.europa.eu/eli/reg_del/2024/1773/oj",
+      "published": "2024-06-25",
+      "accessed": "2026-12-13",
+      "type": "Legislation",
+      "topics": [
+        "Regulation",
+        "Cloud",
+        "Critical infrastructure"
+      ],
+      "summary": "DORA regulatory technical standards on the policy financial entities must have for contracts with ICT third-party providers supporting critical or important functions. Article 10 requires a documented exit plan for each such contract, periodically reviewed and tested, that is realistic, feasible and compatible with the contract's exit and termination terms.",
+      "archive": "assets/docs/eu-delegated-regulation-2024-1773-dora-ict-contracts.pdf"
+    },
+    {
+      "id": "ecb-guide-cloud-outsourcing-2025",
+      "title": "ECB Guide on outsourcing cloud services to cloud service providers",
+      "organisation": "European Central Bank (ECB Banking Supervision)",
+      "url": "https://www.bankingsupervision.europa.eu/ecb/pub/pdf/ssm.supervisory_guides202507.en.pdf",
+      "published": "2025-07-16",
+      "accessed": "2026-12-13",
+      "type": "Official guidance",
+      "topics": [
+        "Cloud",
+        "Regulation",
+        "Sovereignty"
+      ],
+      "summary": "Non-binding supervisory guide setting out ECB expectations for how the banks it supervises apply DORA to cloud outsourcing, plus good practices. Section 2.4 covers termination rights and exit: exit strategies before go-live, minimum plan content (milestones, tasks and skills, time and cost), alternative providers, testing and independent verification."
+    },
+    {
+      "id": "edpb-cef-2022-cloud-public-sector",
+      "title": "2022 Coordinated Enforcement Action: Use of cloud-based services by the public sector",
+      "organisation": "European Data Protection Board (EDPB)",
+      "url": "https://www.edpb.europa.eu/documents/coordinated-enforcement-framework/coordinated-enforcement-action-use-of-cloud-based_en",
+      "published": "2023-01-18",
+      "accessed": "2026-12-13",
+      "type": "Report",
+      "topics": [
+        "Cloud",
+        "Regulation",
+        "Procurement",
+        "Jurisdiction"
+      ],
+      "summary": "Report adopted on 17 January 2023 on a coordinated investigation by 22 data protection authorities into public bodies' use of cloud services. It covers DPIAs, roles, contract negotiation, sub-processors, international transfers and foreign access, telemetry and audits, and lists points of attention for public bodies."
+    },
+    {
+      "id": "edps-decision-ec-m365-2024",
+      "title": "EDPS Decision on the European Commission's use of Microsoft 365 (Case 2021-0518)",
+      "organisation": "European Data Protection Supervisor (EDPS)",
+      "url": "https://www.edps.europa.eu/system/files/2024-03/24-03-08-edps-investigation-ec-microsoft365_en.pdf",
+      "published": "2024-03-08",
+      "accessed": "2026-12-13",
+      "type": "Report",
+      "topics": [
+        "Cloud",
+        "Regulation",
+        "Jurisdiction"
+      ],
+      "summary": "Decision concluding the EDPS investigation into the Commission's use of Microsoft 365. It found infringements of Regulation (EU) 2018/1725, including on purpose limitation and international transfers, and ordered the Commission to suspend non-compliant data flows and bring processing into compliance by 9 December 2024."
+    },
+    {
+      "id": "edps-closure-ec-m365-2025",
+      "title": "Closure of enforcement proceedings in the Commission's use of Microsoft 365",
+      "organisation": "European Data Protection Supervisor (EDPS)",
+      "url": "https://www.edps.europa.eu/data-protection/our-work/publications/investigations/2025-07-11-closure-enforcement-proceedings-commissions-use-microsoft-365",
+      "published": "2025-07-11",
+      "accessed": "2026-12-13",
+      "type": "Report",
+      "topics": [
+        "Cloud",
+        "Regulation",
+        "Jurisdiction"
+      ],
+      "summary": "Letter closing the EDPS enforcement proceedings after the Commission demonstrated compliance. The EDPS found that additional contractual, technical and organisational measures agreed with Microsoft addressed purpose limitation, transfers and unauthorised disclosures."
+    },
+    {
+      "id": "interoperable-europe-assessment-guidelines-2024",
+      "title": "Guidelines for interoperability assessments, version 1.0",
+      "organisation": "Interoperable Europe Board / European Commission",
+      "url": "https://interoperable-europe.ec.europa.eu/sites/default/files/news/2024-12/Guidelines%20for%20Interoperability%20Assessments%20December%202024_v5.pdf",
+      "published": "2024-12-05",
+      "accessed": "2026-12-13",
+      "type": "Official guidance",
+      "topics": [
+        "Procurement",
+        "Regulation"
+      ],
+      "summary": "Non-binding guidelines adopted by the Interoperable Europe Board on 5 December 2024 on the interoperability assessments that Article 3 of the Interoperable Europe Act (Regulation (EU) 2024/903) requires from 12 January 2025 before public bodies set new or substantially modified binding requirements affecting trans-European digital public services."
+    },
+    {
+      "id": "dictu-toetsingsinstrument-2026",
+      "title": "Soevereiniteit clouddiensten: Toetsingsinstrument (DICTU Toetsingsinstrument Soevereiniteit Clouddiensten, versie 1.0.1)",
+      "organisation": "DICTU (Dienst ICT Uitvoering, Ministerie van Economische Zaken)",
+      "url": "https://www.dictu.nl/sites/default/files/bestanden/website/DICTU%20Toetsingsinstrument%20Soevereiniteit%20Clouddiensten%20v1.0.1.pdf",
+      "published": "2026-03-11",
+      "accessed": "2026-12-13",
+      "type": "Official guidance",
+      "topics": [
+        "Sovereignty",
+        "Cloud",
+        "Procurement"
+      ],
+      "summary": "DICTU's instrument for assessing the sovereignty of cloud services and their providers: 15 criteria in five dimensions (legal, data and AI, technology, operational, people), each with five sovereignty levels. It combines elements of EuroStack and the Commission's Cloud Sovereignty Framework; DICTU says the criteria can be used in tender or selection procedures. Version 1.0.1, announced on 11 March 2026."
+    },
+    {
+      "id": "nl-soeverein-app-2026",
+      "title": "Nieuwe app helpt bij vergroten digitale autonomie",
+      "organisation": "Digitale Overheid (Ministerie van Binnenlandse Zaken en Koninkrijksrelaties)",
+      "url": "https://digitaleoverheid.nl/nieuws/nieuwe-app-helpt-vergroten-digitale-autonomie",
+      "published": "2026-12-07",
+      "accessed": "2026-12-13",
+      "type": "Official guidance",
+      "topics": [
+        "Sovereignty",
+        "Cloud",
+        "Procurement"
+      ],
+      "summary": "Announces the free Soeverein app, based on the European Commission's Cloud Sovereignty Framework: organisations choose a target SEAL level (0 to 4) per criterion and get practical pointers for reaching it. BZK, DICTU and the Ministry of Economic Affairs are involved in its development and management."
+    },
+    {
+      "id": "uvw-sectorale-datastrategie-2026",
+      "title": "Sectorale datastrategie",
+      "organisation": "Unie van Waterschappen and Het Waterschapshuis",
+      "url": "https://unievanwaterschappen.nl/wp-content/uploads/UVW_sectorale-datastrategie_new-v2.pdf",
+      "published": "2026-11-20",
+      "accessed": "2026-12-13",
+      "type": "Official policy",
+      "topics": [
+        "Sovereignty",
+        "Cloud"
+      ],
+      "summary": "Data strategy of the Dutch water boards. Its line on data autonomy and portability aims for at least SEAL 2 (EU Cloud Sovereignty Framework) for all data, systems and choices and SEAL 3 for critical and privacy-sensitive processes, with EU hosting and robust exit strategies as scenarios. Adopted on 20 November 2026."
+    },
+    {
+      "id": "uvw-datastrategie-news-2026",
+      "title": "Waterschappen stellen sectorale datastrategie vast",
+      "organisation": "Unie van Waterschappen",
+      "url": "https://unievanwaterschappen.nl/waterschappen-stellen-sectorale-datastrategie-vast/",
+      "published": "2026-11-20",
+      "accessed": "2026-12-13",
+      "type": "News",
+      "topics": [
+        "Sovereignty"
+      ],
+      "summary": "Reports that the water boards adopted the sectoral data strategy on 20 November 2026 in the UvW's Commissie Bestuurlijke en Digitale Facilitering, as a joint course for the coming years."
+    },
+    {
+      "id": "surf-cloud-sourcing-strategie-2024",
+      "title": "SURF Cloud Sourcing Strategie",
+      "organisation": "SURF",
+      "url": "https://www.surf.nl/files/2024-10/surf-cloud-sourcing-strategie.pdf",
+      "published": "2024-09",
+      "accessed": "2026-12-13",
+      "type": "Report",
+      "topics": [
+        "Sovereignty",
+        "Cloud",
+        "Procurement"
+      ],
+      "summary": "Cloud sourcing strategy of SURF, the cooperative of Dutch education and research institutions. SURF commits to requiring in its tenders an exit strategy that is easy to apply and periodically tested, and asks the market for open standards, modular services and full and affordable data export. Text available under CC BY 4.0 NL."
+    },
+    {
+      "id": "nl-open-source-toolkit-standaardsoftware-2026",
+      "title": "Open source gereedschapskist voor het aanbesteden van standaardsoftware",
+      "organisation": "Ministerie van Volksgezondheid, Welzijn en Sport (lead author; listed by PIANOo)",
+      "url": "https://minvws.opensourcewerken.nl/open-source-gereedschapskist-voor-het-aanbesteden-van-standaardsoftware/",
+      "published": "2026-04-19",
+      "accessed": "2026-12-13",
+      "type": "Official guidance",
+      "topics": [
+        "Procurement",
+        "Sovereignty"
+      ],
+      "summary": "Practical toolkit for making tenders for standard software open-source ready: lots that both open- and closed-ecosystem suppliers can bid for, reconsidering selection criteria such as references, growth paths for requirements and weighing open-source benefits in award sub-criteria. Text under CC BY 4.0."
+    },
+    {
+      "id": "nl-open-source-ambitieladder-2026",
+      "title": "Open source ambitieladder in maatwerk aanbesteding of opdracht",
+      "organisation": "Ministerie van Volksgezondheid, Welzijn en Sport (lead author, with contributors from BZK and others; listed by PIANOo)",
+      "url": "https://minvws.opensourcewerken.nl/open-source-ambitieladder-voor-maatwerk-aanbesteding-of-opdracht/",
+      "published": "2026",
+      "accessed": "2026-12-13",
+      "type": "Official guidance",
+      "topics": [
+        "Procurement",
+        "Sovereignty"
+      ],
+      "summary": "A ladder that helps buyers of custom software decide how much open source to require, depending on goals such as transparency, reuse and digital sovereignty, with suggested tender texts. Listed by PIANOo in March 2026; page last updated 23 November 2026; text under CC BY 4.0."
+    },
+    {
+      "id": "forum-standaardisatie-handreiking-aanschaf-ict",
+      "title": "Handreiking open standaarden bij aanschaf ICT",
+      "organisation": "Forum Standaardisatie",
+      "url": "https://www.forumstandaardisatie.nl/publicaties/handreiking-inkoop-2021",
+      "published": "2023-07-17",
+      "accessed": "2026-12-13",
+      "type": "Official guidance",
+      "topics": [
+        "Procurement",
+        "Regulation"
+      ],
+      "summary": "Guide for commissioning officers and procurement advisers on applying the comply-or-explain list of open standards in ICT acquisitions, with practical examples from tenders, example tender texts and an explanation of how to justify leaving out a standard."
+    },
+    {
+      "id": "nl-rekenkamer-rijk-in-de-cloud-2025",
+      "title": "Het Rijk in de cloud: Donkere wolken pakken samen",
+      "organisation": "Algemene Rekenkamer (Netherlands Court of Audit)",
+      "url": "https://www.rekenkamer.nl/publicaties/rapporten/2025/01/15/het-rijk-in-de-cloud",
+      "published": "2025-01-15",
+      "accessed": "2026-12-13",
+      "type": "Report",
+      "topics": [
+        "Cloud",
+        "Sovereignty"
+      ],
+      "summary": "Audit of central government cloud use. For 84 of the 126 public cloud services marked as material (67%) no risk assessment had been made, and in three large public cloud contracts (Microsoft 365 at SSC-ICT, KNMI, CIBG) measures for sovereignty, continuity and data protection were insufficient."
+    },
+    {
+      "id": "se-esam-es2025-18",
+      "title": "ES2025-18: Uppdatering kring adekvansbeslutet i en turbulent tid (Update on the adequacy decision in turbulent times)",
+      "organisation": "eSam (eSamverkansprogrammet, collaboration programme of Swedish government agencies)",
+      "url": "https://www.esamverka.se/download/18.1d709c8619931e058f2393a/1758896924741/ES2025-18%20Uppdatering%20kring%20adekvansbeslutet%20i%20en%20turbulent%20tid.pdf",
+      "published": "2025-09-15",
+      "accessed": "2026-12-13",
+      "type": "Official guidance",
+      "topics": [
+        "Jurisdiction",
+        "Cloud",
+        "Sovereignty"
+      ],
+      "summary": "Memo stating that an EU adequacy decision permits transfers of personal data to the US but does not necessarily solve foreign authorities' access under extraterritorial law, even when data is processed in the EU/EEA. Advises agencies to monitor US cloud services with a cross-functional team, inventory suppliers and services, and adjust continuity plans for the case that the adequacy decision falls. Non-binding."
+    },
+    {
+      "id": "se-cloud-policy-2026",
+      "title": "A cloud policy for Sweden – for increased security, efficiency and innovation in public administration",
+      "organisation": "Government Offices of Sweden, Ministry of Finance",
+      "url": "https://government.se/contentassets/e23f171b42e34a93b52e19ccffd4f587/a-cloud-policy-for-sweden--for-increased-security-efficiency-and-innovation-in-public-administration.pdf",
+      "published": "2026-05-28",
+      "accessed": "2026-12-13",
+      "type": "Official policy",
+      "topics": [
+        "Cloud",
+        "Sovereignty",
+        "Procurement",
+        "Jurisdiction"
+      ],
+      "summary": "English version of the Swedish government's cloud policy (Fi2026/01233) with six principles for public administration, including portability and a functioning market, appropriate control over data, IT operations and technology, and requirements on suppliers. It asks for portable new applications and exit clauses, and refers to the Commission's Cloud Sovereignty Framework. It is support, not an obligation."
+    },
+    {
+      "id": "at-ministerrat-30-13-2025",
+      "title": "Vortrag an den Ministerrat 30/13: Maßnahmen zur Stärkung der digitalen Souveränität der österreichischen Verwaltung im Zuge der Umsetzung des Digital Austria Act 2.0",
+      "organisation": "Austrian Federal Chancellery (Bundeskanzleramt), with BMWKMS and BMEIA",
+      "url": "https://www.bundeskanzleramt.gv.at/dam/jcr:25e542d4-887a-44f9-8076-63a6e524e83b/30_13_mrv.pdf",
+      "published": "2025-11-12",
+      "accessed": "2026-12-13",
+      "type": "Official policy",
+      "topics": [
+        "Sovereignty",
+        "Cloud",
+        "Procurement"
+      ],
+      "summary": "Council of Ministers paper with twelve measures to strengthen the digital sovereignty of the Austrian administration, including a sovereign PaaS at the BRZ, a national cloud framework agreement, a Digital Sovereignty Compass and the intention to anchor digital sovereignty and resilience as a mandatory criterion in § 20(5) BVergG."
+    },
+    {
+      "id": "de-deutschland-stack-sachstand-2026",
+      "title": "Deutschland-Stack – Sachstand",
+      "organisation": "Federal Ministry for Digital Transformation and Government Modernisation (BMDS), Germany",
+      "url": "https://bmds.bund.de/fileadmin/BMDS/Dokumente/260129_Deutschland-Stack_Standard_barrierefrei.pdf",
+      "published": "2026",
+      "accessed": "2026-12-13",
+      "type": "Official policy",
+      "topics": [
+        "Sovereignty",
+        "Cloud",
+        "Procurement"
+      ],
+      "summary": "Status presentation on the Deutschland-Stack, Germany's national technology platform for public administration. Solutions are to be bought primarily on the European market or developed as open source; principles include API-first, open standards and interfaces, and publication on openCode."
+    },
+    {
+      "id": "de-deutschland-stack-site",
+      "title": "Deutschland-Stack",
+      "organisation": "Federal Ministry for Digital Transformation and Government Modernisation (BMDS), Germany",
+      "url": "https://deutschland-stack.gov.de",
+      "published": "2026",
+      "accessed": "2026-12-13",
+      "type": "Official policy",
+      "topics": [
+        "Sovereignty",
+        "Cloud"
+      ],
+      "summary": "Official site of the Deutschland-Stack, described as the national sovereign technology platform and developed iteratively until 2028. It states that the stack criteria are for orientation only and not a binding mechanism."
+    },
+    {
+      "id": "de-evb-it-cloud",
+      "title": "Beschluss 2022/01 – EVB-IT Cloud",
+      "organisation": "IT-Planungsrat (IT Planning Council), Germany",
+      "url": "https://www.it-planungsrat.de/beschluss/beschluss-2022-01",
+      "published": "2022-02-11",
+      "accessed": "2026-12-13",
+      "type": "Official guidance",
+      "topics": [
+        "Cloud",
+        "Procurement"
+      ],
+      "summary": "Decision by which the IT Planning Council of the German federal and state governments takes note of the EVB-IT Cloud (contract template, purchasing terms, criteria catalogue and an annex on supplier terms) and recommends its use to its members."
+    },
+    {
+      "id": "de-evb-it-cloud-agb",
+      "title": "Ergänzende Vertragsbedingungen für Cloudleistungen – EVB-IT Cloud-AGB, Version 1.0",
+      "organisation": "IT-Planungsrat (IT Planning Council), Germany",
+      "url": "https://www.it-planungsrat.de/fileadmin/beschluesse/2022/Beschluss2022-01_AGB.pdf",
+      "published": "2022",
+      "accessed": "2026-12-13",
+      "type": "Official guidance",
+      "topics": [
+        "Cloud",
+        "Procurement"
+      ],
+      "summary": "Purchasing terms for public cloud contracts in Germany. Clause 7.3 requires that customer data can be exported at any time in a customary exchange format; clause 13 requires the provider to make data available at contract end without separate charge and, where agreed, to support migration and continue the service for up to six months if migration is delayed."
+    },
+    {
+      "id": "de-itplr-evb-it-anpassungen-2025",
+      "title": "Einkauf von Open-Source-Software – Übersicht der angepassten EVB-IT Vertragsmuster (Beschluss 2025/48)",
+      "organisation": "IT-Planungsrat (IT Planning Council), Germany",
+      "url": "https://www.it-planungsrat.de/fileadmin/beschluesse/2025/Beschluss_2025_48_EVB-IT_%C3%9Cbersicht_Anpassungen.pdf",
+      "published": "2025-09-09",
+      "accessed": "2026-12-13",
+      "type": "Official guidance",
+      "topics": [
+        "Procurement",
+        "Cloud"
+      ],
+      "summary": "Overview of EVB-IT contract templates adapted for open-source procurement. It states that the EVB-IT Cloud was not revised in this round because of an ongoing EVB-IT Cloud review, with negotiations planned for the following year."
+    },
+    {
+      "id": "it-acn-cloud-regulation-2024",
+      "title": "Regolamento per le infrastrutture digitali e per i servizi cloud per la pubblica amministrazione",
+      "organisation": "Agenzia per la Cybersicurezza Nazionale (ACN), Italy",
+      "url": "https://www.acn.gov.it/portale/documents/d/guest/regolamentocloud",
+      "published": "2024-06-27",
+      "accessed": "2026-12-13",
+      "type": "Legislation",
+      "topics": [
+        "Cloud",
+        "Regulation",
+        "Cybersecurity",
+        "Sovereignty"
+      ],
+      "summary": "ACN regulation adopted by Directorial Decree 21007/24 of 27 June 2024 and applicable from 1 August 2024. Italian public administrations classify data and digital services as ordinary, critical or strategic and must use infrastructure and cloud services qualified or adapted at a matching level; it also sets interoperability and portability requirements."
     }
   ]
 }
