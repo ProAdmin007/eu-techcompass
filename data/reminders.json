@@ -1,0 +1,9 @@
+{
+  "_comment": "Time-bound checks for the weekly review (tools/review.py): from the 'due' date on, the task is reported until the entry is removed here. Remove an entry once it is done.",
+  "reminders": [
+    {
+      "due": "2026-12-18",
+      "task": "Elastic: check whether Elasticsearch, Inc. renewed its EU-US Data Privacy Framework certification (due 17 Dec 2026) on https://www.dataprivacyframework.gov/list and update elastic-sovereignty.html (all languages) and its source."
+    }
+  ]
+}
