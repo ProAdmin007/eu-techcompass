@@ -145,6 +145,15 @@
       "title": "How European is your hardware? PCBs and EMS",
       "description": "Europe makes about 2% of the world's circuit boards. Who still makes and assembles them here, who owns them, and what hardware buyers should ask suppliers.",
       "summary": "Where the boards in your routers, servers and IoT devices are made, and what to ask."
+    },
+    "elastic-sovereignty.html": {
+      "title": "How European is Elastic (Elasticsearch)?",
+      "description": "Elastic is a Dutch N.V. run as a US-centred company. What that means for contracts, licences, Elastic Cloud, self-hosting, exit and European options.",
+      "summary": "Dutch parent, US-centred company: contracts, licences, Elastic Cloud, self-hosting and exit."
+    },
+    "deep-dives.html": {
+      "title": "Deep dives on European tech",
+      "description": "In-depth articles on how European tech companies, products and supply chains really are: ownership, jurisdiction, contracts and money flows, with sources."
     }
   },
   "de": {
@@ -292,6 +301,15 @@
       "title": "Wie europäisch ist Ihre Hardware? PCB und EMS",
       "description": "Europa fertigt etwa 2 % der Leiterplatten weltweit. Wer sie hier noch herstellt und bestückt, wem die Werke gehören und was Hardware-Käufer fragen sollten.",
       "summary": "Wo die Leiterplatten in Ihren Routern, Servern und IoT-Geräten entstehen und was Sie fragen sollten."
+    },
+    "deep-dives.html": {
+      "title": "Hintergründe: europäische IT im Detail",
+      "description": "Ausführliche Artikel dazu, wie europäisch Tech-Unternehmen, Produkte und Lieferketten wirklich sind: Eigentum, Rechtsraum, Verträge und Geldflüsse, mit Quellen."
+    },
+    "elastic-sovereignty.html": {
+      "title": "Wie europäisch ist Elastic (Elasticsearch)?",
+      "description": "Elastic ist eine niederländische N.V., geführt wie ein US-Unternehmen. Folgen für Verträge, Lizenzen, Elastic Cloud, Eigenbetrieb, Ausstieg und Alternativen.",
+      "summary": "Niederländische Muttergesellschaft, US-zentriertes Unternehmen: Verträge, Lizenzen, Elastic Cloud, Selbstbetrieb und Ausstieg."
     }
   },
   "fr": {
@@ -439,6 +457,15 @@
       "title": "Votre matériel est-il européen ? PCB et EMS",
       "description": "L’Europe fabrique environ 2 % des circuits imprimés du monde. Qui les fabrique et les assemble encore ici, à qui sont les usines, que demander aux fournisseurs.",
       "summary": "Où sont fabriquées les cartes de vos routeurs, serveurs et objets connectés, et que demander."
+    },
+    "deep-dives.html": {
+      "title": "Analyses approfondies : la tech européenne",
+      "description": "Analyses approfondies d’entreprises et de chaînes d’approvisionnement tech : propriété, juridiction, contrats et flux financiers, sources à l’appui."
+    },
+    "elastic-sovereignty.html": {
+      "title": "Elastic est-il vraiment européen ?",
+      "description": "Société néerlandaise (N.V.) pilotée depuis les États-Unis : contrats, licences, Elastic Cloud, auto-hébergement, sortie et options européennes.",
+      "summary": "Société mère néerlandaise, entreprise centrée sur les États-Unis : contrats, licences, Elastic Cloud, auto-hébergement et sortie."
     }
   },
   "es": {
@@ -586,6 +613,15 @@
       "title": "¿Cuán europeo es su hardware? PCB y EMS",
       "description": "Europa fabrica alrededor del 2 % de las placas de circuito del mundo. Quién las fabrica y ensambla aún aquí, de quién son y qué deben preguntar los compradores.",
       "summary": "Dónde se fabrican las placas de sus routers, servidores y dispositivos IoT, y qué preguntar."
+    },
+    "deep-dives.html": {
+      "title": "Análisis a fondo de la tecnología europea",
+      "description": "Análisis a fondo de empresas y cadenas de suministro tecnológicas: propiedad, jurisdicción, contratos y flujos de dinero, con fuentes."
+    },
+    "elastic-sovereignty.html": {
+      "title": "¿Qué tan europeo es Elastic (Elasticsearch)?",
+      "description": "Elastic es una N.V. neerlandesa gestionada como empresa centrada en EE. UU. Qué implica en contratos, licencias, nube, autogestión, salida y alternativas europeas.",
+      "summary": "Matriz neerlandesa, empresa centrada en EE. UU.: contratos, licencias, Elastic Cloud, autogestión y salida."
     }
   },
   "it": {
@@ -733,6 +769,15 @@
       "title": "Quanto è europeo l’hardware? PCB ed EMS",
       "description": "L’Europa produce circa il 2% dei circuiti stampati mondiali. Chi li produce e assembla ancora qui, chi ne è proprietario e che cosa chiedere ai fornitori.",
       "summary": "Dove sono prodotti i circuiti di router, server e dispositivi IoT, e che cosa chiedere."
+    },
+    "deep-dives.html": {
+      "title": "Approfondimenti sulla tecnologia europea",
+      "description": "Approfondimenti su aziende e catene di fornitura tecnologiche: proprietà, giurisdizione, contratti e flussi di denaro, con fonti."
+    },
+    "elastic-sovereignty.html": {
+      "title": "Quanto è europea Elastic (Elasticsearch)?",
+      "description": "Elastic è una N.V. olandese gestita come un’azienda statunitense. Cosa significa per contratti, licenze, Elastic Cloud, self-hosting, uscita e alternative.",
+      "summary": "Capogruppo olandese, azienda incentrata sugli USA: contratti, licenze, Elastic Cloud, self-hosting e uscita."
     }
   },
   "pl": {
@@ -880,6 +925,15 @@
       "title": "Na ile europejski jest Twój sprzęt? PCB i EMS",
       "description": "Europa produkuje ok. 2% światowych płytek drukowanych. Kto jeszcze je tu wytwarza i montuje, do kogo należą i o co kupujący sprzęt powinni pytać dostawców.",
       "summary": "Gdzie powstają płytki w Twoich routerach, serwerach i urządzeniach IoT i o co pytać."
+    },
+    "deep-dives.html": {
+      "title": "Analizy: europejskie technologie z bliska",
+      "description": "Obszerne artykuły o tym, na ile europejskie są naprawdę firmy, produkty i łańcuchy dostaw IT: własność, jurysdykcja, umowy i przepływy pieniędzy, ze źródłami."
+    },
+    "elastic-sovereignty.html": {
+      "title": "Na ile europejski jest Elastic (Elasticsearch)?",
+      "description": "Elastic to holenderska N.V. zarządzana jak firma z USA. Co to oznacza dla umów, licencji, Elastic Cloud, wdrożenia własnego, wyjścia i alternatyw.",
+      "summary": "Holenderska spółka dominująca, firma skoncentrowana na USA: umowy, licencje, Elastic Cloud, wdrożenie własne i wyjście."
     }
   },
   "nl": {
@@ -1027,6 +1081,15 @@
       "title": "Hoe Europees is uw hardware? PCB's en EMS",
       "description": "Europa maakt ongeveer 2% van de printplaten ter wereld. Wie ze hier nog maakt en assembleert, wie de eigenaar is en wat hardware-inkopers moeten vragen.",
       "summary": "Waar de printplaten in uw routers, servers en IoT-apparaten worden gemaakt, en wat u kunt vragen."
+    },
+    "deep-dives.html": {
+      "title": "Verdieping: Europese tech onder de loep",
+      "description": "Uitgebreide artikelen over hoe Europees techbedrijven, producten en toeleveringsketens echt zijn: eigendom, rechtsmacht, contracten en geldstromen, met bronnen."
+    },
+    "elastic-sovereignty.html": {
+      "title": "Hoe Europees is Elastic (Elasticsearch)?",
+      "description": "Elastic is een Nederlandse N.V. met een Amerikaans gerichte organisatie. Gevolgen voor contracten, licenties, Elastic Cloud, zelf hosten, exit en Europese opties.",
+      "summary": "Nederlandse moedermaatschappij, Amerikaans gericht bedrijf: contracten, licenties, Elastic Cloud, zelf hosten en exit."
     }
   }
 }

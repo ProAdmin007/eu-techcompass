@@ -51,6 +51,8 @@ PAGES = [
     ("cloud-sovereignty-framework.html", "0.8"),
     ("cloud-exit-plan.html", "0.8"),
     ("european-electronics-manufacturing.html", "0.8"),
+    ("elastic-sovereignty.html", "0.8"),
+    ("deep-dives.html", "0.7"),
     ("search.html", "0.3"),
 ]
 # Topic guides ("European alternatives to ..."): editorial text per language in guide-*.html, with a comparison
@@ -58,6 +60,9 @@ PAGES = [
 GUIDES: list[dict] = json.loads((ROOT / "data/guides.json").read_text(encoding="utf-8"))["guides"]
 GUIDE_FILES = [g["file"] for g in GUIDES]
 PAGES += [(f, "0.8") for f in GUIDE_FILES]
+# Deep dives: long background articles, shown as tiles on deep-dives.html (data/deep-dives.json, newest first).
+DEEP_DIVES: list[dict] = json.loads((ROOT / "data/deep-dives.json").read_text(encoding="utf-8"))["deepDives"]
+DEEP_DIVE_FILES = [d["file"] for d in DEEP_DIVES]
 # The main navigation is the "nav" map in i18n/en/ui.json; pages not in it are linked from content and footer.
 EXTRA_PAGES = ["404.html"]
 NOINDEX = {"search.html"}  # in every language, but not in the sitemap or the search index (meta robots noindex)  # English only: GitHub Pages serves the root 404.html for every missing URL.
@@ -274,7 +279,7 @@ def lang_switch(file: str, lang: str, prefix: str, langs: list[tuple]) -> str:
 def header(file: str, lang: str, prefix: str, ui: dict, langs: list[tuple]) -> str:
     items = []
     for f in ui["nav"]:
-        cur = ' aria-current="page"' if f == file else ""
+        cur = ' aria-current="page"' if f == file or (f == "deep-dives.html" and file in DEEP_DIVE_FILES) else ""
         items.append(f'<li><a href="{f}"{cur}>{esc(ui["nav"][f])}</a></li>')
     switch = ""
     if len(langs) > 1:
@@ -336,7 +341,9 @@ def footer(ui: dict, kofi: str = "", ads: bool = False, sa_domain: str = "") -> 
           <li><a href="alternatives.html">{esc(t['alternatives'])}</a></li>
           <li><a href="cloud-sovereignty-framework.html">{esc(t['sealFramework'])}</a></li>
           <li><a href="netherlands-public-sector.html">{esc(t['nlPublic'])}</a></li>
+          <li><a href="deep-dives.html">{esc(t['deepDives'])}</a></li>
           <li><a href="european-electronics-manufacturing.html">{esc(t['hardware'])}</a></li>
+          <li><a href="elastic-sovereignty.html">{esc(t['elastic'])}</a></li>
         </ul>
       </div>
       <div>
@@ -603,6 +610,39 @@ def render_guide_cards(seo: dict, lang: str, exclude: str = "") -> str:
     return '<div class="grid grid-3">\n' + "\n".join(cards) + "\n</div>"
 
 
+def reading_minutes(lang: str, file: str) -> int:
+    """Rough reading time of a page's <main> text, at 220 words a minute."""
+    rel = page_path(lang, file) if exists(lang, file) else file
+    text = (ROOT / rel).read_text(encoding="utf-8")
+    m = re.search(r"<main[^>]*>(.*?)</main>", text, re.S)
+    words = re.sub(r"<[^>]+>", " ", re.sub(r'<a class="cite"[^>]*>\d+</a>', "", m.group(1) if m else "")).split()
+    return max(1, round(len(words) / 220))
+
+
+def render_deep_dives(seo: dict, ui: dict, lang: str) -> str:
+    """Blog-style tiles for deep-dives.html: tag, date, reading time, title and description per article."""
+    t = ui["deepDives"]
+    tiles = []
+    for d in DEEP_DIVES:
+        f = d["file"]
+        entry = seo.get(lang, {}).get(f) or seo.get(DEFAULT_LANG, {}).get(f) or {}
+        href = f if exists(lang, f) else ("../" if lang != DEFAULT_LANG else "") + f
+        tiles.append(
+            f'<article class="dd-tile">\n'
+            f'  <a href="{href}">\n'
+            f'    <div class="dd-band" aria-hidden="true"><span class="dd-tag">{esc(t["tags"][d["tag"]])}</span></div>\n'
+            f'    <div class="dd-body">\n'
+            f'      <p class="dd-meta"><time datetime="{d["date"]}">{esc(format_date(d["date"], lang))}</time>'
+            f'<span aria-hidden="true"> · </span>{esc(fmt(t["readTime"], n=reading_minutes(lang, f)))}</p>\n'
+            f'      <h2>{esc(entry.get("title", f))}</h2>\n'
+            f'      <p>{esc(entry.get("description", ""))}</p>\n'
+            f'      <span class="dd-more">{esc(t["readMore"])} <span aria-hidden="true">→</span></span>\n'
+            f'    </div>\n'
+            f'  </a>\n'
+            f'</article>')
+    return '<div class="dd-grid">\n' + "\n".join(tiles) + "\n</div>"
+
+
 def render_updates(updates: list[dict], lang: str) -> str:
     """The "What's new" list, newest first. Text per language, English when a translation is missing.
     Entry text may contain links (written relative to the site root, like other page links)."""
@@ -693,7 +733,7 @@ def search_index(outputs: dict[str, str], lang: str, companies: list[dict], ui: 
         title = html.unescape(re.search(r"<title>(.*?)</title>", text).group(1)).split(" | ")[0]
         m = re.search(r'<meta name="description" content="([^"]*)"', text)
         main = re.search(r"<main[^>]*>(.*?)</main>", text, re.S).group(1)
-        main = re.sub(r"<!-- BEGIN:(companies|filters|watchlist|sources|guide-companies|guide-more|guides) -->.*?<!-- END:\1 -->", " ", main, flags=re.S)
+        main = re.sub(r"<!-- BEGIN:(companies|filters|watchlist|sources|guide-companies|guide-more|guides|deep-dives) -->.*?<!-- END:\1 -->", " ", main, flags=re.S)
         heads = [html.unescape(re.sub(r"<[^>]+>", "", h)).strip() for h in re.findall(r"<h[23][^>]*>(.*?)</h[23]>", main, re.S)]
         body = html.unescape(re.sub(r"<[^>]+>", " ", re.sub(r"<(script|style)[^>]*>.*?</\1>", " ", main, flags=re.S)))
         body = re.sub(r"\[\d+\]", "", re.sub(r"\s+", " ", body)).strip()
@@ -859,6 +899,8 @@ def structured_data(text: str, file: str, lang: str, title: str, desc: str, site
         trail = [(ui["nav"]["index.html"], home)]
         if file in GUIDE_FILES:  # guides sit below the database page
             trail.append((ui["nav"]["alternatives.html"], page_url(site_url, lang, "alternatives.html")))
+        if file in DEEP_DIVE_FILES:
+            trail.append((ui["nav"]["deep-dives.html"], page_url(site_url, lang, "deep-dives.html")))
         trail.append((ui["nav"].get(file, title), url))
         crumbs = {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(trail, 1)]}
@@ -1268,6 +1310,8 @@ def main() -> int:
                 text = replace_block(text, "sources", render_sources(sources, ui, lang), rel)
             if f == "updates.html":
                 text = replace_block(text, "updates", render_updates(updates, lang), rel)
+            if f == "deep-dives.html":
+                text = replace_block(text, "deep-dives", render_deep_dives(seo, ui, lang), rel)
             if f == "alternatives.html" and "<!-- BEGIN:guides -->" in text:
                 text = replace_block(text, "guides", render_guide_cards(seo, lang), rel)
             if f in GUIDE_FILES:

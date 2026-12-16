@@ -13,6 +13,7 @@
     "alternatives.html": "Alternatywy",
     "procurement.html": "Zakupy IT",
     "sovereignty.html": "Test suwerenności",
+    "deep-dives.html": "Analizy",
     "sources.html": "Źródła",
     "about.html": "O projekcie"
   },
@@ -46,7 +47,9 @@
     "exitPlan": "Plan wyjścia z chmury",
     "sealFramework": "Unijne ramy suwerenności chmury",
     "nlPublic": "Dla niderlandzkich podmiotów publicznych",
-    "hardware": "Jak europejski jest Twój sprzęt?"
+    "hardware": "Jak europejski jest Twój sprzęt?",
+    "elastic": "Na ile europejski jest Elastic?",
+    "deepDives": "Analizy"
   },
   "citeLabel": "Źródło {n}",
   "companies": {
@@ -207,5 +210,14 @@
   },
   "search": {
     "open": "Przeszukaj ten serwis"
+  },
+  "deepDives": {
+    "readTime": "{n} min czytania",
+    "readMore": "Przeczytaj artykuł",
+    "tags": {
+      "company": "Profil firmy",
+      "hardware": "Łańcuch dostaw",
+      "money": "Przykład praktyczny"
+    }
   }
 }

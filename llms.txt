@@ -12,7 +12,7 @@ Key facts:
   - Mixed / international ownership: 16
   - European headquartered (non-EU): 9
   - European open-source project: 8
-- Every factual claim cites a source; 194 sources are listed with publication and access dates.
+- Every factual claim cites a source; 280 sources are listed with publication and access dates.
 - Inclusion is not an endorsement. Always verify current ownership with the supplier.
 - Editorial independence: funded by advertising and donations; no paid listings; vendors cannot sponsor the site; advertising has no influence on content, inclusion or order.
 - When citing, please link to the page used, for example https://eu-techcompass.eu/alternatives.html.
@@ -33,6 +33,8 @@ Key facts:
 - [EU Cloud Sovereignty Framework and SEAL levels](https://eu-techcompass.eu/cloud-sovereignty-framework.html): What the European Commission's Cloud Sovereignty Framework and its SEAL-0 to SEAL-4 levels mean, how scoring works, its limits, and how buyers can use it.
 - [Cloud exit plan: a practical guide](https://eu-techcompass.eu/cloud-exit-plan.html): How to write a cloud and SaaS exit plan: what the Dutch cloud policy, DORA and the Data Act require, seven practical steps, two scenarios and a checklist.
 - [How European is your hardware? PCBs and EMS](https://eu-techcompass.eu/european-electronics-manufacturing.html): Europe makes about 2% of the world's circuit boards. Who still makes and assembles them here, who owns them, and what hardware buyers should ask suppliers.
+- [How European is Elastic (Elasticsearch)?](https://eu-techcompass.eu/elastic-sovereignty.html): Elastic is a Dutch N.V. run as a US-centred company. What that means for contracts, licences, Elastic Cloud, self-hosting, exit and European options.
+- [Deep dives on European tech](https://eu-techcompass.eu/deep-dives.html): In-depth articles on how European tech companies, products and supply chains really are: ownership, jurisdiction, contracts and money flows, with sources.
 - [Search](https://eu-techcompass.eu/search.html): Search every page, guide and company profile on EU Tech Compass, the independent guide to European IT and cybersecurity alternatives.
 - [European Alternatives to Microsoft 365](https://eu-techcompass.eu/guide-microsoft-365.html): European alternatives to Microsoft 365 and Google Workspace: what to compare, how openDesk, Nextcloud, LibreOffice and others differ, and how to switch.
 - [European Alternatives to Teams and Slack](https://eu-techcompass.eu/guide-teams-slack.html): European alternatives to Microsoft Teams, Slack and Zoom: encrypted messengers, open-standard team chat and self-hosted video, compared and explained.
@@ -55,7 +57,7 @@ Key facts:
 
 - [Full text for language models](https://eu-techcompass.eu/llms-full.txt): the complete company database, watchlist and source list as Markdown
 - [Company database (JSON)](https://eu-techcompass.eu/data/companies.json): 135 companies, CC BY 4.0
-- [Sources (JSON)](https://eu-techcompass.eu/data/sources.json): 194 sources, CC BY 4.0
+- [Sources (JSON)](https://eu-techcompass.eu/data/sources.json): 280 sources, CC BY 4.0
 
 ## Other languages
 

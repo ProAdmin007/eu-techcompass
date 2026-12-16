@@ -864,3 +864,22 @@ main { position: relative; }
 .footer-badge { margin: 1rem 0 0; text-align: center; }
 .footer-badge a { display: inline-block; line-height: 0; border-radius: 8px; }
 .footer-badge svg { display: inline-block; }
+
+/* ---------- Deep dives: blog-style tiles (deep-dives.html) ---------- */
+.dd-grid { display: grid; gap: 1.5rem; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); }
+.dd-tile { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); box-shadow: var(--shadow); overflow: hidden; transition: border-color .25s, transform .25s cubic-bezier(.2, .7, .2, 1), box-shadow .25s; }
+.dd-tile a { display: flex; flex-direction: column; height: 100%; color: inherit; text-decoration: none; }
+.dd-tile:hover, .dd-tile:focus-within { border-color: var(--accent); box-shadow: 0 2px 4px rgba(11, 21, 48, .06), 0 16px 36px rgba(11, 21, 48, .12); }
+@media (prefers-reduced-motion: no-preference) { .dd-tile:hover { transform: translateY(-2px); } }
+.dd-band {
+  position: relative; height: 120px; padding: 1rem 1.25rem; display: flex; align-items: flex-end;
+  background: radial-gradient(circle at 84% 50%, transparent 34px, rgba(255, 204, 0, .9) 35px, rgba(255, 204, 0, .9) 37px, transparent 38px),
+              linear-gradient(160deg, var(--eu-blue) 0%, #0b2470 55%, var(--navy) 100%);
+}
+.dd-tag { display: inline-block; padding: .2rem .6rem; border-radius: 999px; background: var(--eu-yellow); color: var(--navy); font-size: .8rem; font-weight: 700; letter-spacing: .02em; }
+.dd-body { display: flex; flex-direction: column; flex: 1; padding: 1.25rem 1.4rem 1.4rem; }
+.dd-meta { margin: 0 0 .5rem; font-size: .875rem; color: var(--text-muted); }
+.dd-body h2 { font-size: 1.25rem; line-height: 1.3; margin: 0 0 .5rem; color: var(--link); }
+.dd-body p:not(.dd-meta) { color: var(--text-muted); margin: 0 0 1rem; }
+.dd-more { margin-top: auto; font-weight: 600; color: var(--link); }
+.dd-tile a:hover .dd-more { text-decoration: underline; }

@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Na ile europejski jest Elastic (Elasticsearch)? | EU Tech Compass</title>
+<meta name="description" content="Elastic to holenderska N.V. zarządzana jak firma z USA. Co to oznacza dla umów, licencji, Elastic Cloud, wdrożenia własnego, wyjścia i alternatyw.">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https://queue.simpleanalyticscdn.com; style-src 'self'; script-src 'self' https://scripts.simpleanalyticscdn.com https://queue.simpleanalyticscdn.com; connect-src 'self' https://scripts.simpleanalyticscdn.com https://queue.simpleanalyticscdn.com; base-uri 'self'; form-action 'self'; object-src 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="theme-color" content="#003399">
+<link rel="canonical" href="https://eu-techcompass.eu/pl/elastic-sovereignty.html">
+<meta name="google-adsense-account" content="ca-pub-1409938663369323">
+<link rel="alternate" type="application/rss+xml" title="EU Tech Compass – Co nowego" href="https://eu-techcompass.eu/pl/feed.xml">
+<link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/elastic-sovereignty.html">
+<link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/elastic-sovereignty.html">
+<link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/elastic-sovereignty.html">
+<link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/elastic-sovereignty.html">
+<link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/elastic-sovereignty.html">
+<link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/elastic-sovereignty.html">
+<link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/elastic-sovereignty.html">
+<link rel="alternate" hreflang="x-default" href="https://eu-techcompass.eu/elastic-sovereignty.html">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="pl_PL">
+<meta property="og:locale:alternate" content="en_GB">
+<meta property="og:locale:alternate" content="de_DE">
+<meta property="og:locale:alternate" content="fr_FR">
+<meta property="og:locale:alternate" content="es_ES">
+<meta property="og:locale:alternate" content="it_IT">
+<meta property="og:locale:alternate" content="nl_NL">
+<meta property="og:site_name" content="EU Tech Compass">
+<meta property="og:title" content="Na ile europejski jest Elastic (Elasticsearch)?">
+<meta property="og:description" content="Elastic to holenderska N.V. zarządzana jak firma z USA. Co to oznacza dla umów, licencji, Elastic Cloud, wdrożenia własnego, wyjścia i alternatyw.">
+<meta property="og:url" content="https://eu-techcompass.eu/pl/elastic-sovereignty.html">
+<meta property="og:image" content="https://eu-techcompass.eu/assets/img/og/pl/elastic-sovereignty.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/css/style.css?v=ed0cff7372">
+<script src="../assets/js/i18n/en.js?v=2259ca43d0"></script>
+<script src="../assets/js/i18n/pl.js?v=42c6e1d610"></script>
+<script src="../assets/js/main.js?v=a93a06bbdc"></script>
+<!-- BEGIN:3p -->
+<script data-detect-404="true" async src="https://scripts.simpleanalyticscdn.com/latest.js"></script>
+<!-- END:3p -->
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://eu-techcompass.eu/#organization","name":"EU Tech Compass","url":"https://eu-techcompass.eu/","logo":"https://eu-techcompass.eu/assets/img/og-image.png","slogan":"Choose European Tech","email":"info@eu-techcompass.eu","sameAs":["https://github.com/ProAdmin007/eu-techcompass"]},{"@type":"WebSite","@id":"https://eu-techcompass.eu/#website","url":"https://eu-techcompass.eu/","name":"EU Tech Compass","inLanguage":["en","de","fr","es","it","pl","nl"],"publisher":{"@id":"https://eu-techcompass.eu/#organization"}},{"@type":"WebPage","@id":"https://eu-techcompass.eu/pl/elastic-sovereignty.html#webpage","url":"https://eu-techcompass.eu/pl/elastic-sovereignty.html","name":"Na ile europejski jest Elastic (Elasticsearch)?","description":"Elastic to holenderska N.V. zarządzana jak firma z USA. Co to oznacza dla umów, licencji, Elastic Cloud, wdrożenia własnego, wyjścia i alternatyw.","inLanguage":"pl","isPartOf":{"@id":"https://eu-techcompass.eu/#website"},"publisher":{"@id":"https://eu-techcompass.eu/#organization"},"license":"https://creativecommons.org/licenses/by/4.0/","dateModified":"2026-12-16","breadcrumb":{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://eu-techcompass.eu/pl/"},{"@type":"ListItem","position":2,"name":"Analizy","item":"https://eu-techcompass.eu/pl/deep-dives.html"},{"@type":"ListItem","position":3,"name":"Na ile europejski jest Elastic (Elasticsearch)?","item":"https://eu-techcompass.eu/pl/elastic-sovereignty.html"}]}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Start","item":"https://eu-techcompass.eu/pl/"},{"@type":"ListItem","position":2,"name":"Analizy","item":"https://eu-techcompass.eu/pl/deep-dives.html"},{"@type":"ListItem","position":3,"name":"Na ile europejski jest Elastic (Elasticsearch)?","item":"https://eu-techcompass.eu/pl/elastic-sovereignty.html"}]}]}</script>
+</head>
+<body>
+<!-- BEGIN:header -->
+<a class="skip-link" href="#main">Przejdź do treści głównej</a>
+<div class="lang-bar">
+  <div class="container">
+    <nav class="lang-switch" aria-label="Język"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false" class="lang-icon"><circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="1.6"/><path d="M3 12h18M12 3c2.6 2.6 3.8 5.6 3.8 9s-1.2 6.4-3.8 9c-2.6-2.6-3.8-5.6-3.8-9S9.4 5.6 12 3z" fill="none" stroke="currentColor" stroke-width="1.6"/></svg><ul><li><a href="../elastic-sovereignty.html" hreflang="en" lang="en" data-lang="en"><span class="lang-code" aria-hidden="true">EN</span><span class="lang-name">English</span></a></li><li><a href="../de/elastic-sovereignty.html" hreflang="de" lang="de" data-lang="de"><span class="lang-code" aria-hidden="true">DE</span><span class="lang-name">Deutsch</span></a></li><li><a href="../fr/elastic-sovereignty.html" hreflang="fr" lang="fr" data-lang="fr"><span class="lang-code" aria-hidden="true">FR</span><span class="lang-name">Français</span></a></li><li><a href="../es/elastic-sovereignty.html" hreflang="es" lang="es" data-lang="es"><span class="lang-code" aria-hidden="true">ES</span><span class="lang-name">Español</span></a></li><li><a href="../it/elastic-sovereignty.html" hreflang="it" lang="it" data-lang="it"><span class="lang-code" aria-hidden="true">IT</span><span class="lang-name">Italiano</span></a></li><li><a href="../pl/elastic-sovereignty.html" hreflang="pl" lang="pl" data-lang="pl" aria-current="true"><span class="lang-code" aria-hidden="true">PL</span><span class="lang-name">Polski</span></a></li><li><a href="../nl/elastic-sovereignty.html" hreflang="nl" lang="nl" data-lang="nl"><span class="lang-code" aria-hidden="true">NL</span><span class="lang-name">Nederlands</span></a></li></ul></nav>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="index.html"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9" fill="#003399"/><circle cx="32.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="32.50" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="7.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="13.75" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="7.50" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="13.75" r="1.9" fill="#FFCC00"/><path d="M20 12.5l6 2.4v4.6c0 4-2.6 6.9-6 8-3.4-1.1-6-4-6-8v-4.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg><span>EU Tech Compass<small>Choose European Tech</small></span></a>
+    <a class="header-search" href="search.html" aria-label="Przeszukaj ten serwis"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M15.5 15.5 21 21" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></a>
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav"><span class="nav-toggle-icon" aria-hidden="true"></span>Menu</button>
+    <nav id="site-nav" class="site-nav" aria-label="Nawigacja główna">
+      <ul>
+        <li><a href="index.html">Start</a></li>
+        <li><a href="why-europe.html">Dlaczego Europa</a></li>
+        <li><a href="cybersecurity.html">Cyberbezpieczeństwo</a></li>
+        <li><a href="alternatives.html">Alternatywy</a></li>
+        <li><a href="procurement.html">Zakupy IT</a></li>
+        <li><a href="sovereignty.html">Test suwerenności</a></li>
+        <li><a href="deep-dives.html" aria-current="page">Analizy</a></li>
+        <li><a href="sources.html">Źródła</a></li>
+        <li><a href="about.html">O projekcie</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+<!-- END:header -->
+
+<main id="main">
+<section class="page-hero" aria-labelledby="page-title">
+    <div class="container">
+      <p class="eyebrow">Tło</p>
+      <h1 id="page-title">Na ile europejski jest Elastic?</h1>
+      <p class="lead">Elastic, firma stojąca za Elasticsearch, Kibana i Elastic Security, jest holenderską spółką publiczną założoną w Amsterdamie. Jest też notowana w Nowym Jorku, nie ma siedziby głównej i większość przychodów osiąga w Stanach Zjednoczonych. Co to oznacza dla europejskich organizacji, które z niej korzystają lub ją kupują.</p>
+      <ul class="toc" aria-label="Na tej stronie">
+        <li><a href="#summary">Krótka odpowiedź</a></li>
+        <li><a href="#structure">Struktura korporacyjna i kontrola</a></li>
+        <li><a href="#contracts">Umowy i jurysdykcja</a></li>
+        <li><a href="#licences">Licencje i fork OpenSearch</a></li>
+        <li><a href="#cloud">Elastic Cloud i lokalizacja danych</a></li>
+        <li><a href="#self-managed">Samodzielna obsługa</a></li>
+        <li><a href="#exit">Wyjście</a></li>
+        <li><a href="#options">Europejskie opcje</a></li>
+        <li><a href="#questions">Pytania do zadania</a></li>
+        <li><a href="#limits">Co to oznacza, a co nie</a></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section" id="summary" aria-labelledby="summary-title">
+    <div class="container narrow">
+      <div class="section-head">
+        <h2 id="summary-title">Krótka odpowiedź</h2>
+      </div>
+      <div class="callout">
+        <ul>
+          <li><strong>Formalnie holenderski, operacyjnie skoncentrowany na USA.</strong> Spółka dominująca, Elastic N.V., jest zarejestrowana w Holandii, a jej siedziba statutowa mieści się w Amsterdamie, ale nie ma siedziby głównej, około 3% pracowników pracuje w Holandii, a 54% przychodów pochodzi od klientów z USA.<a class="cite" href="sources.html#src-elastic-10k-fy2026" aria-label="Źródło 1">1</a><a class="cite" href="sources.html#src-elastic-dutch-board-report-2026" aria-label="Źródło 2">2</a></li>
+          <li><strong>Umowa jest często europejska, grupa nie.</strong> Dla większości klientów z UE warunki usługi chmurowej Elastic domyślnie podlegają prawu holenderskiemu, niemieckiemu lub francuskiemu, a warunki przetwarzania danych wskazują holenderski organ ochrony danych.<a class="cite" href="sources.html#src-elastic-cloud-subscription-agreement-2026" aria-label="Źródło 3">3</a><a class="cite" href="sources.html#src-elastic-customer-dpa" aria-label="Źródło 4">4</a> W skład grupy wchodzą także spółki amerykańskie, a spółki grupy w wielu krajach spoza UE świadczą wsparcie i mogą potrzebować ograniczonego dostępu do środowisk klientów.<a class="cite" href="sources.html#src-elastic-internal-subprocessors" aria-label="Źródło 5">5</a><a class="cite" href="sources.html#src-elastic-tia-usa-2025" aria-label="Źródło 6">6</a></li>
+          <li><strong>Elastic Cloud działa wyłącznie na AWS, Google Cloud i Microsoft Azure.</strong> Można wybrać europejski region, ale nie chmurę należącą do europejskiego właściciela.<a class="cite" href="sources.html#src-elastic-external-subprocessors" aria-label="Źródło 7">7</a></li>
+          <li><strong>Wdrożenie we własnym zakresie to główna dźwignia suwerenności.</strong> Elastic może działać na Państwa własnej europejskiej infrastrukturze, nawet w pełni offline. Rozstrzyga to większość pytań o jurysdykcję, ale nie kwestie warunków licencji ani uzależnienia od dostawcy.<a class="cite" href="sources.html#src-elastic-air-gapped-install" aria-label="Źródło 8">8</a></li>
+          <li><strong>Wyjście wymaga planowania.</strong> Dane można wyeksportować, ale dashboardy, reguły detekcji, zadania uczenia maszynowego i konfiguracje agentów nie przenoszą się automatycznie do OpenSearch ani innych narzędzi.<a class="cite" href="sources.html#src-opensearch-migration-assistant" aria-label="Źródło 9">9</a></li>
+          <li>Klasyfikujemy Elastic jako <a href="alternatives.html#c-elastic">własność mieszaną / międzynarodową</a>.</li>
+        </ul>
+      </div>
+      <p class="note mt-2">Dla kupujących IT, CISO i pracowników zamówień. Strona opisuje fakty z publicznych sprawozdań, umów i dokumentacji według stanu na 16 grudnia 2026 r. Nie jest poradą prawną i nie twierdzi, że Elastic to zły wybór.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="structure" aria-labelledby="structure-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="structure-title">Struktura korporacyjna i kontrola</h2>
+        <p class="lead">Spółka dominująca jest holenderska. Zarząd, pracownicy, klienci i inwestorzy znajdują się głównie gdzie indziej.</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card card-accent">
+          <h3>Co jest holenderskie</h3>
+          <ul>
+            <li>Elastic został założony w Amsterdamie w 2012 roku przez Shaya Banona, Stevena Schuurmana, Uriego Bonessa i Simona Willnauera.<a class="cite" href="sources.html#src-elastic-prospectus-2018" aria-label="Źródło 10">10</a></li>
+            <li>Elastic N.V. jest holenderską spółką akcyjną, wpisaną do holenderskiej Izby Handlowej, z siedzibą statutową przy Keizersgracht 281 w Amsterdamie.<a class="cite" href="sources.html#src-elastic-10k-fy2026" aria-label="Źródło 1">1</a></li>
+            <li>Walne zgromadzenie odbywa się w Amsterdamie; zgromadzenie w 2026 roku odbyło się tam 15 października 2026 r.<a class="cite" href="sources.html#src-elastic-8k-agm-2026" aria-label="Źródło 11">11</a></li>
+            <li>Elastic składa holenderskie sprawozdania ustawowe obok sprawozdań w USA.<a class="cite" href="sources.html#src-elastic-dutch-board-report-2026" aria-label="Źródło 2">2</a></li>
+            <li>W swoim formularzu 10-K Elastic zauważa, że gdyby przestał być holenderskim rezydentem podatkowym, mógłby zostać objęty proponowanym holenderskim podatkiem u źródła od dywidend z tytułu domniemanej dystrybucji w wysokości wartości rynkowej spółki. Zwiększa to koszt wyprowadzenia się z Holandii.<a class="cite" href="sources.html#src-elastic-10k-fy2026" aria-label="Źródło 1">1</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Co nie jest</h3>
+          <ul>
+            <li>Elastic określa się jako firma rozproszona i oświadcza, że nie ma głównej siedziby kierownictwa. Korespondencja dla akcjonariuszy trafia na adres w San Francisco.<a class="cite" href="sources.html#src-elastic-10k-fy2026" aria-label="Źródło 1">1</a><a class="cite" href="sources.html#src-elastic-10q-q2-fy2027" aria-label="Źródło 12">12</a></li>
+            <li>Akcje są notowane na Giełdzie Nowojorskiej (ESTC), a spółka składa sprawozdania amerykańskiej Komisji Papierów Wartościowych i Giełd (SEC).<a class="cite" href="sources.html#src-elastic-10k-fy2026" aria-label="Źródło 1">1</a></li>
+            <li>Holenderska spółka dominująca zatrudniała średnio 0 pracowników w roku obrotowym zakończonym 30 kwietnia 2026 r. Spośród 4019 pracowników grupy na dzień 30 kwietnia 2026 r. 125 pracowało w Holandii.<a class="cite" href="sources.html#src-elastic-dutch-board-report-2026" aria-label="Źródło 2">2</a></li>
+            <li>Formularz 10-K podaje, że część członków kierownictwa i innych pracowników znajduje się w rejonie zatoki San Francisco.<a class="cite" href="sources.html#src-elastic-10k-fy2026" aria-label="Źródło 1">1</a></li>
+          </ul>
+        </div>
+      </div>
+      <h3 class="mt-2">Kluczowe dane</h3>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden">Kluczowe dane o przychodach, pracownikach i spółkach zależnych Elastic</caption>
+          <thead><tr><th scope="col">Pozycja</th><th scope="col">Wartość</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Przychody, rok obrotowy 2026 (maj 2025 do kwietnia 2026)</th><td>1739,3 mln USD, z czego 947,3 mln USD (54%) od klientów z USA; żaden inny pojedynczy kraj nie osiągnął 10%. Nie publikuje się danych dla Europy.<a class="cite" href="sources.html#src-elastic-10k-fy2026" aria-label="Źródło 1">1</a></td></tr>
+            <tr><th scope="row">Przychody, maj do października 2026 (pierwsza połowa roku obrotowego 2027)</th><td>USA 530,2 mln USD, reszta świata 443,8 mln USD<a class="cite" href="sources.html#src-elastic-10q-q2-fy2027" aria-label="Źródło 12">12</a></td></tr>
+            <tr><th scope="row">Udział Elastic Cloud w przychodach, rok obrotowy 2026 (maj 2025 do kwietnia 2026)</th><td>48%<a class="cite" href="sources.html#src-elastic-10k-fy2026" aria-label="Źródło 1">1</a></td></tr>
+            <tr><th scope="row">Pracownicy</th><td>4019 w ponad 40 krajach na dzień 30 kwietnia 2026 r.; 3887 na dzień 31 października 2026 r.<a class="cite" href="sources.html#src-elastic-10k-fy2026" aria-label="Źródło 1">1</a><a class="cite" href="sources.html#src-elastic-10q-q2-fy2027" aria-label="Źródło 12">12</a></td></tr>
+            <tr><th scope="row">Istotne spółki zależne</th><td>Trzy holenderskie B.V.; Elasticsearch, Inc., Elasticsearch Federal Inc. i Endgame Systems, LLC w stanie Delaware; oraz spółki w Indiach, Izraelu, Kanadzie, Japonii, Wielkiej Brytanii, Australii i Hiszpanii<a class="cite" href="sources.html#src-elastic-ex21-fy2026" aria-label="Źródło 13">13</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="mt-2">Zarząd i akcjonariusze</h3>
+      <p>Po walnym zgromadzeniu w 2026 roku rada liczy ośmiu członków. Przewodniczący, Chetan Puttagunta, jest partnerem zarządzającym w amerykańskim funduszu venture capital Benchmark; większość niezależnych członków to byli menedżerowie amerykańskich firm technologicznych i finansowych. Współzałożyciel Steven Schuurman zasiada w radzie jako dyrektor niewykonawczy.<a class="cite" href="sources.html#src-elastic-proxy-2026" aria-label="Źródło 14">14</a><a class="cite" href="sources.html#src-elastic-8k-agm-2026" aria-label="Źródło 11">11</a></p>
+      <p>Formularz 10-K podaje, że dwóch członków rady mieszka poza Stanami Zjednoczonymi.<a class="cite" href="sources.html#src-elastic-10k-fy2026" aria-label="Źródło 1">1</a></p>
+      <p>Żaden akcjonariusz nie kontroluje spółki. W sierpniu 2026 roku sześciu posiadaczy miało ponad 5%: współzałożyciele Shay Banon (6,2%) i Steven Schuurman (5,7%), AQR, Vanguard, BlackRock oraz szwajcarski zarządzający aktywami Pictet.<a class="cite" href="sources.html#src-elastic-proxy-2026" aria-label="Źródło 14">14</a></p>
+      <p>Późniejsze zgłoszenia wskazują T. Rowe Price (USA) z 7,3% i Banona z 5,2% na dzień 30 września 2026 r., spółkę holdingową Schuurmana z 2,4% na dzień 12 października 2026 r. oraz Pictet z 4,9% na dzień 26 października 2026 r.<a class="cite" href="sources.html#src-elastic-13g-t-rowe-price-2026" aria-label="Źródło 15">15</a><a class="cite" href="sources.html#src-elastic-13g-banon-2026" aria-label="Źródło 16">16</a><a class="cite" href="sources.html#src-elastic-13g-schuurman-2026" aria-label="Źródło 17">17</a><a class="cite" href="sources.html#src-elastic-13d-pictet-2026" aria-label="Źródło 18">18</a></p>
+      <p class="note">Największymi znanymi akcjonariuszami są obecnie głównie amerykańscy zarządzający aktywami. Struktura akcjonariatu spółki giełdowej może się zmienić w każdej chwili; przed przetargiem należy sprawdzić najnowsze zgłoszenia.</p>
+    </div>
+  </section>
+
+  <section class="section" id="contracts" aria-labelledby="contracts-title">
+    <div class="container narrow">
+      <div class="section-head">
+        <h2 id="contracts-title">Umowy i jurysdykcja</h2>
+        <p class="lead">To, z którą spółką Elastic zawierają Państwo umowę, jakie prawo ma zastosowanie i kto może uzyskać dostęp do danych, to osobne kwestie.</p>
+      </div>
+      <h3>Z kim zawierana jest umowa</h3>
+      <p>Warunki Elastic Cloud nie wskazują stałej strony umowy: „Elastic” to podmiot wskazany w formularzu zamówienia, w prywatnej ofercie na platformie marketplace lub w formularzu zamówienia odsprzedawcy.<a class="cite" href="sources.html#src-elastic-cloud-subscription-agreement-2026" aria-label="Źródło 3">3</a></p>
+      <p>Lista podmiotów zawierających umowy z Elastic obejmuje dwie spółki holenderskie (Elastic International BV i elasticsearch BV), Elasticsearch Limited w Wielkiej Brytanii oraz Elasticsearch, Inc. i Elasticsearch Federal Inc. w USA.<a class="cite" href="sources.html#src-elastic-registration-numbers" aria-label="Źródło 19">19</a></p>
+      <p>Nie znaleźliśmy publicznego oświadczenia, który podmiot zawiera umowy z klientami z UE. Należy sprawdzić podmiot wskazany w formularzu zamówienia, zwłaszcza przy zakupie przez marketplace chmurowy lub odsprzedawcę.</p>
+      <h3>Jakie prawo ma zastosowanie</h3>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden">Prawo właściwe i sądy w umowie subskrypcji Elastic Cloud, według lokalizacji klienta</caption>
+          <thead><tr><th scope="col">Klient ma siedzibę w</th><th scope="col">Prawo właściwe i sądy</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Niemczech</th><td>Prawo niemieckie, sądy w Monachium<a class="cite" href="sources.html#src-elastic-cloud-subscription-agreement-2026" aria-label="Źródło 3">3</a></td></tr>
+            <tr><th scope="row">Francji</th><td>Prawo francuskie, sądy w Paryżu<a class="cite" href="sources.html#src-elastic-cloud-subscription-agreement-2026" aria-label="Źródło 3">3</a></td></tr>
+            <tr><th scope="row">Wielkiej Brytanii</th><td>Prawo Anglii i Walii<a class="cite" href="sources.html#src-elastic-cloud-subscription-agreement-2026" aria-label="Źródło 3">3</a></td></tr>
+            <tr><th scope="row">Inne kraje niewymienione osobno, w tym pozostałe państwa członkowskie UE</th><td>Prawo holenderskie, sądy w Amsterdamie<a class="cite" href="sources.html#src-elastic-cloud-subscription-agreement-2026" aria-label="Źródło 3">3</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <h3 class="mt-2">Warunki ochrony danych</h3>
+      <ul>
+        <li>Zgodnie z aneksem o przetwarzaniu danych Elastic hostuje dane osobowe klienta w wybranym przez Państwa regionie. Może je przetwarzać poza tym regionem, gdy jest to potrzebne do świadczenia usługi, w tym u swoich podprzetwarzających, lub w celu zgodności z prawem albo wiążącym nakazem organu rządowego.<a class="cite" href="sources.html#src-elastic-customer-dpa" aria-label="Źródło 4">4</a></li>
+        <li>Unijne standardowe klauzule umowne zawarte w aneksie podlegają prawu holenderskiemu, a holenderski organ ochrony danych jest wskazany jako właściwy organ nadzorczy.<a class="cite" href="sources.html#src-elastic-customer-dpa" aria-label="Źródło 4">4</a></li>
+        <li>Elasticsearch, Inc., amerykańska spółka w San Francisco, jest jedynym podmiotem Elastic certyfikowanym w ramach unijno-amerykańskich Ram Ochrony Danych (Data Privacy Framework). Na liście DPF figurowała jako aktywna w dniu 16 grudnia 2026 r.<a class="cite" href="sources.html#src-dpf-list-elastic" aria-label="Źródło 20">20</a><a class="cite" href="sources.html#src-dpf-adequacy-decision" aria-label="Źródło 21">21</a></li>
+      </ul>
+      <h3>Dostęp wsparcia spoza UE</h3>
+      <p>Elastic wymienia 27 spółek grupy jako wewnętrznych podprzetwarzających w zakresie wsparcia, w tym wsparcia operacji technicznych. Poza krajami UE znajdują się one w USA, Wielkiej Brytanii, Szwajcarii, Izraelu, Indiach, Chinach, Hongkongu, Japonii, Korei, Singapurze, Australii, Kanadzie, Brazylii, Meksyku, Kostaryce, Zjednoczonych Emiratach Arabskich i Arabii Saudyjskiej.<a class="cite" href="sources.html#src-elastic-internal-subprocessors" aria-label="Źródło 5">5</a></p>
+      <p>Własna ocena skutków transferu Elastic stwierdza, że choć to Państwo kontrolują lokalizację danych, „Elastic personnel and sub-processors may require limited data access from outside the EEA” w celu zarządzania platformą, operacji technicznych i wsparcia klienta. Bezpośredni dostęp do treści klienta, na przykład w celu analizy zrzutu sterty (heap dump), wymaga zgody klienta.<a class="cite" href="sources.html#src-elastic-tia-usa-2025" aria-label="Źródło 6">6</a></p>
+      <p>Nie znaleźliśmy opublikowanej opcji ograniczenia wsparcia do pracowników w UE. Warto o nią zapytać, jeśli ma to dla Państwa znaczenie.</p>
+      <h3>Dostęp organów władzy</h3>
+      <p>Prawo USA może zobowiązać dostawcę do ujawnienia danych w jego „possession, custody, or control”, niezależnie od miejsca ich przechowywania.<a class="cite" href="sources.html#src-us-18-usc-2713" aria-label="Źródło 22">22</a> Amerykańskie prawo wywiadowcze może też zmusić dostawców usług łączności elektronicznej do udzielenia pomocy.<a class="cite" href="sources.html#src-us-50-usc-1881a" aria-label="Źródło 23">23</a> Grupa Elastic obejmuje spółki amerykańskie, a Elastic Cloud działa na chmurach należących do podmiotów z USA. To, czy taki nakaz mógłby objąć dane danego klienta, zależy od okoliczności i zaangażowanych podmiotów; publiczne dokumenty Elastic tego nie analizują.</p>
+      <p>Elastic oświadcza, że nie otrzymał żądania rządu USA na podstawie sekcji 702 FISA, że nie przewiduje praktycznego wpływu CLOUD Act na przetwarzanie danych osobowych klientów oraz że nie tworzy tylnych drzwi ani kluczy głównych.<a class="cite" href="sources.html#src-elastic-tia-usa-2025" aria-label="Źródło 6">6</a></p>
+      <p>Umownie Elastic będzie starał się przekierować żądania rządowe do klienta i powiadomi Państwa, chyba że prawo tego zabrania.<a class="cite" href="sources.html#src-elastic-customer-dpa" aria-label="Źródło 4">4</a> Opublikowane zasady dodają, że podejmie rozsądne kroki w celu zakwestionowania bezterminowych zakazów ujawniania (gag orders) i odpowie tylko na żądania prawidłowo przeniesione do jurysdykcji danych i danego podmiotu Elastic.<a class="cite" href="sources.html#src-elastic-public-authority-principles" aria-label="Źródło 24">24</a></p>
+      <p class="note">Nie znaleźliśmy liczbowego raportu przejrzystości Elastic dotyczącego żądań rządowych. Formularz 10-K Elastic nie wspomina o CLOUD Act.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="licences" aria-labelledby="licences-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="licences-title">Licencje i fork OpenSearch</h2>
+        <p class="lead">W przypadku Elastic „open source” i „bezpłatny w użyciu” to nie to samo. To, co wolno Państwu robić, zależy od tego, którego kodu i której wersji używają Państwo.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden">Oś czasu zmian licencji Elasticsearch i forka OpenSearch</caption>
+          <thead><tr><th scope="col">Data</th><th scope="col">Co się stało</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Do wersji 7.10</th><td>Podstawowy kod Elasticsearch i Kibana na licencji Apache 2.0; funkcje komercyjne na licencji Elastic License<a class="cite" href="sources.html#src-elastic-licensing-change-2021" aria-label="Źródło 25">25</a></td></tr>
+            <tr><th scope="row">14 stycznia 2021</th><td>Elastic ogłasza, że od wersji 7.11 kod źródłowy będzie objęty podwójną licencją SSPL i Elastic License, aby powstrzymać dostawców chmurowych przed oferowaniem go jako usługi „without contributing back”<a class="cite" href="sources.html#src-elastic-licensing-change-2021" aria-label="Źródło 25">25</a></td></tr>
+            <tr><th scope="row">21 stycznia 2021</th><td>AWS ogłasza fork na licencji Apache 2.0 oparty na kodzie 7.10<a class="cite" href="sources.html#src-aws-opensearch-fork-2021" aria-label="Źródło 26">26</a></td></tr>
+            <tr><th scope="row">12 kwietnia 2021</th><td>AWS uruchamia OpenSearch i OpenSearch Dashboards, wywodzące się z Elasticsearch i Kibana 7.10.2<a class="cite" href="sources.html#src-aws-introducing-opensearch-2021" aria-label="Źródło 27">27</a></td></tr>
+            <tr><th scope="row">29 sierpnia 2024</th><td>Elastic dodaje AGPLv3 jako trzecią opcję licencyjną dla kodu źródłowego, „not removing anything”<a class="cite" href="sources.html#src-elastic-open-source-again-2024" aria-label="Źródło 28">28</a></td></tr>
+            <tr><th scope="row">16 września 2024</th><td>OpenSearch przechodzi pod nową OpenSearch Software Foundation w ramach Linux Foundation<a class="cite" href="sources.html#src-lf-opensearch-foundation-2024" aria-label="Źródło 29">29</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="grid grid-2 mt-2">
+        <div class="card">
+          <h3>Co obowiązuje dziś</h3>
+          <ul>
+            <li>Kod źródłowy w repozytorium Elasticsearch jest dostępny do wyboru na licencji AGPLv3, SSPL lub Elastic License 2.0 (ELv2). Kod w folderze x-pack, w którym znajduje się większość funkcji komercyjnych, podlega wyłącznie ELv2.<a class="cite" href="sources.html#src-elasticsearch-license-file" aria-label="Źródło 30">30</a></li>
+            <li>Binarne wydania Elastic, czyli pliki do pobrania instalowane przez większość organizacji, pozostają na licencji Elastic License. Biblioteki klienckie, Beats i Logstash pozostają na licencji Apache 2.0.<a class="cite" href="sources.html#src-elastic-licensing-faq" aria-label="Źródło 31">31</a></li>
+            <li>ELv2 zabrania oferowania oprogramowania osobom trzecim jako usługi hostowanej lub zarządzanej oraz zabrania obchodzenia funkcji kluczy licencyjnych.<a class="cite" href="sources.html#src-elastic-license-v2" aria-label="Źródło 32">32</a></li>
+            <li>Użycie wewnętrzne domyślnej dystrybucji jest bezpłatne, podobnie jak użycie Elasticsearch w ramach własnej aplikacji SaaS.<a class="cite" href="sources.html#src-elastic-license-v2-faq" aria-label="Źródło 33">33</a></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Za co się płaci</h3>
+          <ul>
+            <li>Bezpłatny poziom Basic obejmuje natywne uwierzytelnianie, kontrolę dostępu opartą na rolach i TLS.<a class="cite" href="sources.html#src-elastic-self-managed-pricing" aria-label="Źródło 34">34</a></li>
+            <li>Jednokrotne logowanie (SSO), LDAP i Active Directory, zabezpieczenia na poziomie pól i dokumentów, rejestrowanie audytu oraz wykrywanie anomalii metodą uczenia maszynowego wymagają płatnego poziomu. Platinum jest wymieniony tylko dla obecnych klientów, więc nowy klient wdrażający we własnym zakresie, który potrzebuje tych funkcji, w praktyce kupiłby Enterprise.<a class="cite" href="sources.html#src-elastic-self-managed-pricing" aria-label="Źródło 34">34</a></li>
+            <li>Reguły alertów oparte na wykrywaniu anomalii lub SLO są dostępne tylko w Platinum i Enterprise.<a class="cite" href="sources.html#src-elastic-subscriptions" aria-label="Źródło 35">35</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid grid-2 mt-2">
+        <div class="card">
+          <h3>W praktyce</h3>
+          <p>Dla podmiotu publicznego lub firmy korzystającej z Elastic na własne potrzeby zmiana licencji ma znaczenie głównie w kontekście płatnych poziomów: funkcje, których potrzebuje wiele zespołów bezpieczeństwa, są komercyjne i podlegają ELv2. Opcja AGPL dotyczy kodu źródłowego, a nie własnych buildów Elastic. Dostawca usług zarządzanych, który chce oferować klientom Elasticsearch, jest ograniczony przez ELv2.<a class="cite" href="sources.html#src-elastic-license-v2-faq" aria-label="Źródło 33">33</a></p>
+        </div>
+        <div class="card">
+          <h3>Kto zarządza OpenSearch</h3>
+          <p>Całe oprogramowanie projektu OpenSearch jest na licencji Apache 2.0.<a class="cite" href="sources.html#src-opensearch-faq" aria-label="Źródło 36">36</a> Członkami założycielskimi fundacji w kategorii premier byli AWS, SAP i Uber.<a class="cite" href="sources.html#src-lf-opensearch-foundation-2024" aria-label="Źródło 29">29</a> W chwili sprawdzenia zarówno rada zarządzająca, jak i techniczny komitet sterujący były kierowane przez pracowników AWS, a członkami w kategorii premier byli AWS, IBM, SAP i Uber.<a class="cite" href="sources.html#src-opensearch-foundation-governance" aria-label="Źródło 37">37</a> OpenSearch jest open source i neutralny wobec dostawców pod względem licencji, ale jego rozwój nadal w dużej mierze prowadzi amerykańska firma.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="cloud" aria-labelledby="cloud-title">
+    <div class="container narrow">
+      <div class="section-head">
+        <h2 id="cloud-title">Elastic Cloud i lokalizacja danych</h2>
+        <p class="lead">Elastic Cloud pozwala wybrać europejski region. Nie pozwala wybrać europejskiego dostawcy chmury.</p>
+      </div>
+      <ul>
+        <li>Elastic Cloud występuje w dwóch postaciach: Elastic Cloud Hosted oraz w pełni zarządzany Elastic Cloud Serverless.<a class="cite" href="sources.html#src-elastic-deployment-options" aria-label="Źródło 38">38</a></li>
+        <li>Elastic Cloud Hosted działa na AWS, Google Cloud i Azure, w europejskich regionach, w tym we Frankfurcie, Zurychu, Sztokholmie, Mediolanie, Irlandii, Paryżu, Belgii, Finlandii i Holandii.<a class="cite" href="sources.html#src-elastic-hosted-regions" aria-label="Źródło 39">39</a></li>
+        <li>Elastic Cloud Serverless działa u tych samych trzech dostawców, w europejskich regionach: Frankfurt, Irlandia, Londyn, Madryt, Belgia, Gävle i Holandia.<a class="cite" href="sources.html#src-elastic-serverless-regions" aria-label="Źródło 40">40</a></li>
+        <li>Zewnętrzni podprzetwarzający Elastic w zakresie hostingu chmurowego to AWS, Google i Microsoft, a w zakresie uwierzytelniania Okta.<a class="cite" href="sources.html#src-elastic-external-subprocessors" aria-label="Źródło 7">7</a></li>
+        <li>Kopie zapasowe są domyślnie przechowywane w wybranym przez Państwa regionie.<a class="cite" href="sources.html#src-elastic-tia-usa-2025" aria-label="Źródło 6">6</a></li>
+      </ul>
+      <p>Nie znaleźliśmy regionu Elastic Cloud prowadzonego przez europejskiego dostawcę chmury ani suwerennej oferty chmurowej dla Europy prowadzonej przez Elastic.</p>
+      <h3>Certyfikaty</h3>
+      <p>Centrum zaufania Elastic wymienia FedRAMP High i Moderate, ISO/IEC 27001, 27017 i 27018, SOC 2 i 3, PCI DSS, CSA STAR, TISAX, HIPAA, Cyber Essentials Plus oraz IRAP.<a class="cite" href="sources.html#src-elastic-trust-center" aria-label="Źródło 41">41</a> Elastic Cloud Hosted posiada certyfikat FedRAMP na poziomie High od 23 marca 2026 r.<a class="cite" href="sources.html#src-fedramp-elastic-cloud-high" aria-label="Źródło 42">42</a></p>
+      <p>Centrum zaufania nie wymienia schematów europejskich, takich jak niemiecki <a href="sources.html#src-bsi-c5">BSI C5</a>, francuskie SecNumCloud lub HDS czy hiszpańskie ENS. Jeśli Państwa organizacja wymaga któregoś z nich, należy poprosić Elastic o dowód zakresu i daty.<a class="cite" href="sources.html#src-elastic-trust-center" aria-label="Źródło 41">41</a></p>
+      <h3>„Suwerenne” wdrożenia</h3>
+      <ul>
+        <li>Elastic Security może działać w Google Distributed Cloud air-gapped, ofercie ogłoszonej przez Elastic w kwietniu 2026 r. dla klientów o rygorystycznych wymaganiach dotyczących suwerenności.<a class="cite" href="sources.html#src-elastic-gdc-air-gapped-2026" aria-label="Źródło 43">43</a></li>
+        <li>S3NS, spółka joint venture Thales i Google we Francji, używa Elastic Security jako swojego SIEM, wdrożonego lokalnie (on-premises). To klient korzystający z Elastic wdrożonego we własnym zakresie, a nie region Elastic Cloud.<a class="cite" href="sources.html#src-elastic-s3ns-customer" aria-label="Źródło 44">44</a></li>
+        <li>Własny przekaz Elastic skierowany do europejskich podmiotów publicznych wskazuje na wdrożenia lokalne, w narodowych chmurach suwerennych i hybrydowe.<a class="cite" href="sources.html#src-elastic-eu-public-sector-blog-2025" aria-label="Źródło 45">45</a></li>
+      </ul>
+      <p class="note">W każdym z tych przypadków suwerenność wynika z tego, gdzie i przez kogo oprogramowanie jest uruchamiane, a nie z Elastic Cloud. Ogólne pytania o amerykańskich hiperskalerów omawia <a href="guide-cloud-aws-azure.html">przewodnik po chmurze</a>.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="self-managed" aria-labelledby="self-managed-title">
+    <div class="container narrow">
+      <div class="section-head">
+        <h2 id="self-managed-title">Samodzielna obsługa</h2>
+        <p class="lead">Elastic wdrożony we własnym zakresie na europejskiej infrastrukturze pozostawia dane i ich obsługę w Państwa rękach. Należy sprawdzić, z czym nadal domyślnie łączy się z Elastic.</p>
+      </div>
+      <h3>Opcje wdrożenia</h3>
+      <ul>
+        <li>Oprócz zwykłych instalacji we własnym zakresie Elastic oferuje Elastic Cloud Enterprise (ECE) do uruchamiania wielu wdrożeń na własnym sprzęcie lub w chmurze prywatnej oraz Elastic Cloud on Kubernetes (ECK).<a class="cite" href="sources.html#src-elastic-deployment-options" aria-label="Źródło 38">38</a></li>
+        <li>ECK domyślnie działa na licencji Basic; licencja Enterprise jest instalowana jako sekret Kubernetes.<a class="cite" href="sources.html#src-elastic-eck-licence" aria-label="Źródło 46">46</a></li>
+        <li>Instalacja w pełni offline (air-gapped) jest udokumentowana. Niektóre funkcje wymagają wtedy lokalnych mirrorów: rejestru pakietów dla integracji, artefaktów aktualizacji agenta, aktualizacji Elastic Defend, modeli uczenia maszynowego, baz danych GeoIP i usług map.<a class="cite" href="sources.html#src-elastic-air-gapped-install" aria-label="Źródło 8">8</a></li>
+      </ul>
+      <h3>Z czym łączy się domyślnie z Elastic</h3>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden">Domyślne połączenia wychodzące w Elastic wdrożonym we własnym zakresie i sposób ich wyłączenia</caption>
+          <thead><tr><th scope="col">Funkcja</th><th scope="col">Ustawienie domyślne</th><th scope="col">Jak wyłączyć</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Telemetria użycia Kibana</th><td>Włączona</td><td>Ustawić <code>telemetry.optIn: false</code>; <code>telemetry.allowChangingOptInStatus: false</code> blokuje wybór<a class="cite" href="sources.html#src-kibana-telemetry-settings" aria-label="Źródło 47">47</a></td></tr>
+            <tr><th scope="row">Dane diagnostyczne Elastic Defend</th><td>Włączone</td><td>Ustawić zaawansowane opcje <code>diagnostic.enabled</code> na false dla każdego systemu operacyjnego w polityce<a class="cite" href="sources.html#src-elastic-defend-diagnostic-data" aria-label="Źródło 48">48</a></td></tr>
+            <tr><th scope="row">Pobieranie baz danych GeoIP</th><td>Włączone, z geoip.elastic.co</td><td>Wyłączyć <code>ingest.geoip.downloader.enabled</code> lub wskazać mirror<a class="cite" href="sources.html#src-elastic-geoip-processor" aria-label="Źródło 49">49</a></td></tr>
+            <tr><th scope="row">Kanał wiadomości Kibana</th><td>Włączony</td><td>Ustawić <code>newsfeed.enabled: false</code><a class="cite" href="sources.html#src-kibana-general-settings" aria-label="Źródło 50">50</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="mt-2">Oświadczenie Elastic o prywatności produktów podaje, że firma nie zbiera danych o użyciu produktów uruchamianych w środowiskach air-gapped, a zbierane dane o użyciu mogą być przekazywane podmiotom Elastic w USA i na całym świecie.<a class="cite" href="sources.html#src-elastic-product-privacy-statement" aria-label="Źródło 51">51</a></p>
+      <h3>Licencje offline</h3>
+      <p>Płatne licencje to pliki JSON z datą wygaśnięcia, wgrywane przez Kibana lub API. Po wygaśnięciu licencji klaster wraca do bezpłatnego poziomu Basic.<a class="cite" href="sources.html#src-elastic-self-managed-licence-management" aria-label="Źródło 52">52</a> Dane pozostają dostępne, ale płatne funkcje, takie jak jednokrotne logowanie czy rejestrowanie audytu, przestają działać. Odnowienia należy planować tak, aby wygasła umowa nie wyłączyła mechanizmów bezpieczeństwa.</p>
+    </div>
+  </section>
+
+  <section class="section" id="exit" aria-labelledby="exit-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="exit-title">Wyjście</h2>
+        <p class="lead">Surowe dane są przenośne. Większość pracy zbudowanej na ich podstawie już nie.</p>
+      </div>
+      <div class="grid grid-2">
+        <div class="card card-accent">
+          <h3>Eksport danych</h3>
+          <ul>
+            <li>Migawki (snapshots) kopiują indeksy i stan klastra do repozytorium, ale nie można ich przywrócić do wcześniejszej wersji Elasticsearch.<a class="cite" href="sources.html#src-elastic-snapshot-restore" aria-label="Źródło 53">53</a></li>
+            <li>Kopie zapasowe Elastic Cloud Serverless wykonuje Elastic, ale nie można tam tworzyć własnych migawek: API migawek i repozytoriów nie są dostępne.<a class="cite" href="sources.html#src-elastic-serverless-differences" aria-label="Źródło 54">54</a> Drogą wyjścia jest API reindex-from-remote lub eksport przez klienta.<a class="cite" href="sources.html#src-elastic-reindex-remote" aria-label="Źródło 55">55</a></li>
+            <li>W Elastic Cloud Hosted dane opuszczające wdrożenie są rozliczane według jednej stawki niezależnie od miejsca docelowego, po bezpłatnym limicie 100 GB miesięcznie.<a class="cite" href="sources.html#src-elastic-hosted-billing-dimensions" aria-label="Źródło 56">56</a></li>
+            <li>Unijny akt w sprawie danych daje każdemu klientowi chmury prawa do zmiany dostawcy i stopniowo znosi opłaty za zmianę.<a class="cite" href="sources.html#src-data-act" aria-label="Źródło 57">57</a> Zob. <a href="cloud-exit-plan.html">przewodnik po planie wyjścia z chmury</a>.</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>Przejście na OpenSearch</h3>
+          <p>Migration Assistant OpenSearch obsługuje migrację z Elasticsearch 5.x do 8.x do aktualnych wersji OpenSearch, z użyciem uzupełniania opartego na migawkach i opcjonalnego odtwarzania ruchu na żywo.<a class="cite" href="sources.html#src-opensearch-migration-assistant" aria-label="Źródło 9">9</a> Nie migruje wszystkiego:</p>
+          <ul>
+            <li>Strumienie danych (data streams), polityki cyklu życia indeksów (ILM), potoki przetwarzania (ingest pipelines) i ustawienia bezpieczeństwa trzeba odtworzyć ręcznie.<a class="cite" href="sources.html#src-opensearch-migration-assistant" aria-label="Źródło 9">9</a></li>
+            <li>Obiekty Kibana, takie jak dashboardy, są eksportowane i importowane osobno.<a class="cite" href="sources.html#src-opensearch-migration-assistant" aria-label="Źródło 9">9</a> Funkcje dodane do Kibana po forku z 2021 roku mogą nie mieć odpowiednika i wtedy wymagają odbudowania.</li>
+            <li>Elastic Agent zarządzany przez Fleet może wysyłać dane do Elasticsearch, Logstash i Kafka, ale nie bezpośrednio do OpenSearch.<a class="cite" href="sources.html#src-elastic-fleet-settings" aria-label="Źródło 58">58</a> Wersje Beats nowsze niż 7.12 nie są obsługiwane przez OpenSearch.<a class="cite" href="sources.html#src-opensearch-tools-compatibility" aria-label="Źródło 59">59</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid grid-2 mt-2">
+        <div class="card">
+          <h3>Treści związane z bezpieczeństwem</h3>
+          <p>Gotowe reguły detekcji Elastic są licencjonowane na licencji Elastic License v2 i napisane w językach zapytań Elastic.<a class="cite" href="sources.html#src-elastic-detection-rules-repo" aria-label="Źródło 60">60</a> OpenSearch Security Analytics używa zamiast tego reguł Sigma.<a class="cite" href="sources.html#src-opensearch-security-analytics" aria-label="Źródło 61">61</a> Należy spodziewać się ponownego wdrożenia detekcji, najlepiej w neutralnym formacie, takim jak Sigma, oraz sprawdzenia licencji przed ponownym użyciem treści reguł Elastic gdzie indziej.</p>
+        </div>
+        <div class="card">
+          <h3>Uczenie maszynowe i punkty końcowe</h3>
+          <p>Zadania wykrywania anomalii są płatną funkcją Elastic.<a class="cite" href="sources.html#src-elastic-self-managed-pricing" aria-label="Źródło 34">34</a> Ich definicje i modele nie przenoszą się do innych produktów i trzeba je odbudować. To samo dotyczy polityk ochrony punktów końcowych Elastic Defend.</p>
+        </div>
+      </div>
+      <p class="note mt-2">Nakład pracy przy wyjściu rośnie z każdą wdrożoną funkcją specyficzną dla Elastic. To nie powód, by ich unikać, ale należy je ująć w planie wyjścia.</p>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="options" aria-labelledby="options-title">
+    <div class="container">
+      <div class="section-head">
+        <h2 id="options-title">Europejskie opcje</h2>
+        <p class="lead">Przykłady, nie rekomendacje. Każda służy innemu przypadkowi użycia i żadna nie jest zamiennikiem pełnej platformy Elastic typu drop-in.</p>
+      </div>
+      <h3>Zarządzany OpenSearch od europejskich dostawców</h3>
+      <p>Europejscy dostawcy, których sprawdziliśmy, sprzedają zarządzany OpenSearch, a nie Elasticsearch na licencji Elastic.</p>
+      <div class="table-wrap">
+        <table>
+          <caption class="visually-hidden">Zarządzany OpenSearch i usługi logów od europejskich dostawców</caption>
+          <thead><tr><th scope="col">Dostawca</th><th scope="col">Usługa</th><th scope="col">Uwagi</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="alternatives.html#c-ovhcloud">OVHcloud</a> (Francja)</th><td>Zarządzany OpenSearch; Logs Data Platform<a class="cite" href="sources.html#src-ovhcloud-opensearch" aria-label="Źródło 62">62</a><a class="cite" href="sources.html#src-ovhcloud-logs-data-platform" aria-label="Źródło 63">63</a></td><td>OpenSearch 2.19 i 3.3, we wszystkich regionach Public Cloud<a class="cite" href="sources.html#src-ovhcloud-opensearch-capabilities" aria-label="Źródło 64">64</a></td></tr>
+            <tr><th scope="row"><a href="alternatives.html#c-stackit">STACKIT</a> (Niemcy)</th><td>STACKIT OpenSearch; LogMe (OpenSearch, Fluentd i Dashboards)<a class="cite" href="sources.html#src-stackit-opensearch" aria-label="Źródło 65">65</a><a class="cite" href="sources.html#src-stackit-logme" aria-label="Źródło 66">66</a></td><td>Część Grupy Schwarz</td></tr>
+            <tr><th scope="row"><a href="alternatives.html#c-upcloud">UpCloud</a> (Finlandia)</th><td>Zarządzany OpenSearch<a class="cite" href="sources.html#src-upcloud-opensearch-availability" aria-label="Źródło 67">67</a></td><td>Dostępny w dziesięciu europejskich centrach danych oraz w Azji i Pacyfiku i w USA<a class="cite" href="sources.html#src-upcloud-opensearch-availability" aria-label="Źródło 67">67</a></td></tr>
+            <tr><th scope="row"><a href="alternatives.html#c-exoscale">Exoscale</a> (Szwajcaria)</th><td>Zarządzany OpenSearch, oparty na Aiven<a class="cite" href="sources.html#src-exoscale-opensearch" aria-label="Źródło 68">68</a></td><td>Strefy w Niemczech, Austrii, Szwajcarii, Bułgarii, Chorwacji i Hiszpanii; dane pozostają w kraju strefy. Ostateczną spółką dominującą kontroluje América Movil (Meksyk), stąd klasyfikacja jako mieszana</td></tr>
+            <tr><th scope="row">Aiven (Finlandia)</th><td>Zarządzany OpenSearch w kilku chmurach, w tym w UpCloud<a class="cite" href="sources.html#src-aiven-opensearch" aria-label="Źródło 69">69</a></td><td>Siedziba główna w Helsinkach;<a class="cite" href="sources.html#src-aiven-about" aria-label="Źródło 70">70</a> finansowana przez fundusze venture, z europejskimi i amerykańskimi inwestorami<a class="cite" href="sources.html#src-aiven-series-d-2022" aria-label="Źródło 71">71</a></td></tr>
+            <tr><th scope="row"><a href="alternatives.html#c-scaleway">Scaleway</a> (Francja)</th><td>Cloud Essentials for OpenSearch<a class="cite" href="sources.html#src-scaleway-opensearch-docs" aria-label="Źródło 72">72</a></td><td>Aktualną dostępność i regiony należy sprawdzić u Scaleway</td></tr>
+            <tr><th scope="row"><a href="alternatives.html#c-t-cloud-public">T Cloud Public</a> (Niemcy)</th><td>Cloud Search Service (CSS), opisany jako zgodny z API Elasticsearch, obecnie także z OpenSearch 2.19 i 3.4<a class="cite" href="sources.html#src-t-cloud-public-css" aria-label="Źródło 73">73</a></td><td>Prowadzony przez T-Systems. Platforma została zbudowana z Huawei jako dostawcą sprzętu i oprogramowania, a usługa odpowiada usłudze CSS Huawei Cloud<a class="cite" href="sources.html#src-huawei-open-telekom-cloud-2016" aria-label="Źródło 74">74</a><a class="cite" href="sources.html#src-huawei-css-elasticsearch-opensearch" aria-label="Źródło 75">75</a></td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note mt-2">Nie znaleźliśmy zarządzanego OpenSearch w opublikowanych listach usług <a href="alternatives.html#c-ionos">IONOS</a>, którego usługa logowania używa Loki i Grafana,<a class="cite" href="sources.html#src-ionos-logging-service" aria-label="Źródło 76">76</a> ani <a href="alternatives.html#c-elastx">Elastx</a>.<a class="cite" href="sources.html#src-elastx-services" aria-label="Źródło 77">77</a> Zarządzany OpenSearch pozwala uniknąć hiperskalerów jako operatorów, ale ograniczenia migracji nadal obowiązują (zob. <a href="#exit">Wyjście</a>).</p>
+      <div class="grid grid-2 mt-2">
+        <div class="card">
+          <h3>SIEM</h3>
+          <ul>
+            <li><a href="alternatives.html#c-sekoia-io">Sekoia</a> (Francja): SIEM jako usługa chmurowa, obecnie także wdrażany we własnym zakresie.<a class="cite" href="sources.html#src-sekoia-home" aria-label="Źródło 78">78</a></li>
+            <li><a href="alternatives.html#c-guardsix">guardsix</a> (Dania, dawniej Logpoint, przemianowany w marcu 2026 r.): SIEM, SOAR i wykrywanie w sieci, także lokalnie (on-premises).<a class="cite" href="sources.html#src-guardsix-rename-2026" aria-label="Źródło 79">79</a></li>
+            <li><a href="alternatives.html#c-wazuh">Wazuh</a>: open-source'owy SIEM i XDR, którego indekser jest forkiem OpenSearch.<a class="cite" href="sources.html#src-wazuh-indexer-repo" aria-label="Źródło 80">80</a> Spółka jest zarejestrowana w USA, więc klasyfikujemy ją jako mieszaną.</li>
+          </ul>
+          <p>Więcej w <a href="guide-siem-soc.html">przewodniku po SIEM i SOC</a>.</p>
+        </div>
+        <div class="card">
+          <h3>Wyszukiwarki</h3>
+          <ul>
+            <li>Meilisearch (Francja): Community Edition na licencji MIT; Enterprise Edition na licencji BUSL-1.1 lub licencji komercyjnej.<a class="cite" href="sources.html#src-meilisearch-repo" aria-label="Źródło 81">81</a></li>
+            <li>Vespa (Norwegia): wydzielona z Yahoo w październiku 2023 r., które zachowało udziały; Apache 2.0.<a class="cite" href="sources.html#src-vespa-yahoo-spinout-2023" aria-label="Źródło 82">82</a><a class="cite" href="sources.html#src-vespa-repo" aria-label="Źródło 83">83</a></li>
+            <li>CrateDB (Liechtenstein): rozproszona baza danych SQL oparta na Lucene, Apache 2.0.<a class="cite" href="sources.html#src-cratedb-imprint" aria-label="Źródło 84">84</a><a class="cite" href="sources.html#src-cratedb-repo" aria-label="Źródło 85">85</a></li>
+          </ul>
+          <p>Nadają się do wyszukiwania w aplikacjach, nie do analityki bezpieczeństwa.</p>
+        </div>
+      </div>
+      <div class="callout callout-yellow mt-2">
+        <span class="callout-title">Europejskie pochodzenie to nie europejska własność</span>
+        <p>Graylog został założony w Hamburgu, ale ma obecnie siedzibę główną w Houston w Teksasie, a Graylog Open jest na licencji SSPL.<a class="cite" href="sources.html#src-graylog-about" aria-label="Źródło 86">86</a><a class="cite" href="sources.html#src-graylog-repo" aria-label="Źródło 87">87</a> Quickwit, wyszukiwarka logów założona w Paryżu, został kupiony przez Datadog (USA) w styczniu 2025 r.<a class="cite" href="sources.html#src-quickwit-datadog-2025" aria-label="Źródło 88">88</a> <a href="alternatives.html#c-grafana-labs">Grafana Labs</a>, twórca Loki, zaczynała jako szwedzki projekt, ale ma siedzibę główną w Nowym Jorku; klasyfikujemy ją jako mieszaną.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="questions" aria-labelledby="questions-title">
+    <div class="container narrow">
+      <div class="section-head">
+        <h2 id="questions-title">Pytania do zadania</h2>
+        <p class="lead">Do przetargu lub kwestionariusza dostawcy dotyczącego Elastic lub partnera, który go odsprzedaje, obok <a href="procurement.html#checklist">listy kontrolnej zamówień</a>.</p>
+      </div>
+      <ul class="check-list">
+        <li><strong>Podmiot zawierający umowę:</strong> która spółka Elastic podpisuje formularz zamówienia i jakie prawo oraz sądy mają zastosowanie?</li>
+        <li><strong>Wdrożenie:</strong> Elastic Cloud (u którego dostawcy i w którym regionie), czy wdrożenie we własnym zakresie na infrastrukturze kontrolowanej przez Państwa lub europejskiego dostawcę?</li>
+        <li><strong>Dostęp wsparcia:</strong> które podmioty Elastic i które kraje mogą mieć dostęp do środowiska lub plików przesyłanych do wsparcia? Czy wsparcie można ograniczyć do pracowników w UE i czy dostęp jest rejestrowany i zatwierdzany przez Państwa?</li>
+        <li><strong>Żądania organów władzy:</strong> czy Elastic powiadomi Państwa, zakwestionuje zbyt szerokie żądania i poda, ile żądań otrzymał?</li>
+        <li><strong>Podprzetwarzający:</strong> jak są Państwo informowani o zmianach i czy mogą Państwo wnieść sprzeciw?</li>
+        <li><strong>Certyfikaty:</strong> które certyfikaty obejmują konkretną usługę i region, które Państwo kupują, i czy Elastic posiada wymagany przez Państwa schemat krajowy?</li>
+        <li><strong>Poziom licencji:</strong> które z potrzebnych Państwu funkcji (jednokrotne logowanie, rejestrowanie audytu, zabezpieczenia na poziomie dokumentów, uczenie maszynowe) są w którym poziomie i co się stanie, gdy licencja wygaśnie?</li>
+        <li><strong>Telemetria:</strong> jakie połączenia wychodzące pozostają w Państwa konfiguracji i czy zostały wyłączone lub zastąpione mirrorami?</li>
+        <li><strong>Wyjście:</strong> jak wyeksportować dane, dashboardy i reguły detekcji, w jakich formatach, za jaką cenę i jak długo by to trwało? Czy istnieje przetestowany <a href="cloud-exit-plan.html">plan wyjścia</a>?</li>
+        <li><strong>Zmiana kontroli:</strong> czy zostaną Państwo poinformowani, jeśli Elastic lub Państwa odsprzedawca zmieni właściciela?</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="section section-alt" id="limits" aria-labelledby="limits-title">
+    <div class="container narrow">
+      <div class="section-head">
+        <h2 id="limits-title">Co to oznacza, a co nie</h2>
+      </div>
+      <ul>
+        <li><strong>Elastic jest uprawnioną opcją.</strong> Kupują go europejskie podmioty publiczne, na przykład administracja podatkowa w Badenii-Wirtembergii i fińska administracja celna w 2026 roku.<a class="cite" href="sources.html#src-ted-ofd-bw-elasticsearch-2026" aria-label="Źródło 89">89</a><a class="cite" href="sources.html#src-ted-tulli-elastic-2026" aria-label="Źródło 90">90</a> Nic na tej stronie nie sugeruje nadużyć.</li>
+        <li><strong>Wdrożenie we własnym zakresie na europejskiej infrastrukturze usuwa większość pytań o jurysdykcję.</strong> Jeśli samodzielnie obsługują Państwo Elastic, wyłączą telemetrię i będą kontrolować dostęp wsparcia, dane nie przechodzą przez Elastic ani chmurę amerykańską. Pozostają warunki licencji, zależność od płatnych funkcji Elastic i koszt wyjścia.</li>
+        <li><strong>Elastic Cloud to usługa na amerykańskich hiperskalerach, często na podstawie europejskiej umowy.</strong> Należy ją oceniać jak inne usługi chmurowe działające na AWS, Google Cloud lub Azure; zob. <a href="sovereignty.html">ocena suwerenności</a>.</li>
+        <li><strong>Dlaczego „mieszana”.</strong> Elastic jest firmą holenderską o europejskich korzeniach, ale nie ma siedziby głównej w Europie ani nigdzie indziej, większość jego przychodów i najwięksi znani inwestorzy są w USA, jego adres korespondencyjny jest w San Francisco, a usługa chmurowa działa wyłącznie u dostawców amerykańskich. Nasz <a href="alternatives.html#c-elastic">profil Elastic</a> stosuje klasyfikację własność mieszana / międzynarodowa; zob. <a href="about.html">metodykę</a>.</li>
+        <li><strong>Sytuacja się zmienia.</strong> Akcjonariat, certyfikacja DPF i warunki licencji mogą się zmienić. Należy je sprawdzać przy każdym odnowieniu.</li>
+      </ul>
+      <p>Inne opcje monitorowania bezpieczeństwa opisuje <a href="guide-siem-soc.html">przewodnik po SIEM i SOC</a>.</p>
+    </div>
+  </section>
+</main>
+
+<!-- BEGIN:footer -->
+<div class="page-meta"><div class="container"><p>Ostatnia aktualizacja: <time datetime="2026-12-16">16 grudnia 2026</time><span aria-hidden="true"> · </span><a href="updates.html">Co nowego</a></p></div></div>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <p class="footer-brand"><svg viewBox="0 0 40 40" width="34" height="34" aria-hidden="true" focusable="false"><rect width="40" height="40" rx="9" fill="#003399"/><circle cx="32.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="32.50" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="30.83" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="26.25" r="1.9" fill="#FFCC00"/><circle cx="7.50" cy="20.00" r="1.9" fill="#FFCC00"/><circle cx="9.17" cy="13.75" r="1.9" fill="#FFCC00"/><circle cx="13.75" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="20.00" cy="7.50" r="1.9" fill="#FFCC00"/><circle cx="26.25" cy="9.17" r="1.9" fill="#FFCC00"/><circle cx="30.83" cy="13.75" r="1.9" fill="#FFCC00"/><path d="M20 12.5l6 2.4v4.6c0 4-2.6 6.9-6 8-3.4-1.1-6-4-6-8v-4.6z" fill="none" stroke="#fff" stroke-width="1.8" stroke-linejoin="round"/></svg>EU Tech Compass</p>
+        <p>Niezależny serwis informacyjny o zakupach europejskich rozwiązań IT i cyberbezpieczeństwa oraz o suwerenności cyfrowej, finansowany z reklam i darowizn.</p>
+        <p>Serwis nie jest powiązany z instytucjami Unii Europejskiej ani z żadną z wymienionych firm.</p>
+      </div>
+      <div>
+        <h2>Poznaj</h2>
+        <ul>
+          <li><a href="why-europe.html">Dlaczego Europa</a></li>
+          <li><a href="cybersecurity.html">Cyberbezpieczeństwo</a></li>
+          <li><a href="cybersecurity.html#critical-infrastructure">OT i infrastruktura krytyczna</a></li>
+          <li><a href="alternatives.html">Europejskie alternatywy</a></li>
+          <li><a href="cloud-sovereignty-framework.html">Unijne ramy suwerenności chmury</a></li>
+          <li><a href="netherlands-public-sector.html">Dla niderlandzkich podmiotów publicznych</a></li>
+          <li><a href="deep-dives.html">Analizy</a></li>
+          <li><a href="european-electronics-manufacturing.html">Jak europejski jest Twój sprzęt?</a></li>
+          <li><a href="elastic-sovereignty.html">Na ile europejski jest Elastic?</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Narzędzia</h2>
+        <ul>
+          <li><a href="procurement.html#checklist">Lista kontrolna zakupów</a></li>
+          <li><a href="sovereignty.html">Ocena suwerenności</a></li>
+          <li><a href="cloud-exit-plan.html">Plan wyjścia z chmury</a></li>
+          <li><a href="firewall-example.html">Przykład praktyczny: dokąd trafia Twój budżet na bezpieczeństwo</a></li>
+          <li><a href="why-europe.html#myths">Częste argumenty</a></li>
+          <li><a href="procurement.html#regulation">Polityka i regulacje</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Ten serwis</h2>
+        <ul>
+          <li><a href="about.html">O projekcie i metodologia</a></li>
+          <li><a href="sources.html">Źródła</a></li>
+          <li><a href="updates.html">Co nowego</a></li>
+          <li><a href="feed.xml" type="application/rss+xml">Kanał RSS</a></li>
+          <li><a href="about.html#corrections">Zgłoś poprawkę</a></li>
+          <li><a href="about.html#privacy">Prywatność i pliki cookie</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>Tekst na licencji CC BY 4.0 · Kod na licencji MIT</p>
+      <p>Wyłącznie informacja — nie stanowi porady prawnej ani porady w zakresie zamówień.</p>
+      <p>Tłumaczenie z języka angielskiego. W razie wątpliwości rozstrzygająca jest wersja angielska.</p>
+    </div>
+    <p class="footer-support"><a class="kofi-link" href="https://ko-fi.com/proadmin007"><span aria-hidden="true">☕</span> Wesprzyj ten serwis na Ko-fi</a></p>
+    <p class="footer-badge"><a href="https://www.simpleanalytics.com?utm_source=eu-techcompass.eu&amp;utm_content=badge" referrerpolicy="origin" target="_blank"><svg width="168" height="40" viewBox="0 0 210 50" role="img"><title>Simple Analytics: 100% privacy friendly</title><rect x=".5" y=".5" width="209" height="49" rx="8" fill="none" stroke="#3a4a78" stroke-width="1"/><path fill="#ffcc00" d="M11 27h5v14h-5zm12-9h5v23h-5zm12-8h5v31h-5z"/><path fill="#c3cbe0" transform="scale(.1)" d="M529 186v-75h-2l-14 28h-13l19-37h23v84zm60 1c-22-1-32-11-32-33-1-25-1-55 32-54 34 1 33 28 32 54 0 22-10 32-32 33m0-11c13-1 19-8 19-22 1-16 5-42-19-43-23 0-20 28-19 43 0 14 6 21 19 22m77 11c-21-1-31-11-32-33 0-25-1-55 32-54 34 1 33 28 32 54 0 22-10 32-32 33m0-11c13-1 20-8 20-22 0-16 4-42-20-43-23 0-19 28-19 43 0 14 6 21 19 22m56 11-8-6 66-81 8 6zm52 0c-26-2-26-38 0-38 25 0 26 36 0 38m0-8c13-3 12-21 0-21-13 0-13 18 0 21m-46-41c-27-2-26-37 0-38 25 0 26 36 0 38m0-8c12-1 13-21 0-21s-13 19 0 21m108 56v-84c7 0 32-3 44 1 20 8 22 38 3 47-10 5-24 3-34 3v33zm13-44c4 0 18 1 25-1 11-4 12-21 2-26-7-3-22-2-27-2zm59 44v-84c7 0 34-3 46 1 21 7 21 33 3 42v2c17 2 10 30 10 39h-13c0-39 6-33-33-33v33zm13-45c4 0 20 1 27-1 12-4 12-22 1-26-8-2-24-1-28-1zm63 45v-84h13v84zm48 0-24-84h14l20 76h2l20-76h14l-24 84zm45 0 24-84h23l24 84h-14l-5-20h-33l-6 20zm22-32h27l-13-44h-2zm90 33c-20-1-33-13-33-34-1-22-2-48 26-52 7-2 14-1 21 1 12 5 18 17 18 30h-13c0-23-31-29-38-8-3 9-1 23-1 30 0 28 39 30 39 0h13c0 22-11 32-32 33m66-1c0-51 5-22-29-84h14l20 38h2l20-38h15c-34 62-29 33-29 84zm81 0v-84h52v11h-39v25h36v11h-35v37zm65 0v-84c7 0 33-3 46 1 21 7 20 33 3 42v2c17 2 10 30 10 39h-13c0-39 6-33-33-33v33zm13-45c4 0 20 1 27-1 11-4 11-22 0-26-7-2-24-1-27-1zm63 45v-84h13v84zm30 0v-84h53v11h-40v25h37v11h-37v25h41v12zm67 0v-84h25l23 75h2v-75h13v84h-25l-23-76h-2v76zm77 0v-12h11v-61h-11v-11c32 0 68-7 69 34 1 55-19 50-69 50m25-12c31 0 31-9 30-39 0-21-13-21-30-21zm58 12v-84h13v72h41v12zm73 0c0-51 5-22-29-84h14l21 38h1l21-38h14c-34 62-29 33-29 84zM551 398c-33-1-51-16-51-50h20c0 7 0 15 5 21 13 18 54 16 55-10 1-33-93-12-76-72 11-37 75-36 90-3 3 8 3 16 3 25h-20c0-6 0-12-2-18-9-20-55-18-51 9 3 24 59 15 73 43 3 7 4 14 3 21-3 25-27 34-49 34m72-2v-94h19v94zm9-107c-18-1-17-26 0-26 18 0 19 25 0 26m39 107v-94h20v11h3c12-19 40-16 50 3h4c10-18 38-22 52-4s6 80 6 84h-19v-61c-1-11-8-18-18-18-14 0-20 11-20 23v56h-20v-61c0-11-7-18-18-18-13 0-20 11-20 23v56zm163 38V302h20v14h3c7-12 18-17 31-17 54 1 60 88 10 99-16 3-31-2-41-15h-3v51zm49-53c42-3 38-65 0-64-38 0-41 61 0 64m73 15V263h20v133zm92 2c-21-1-39-10-45-30-21-67 66-95 86-40 3 8 3 17 3 26h-72c4 31 39 38 54 11l16 8c-10 17-23 25-42 26Zm-27-59h52c-6-31-46-30-52 0m131 57 38-133h36l38 133h-21l-9-32h-52l-9 32zm35-51h42l-20-70h-3zm95 51v-94h20v14h3c6-11 17-15 29-16 50 0 37 67 37 96h-20v-55c0-14-8-24-22-24-38 0-27 59-27 79zm146 2c-41-1-45-46-18-55 16-5 32-3 48-3 0-5 0-9-2-14-7-17-35-13-41 7l-18-6c3-8 6-15 13-20 16-12 45-11 59 4 15 17 1 65 11 68 3 1 7 0 10 0v17c-10 0-30 3-30-14h-2c-8 12-16 15-30 16m3-16c17-1 27-10 27-27-7 0-28-2-38 2-16 8-5 24 11 25m78 14V263h20v133zm60 38v-17h52c10 0 5-22 5-35h-3c-7 11-16 15-29 16-50 0-37-68-37-96h19v55c0 14 9 24 23 24 38-1 27-59 27-79h20v113c0 11-8 19-19 19zm141-38c-11-1-19-7-19-19v-58h-26v-17h26v-31h20v31h28v17h-28v55c0 10 22 5 25 5v17zm52 0v-94h19v94zm10-107c-19-1-17-27 0-26 18 1 18 25 0 26m82 109c-20-1-39-9-46-30-22-68 74-98 92-32l-19 4c-9-37-57-27-56 10 2 36 48 44 56 8l19 5c-8 24-20 34-46 35m107 0c-23-1-38-8-44-32l18-4c2 4 3 9 6 12 8 10 40 14 40-4-1-22-68-6-59-49 6-28 51-27 67-9 5 5 5 7 8 14l-19 5c-6-23-41-19-37-2 4 19 60 4 59 40 0 9-3 16-10 22-9 6-19 7-29 7"/></svg></a></p>
+  </div>
+</footer>
+<!-- END:footer -->
+</body>
+</html>

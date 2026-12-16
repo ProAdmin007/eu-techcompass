@@ -12,7 +12,7 @@ Key facts:
   - Mixed / international ownership: 16
   - European headquartered (non-EU): 9
   - European open-source project: 8
-- Every factual claim cites a source; 194 sources are listed with publication and access dates.
+- Every factual claim cites a source; 280 sources are listed with publication and access dates.
 - Inclusion is not an endorsement. Always verify current ownership with the supplier.
 - Editorial independence: funded by advertising and donations; no paid listings; vendors cannot sponsor the site; advertising has no influence on content, inclusion or order.
 - When citing, please link to the page used, for example https://eu-techcompass.eu/alternatives.html.
@@ -706,7 +706,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: No; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: SIEM platforms; SOAR; Network detection and response (NDR); SAP security monitoring
 - Website: https://guardsix.com
-- Verified against: https://www.mynewsdesk.com/guardsix/pressreleases/logpoint-becomes-guardsix-as-europe-reassesses-sovereign-security-operations-3436974; https://summaequity.com/investments/guardsix/; https://www.unquote.com/uk/official-record/3028790/summa-equity-buys-majority-stake-in-cybersecurity-specialist-logpoint
+- Verified against: Logpoint becomes guardsix as Europe reassesses sovereign security operations (https://www.mynewsdesk.com/guardsix/pressreleases/logpoint-becomes-guardsix-as-europe-reassesses-sovereign-security-operations-3436974); https://summaequity.com/investments/guardsix/; https://www.unquote.com/uk/official-record/3028790/summa-equity-buys-majority-stake-in-cybersecurity-specialist-logpoint
 - Last verified: 2026-12-06
 
 ### HarfangLab
@@ -2204,7 +2204,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Secusmart (Germany, 2014): German secure-phone encryption specialist used for German government communications; acquisition by BlackBerry (Canada) announced July 2014 and completed 19 December 2014 after German regulatory approval. It remains part of BlackBerry's secure communications business. New owner country: Canada. Source: https://www.securityweek.com/blackberry-completes-acquisition-german-anti-eavesdropping-firm
 - Skype (Luxembourg / Estonia, 2011): Luxembourg-based Skype Global (software developed largely in Estonia) acquired by Microsoft (United States) for USD 8.5 billion; completed 13 October 2011. New owner country: United States. Source: https://news.microsoft.com/2011/10/13/microsoft-officially-welcomes-skype
 
-## Sources (194)
+## Sources (280)
 
 Source page: https://eu-techcompass.eu/sources.html
 
@@ -2402,3 +2402,89 @@ Source page: https://eu-techcompass.eu/sources.html
 - Ergänzende Vertragsbedingungen für Cloudleistungen – EVB-IT Cloud-AGB, Version 1.0. IT-Planungsrat (IT Planning Council), Germany. Published 2022, accessed 2026-12-13. https://www.it-planungsrat.de/fileadmin/beschluesse/2022/Beschluss2022-01_AGB.pdf
 - Einkauf von Open-Source-Software – Übersicht der angepassten EVB-IT Vertragsmuster (Beschluss 2025/48). IT-Planungsrat (IT Planning Council), Germany. Published 2025-09-09, accessed 2026-12-13. https://www.it-planungsrat.de/fileadmin/beschluesse/2025/Beschluss_2025_48_EVB-IT_%C3%9Cbersicht_Anpassungen.pdf
 - Regolamento per le infrastrutture digitali e per i servizi cloud per la pubblica amministrazione. Agenzia per la Cybersicurezza Nazionale (ACN), Italy. Published 2024-06-27, accessed 2026-12-13. https://www.acn.gov.it/portale/documents/d/guest/regolamentocloud
+- Elastic N.V. Annual Report on Form 10-K for the fiscal year ended 30 April 2026. Elastic N.V. (filed with the US Securities and Exchange Commission). Published 2026-06-08, accessed 2026-12-16. https://www.sec.gov/Archives/edgar/data/1707753/000170775326000018/estc-20260430.htm
+- Exhibit 21.1 to Elastic N.V. Form 10-K FY2026: subsidiaries of the registrant. Elastic N.V. (filed with the US Securities and Exchange Commission). Published 2026-06-08, accessed 2026-12-16. https://www.sec.gov/Archives/edgar/data/1707753/000170775326000018/a26q4ex211.htm
+- Elastic N.V. Quarterly Report on Form 10-Q for the quarter ended 31 October 2026. Elastic N.V. (filed with the US Securities and Exchange Commission). Published 2026-11-20, accessed 2026-12-16. https://www.sec.gov/Archives/edgar/data/1707753/000170775326000070/estc-20261031.htm
+- Elastic N.V. definitive proxy statement (Schedule 14A) for the 2026 annual general meeting. Elastic N.V. (filed with the US Securities and Exchange Commission). Published 2026-08-28, accessed 2026-12-16. https://www.sec.gov/Archives/edgar/data/1707753/000170775326000055/estc-20260828.htm
+- Elastic N.V. Dutch statutory board report and annual accounts, fiscal year 2026. Elastic N.V.. Published 2026, accessed 2026-12-16. https://s206.q4cdn.com/471820867/files/doc_events/2026/Oct/15/Elastic-N-V-Dutch-Board-Report-2026.pdf
+- Elastic N.V. Form 8-K: results of the 2026 annual general meeting. Elastic N.V. (filed with the US Securities and Exchange Commission). Published 2026-10-15, accessed 2026-12-16. https://www.sec.gov/Archives/edgar/data/1707753/000170775326000061/estc-20261015.htm
+- Schedule 13G: T. Rowe Price Associates, Inc. in Elastic N.V.. T. Rowe Price Associates, Inc. (filed with the US Securities and Exchange Commission). Published 2026-11-16, accessed 2026-12-16. https://www.sec.gov/Archives/edgar/data/1707753/000008025526000709/0000080255-26-000709-index.htm
+- Schedule 13G/A: Shay Banon in Elastic N.V.. Shay Banon (filed with the US Securities and Exchange Commission). Published 2026-11-13, accessed 2026-12-16. https://www.sec.gov/Archives/edgar/data/1707753/000112329226001525/0001123292-26-001525-index.htm
+- Schedule 13G/A: Steven Schuurman and CMXI B.V. in Elastic N.V.. Steven Schuurman and CMXI B.V. (filed with the US Securities and Exchange Commission). Published 2026-11-13, accessed 2026-12-16. https://www.sec.gov/Archives/edgar/data/1707753/000112329226001524/0001123292-26-001524-index.htm
+- Schedule 13D/A: Pictet Asset Management SA in Elastic N.V.. Pictet Asset Management SA (filed with the US Securities and Exchange Commission). Published 2026-10-27, accessed 2026-12-16. https://www.sec.gov/Archives/edgar/data/1707753/000136157026000023/0001361570-26-000023-index.htm
+- Elastic N.V. IPO prospectus (Form 424B4). Elastic N.V. (filed with the US Securities and Exchange Commission). Published 2018-10-05, accessed 2026-12-16. https://www.sec.gov/Archives/edgar/data/1707753/000119312518294675/d588632d424b4.htm
+- Elastic Cloud Service Subscription Agreement (Global), effective 5 March 2026. Elastic. Published 2026-03-05, accessed 2026-12-16. https://www.elastic.co/pdf/elastic-cloud-subscription-agreement-global-v03052026-1.pdf
+- Elastic Customer Data Processing Addendum (v100623.0). Elastic. Published None, accessed 2026-12-16. https://www.elastic.co/pdf/v100623-0-elastic-customer-dpa.pdf
+- Registration Numbers for UK Addendum. Elastic. Published None, accessed 2026-12-16. https://www.elastic.co/agreements/registration-numbers
+- Elastic internal sub-processors. Elastic. Published None, accessed 2026-12-16. https://www.elastic.co/agreements/internal_subprocessors
+- Elastic external sub-processors. Elastic. Published None, accessed 2026-12-16. https://www.elastic.co/agreements/external_subprocessors
+- Elastic Transfer Impact Assessment USA (last revision October 2025). Elastic. Published 2025, accessed 2026-12-16. https://www.elastic.co/pdf/elastic-transfer-impact-assessment-usa.pdf
+- Elastic's Principles for Public Authority Requests for Customer Information. Elastic. Published 2025, accessed 2026-12-16. https://www.elastic.co/pdf/elastic-principles-for-public-authority-requests-for-customer-information.pdf
+- Data Privacy Framework List: Elasticsearch, Inc.. US Department of Commerce, International Trade Administration. Published None, accessed 2026-12-16. https://www.dataprivacyframework.gov/list
+- Upcoming licensing changes to Elasticsearch and Kibana. Elastic. Published 2021-01-14, accessed 2026-12-16. https://www.elastic.co/blog/licensing-change
+- Elasticsearch is Open Source. Again!. Elastic (Shay Banon). Published 2024-08-29, accessed 2026-12-16. https://www.elastic.co/blog/elasticsearch-is-open-source-again
+- Licensing FAQ. Elastic. Published None, accessed 2026-12-16. https://www.elastic.co/pricing/faq/licensing
+- Elastic License 2.0 (ELv2). Elastic. Published None, accessed 2026-12-16. https://www.elastic.co/licensing/elastic-license
+- Elastic License 2.0 FAQ. Elastic. Published None, accessed 2026-12-16. https://www.elastic.co/licensing/elastic-license/faq
+- Elasticsearch repository LICENSE.txt. Elastic (GitHub). Published None, accessed 2026-12-16. https://raw.githubusercontent.com/elastic/elasticsearch/main/LICENSE.txt
+- Elastic self-managed pricing. Elastic. Published None, accessed 2026-12-16. https://www.elastic.co/pricing/self-managed
+- Elastic Stack subscriptions. Elastic. Published None, accessed 2026-12-16. https://www.elastic.co/subscriptions
+- Stepping up for a truly open source Elasticsearch. Amazon Web Services (Open Source Blog). Published 2021-01-21, accessed 2026-12-16. https://aws.amazon.com/blogs/opensource/stepping-up-for-a-truly-open-source-elasticsearch/
+- Introducing OpenSearch. Amazon Web Services (Open Source Blog). Published 2021-04-12, accessed 2026-12-16. https://aws.amazon.com/blogs/opensource/introducing-opensearch/
+- OpenSearch FAQ. OpenSearch Project. Published None, accessed 2026-12-16. https://opensearch.org/faq/
+- Linux Foundation Announces OpenSearch Software Foundation to Foster Open Collaboration in Search and Analytics. The Linux Foundation. Published 2024-09-16, accessed 2026-12-16. https://www.linuxfoundation.org/press/linux-foundation-announces-opensearch-software-foundation-to-foster-open-collaboration-in-search-and-analytics
+- OpenSearch Software Foundation. OpenSearch Software Foundation. Published 2026-09-24, accessed 2026-12-16. https://opensearch.org/foundation/
+- Deploy: deployment options. Elastic (documentation). Published None, accessed 2026-12-16. https://www.elastic.co/docs/deploy-manage/deploy
+- Air gapped install (self-managed). Elastic (documentation). Published None, accessed 2026-12-16. https://www.elastic.co/docs/deploy-manage/deploy/self-managed/air-gapped-install
+- Manage your license in ECK. Elastic (documentation). Published None, accessed 2026-12-16. https://www.elastic.co/docs/deploy-manage/license/manage-your-license-in-eck
+- Elastic Cloud Hosted regions, templates and instances. Elastic (documentation). Published None, accessed 2026-12-16. https://www.elastic.co/docs/reference/cloud/cloud-hosted/ec-regions-templates-instances
+- Elastic Cloud Serverless regions. Elastic (documentation). Published None, accessed 2026-12-16. https://www.elastic.co/docs/deploy-manage/deploy/elastic-cloud/regions
+- Elastic Trust Center. Elastic. Published None, accessed 2026-12-16. https://www.elastic.co/trust
+- FedRAMP Marketplace: Elastic Cloud Hosted - High. FedRAMP (US General Services Administration). Published 2026-03-23, accessed 2026-12-16. https://www.fedramp.gov/marketplace/products/FR2523939103/
+- Elastic Collaborates with Google Cloud to Bring its Embedded Security Layer to Google Distributed Cloud Air-Gapped Environments. Elastic N.V. (press release). Published 2026-04-23, accessed 2026-12-16. https://ir.elastic.co/News--Events/news/news-details/2026/Elastic-Collaborates-with-Google-Cloud-to-Bring-its-Embedded-Security-Layer-to-Google-Distributed-Cloud-Air-Gapped-Environments/default.aspx
+- S3NS customer story. Elastic. Published None, accessed 2026-12-16. https://www.elastic.co/customers/s3ns
+- Elastic and European public sector digital strategies. Elastic (blog). Published 2025-08-28, accessed 2026-12-16. https://www.elastic.co/blog/elastic-european-public-sector-digital-strategies
+- Telemetry settings in Kibana. Elastic (documentation). Published None, accessed 2026-12-16. https://www.elastic.co/docs/reference/kibana/configuration-reference/telemetry-settings
+- Elastic Defend: turn off diagnostic data. Elastic (documentation). Published None, accessed 2026-12-16. https://www.elastic.co/guide/en/security/current/endpoint-diagnostic-data.html
+- GeoIP processor. Elastic (documentation). Published None, accessed 2026-12-16. https://www.elastic.co/docs/reference/enrich-processor/geoip-processor
+- General settings in Kibana. Elastic (documentation). Published None, accessed 2026-12-16. https://www.elastic.co/docs/reference/kibana/configuration-reference/general-settings
+- Elastic Product Privacy Statement. Elastic. Published None, accessed 2026-12-16. https://www.elastic.co/legal/product-privacy-statement
+- Manage your license in a self-managed cluster. Elastic (documentation). Published None, accessed 2026-12-16. https://www.elastic.co/docs/deploy-manage/license/manage-your-license-in-self-managed-cluster
+- Snapshot and restore. Elastic (documentation). Published None, accessed 2026-12-16. https://www.elastic.co/docs/deploy-manage/tools/snapshot-and-restore
+- Differences from other Elasticsearch offerings (Serverless). Elastic (documentation). Published None, accessed 2026-12-16. https://www.elastic.co/docs/deploy-manage/deploy/elastic-cloud/differences-from-other-elasticsearch-offerings
+- Reindex indices (including reindex from remote). Elastic (documentation). Published None, accessed 2026-12-16. https://www.elastic.co/docs/reference/elasticsearch/rest-apis/reindex-indices
+- Elastic Cloud Hosted deployment billing dimensions. Elastic (documentation). Published None, accessed 2026-12-16. https://www.elastic.co/docs/deploy-manage/cloud-organization/billing/cloud-hosted-deployment-billing-dimensions
+- Is Migration Assistant right for you?. OpenSearch Project (documentation). Published None, accessed 2026-12-16. https://docs.opensearch.org/latest/migration-assistant/is-migration-assistant-right-for-you/
+- OpenSearch tools and compatibility. OpenSearch Project (documentation). Published None, accessed 2026-12-16. https://docs.opensearch.org/latest/tools/
+- Fleet settings: outputs. Elastic (documentation). Published None, accessed 2026-12-16. https://www.elastic.co/docs/reference/fleet/fleet-settings
+- elastic/detection-rules repository. Elastic (GitHub). Published None, accessed 2026-12-16. https://github.com/elastic/detection-rules
+- Security Analytics. OpenSearch Project (documentation). Published None, accessed 2026-12-16. https://docs.opensearch.org/latest/security-analytics/
+- Aiven for OpenSearch. Aiven. Published None, accessed 2026-12-16. https://aiven.io/opensearch
+- About Aiven. Aiven. Published None, accessed 2026-12-16. https://aiven.io/about
+- Aiven raises $210M to invest in sustainable open source cloud. Aiven. Published 2022-05-11, accessed 2026-12-16. https://aiven.io/press/Aiven-raises-210M-to-invest-in-sustainable-open-source-cloud
+- Managed OpenSearch (Public Cloud). OVHcloud. Published None, accessed 2026-12-16. https://www.ovhcloud.com/en/public-cloud/opensearch/
+- OpenSearch: capabilities and limitations. OVHcloud (documentation). Published None, accessed 2026-12-16. https://docs.ovhcloud.com/de/guides/public-cloud/databases/opensearch-capabilities.md
+- Logs Data Platform. OVHcloud. Published None, accessed 2026-12-16. https://www.ovhcloud.com/en/logs-data-platform/
+- Cloud Essentials for OpenSearch FAQ. Scaleway (documentation, GitHub). Published 2025-12-16, accessed 2026-12-16. https://raw.githubusercontent.com/scaleway/docs-content/main/pages/opensearch/faq.mdx
+- STACKIT OpenSearch. STACKIT. Published None, accessed 2026-12-16. https://stackit.com/en/products/database/stackit-opensearch
+- Introduction to STACKIT LogMe. STACKIT (documentation). Published None, accessed 2026-12-16. https://docs.stackit.cloud/products/logging-and-monitoring/logme/basics/introduction-to-logme/
+- Cloud Search Service (CSS). T-Systems (T Cloud Public). Published None, accessed 2026-12-16. https://www.t-cloud-public.com/en/products-services/core-services/cloud-search-service
+- Cloud Search Service: differences between Elasticsearch and OpenSearch. Huawei Cloud (documentation). Published 2026-05-20, accessed 2026-12-16. https://support.huaweicloud.com/intl/en-us/productdesc-css/css_04_0042.html
+- Deutsche Telekom and Huawei Launch New Open Telekom Cloud. Huawei. Published 2016-03-14, accessed 2026-12-16. https://www.huawei.com/en/news/2016/3/dian-xin-yun
+- Managed OpenSearch. Exoscale. Published None, accessed 2026-12-16. https://www.exoscale.com/dbaas/opensearch/
+- Managed OpenSearch availability. UpCloud (documentation). Published None, accessed 2026-12-16. https://upcloud.com/docs/products/managed-opensearch/availability/
+- IONOS Logging Service overview. IONOS (documentation). Published None, accessed 2026-12-16. https://docs.ionos.com/cloud/observability/logging-service/overview
+- Elastx service overview (llms.txt). Elastx. Published None, accessed 2026-12-16. https://elastx.se/llms.txt
+- Sekoia. Sekoia. Published None, accessed 2026-12-16. https://www.sekoia.com/
+- Logpoint becomes guardsix as Europe reassesses sovereign security operations. guardsix (press release). Published 2026-03-12, accessed 2026-12-16. https://www.mynewsdesk.com/guardsix/pressreleases/logpoint-becomes-guardsix-as-europe-reassesses-sovereign-security-operations-3436974
+- meilisearch/meilisearch repository. Meili (GitHub). Published None, accessed 2026-12-16. https://github.com/meilisearch/meilisearch
+- Yahoo spins out Vespa, its enterprise AI scaling engine, as an independent company. Yahoo. Published 2023-10-04, accessed 2026-12-16. https://www.yahooinc.com/press/yahoo-spins-out-vespa-its-enterprise-ai-scaling-engine-as-an-independent-company
+- vespa-engine/vespa repository. Vespa.ai (GitHub). Published None, accessed 2026-12-16. https://github.com/vespa-engine/vespa
+- CrateDB imprint. Crate.io AG. Published None, accessed 2026-12-16. https://cratedb.com/imprint
+- crate/crate repository. Crate.io (GitHub). Published None, accessed 2026-12-16. https://github.com/crate/crate
+- About Graylog. Graylog. Published None, accessed 2026-12-16. https://graylog.org/about/
+- Graylog2/graylog2-server repository. Graylog (GitHub). Published None, accessed 2026-12-16. https://github.com/graylog2/graylog2-server
+- Quickwit joins Datadog. Quickwit (blog). Published 2025-01-09, accessed 2026-12-16. https://quickwit.io/blog/quickwit-joins-datadog
+- wazuh/wazuh-indexer repository. Wazuh (GitHub). Published None, accessed 2026-12-16. https://github.com/wazuh/wazuh-indexer
+- Contract award notice 305173-2026: SW_KONSENS Elasticsearch Enterprise. Publications Office of the EU (TED), notice by Oberfinanzdirektion Baden-Württemberg. Published 2026-05-05, accessed 2026-12-16. https://ted.europa.eu/en/notice/305173-2026/html
+- Contract award notice 300082-2026: Elastic Enterprise subscriptions. Publications Office of the EU (TED), notice by Finnish Customs (Tulli). Published 2026-04-30, accessed 2026-12-16. https://ted.europa.eu/en/notice/300082-2026/html

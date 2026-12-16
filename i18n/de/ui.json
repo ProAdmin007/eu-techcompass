@@ -13,6 +13,7 @@
     "alternatives.html": "Alternativen",
     "procurement.html": "Beschaffung",
     "sovereignty.html": "Souveränitäts-Check",
+    "deep-dives.html": "Hintergründe",
     "sources.html": "Quellen",
     "about.html": "Über uns"
   },
@@ -46,7 +47,9 @@
     "exitPlan": "Cloud-Ausstiegsplan",
     "sealFramework": "EU Cloud Sovereignty Framework",
     "nlPublic": "Für niederländische öffentliche Stellen",
-    "hardware": "Wie europäisch ist Ihre Hardware?"
+    "hardware": "Wie europäisch ist Ihre Hardware?",
+    "elastic": "Wie europäisch ist Elastic?",
+    "deepDives": "Hintergründe"
   },
   "citeLabel": "Quelle {n}",
   "companies": {
@@ -207,5 +210,14 @@
   },
   "search": {
     "open": "Diese Website durchsuchen"
+  },
+  "deepDives": {
+    "readTime": "{n} Min. Lesezeit",
+    "readMore": "Artikel lesen",
+    "tags": {
+      "company": "Unternehmensprofil",
+      "hardware": "Lieferkette",
+      "money": "Rechenbeispiel"
+    }
   }
 }

@@ -2,6 +2,27 @@
   "_comment": "The 'What's new' page (updates.html). Newest entries are shown first. Each entry: date (YYYY-MM-DD), title and text per language code; English is used where a language is missing. Text may contain links relative to the site root, e.g. <a href=\"alternatives.html\">.",
   "updates": [
     {
+      "date": "2026-12-16",
+      "title": {
+        "en": "How European is Elastic? And a new section for deep dives",
+        "de": "Wie europäisch ist Elastic? Und ein neuer Bereich für Hintergründe",
+        "fr": "Elastic est-il vraiment européen ? Et une nouvelle rubrique Analyses",
+        "es": "¿Qué tan europeo es Elastic? Y una nueva sección de análisis",
+        "it": "Quanto è europeo Elastic? E una nuova sezione di approfondimenti",
+        "pl": "Na ile europejski jest Elastic? Oraz nowa sekcja z analizami",
+        "nl": "Hoe Europees is Elastic? En een nieuwe rubriek Verdieping"
+      },
+      "text": {
+        "en": "A new background article asks <a href=\"elastic-sovereignty.html\">how European Elastic is</a>, the company behind Elasticsearch, Kibana and Elastic Security. It covers the company structure, contracts and jurisdiction, licences and the OpenSearch fork, Elastic Cloud, running it yourself, how to leave, and European alternatives. Longer articles like this are now collected under <a href=\"deep-dives.html\">Deep dives</a> in the main menu. The <a href=\"guide-siem-soc.html\">SIEM and SOC guide</a> links to the new article.",
+        "de": "Ein neuer Hintergrundartikel fragt, <a href=\"elastic-sovereignty.html\">wie europäisch Elastic ist</a>, das Unternehmen hinter Elasticsearch, Kibana und Elastic Security. Er behandelt die Unternehmensstruktur, Verträge und Gerichtsstand, Lizenzen und den OpenSearch-Fork, Elastic Cloud, den Eigenbetrieb, den Ausstieg und europäische Alternativen. Ausführliche Artikel wie dieser sind jetzt im Hauptmenü unter <a href=\"deep-dives.html\">Hintergründe</a> gesammelt. Der <a href=\"guide-siem-soc.html\">Leitfaden zu SIEM und SOC</a> verweist auf den neuen Artikel.",
+        "fr": "Un nouvel article de contexte examine <a href=\"elastic-sovereignty.html\">dans quelle mesure Elastic est européen</a>, l’entreprise derrière Elasticsearch, Kibana et Elastic Security. Il traite de la structure de l’entreprise, des contrats et de la juridiction, des licences et du fork OpenSearch, d’Elastic Cloud, de l’auto-hébergement, de la sortie et des alternatives européennes. Les articles approfondis de ce type sont désormais regroupés dans la rubrique <a href=\"deep-dives.html\">Analyses</a> du menu principal. Le <a href=\"guide-siem-soc.html\">guide SIEM et SOC</a> renvoie au nouvel article.",
+        "es": "Un nuevo artículo de contexto analiza <a href=\"elastic-sovereignty.html\">hasta qué punto es europeo Elastic</a>, la empresa detrás de Elasticsearch, Kibana y Elastic Security. Trata la estructura de la empresa, los contratos y la jurisdicción, las licencias y la bifurcación OpenSearch, Elastic Cloud, el despliegue propio, cómo salir y las alternativas europeas. Los artículos extensos como este se reúnen ahora en <a href=\"deep-dives.html\">Análisis</a>, en el menú principal. La <a href=\"guide-siem-soc.html\">guía de SIEM y SOC</a> enlaza con el nuevo artículo.",
+        "it": "Un nuovo articolo di contesto esamina <a href=\"elastic-sovereignty.html\">quanto è europeo Elastic</a>, l’azienda dietro Elasticsearch, Kibana ed Elastic Security. Tratta la struttura societaria, i contratti e la giurisdizione, le licenze e il fork OpenSearch, Elastic Cloud, la gestione in proprio, l’uscita e le alternative europee. Gli articoli di approfondimento come questo sono ora raccolti in <a href=\"deep-dives.html\">Approfondimenti</a> nel menu principale. La <a href=\"guide-siem-soc.html\">guida a SIEM e SOC</a> rimanda al nuovo articolo.",
+        "pl": "Nowy artykuł tła sprawdza, <a href=\"elastic-sovereignty.html\">na ile europejski jest Elastic</a>, firma stojąca za Elasticsearch, Kibana i Elastic Security. Omawia strukturę firmy, umowy i jurysdykcję, licencje i fork OpenSearch, Elastic Cloud, samodzielne utrzymanie, wyjście oraz europejskie alternatywy. Obszerne artykuły tego rodzaju są teraz zebrane w menu głównym w sekcji <a href=\"deep-dives.html\">Analizy</a>. <a href=\"guide-siem-soc.html\">Poradnik SIEM i SOC</a> odsyła do nowego artykułu.",
+        "nl": "Een nieuw achtergrondartikel onderzoekt <a href=\"elastic-sovereignty.html\">hoe Europees Elastic is</a>, het bedrijf achter Elasticsearch, Kibana en Elastic Security. Het behandelt de bedrijfsstructuur, contracten en rechtsmacht, licenties en de OpenSearch-fork, Elastic Cloud, zelf beheren, vertrekken en Europese alternatieven. Uitgebreide artikelen zoals dit staan nu in het hoofdmenu onder <a href=\"deep-dives.html\">Verdieping</a>. De <a href=\"guide-siem-soc.html\">gids over SIEM en SOC</a> verwijst naar het nieuwe artikel."
+      }
+    },
+    {
       "date": "2026-12-13",
       "title": {
         "en": "More official guidance: DORA exit rules, Dutch tools and other EU countries",

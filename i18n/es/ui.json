@@ -13,6 +13,7 @@
     "alternatives.html": "Alternativas",
     "procurement.html": "Contratación",
     "sovereignty.html": "Test de soberanía",
+    "deep-dives.html": "Análisis",
     "sources.html": "Fuentes",
     "about.html": "Acerca de"
   },
@@ -46,7 +47,9 @@
     "exitPlan": "Plan de salida de la nube",
     "sealFramework": "Marco de Soberanía de la Nube de la UE",
     "nlPublic": "Para organismos públicos neerlandeses",
-    "hardware": "¿Qué tan europeo es su hardware?"
+    "hardware": "¿Qué tan europeo es su hardware?",
+    "elastic": "¿Qué tan europeo es Elastic?",
+    "deepDives": "Análisis"
   },
   "citeLabel": "Fuente {n}",
   "companies": {
@@ -207,5 +210,14 @@
   },
   "search": {
     "open": "Buscar en este sitio web"
+  },
+  "deepDives": {
+    "readTime": "{n} min de lectura",
+    "readMore": "Leer el artículo",
+    "tags": {
+      "company": "Perfil de empresa",
+      "hardware": "Cadena de suministro",
+      "money": "Ejemplo práctico"
+    }
   }
 }

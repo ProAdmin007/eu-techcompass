@@ -7,6 +7,13 @@
   <description>Un recurso informativo independiente sobre la contratación europea de TI y ciberseguridad y sobre la soberanía digital, financiado mediante publicidad y donaciones.</description>
   <language>es</language>
   <item>
+    <title>¿Qué tan europeo es Elastic? Y una nueva sección de análisis</title>
+    <link>https://eu-techcompass.eu/es/updates.html#u-2026-12-16</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#es-u-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Un nuevo artículo de contexto analiza &lt;a href=&quot;https://eu-techcompass.eu/es/elastic-sovereignty.html&quot;&gt;hasta qué punto es europeo Elastic&lt;/a&gt;, la empresa detrás de Elasticsearch, Kibana y Elastic Security. Trata la estructura de la empresa, los contratos y la jurisdicción, las licencias y la bifurcación OpenSearch, Elastic Cloud, el despliegue propio, cómo salir y las alternativas europeas. Los artículos extensos como este se reúnen ahora en &lt;a href=&quot;https://eu-techcompass.eu/es/deep-dives.html&quot;&gt;Análisis&lt;/a&gt;, en el menú principal. La &lt;a href=&quot;https://eu-techcompass.eu/es/guide-siem-soc.html&quot;&gt;guía de SIEM y SOC&lt;/a&gt; enlaza con el nuevo artículo.</description>
+  </item>
+  <item>
     <title>Más orientaciones oficiales: normas de salida de DORA, herramientas neerlandesas y otros países de la UE</title>
     <link>https://eu-techcompass.eu/es/updates.html#u-2026-12-13</link>
     <guid isPermaLink="false">https://eu-techcompass.eu/#es-u-2026-12-13</guid>

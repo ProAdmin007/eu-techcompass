@@ -1,0 +1,8 @@
+{
+  "_comment": "Long background articles shown as tiles on deep-dives.html, newest first. tag is a key of deepDives.tags in i18n/<lang>/ui.json; title and description come from i18n/seo.json.",
+  "deepDives": [
+    {"file": "elastic-sovereignty.html", "date": "2026-12-16", "tag": "company"},
+    {"file": "european-electronics-manufacturing.html", "date": "2026-12-11", "tag": "hardware"},
+    {"file": "firewall-example.html", "date": "2026-11-13", "tag": "money"}
+  ]
+}

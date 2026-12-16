@@ -1,7 +1,7 @@
 {
  "about.html": {
-  "hash": "e27e0b608372f456",
-  "date": "2026-12-13"
+  "hash": "561fdb210ef1e1fe",
+  "date": "2026-12-16"
  },
  "alternatives.html": {
   "hash": "707a868c2cf8cdf7",
@@ -20,8 +20,8 @@
   "date": "2026-11-12"
  },
  "de/about.html": {
-  "hash": "95c08f7a1742e671",
-  "date": "2026-12-13"
+  "hash": "0b564bb1fd45dce4",
+  "date": "2026-12-16"
  },
  "de/alternatives.html": {
   "hash": "d4a5ca897e57817d",
@@ -38,6 +38,14 @@
  "de/cybersecurity.html": {
   "hash": "35fa5ddd12d16358",
   "date": "2026-11-12"
+ },
+ "de/deep-dives.html": {
+  "hash": "b93c2cffdcaec712",
+  "date": "2026-12-16"
+ },
+ "de/elastic-sovereignty.html": {
+  "hash": "e3a1b24d8d0c6a4a",
+  "date": "2026-12-16"
  },
  "de/european-electronics-manufacturing.html": {
   "hash": "fce8e67fa5e69c7d",
@@ -96,8 +104,8 @@
   "date": "2026-12-11"
  },
  "de/guide-siem-soc.html": {
-  "hash": "a003b79416313294",
-  "date": "2026-12-11"
+  "hash": "ac5c54cad4bc29b6",
+  "date": "2026-12-16"
  },
  "de/guide-teams-slack.html": {
   "hash": "8773cdf8662c7395",
@@ -128,24 +136,32 @@
   "date": "2026-12-11"
  },
  "de/sources.html": {
-  "hash": "3d70c4d32f18be54",
-  "date": "2026-12-13"
+  "hash": "15a235b34f53c44b",
+  "date": "2026-12-16"
  },
  "de/sovereignty.html": {
   "hash": "80d983f8b2d87133",
   "date": "2026-12-14"
  },
  "de/updates.html": {
-  "hash": "6e12396816bd0094",
-  "date": "2026-12-14"
+  "hash": "8d17a33760923249",
+  "date": "2026-12-16"
  },
  "de/why-europe.html": {
   "hash": "dcf93b22e00da8f1",
   "date": "2026-11-12"
  },
+ "deep-dives.html": {
+  "hash": "f61d9488ba3f16e9",
+  "date": "2026-12-16"
+ },
+ "elastic-sovereignty.html": {
+  "hash": "9fe60af739be22a3",
+  "date": "2026-12-16"
+ },
  "es/about.html": {
-  "hash": "5f35180c5bdf3b11",
-  "date": "2026-12-13"
+  "hash": "9be2a0ec77fadfb2",
+  "date": "2026-12-16"
  },
  "es/alternatives.html": {
   "hash": "f9b222bde402244d",
@@ -162,6 +178,14 @@
  "es/cybersecurity.html": {
   "hash": "3c01862cd1733435",
   "date": "2026-11-12"
+ },
+ "es/deep-dives.html": {
+  "hash": "fd98243ec7914f89",
+  "date": "2026-12-16"
+ },
+ "es/elastic-sovereignty.html": {
+  "hash": "f9f8291bf2829b3d",
+  "date": "2026-12-16"
  },
  "es/european-electronics-manufacturing.html": {
   "hash": "3ffb1d6335d9964a",
@@ -220,8 +244,8 @@
   "date": "2026-12-11"
  },
  "es/guide-siem-soc.html": {
-  "hash": "70219875c3c18ef6",
-  "date": "2026-12-11"
+  "hash": "856b54abcd2cdd16",
+  "date": "2026-12-16"
  },
  "es/guide-teams-slack.html": {
   "hash": "0745e5fe7a47e562",
@@ -252,16 +276,16 @@
   "date": "2026-12-11"
  },
  "es/sources.html": {
-  "hash": "87d995ea68c21697",
-  "date": "2026-12-13"
+  "hash": "a90e8e391f64201b",
+  "date": "2026-12-16"
  },
  "es/sovereignty.html": {
   "hash": "2e38a035ec9a8d07",
   "date": "2026-12-14"
  },
  "es/updates.html": {
-  "hash": "24327686550eb08b",
-  "date": "2026-12-14"
+  "hash": "18453bd833cc8ac2",
+  "date": "2026-12-16"
  },
  "es/why-europe.html": {
   "hash": "20de927838c7d216",
@@ -276,8 +300,8 @@
   "date": "2026-11-13"
  },
  "fr/about.html": {
-  "hash": "6bee0cad28d71112",
-  "date": "2026-12-13"
+  "hash": "c4b83f0fde76cfa5",
+  "date": "2026-12-16"
  },
  "fr/alternatives.html": {
   "hash": "03324fac3eb73684",
@@ -294,6 +318,14 @@
  "fr/cybersecurity.html": {
   "hash": "a95adedf4b66c091",
   "date": "2026-11-19"
+ },
+ "fr/deep-dives.html": {
+  "hash": "8cb4b2bea8978512",
+  "date": "2026-12-16"
+ },
+ "fr/elastic-sovereignty.html": {
+  "hash": "aaa08c5fa2efaae6",
+  "date": "2026-12-16"
  },
  "fr/european-electronics-manufacturing.html": {
   "hash": "40d8d62491d4e3ab",
@@ -352,8 +384,8 @@
   "date": "2026-12-11"
  },
  "fr/guide-siem-soc.html": {
-  "hash": "1dfd67213f482aa7",
-  "date": "2026-12-11"
+  "hash": "a1bf0810a7213cbc",
+  "date": "2026-12-16"
  },
  "fr/guide-teams-slack.html": {
   "hash": "ef497e518ae1a3a5",
@@ -384,16 +416,16 @@
   "date": "2026-12-11"
  },
  "fr/sources.html": {
-  "hash": "061972285a8bdfca",
-  "date": "2026-12-13"
+  "hash": "b05f27cd95b07c98",
+  "date": "2026-12-16"
  },
  "fr/sovereignty.html": {
   "hash": "ea451b2671947bd6",
   "date": "2026-12-14"
  },
  "fr/updates.html": {
-  "hash": "744fdc3ddb50b1e2",
-  "date": "2026-12-14"
+  "hash": "2c53df47fda0140b",
+  "date": "2026-12-16"
  },
  "fr/why-europe.html": {
   "hash": "3913c7f9d117fab7",
@@ -448,8 +480,8 @@
   "date": "2026-12-11"
  },
  "guide-siem-soc.html": {
-  "hash": "5e481f1fe46c3615",
-  "date": "2026-12-11"
+  "hash": "a1c555a9f32efa0a",
+  "date": "2026-12-16"
  },
  "guide-teams-slack.html": {
   "hash": "109d195741a57fc1",
@@ -468,8 +500,8 @@
   "date": "2026-12-11"
  },
  "it/about.html": {
-  "hash": "6f28b6cb8d5f3f4b",
-  "date": "2026-12-13"
+  "hash": "719f60db6d493834",
+  "date": "2026-12-16"
  },
  "it/alternatives.html": {
   "hash": "64b46acd493c24f8",
@@ -486,6 +518,14 @@
  "it/cybersecurity.html": {
   "hash": "ae61040a18b66bd3",
   "date": "2026-11-12"
+ },
+ "it/deep-dives.html": {
+  "hash": "1fd11d1b5b8d410f",
+  "date": "2026-12-16"
+ },
+ "it/elastic-sovereignty.html": {
+  "hash": "82c84e48cfc2d972",
+  "date": "2026-12-16"
  },
  "it/european-electronics-manufacturing.html": {
   "hash": "4d86ec28320dbc9d",
@@ -544,8 +584,8 @@
   "date": "2026-12-11"
  },
  "it/guide-siem-soc.html": {
-  "hash": "311bc0fc4f061099",
-  "date": "2026-12-11"
+  "hash": "845ee21f967d91ef",
+  "date": "2026-12-16"
  },
  "it/guide-teams-slack.html": {
   "hash": "c567b2ff376166b9",
@@ -576,16 +616,16 @@
   "date": "2026-12-11"
  },
  "it/sources.html": {
-  "hash": "1b0963254fc81b9b",
-  "date": "2026-12-13"
+  "hash": "4499a481611ad9fe",
+  "date": "2026-12-16"
  },
  "it/sovereignty.html": {
   "hash": "79de037204073249",
   "date": "2026-12-14"
  },
  "it/updates.html": {
-  "hash": "3b8d7ffa489903a7",
-  "date": "2026-12-14"
+  "hash": "107a4c5dc94e8aa0",
+  "date": "2026-12-16"
  },
  "it/why-europe.html": {
   "hash": "0dcd9e43757c3eb9",
@@ -596,8 +636,8 @@
   "date": "2026-12-13"
  },
  "nl/about.html": {
-  "hash": "c29bae5be24581f2",
-  "date": "2026-12-13"
+  "hash": "67b5218d0b2d8063",
+  "date": "2026-12-16"
  },
  "nl/alternatives.html": {
   "hash": "9bbda0aaab6b66ac",
@@ -614,6 +654,14 @@
  "nl/cybersecurity.html": {
   "hash": "409bbd6a5160394d",
   "date": "2026-11-18"
+ },
+ "nl/deep-dives.html": {
+  "hash": "2daaf84c0e772a1a",
+  "date": "2026-12-16"
+ },
+ "nl/elastic-sovereignty.html": {
+  "hash": "2108e5a95750c9f8",
+  "date": "2026-12-16"
  },
  "nl/european-electronics-manufacturing.html": {
   "hash": "2f3c91eb4fd165ee",
@@ -672,8 +720,8 @@
   "date": "2026-12-11"
  },
  "nl/guide-siem-soc.html": {
-  "hash": "3c703bb35ceba439",
-  "date": "2026-12-11"
+  "hash": "aba1e90c1fa04b1c",
+  "date": "2026-12-16"
  },
  "nl/guide-teams-slack.html": {
   "hash": "ed4b5ef14998cfe7",
@@ -704,24 +752,24 @@
   "date": "2026-12-11"
  },
  "nl/sources.html": {
-  "hash": "86b82b79c12e7fdb",
-  "date": "2026-12-13"
+  "hash": "002a3d5327b7841c",
+  "date": "2026-12-16"
  },
  "nl/sovereignty.html": {
   "hash": "ca0a776dfd56cccf",
   "date": "2026-12-14"
  },
  "nl/updates.html": {
-  "hash": "9f55d0aec715015b",
-  "date": "2026-12-14"
+  "hash": "9d7489c4519c6439",
+  "date": "2026-12-16"
  },
  "nl/why-europe.html": {
   "hash": "b4671aa3ff1e060e",
   "date": "2026-11-18"
  },
  "pl/about.html": {
-  "hash": "47656644c58fbe1a",
-  "date": "2026-12-13"
+  "hash": "d2223f327e6c5c1b",
+  "date": "2026-12-16"
  },
  "pl/alternatives.html": {
   "hash": "378fda357e2a483c",
@@ -738,6 +786,14 @@
  "pl/cybersecurity.html": {
   "hash": "73c6a6393a07a0c9",
   "date": "2026-11-12"
+ },
+ "pl/deep-dives.html": {
+  "hash": "4c1f8f64376c8b68",
+  "date": "2026-12-16"
+ },
+ "pl/elastic-sovereignty.html": {
+  "hash": "2446087f895dfc1e",
+  "date": "2026-12-16"
  },
  "pl/european-electronics-manufacturing.html": {
   "hash": "89a54ab10990868a",
@@ -796,8 +852,8 @@
   "date": "2026-12-11"
  },
  "pl/guide-siem-soc.html": {
-  "hash": "037c301ce24546b0",
-  "date": "2026-12-11"
+  "hash": "c5639972354019b9",
+  "date": "2026-12-16"
  },
  "pl/guide-teams-slack.html": {
   "hash": "5ff4e214a6072c1a",
@@ -828,16 +884,16 @@
   "date": "2026-12-11"
  },
  "pl/sources.html": {
-  "hash": "18d71afb32cbd4c7",
-  "date": "2026-12-13"
+  "hash": "35a4bf3cb47f83e8",
+  "date": "2026-12-16"
  },
  "pl/sovereignty.html": {
   "hash": "05b449dbfc5f33c9",
   "date": "2026-12-14"
  },
  "pl/updates.html": {
-  "hash": "37d995df9657decd",
-  "date": "2026-12-14"
+  "hash": "ffe50a31d74ed372",
+  "date": "2026-12-16"
  },
  "pl/why-europe.html": {
   "hash": "456689c0726de5ee",
@@ -852,16 +908,16 @@
   "date": "2026-12-11"
  },
  "sources.html": {
-  "hash": "330d5b564c49b2fe",
-  "date": "2026-12-13"
+  "hash": "0b8fbb3cb892ce4d",
+  "date": "2026-12-16"
  },
  "sovereignty.html": {
   "hash": "022f2ec1a8211a02",
   "date": "2026-12-13"
  },
  "updates.html": {
-  "hash": "36e649eb22d529df",
-  "date": "2026-12-14"
+  "hash": "4cb1dda7fc723785",
+  "date": "2026-12-16"
  },
  "why-europe.html": {
   "hash": "900b7fcfc4fb22dd",

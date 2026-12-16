@@ -13,6 +13,7 @@
     "alternatives.html": "Alternative",
     "procurement.html": "Acquisti",
     "sovereignty.html": "Test di sovranità",
+    "deep-dives.html": "Approfondimenti",
     "sources.html": "Fonti",
     "about.html": "Chi siamo"
   },
@@ -46,7 +47,9 @@
     "exitPlan": "Piano di uscita dal cloud",
     "sealFramework": "EU Cloud Sovereignty Framework",
     "nlPublic": "Per gli enti pubblici dei Paesi Bassi",
-    "hardware": "Quanto è europeo il vostro hardware?"
+    "hardware": "Quanto è europeo il vostro hardware?",
+    "elastic": "Quanto è europeo Elastic?",
+    "deepDives": "Approfondimenti"
   },
   "citeLabel": "Fonte {n}",
   "companies": {
@@ -207,5 +210,14 @@
   },
   "search": {
     "open": "Cerca nel sito"
+  },
+  "deepDives": {
+    "readTime": "{n} min di lettura",
+    "readMore": "Leggi l’articolo",
+    "tags": {
+      "company": "Profilo aziendale",
+      "hardware": "Catena di fornitura",
+      "money": "Esempio pratico"
+    }
   }
 }

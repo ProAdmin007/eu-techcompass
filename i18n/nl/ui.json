@@ -13,6 +13,7 @@
     "alternatives.html": "Alternatieven",
     "procurement.html": "Inkoop",
     "sovereignty.html": "Soevereiniteitstoets",
+    "deep-dives.html": "Verdieping",
     "sources.html": "Bronnen",
     "about.html": "Over"
   },
@@ -46,7 +47,9 @@
     "exitPlan": "Cloud-exitplan",
     "sealFramework": "EU Cloud Sovereignty Framework",
     "nlPublic": "Voor Nederlandse overheidsorganisaties",
-    "hardware": "Hoe Europees is uw hardware?"
+    "hardware": "Hoe Europees is uw hardware?",
+    "elastic": "Hoe Europees is Elastic?",
+    "deepDives": "Verdieping"
   },
   "citeLabel": "Bron {n}",
   "companies": {
@@ -207,5 +210,14 @@
   },
   "search": {
     "open": "Doorzoek deze website"
+  },
+  "deepDives": {
+    "readTime": "{n} min. lezen",
+    "readMore": "Lees het artikel",
+    "tags": {
+      "company": "Bedrijfsprofiel",
+      "hardware": "Toeleveringsketen",
+      "money": "Uitgewerkt voorbeeld"
+    }
   }
 }
