@@ -89,6 +89,10 @@ Issue templates for corrections and new companies are in `.github/ISSUE_TEMPLATE
 
 Commit and push to `main`; GitHub Pages publishes within a minute or two. CSS and JavaScript links carry a content hash (`?v=…`) that the build updates, so visitors never get a mix of old and new files.
 
+**Tell search and answer engines.** Before deploying, run `python tools/indexnow.py --live`: it compares the new `sitemap.xml` with the one online and submits every new or changed page via IndexNow (Bing, which feeds ChatGPT search, Copilot and DuckDuckGo; Yandex; Seznam). Use `--dry-run` to only list the URLs.
+
+**For AI search.** `robots.txt` welcomes AI crawlers by name, `llms.txt` lists the questions each page answers, and `llms-full.txt` holds the whole database. Editorial pages (`ARTICLE_FILES` in `tools/build.py`) carry schema.org `Article` markup with publication date and the cited sources; add new background or guide pages there. The publication date comes from `data/deep-dives.json` or the first "What's new" entry linking the page.
+
 ## Search, RSS, comparison and social images
 
 - **Site search** (`search.html`, `assets/js/search.js`): `tools/build.py` writes `search-index.json` per language (all pages except `NOINDEX` ones, plus every company). It is regenerated on every build; nothing to maintain by hand. Search runs in the browser only.

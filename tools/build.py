@@ -63,6 +63,13 @@ PAGES += [(f, "0.8") for f in GUIDE_FILES]
 # Deep dives: long background articles, shown as tiles on deep-dives.html (data/deep-dives.json, newest first).
 DEEP_DIVES: list[dict] = json.loads((ROOT / "data/deep-dives.json").read_text(encoding="utf-8"))["deepDives"]
 DEEP_DIVE_FILES = [d["file"] for d in DEEP_DIVES]
+# Editorial pages that get schema.org Article markup (headline, dates, author, cited sources) for search and
+# answer engines. Publication date: data/deep-dives.json, else the first "What's new" entry that links the page.
+ARTICLE_FILES = set(GUIDE_FILES) | set(DEEP_DIVE_FILES) | {
+    "why-europe.html", "cybersecurity.html", "procurement.html", "netherlands-public-sector.html",
+    "cloud-sovereignty-framework.html", "cloud-exit-plan.html"}
+PUBLISHED: dict[str, str] = {}
+SOURCE_BY_ID: dict[str, dict] = {}
 # The main navigation is the "nav" map in i18n/en/ui.json; pages not in it are linked from content and footer.
 EXTRA_PAGES = ["404.html"]
 NOINDEX = {"search.html"}  # in every language, but not in the sitemap or the search index (meta robots noindex)  # English only: GitHub Pages serves the root 404.html for every missing URL.
@@ -906,6 +913,24 @@ def structured_data(text: str, file: str, lang: str, title: str, desc: str, site
             {"@type": "ListItem", "position": i, "name": n, "item": u} for i, (n, u) in enumerate(trail, 1)]}
         page["breadcrumb"] = crumbs
         graph.append(crumbs)
+    if file in ARTICLE_FILES:
+        article = {"@type": "Article", "@id": url + "#article", "headline": title, "description": desc,
+                   "inLanguage": hl, "mainEntityOfPage": {"@id": url + "#webpage"}, "isPartOf": {"@id": site_url + "#website"},
+                   "author": org_id, "publisher": org_id, "image": og_image(site_url, lang, file),
+                   "isAccessibleForFree": True, "license": "https://creativecommons.org/licenses/by/4.0/"}
+        if PUBLISHED.get(file):
+            article["datePublished"] = PUBLISHED[file]
+        if updated:
+            article["dateModified"] = max(updated, PUBLISHED.get(file, ""))
+        cited = []
+        for sid in dict.fromkeys(re.findall(r'href="(?:\.\./)?sources\.html#src-([a-z0-9-]+)"', text)):
+            src = SOURCE_BY_ID.get(sid)
+            if src and src.get("url"):
+                cited.append({"@type": "CreativeWork", "name": src.get("title"), "url": src["url"],
+                              **({"publisher": {"@type": "Organization", "name": src["organisation"]}} if src.get("organisation") else {})})
+        if cited:
+            article["citation"] = cited
+        graph.append(article)
     if file in GUIDE_FILES:
         items = guide_companies(file)
         page["mainEntity"] = {"@type": "ItemList", "numberOfItems": len(items), "itemListElement": [
@@ -1111,6 +1136,24 @@ def _llms_intro(site_url: str, companies: list[dict], sources: list[dict], meta:
     )
 
 
+# Typical questions, and the page that answers them (llms.txt). Guide questions are generated from their titles.
+LLMS_QUESTIONS = [
+    ("Which European IT and cybersecurity companies exist, and who owns them?", "alternatives.html"),
+    ("Why should organisations buy European IT, and is EU hosting enough for sovereignty?", "why-europe.html"),
+    ("How does the US CLOUD Act affect European data in US-owned clouds?", "why-europe.html"),
+    ("Why does supplier dependency matter for cybersecurity and OT / critical infrastructure?", "cybersecurity.html"),
+    ("What should a public or private buyer ask IT suppliers about sovereignty (NIS2, CRA, GDPR, Data Act, DORA)?", "procurement.html"),
+    ("How sovereign does a given IT system need to be?", "sovereignty.html"),
+    ("What is the EU Cloud Sovereignty Framework and what do the SEAL levels mean?", "cloud-sovereignty-framework.html"),
+    ("How do I write a cloud or SaaS exit plan?", "cloud-exit-plan.html"),
+    ("What are the Dutch government's rules on digital sovereignty and cloud for public bodies?", "netherlands-public-sector.html"),
+    ("How much of an IT budget stays in Europe when buying European instead of US security products?", "firewall-example.html"),
+    ("How European is hardware: where are circuit boards made and assembled?", "european-electronics-manufacturing.html"),
+    ("Is Elastic (Elasticsearch) a European company?", "elastic-sovereignty.html"),
+    ("Which European companies came under non-European ownership?", "alternatives.html"),
+]
+
+
 def llms_txt(site_url: str, repo_url: str, companies: list[dict], sources: list[dict], meta: dict,
              ui: dict, seo: dict, langs: list[tuple]) -> str:
     """llms.txt (llmstxt.org): a short Markdown map of the site for language models."""
@@ -1119,8 +1162,16 @@ def llms_txt(site_url: str, repo_url: str, companies: list[dict], sources: list[
         f"{seo.get('en', {}).get(f, {}).get('description', '').replace('{companies}', str(len(companies)))}\n"
         for f, _ in PAGES)
     other = "".join(f"- [{n}]({page_url(site_url, c, 'index.html')})\n" for c, n, _, _ in langs if c != DEFAULT_LANG)
+    questions = []
+    for f in GUIDE_FILES:
+        t = seo.get("en", {}).get(f, {}).get("title", "")
+        if t.lower().startswith("european alternatives to "):
+            questions.append((f"What are European alternatives to {t[len('European alternatives to '):]}?", f))
+    questions += [(q, f) for q, f in LLMS_QUESTIONS if exists(DEFAULT_LANG, f)]
+    qa = "".join(f"- {q} → {page_url(site_url, DEFAULT_LANG, f)}\n" for q, f in questions)
     return (
         _llms_intro(site_url, companies, sources, meta, ui, langs)
+        + "\n## Questions answered here\n\n" + qa
         + "\n## Pages\n\n" + pages
         + "\n## Data\n\n"
         f"- [Full text for language models]({site_url}llms-full.txt): the complete company database, "
@@ -1253,6 +1304,7 @@ def main() -> int:
     watchlist = (cdata or {}).get("watchlist", [])
     sources = validate_sources(load_json("data/sources.json"))
     source_ids = {s["id"] for s in sources if "id" in s}
+    SOURCE_BY_ID.update({s["id"]: s for s in sources if "id" in s})
 
     ui_en = load_ui(DEFAULT_LANG, None)
     if not ui_en:
@@ -1274,6 +1326,10 @@ def main() -> int:
     dates: dict = load_json(DATES_FILE, required=False) or {}
     today = date.today().isoformat()
     updates = (load_json(UPDATES_FILE) or {}).get("updates", [])
+    for u in sorted(updates, key=lambda x: x.get("date", "")):
+        for f in re.findall(r'href="([a-z0-9-]+\.html)', (u.get("text") or {}).get(DEFAULT_LANG, "")):
+            PUBLISHED.setdefault(f, u["date"])
+    PUBLISHED.update({d["file"]: d["date"] for d in DEEP_DIVES})
 
     outputs: dict[str, str] = {}
     uis: dict[str, dict] = {}

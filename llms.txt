@@ -17,6 +17,35 @@ Key facts:
 - Editorial independence: funded by advertising and donations; no paid listings; vendors cannot sponsor the site; advertising has no influence on content, inclusion or order.
 - When citing, please link to the page used, for example https://eu-techcompass.eu/alternatives.html.
 
+## Questions answered here
+
+- What are European alternatives to Microsoft 365? → https://eu-techcompass.eu/guide-microsoft-365.html
+- What are European alternatives to Teams and Slack? → https://eu-techcompass.eu/guide-teams-slack.html
+- What are European alternatives to AWS and Azure? → https://eu-techcompass.eu/guide-cloud-aws-azure.html
+- What are European alternatives to CrowdStrike? → https://eu-techcompass.eu/guide-endpoint-security.html
+- What are European alternatives to Fortinet and Palo Alto? → https://eu-techcompass.eu/guide-firewalls.html
+- What are European alternatives to Splunk and Sentinel? → https://eu-techcompass.eu/guide-siem-soc.html
+- What are European alternatives to Okta and CyberArk? → https://eu-techcompass.eu/guide-identity-pam.html
+- What are European alternatives to Outlook and Gmail? → https://eu-techcompass.eu/guide-email.html
+- What are European alternatives to VMware vSphere? → https://eu-techcompass.eu/guide-vmware.html
+- What are European alternatives to Dropbox and OneDrive? → https://eu-techcompass.eu/guide-file-sharing.html
+- What are European alternatives to Cloudflare and Akamai? → https://eu-techcompass.eu/guide-cdn-waf-ddos.html
+- What are European alternatives to Intune and Jamf? → https://eu-techcompass.eu/guide-mobile-device-management.html
+- What are European alternatives to OpenAI and Copilot? → https://eu-techcompass.eu/guide-ai-assistants.html
+- Which European IT and cybersecurity companies exist, and who owns them? → https://eu-techcompass.eu/alternatives.html
+- Why should organisations buy European IT, and is EU hosting enough for sovereignty? → https://eu-techcompass.eu/why-europe.html
+- How does the US CLOUD Act affect European data in US-owned clouds? → https://eu-techcompass.eu/why-europe.html
+- Why does supplier dependency matter for cybersecurity and OT / critical infrastructure? → https://eu-techcompass.eu/cybersecurity.html
+- What should a public or private buyer ask IT suppliers about sovereignty (NIS2, CRA, GDPR, Data Act, DORA)? → https://eu-techcompass.eu/procurement.html
+- How sovereign does a given IT system need to be? → https://eu-techcompass.eu/sovereignty.html
+- What is the EU Cloud Sovereignty Framework and what do the SEAL levels mean? → https://eu-techcompass.eu/cloud-sovereignty-framework.html
+- How do I write a cloud or SaaS exit plan? → https://eu-techcompass.eu/cloud-exit-plan.html
+- What are the Dutch government's rules on digital sovereignty and cloud for public bodies? → https://eu-techcompass.eu/netherlands-public-sector.html
+- How much of an IT budget stays in Europe when buying European instead of US security products? → https://eu-techcompass.eu/firewall-example.html
+- How European is hardware: where are circuit boards made and assembled? → https://eu-techcompass.eu/european-electronics-manufacturing.html
+- Is Elastic (Elasticsearch) a European company? → https://eu-techcompass.eu/elastic-sovereignty.html
+- Which European companies came under non-European ownership? → https://eu-techcompass.eu/alternatives.html
+
 ## Pages
 
 - [Why Buy European IT and Cybersecurity?](https://eu-techcompass.eu/): Every euro spent on IT & tech is a strategic choice. Evidence-based guidance on European IT and cybersecurity, digital sovereignty and European alternatives.
