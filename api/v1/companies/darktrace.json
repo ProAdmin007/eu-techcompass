@@ -1,0 +1,55 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "darktrace",
+  "name": "Darktrace",
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "headquarters": "Cambridge, United Kingdom",
+  "parentCompany": "Thoma Bravo (United States)",
+  "ownership": "Acquired by funds of US private equity firm Thoma Bravo for USD 5.3bn; deal completed 1 October 2024 and the company was delisted from London",
+  "classification": "mixed",
+  "classificationNote": "UK headquarters and R&D, but ultimate control by a US private equity firm.",
+  "categories": [
+   "Cybersecurity",
+   "Network Security",
+   "Email",
+   "OT Security",
+   "Cloud"
+  ],
+  "description": "UK vendor of AI-based anomaly detection and response covering networks, email, cloud, endpoints and OT.",
+  "products": [
+   "Darktrace ActiveAI Security Platform",
+   "Darktrace / NETWORK",
+   "Darktrace / EMAIL",
+   "Darktrace / OT",
+   "Darktrace / CLOUD"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Optional",
+  "cloud": "Optional",
+  "website": "https://www.darktrace.com",
+  "evaluating": [
+   "Network detection and response (NDR)",
+   "Email security (API-based)",
+   "OT network monitoring"
+  ],
+  "sources": [
+   "https://www.thomabravo.com/press-releases/thoma-bravo-completes-acquisition-of-darktrace",
+   "https://darktrace.com/news/darktrace-announces-formal-completion-of-its-acquisition-by-thoma-bravo"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-darktrace",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/darktrace.json"
+ }
+}

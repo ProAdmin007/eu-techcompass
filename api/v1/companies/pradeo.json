@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "pradeo",
+  "name": "Pradeo",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Montpellier, France",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held French SAS (Pradeo Security Systems) led by co-founder and president Clement Saad; early investors included regional funds; shareholder list not published",
+  "classification": "eu-hq",
+  "classificationNote": "French HQ and management; no non-European owner identified, but the shareholder structure is not published.",
+  "categories": [
+   "Cybersecurity",
+   "Endpoint Security"
+  ],
+  "description": "French mobile security vendor providing mobile threat defence for Android and iOS, a secure private app store and mobile application security testing, integrating with third-party MDM platforms.",
+  "products": [
+   "Pradeo Mobile Threat Defense",
+   "Pradeo Secure Private Store",
+   "Pradeo Application Security Testing",
+   "Pradeo In-App Protection"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.pradeo.com",
+  "evaluating": [
+   "Mobile threat defence such as Lookout or Zimperium",
+   "Mobile application security testing"
+  ],
+  "sources": [
+   "https://www.pradeo.com/fr/mentions-legales/",
+   "https://www.pradeo.com/",
+   "https://www.cfnews.net/L-actualite/Capital-innovation-developpement/Operations/Amorcage/Pradeo-securise-son-amorcage-142746"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-pradeo",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/pradeo.json"
+ }
+}

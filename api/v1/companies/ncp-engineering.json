@@ -1,0 +1,52 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "ncp-engineering",
+  "name": "NCP engineering",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Nuremberg, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held German GmbH founded in 1986; shareholders not publicly disclosed",
+  "classification": "eu-hq",
+  "classificationNote": "German HQ; no evidence of a parent or non-European owner was found, but the shareholder list was not publicly verifiable.",
+  "categories": [
+   "Cybersecurity",
+   "Network Security",
+   "Encryption"
+  ],
+  "description": "German developer of IPsec VPN and remote-access software, including BSI-approved clients for classified (VS-NfD) data and OEM VPN stacks.",
+  "products": [
+   "NCP Secure Enterprise Client",
+   "NCP Secure Enterprise Management",
+   "NCP VS GovNet Connector",
+   "NCP Exclusive Remote Access"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.ncp-e.com",
+  "evaluating": [
+   "Remote-access VPN",
+   "Zero trust network access (ZTNA)",
+   "VPN for classified government data"
+  ],
+  "sources": [
+   "https://www.ncp-e.com/en/legal-disclosure",
+   "https://www.lobbyregister.bundestag.de/media/7a/60/797111/Lobbyregister-Registereintraege-Detailansicht-R005739-2026-06-30_23-54-18.pdf",
+   "https://www.keytobavaria.com/company-details/ncp-engineering-gmbh-5311"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-ncp-engineering",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/ncp-engineering.json"
+ }
+}

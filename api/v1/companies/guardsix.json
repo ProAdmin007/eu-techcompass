@@ -1,0 +1,53 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "guardsix",
+  "name": "guardsix (formerly Logpoint)",
+  "country": "Denmark",
+  "countryCode": "DK",
+  "headquarters": "Copenhagen, Denmark",
+  "parentCompany": "Summa Equity (Sweden)",
+  "ownership": "Majority owned by Swedish private equity firm Summa Equity (Fund III) since 2023; Yttrium (formerly Digital+ Partners) a significant minority holder; rebranded from Logpoint to guardsix in March 2026",
+  "classification": "eu-hq",
+  "classificationNote": "Danish HQ with a Swedish majority owner.",
+  "categories": [
+   "Cybersecurity",
+   "SIEM",
+   "Network Security"
+  ],
+  "description": "Danish security operations software vendor, renamed from Logpoint in 2026. Offers SIEM, SOAR, NDR (from the Muninn acquisition) and related modules for enterprises and MSSPs.",
+  "products": [
+   "guardsix SIEM",
+   "guardsix SOAR",
+   "guardsix NDR",
+   "guardsix Command Centre"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://guardsix.com",
+  "evaluating": [
+   "SIEM platforms",
+   "SOAR",
+   "Network detection and response (NDR)",
+   "SAP security monitoring"
+  ],
+  "sources": [
+   "https://www.mynewsdesk.com/guardsix/pressreleases/logpoint-becomes-guardsix-as-europe-reassesses-sovereign-security-operations-3436974",
+   "https://summaequity.com/investments/guardsix/",
+   "https://www.unquote.com/uk/official-record/3028790/summa-equity-buys-majority-stake-in-cybersecurity-specialist-logpoint"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-guardsix",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/guardsix.json"
+ }
+}

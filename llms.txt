@@ -4,7 +4,7 @@
 
 Key facts:
 - Website: https://eu-techcompass.eu/ (English is the default; also available in Deutsch, Français, Español, Italiano, Polski, Nederlands).
-- Company database: 135 European technology companies, last updated 2026-12-06. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
+- Company database: 135 European technology companies, last updated 2026-12-11. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
 - Categories: Cybersecurity (62), Cloud (54), Open Source (45), Infrastructure (34), Collaboration (28), Encryption (26), Network Security (25), Endpoint Security (19), Identity (16), Email (14), OT Security (13), Monitoring (13), Networking Hardware (13), Hosting (11), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
 - Classification by ownership:
   - EU/EEA headquartered: 81
@@ -64,6 +64,8 @@ Key facts:
 - [How European is your hardware? PCBs and EMS](https://eu-techcompass.eu/european-electronics-manufacturing.html): Europe makes about 2% of the world's circuit boards. Who still makes and assembles them here, who owns them, and what hardware buyers should ask suppliers.
 - [How European is Elastic (Elasticsearch)?](https://eu-techcompass.eu/elastic-sovereignty.html): Elastic is a Dutch N.V. run as a US-centred company. What that means for contracts, licences, Elastic Cloud, self-hosting, exit and European options.
 - [Deep dives on European tech](https://eu-techcompass.eu/deep-dives.html): In-depth articles on how European tech companies, products and supply chains really are: ownership, jurisdiction, contracts and money flows, with sources.
+- [Database changes and ownership log](https://eu-techcompass.eu/changes.html): Every change to the EU Tech Compass company database: additions, removals, ownership and classification updates, corrections, and European firms sold abroad.
+- [Open data API and badge](https://eu-techcompass.eu/open-data.html): Free JSON API for the EU Tech Compass database of European tech companies, watchlist, change log and sources (CC BY 4.0), plus a badge for listed companies.
 - [Search](https://eu-techcompass.eu/search.html): Search every page, guide and company profile on EU Tech Compass, the independent guide to European IT and cybersecurity alternatives.
 - [European Alternatives to Microsoft 365](https://eu-techcompass.eu/guide-microsoft-365.html): European alternatives to Microsoft 365 and Google Workspace: what to compare, how openDesk, Nextcloud, LibreOffice and others differ, and how to switch.
 - [European Alternatives to Teams and Slack](https://eu-techcompass.eu/guide-teams-slack.html): European alternatives to Microsoft Teams, Slack and Zoom: encrypted messengers, open-standard team chat and self-hosted video, compared and explained.

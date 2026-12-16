@@ -154,6 +154,14 @@
     "deep-dives.html": {
       "title": "Deep dives on European tech",
       "description": "In-depth articles on how European tech companies, products and supply chains really are: ownership, jurisdiction, contracts and money flows, with sources."
+    },
+    "changes.html": {
+      "title": "Database changes and ownership log",
+      "description": "Every change to the EU Tech Compass company database: additions, removals, ownership and classification updates, corrections, and European firms sold abroad."
+    },
+    "open-data.html": {
+      "title": "Open data API and badge",
+      "description": "Free JSON API for the EU Tech Compass database of European tech companies, watchlist, change log and sources (CC BY 4.0), plus a badge for listed companies."
     }
   },
   "de": {
@@ -310,6 +318,14 @@
       "title": "Wie europäisch ist Elastic (Elasticsearch)?",
       "description": "Elastic ist eine niederländische N.V., geführt wie ein US-Unternehmen. Folgen für Verträge, Lizenzen, Elastic Cloud, Eigenbetrieb, Ausstieg und Alternativen.",
       "summary": "Niederländische Muttergesellschaft, US-zentriertes Unternehmen: Verträge, Lizenzen, Elastic Cloud, Selbstbetrieb und Ausstieg."
+    },
+    "changes.html": {
+      "title": "Änderungen und Eigentümerwechsel",
+      "description": "Jede Änderung der EU-Tech-Compass-Datenbank: Neuaufnahmen, Entfernungen, Updates zu Eigentümern und Einstufung, Korrekturen und ins Ausland verkaufte Firmen."
+    },
+    "open-data.html": {
+      "title": "Offene Daten, API und Badge",
+      "description": "Kostenlose JSON-API für die EU-Tech-Compass-Datenbank europäischer Tech-Firmen, Beobachtungsliste, Änderungsprotokoll, Quellen (CC BY 4.0) und ein Badge."
     }
   },
   "fr": {
@@ -466,6 +482,14 @@
       "title": "Elastic est-il vraiment européen ?",
       "description": "Société néerlandaise (N.V.) pilotée depuis les États-Unis : contrats, licences, Elastic Cloud, auto-hébergement, sortie et options européennes.",
       "summary": "Société mère néerlandaise, entreprise centrée sur les États-Unis : contrats, licences, Elastic Cloud, auto-hébergement et sortie."
+    },
+    "changes.html": {
+      "title": "Modifications de la base de données",
+      "description": "Toutes les modifications de la base d’entreprises d’EU Tech Compass : ajouts, retraits, propriété, classification, corrections et sociétés européennes vendues."
+    },
+    "open-data.html": {
+      "title": "API de données ouvertes et badge",
+      "description": "API JSON gratuite : base d’entreprises technologiques européennes d’EU Tech Compass, liste de surveillance, journal et sources (CC BY 4.0), et badge."
     }
   },
   "es": {
@@ -622,6 +646,14 @@
       "title": "¿Qué tan europeo es Elastic (Elasticsearch)?",
       "description": "Elastic es una N.V. neerlandesa gestionada como empresa centrada en EE. UU. Qué implica en contratos, licencias, nube, autogestión, salida y alternativas europeas.",
       "summary": "Matriz neerlandesa, empresa centrada en EE. UU.: contratos, licencias, Elastic Cloud, autogestión y salida."
+    },
+    "changes.html": {
+      "title": "Cambios en la base y registro de propiedad",
+      "description": "Todos los cambios en la base de datos de EU Tech Compass: altas, bajas, propiedad y clasificación, correcciones y empresas europeas vendidas al extranjero."
+    },
+    "open-data.html": {
+      "title": "API de datos abiertos e insignia",
+      "description": "API JSON gratuita de la base de EU Tech Compass con empresas tecnológicas europeas, lista de vigilancia, cambios y fuentes (CC BY 4.0), más una insignia."
     }
   },
   "it": {
@@ -778,6 +810,14 @@
       "title": "Quanto è europea Elastic (Elasticsearch)?",
       "description": "Elastic è una N.V. olandese gestita come un’azienda statunitense. Cosa significa per contratti, licenze, Elastic Cloud, self-hosting, uscita e alternative.",
       "summary": "Capogruppo olandese, azienda incentrata sugli USA: contratti, licenze, Elastic Cloud, self-hosting e uscita."
+    },
+    "changes.html": {
+      "title": "Modifiche alla banca dati e proprietà",
+      "description": "Ogni modifica alla banca dati di EU Tech Compass: aggiunte, rimozioni, proprietà e classificazione, correzioni e aziende europee cedute all’estero."
+    },
+    "open-data.html": {
+      "title": "API dati aperti e badge",
+      "description": "API JSON gratuita per la banca dati di EU Tech Compass: aziende tecnologiche europee, cambi di proprietà, modifiche e fonti (CC BY 4.0), più un badge."
     }
   },
   "pl": {
@@ -934,6 +974,14 @@
       "title": "Na ile europejski jest Elastic (Elasticsearch)?",
       "description": "Elastic to holenderska N.V. zarządzana jak firma z USA. Co to oznacza dla umów, licencji, Elastic Cloud, wdrożenia własnego, wyjścia i alternatyw.",
       "summary": "Holenderska spółka dominująca, firma skoncentrowana na USA: umowy, licencje, Elastic Cloud, wdrożenie własne i wyjście."
+    },
+    "changes.html": {
+      "title": "Zmiany w bazie i dziennik własności",
+      "description": "Każda zmiana w bazie firm EU Tech Compass: dodania, usunięcia, aktualizacje własności i klasyfikacji, korekty oraz europejskie firmy sprzedane za granicę."
+    },
+    "open-data.html": {
+      "title": "Otwarte dane: API i odznaka",
+      "description": "Bezpłatne API JSON do bazy europejskich firm technologicznych EU Tech Compass, listy obserwowanych zmian, dziennika i źródeł (CC BY 4.0) oraz odznaka."
     }
   },
   "nl": {
@@ -1090,6 +1138,14 @@
       "title": "Hoe Europees is Elastic (Elasticsearch)?",
       "description": "Elastic is een Nederlandse N.V. met een Amerikaans gerichte organisatie. Gevolgen voor contracten, licenties, Elastic Cloud, zelf hosten, exit en Europese opties.",
       "summary": "Nederlandse moedermaatschappij, Amerikaans gericht bedrijf: contracten, licenties, Elastic Cloud, zelf hosten en exit."
+    },
+    "changes.html": {
+      "title": "Databasewijzigingen en eigendomslogboek",
+      "description": "Elke wijziging in de EU Tech Compass-database: toevoegingen, verwijderingen, eigendom, indeling, correcties en Europese bedrijven verkocht aan het buitenland."
+    },
+    "open-data.html": {
+      "title": "Open data-API en badge",
+      "description": "Gratis JSON-API voor de EU Tech Compass-database van Europese techbedrijven, watchlist, wijzigingslogboek en bronnen (CC BY 4.0), plus een badge voor bedrijven."
     }
   }
 }

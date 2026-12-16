@@ -1,0 +1,46 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "grommunio",
+  "name": "grommunio",
+  "country": "Austria",
+  "countryCode": "AT",
+  "headquarters": "Vienna, Austria",
+  "parentCompany": "None (independent)",
+  "ownership": "grommunio GmbH (founded as grammm GmbH in Vienna around 2020); privately held, shareholders not published.",
+  "classification": "eu-hq",
+  "classificationNote": "Austrian company with no non-European owner identified.",
+  "categories": [
+   "Email",
+   "Collaboration",
+   "Open Source"
+  ],
+  "description": "Develops grommunio, an open-source groupware server implementing native Exchange protocols (MAPI/HTTP, EWS, ActiveSync) so Outlook and mobile devices connect without plugins; the core server is licensed under AGPL-3.0.",
+  "products": [
+   "grommunio",
+   "gromox"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://grommunio.com",
+  "evaluating": [
+   "Email and groupware servers such as Microsoft Exchange Server or Exchange Online"
+  ],
+  "sources": [
+   "https://grommunio.com/",
+   "https://opensource.com/article/21/9/open-source-groupware-grommunio"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-grommunio",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/grommunio.json"
+ }
+}

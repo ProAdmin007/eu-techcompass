@@ -1,0 +1,56 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "stormshield",
+  "name": "Stormshield",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Paris region, France",
+  "parentCompany": "Airbus (Netherlands/France)",
+  "ownership": "Wholly owned subsidiary of Airbus (Airbus Defence and Space)",
+  "classification": "european-subsidiary",
+  "classificationNote": "Operating company in France whose ultimate parent is the European Airbus group.",
+  "categories": [
+   "Cybersecurity",
+   "Network Security",
+   "Endpoint Security",
+   "OT Security",
+   "Encryption"
+  ],
+  "description": "French network and endpoint security vendor (formerly Arkoon and Netasq) owned by Airbus. Products include next-generation firewalls, endpoint protection and data encryption, several of which hold French and EU certifications.",
+  "products": [
+   "Stormshield Network Security (SNS) firewalls",
+   "Stormshield Endpoint Security (SES)",
+   "Stormshield Data Security (SDS)",
+   "SNS industrial firewalls"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance",
+   "Private cloud",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.stormshield.com",
+  "evaluating": [
+   "Next-generation firewalls",
+   "Industrial (OT) firewalls",
+   "Endpoint protection / EDR",
+   "File and email encryption"
+  ],
+  "sources": [
+   "https://www.itreseller.ch/Artikel/106356/Christophe_Canguilhem_wird_CEO_von_Stormshield.html",
+   "https://www.cyber.airbus.com/en",
+   "https://digital-skills-jobs.europa.eu/en/community/networking/organisations/stormshield"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-stormshield",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/stormshield.json"
+ }
+}

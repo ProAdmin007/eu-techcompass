@@ -1,0 +1,45 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "cortado",
+  "name": "Cortado Mobile Solutions",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Berlin, Germany",
+  "parentCompany": "Cortado Holding AG (Berlin)",
+  "ownership": "Subsidiary of Berlin-based Cortado Holding AG, which also owns ThinPrint and ezeep; holding board led by Carsten Mickeleit; shareholders not publicly disclosed",
+  "classification": "eu-hq",
+  "classificationNote": "German operating company within a Berlin holding; no non-European owner identified, but the shareholder structure is not published.",
+  "categories": [
+   "Cybersecurity",
+   "Endpoint Security",
+   "Cloud"
+  ],
+  "description": "Berlin-based provider of cloud mobile device management for Apple and Android devices, hosted in Germany and aimed at small and mid-sized organisations and the public sector.",
+  "products": [
+   "Cortado MDM"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.cortado.com",
+  "evaluating": [
+   "Cloud mobile device management (MDM) such as Microsoft Intune or Jamf"
+  ],
+  "sources": [
+   "https://www.cortado.com/en/imprint/",
+   "https://www.cortado-holding.com/",
+   "https://www.cortado.com/en/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-cortado",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/cortado.json"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "lighton",
+  "name": "LightOn",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Paris, France",
+  "parentCompany": "None (independent; listed on Euronext Growth Paris)",
+  "ownership": "LightOn SA (RCS Paris 821 100 690) has been listed on Euronext Growth Paris (ALTAI) since 26 November 2024, when it raised about €11.9 million. Its co-founders sit on the board; Jean-Philippe Baert became chief executive in July 2026. No controlling shareholder was identified in public sources.",
+  "classification": "eu-hq",
+  "classificationNote": "French listed company; no non-European controlling shareholder identified.",
+  "categories": [
+   "Collaboration",
+   "Infrastructure"
+  ],
+  "description": "Develops a generative AI platform for searching and working with company documents, with its own open-weight models such as LightOnOCR, deployable on-premises, air-gapped or in European clouds.",
+  "products": [
+   "Paradigm (LightOn Core and LightOn Apps)",
+   "LightOnOCR models",
+   "LightOn API"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Partly",
+  "onPremises": "Optional",
+  "cloud": "Optional",
+  "website": "https://lighton.ai",
+  "evaluating": [
+   "AI assistants such as ChatGPT Enterprise or Microsoft 365 Copilot",
+   "Enterprise search and retrieval-augmented generation (RAG) platforms"
+  ],
+  "sources": [
+   "https://lighton.ai/legal-notice",
+   "https://www.euronext.com/en/about/media/euronext-press-releases/lighton-lists-euronext-growth",
+   "https://lighton.ai/investors",
+   "https://live.euronext.com/en/products/equities/company-news/2026-07-09-lighton-changes-its-governance-appointment-jean-philippe"
+  ],
+  "lastVerified": "2026-12-11",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-lighton",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/lighton.json"
+ }
+}

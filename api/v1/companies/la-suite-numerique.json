@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "la-suite-numerique",
+  "name": "La Suite numérique (DINUM)",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Paris, France",
+  "parentCompany": "French State (DINUM, Direction interministérielle du numérique)",
+  "ownership": "Public-sector project: developed by the French interministerial digital directorate (DINUM) for public servants; the source code is published under open-source licences (MIT or AGPL).",
+  "classification": "european-open-source",
+  "classificationNote": "French public-sector open-source collaboration suite.",
+  "categories": [
+   "Collaboration",
+   "Open Source"
+  ],
+  "description": "Public-sector collaboration suite for French public agents, including Docs (collaborative writing), Visio (video conferencing), Fichiers (file storage), Tchap (Matrix-based messaging), Grist and an AI assistant. Access is currently limited to public agents via ProConnect.",
+  "products": [
+   "Docs",
+   "Visio",
+   "Tchap",
+   "Fichiers",
+   "Grist"
+  ],
+  "deployment": [
+   "Public cloud / SaaS",
+   "On-premises"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Optional",
+  "cloud": "Yes",
+  "website": "https://lasuite.numerique.gouv.fr",
+  "evaluating": [
+   "Office and collaboration suites such as Microsoft 365 or Google Workspace",
+   "Video conferencing platforms such as Microsoft Teams or Zoom"
+  ],
+  "sources": [
+   "https://heise.de/-11155347",
+   "https://www.blogdumoderateur.com/tools/la-suite-numerique/",
+   "https://www.frenchtechjournal.com/la-suite-life-inside-the-states-plan-to-swap-big-tech-for-open-source/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-la-suite-numerique",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/la-suite-numerique.json"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "drivelock",
+  "name": "DriveLock",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Munich, Germany",
+  "parentCompany": "None (Nordwind portfolio company)",
+  "ownership": "DriveLock SE is a portfolio company of Munich investor Nordwind (Nordwind Capital / Nordwind Growth), its majority investor",
+  "classification": "eu-hq",
+  "classificationNote": "German HQ with a German majority investor; exact stake not published.",
+  "categories": [
+   "Cybersecurity",
+   "Endpoint Security",
+   "Encryption",
+   "Collaboration"
+  ],
+  "description": "German vendor of endpoint security focused on device and application control, encryption and security awareness; acquired secure data-room provider idgard in 2025.",
+  "products": [
+   "DriveLock Zero Trust Platform",
+   "DriveLock Device Control",
+   "DriveLock Application Control",
+   "DriveLock BitLocker Management",
+   "idgard"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.drivelock.com",
+  "evaluating": [
+   "Device and application control",
+   "Endpoint encryption management",
+   "Secure data rooms / file sharing"
+  ],
+  "sources": [
+   "https://hengeler-news.com/en/articles/hengeler-mueller-advises-nordwind-growth-and-drivelock-on-acquisition-of-idgard",
+   "https://drivelock.com/en/blog/drivelock-acquires-idgard",
+   "https://live.deutsche-boerse.com/nachrichten/EQS-HV-DriveLock-SE-Bekanntmachung-der-Einberufung-zur-Hauptversammlung-am-13102026-in-Muenchen-mit-dem-Ziel-der-europaweiten-Verbreitung-gemaess-121-AktG-cda74e05-c269-4a6f-bd9a-e63532274744"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-drivelock",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/drivelock.json"
+ }
+}

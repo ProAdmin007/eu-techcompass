@@ -1,0 +1,49 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "cleura",
+  "name": "Cleura",
+  "country": "Sweden",
+  "countryCode": "SE",
+  "headquarters": "Karlskrona, Sweden",
+  "parentCompany": "Iver (Sweden)",
+  "ownership": "Cleura is part of the Nordic IT services group Iver. UK-based Intermediate Capital Group (ICG) agreed in 2021 to acquire Iver from EQT.",
+  "classification": "european-subsidiary",
+  "classificationNote": "Operating company belongs to the Swedish Iver group, which is owned by a UK-based investor.",
+  "categories": [
+   "Cloud",
+   "Infrastructure",
+   "Open Source"
+  ],
+  "description": "Provides OpenStack-based public and compliant cloud services from data centres in Sweden, and a collaboration suite built with Nextcloud.",
+  "products": [
+   "Cleura Public Cloud",
+   "Cleura Compliant Cloud",
+   "Cleura Container Orchestration"
+  ],
+  "deployment": [
+   "Public cloud / SaaS",
+   "Private cloud"
+  ],
+  "openSource": "Partly",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://cleura.com",
+  "evaluating": [
+   "Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud"
+  ],
+  "sources": [
+   "https://cleura.com/about/",
+   "https://eqtgroup.com/news/eqt-private-equity-to-sell-iver-one-of-the-leading-nordic-managed-it-services-providers-2021-07-02",
+   "https://www.marketscreener.com/quote/stock/EQT-AB-66480635/news/EQT-Agrees-to-Sell-IT-Service-Provider-Iver-to-Intermediate-Capital-Group-35774673",
+   "https://news.cision.com/iver/r/iver-appoints-par-fors-as-new-ceo,c4350764"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-cleura",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/cleura.json"
+ }
+}

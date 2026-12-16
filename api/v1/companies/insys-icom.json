@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "insys-icom",
+  "name": "INSYS icom",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Regensburg, Germany",
+  "parentCompany": "INSYS MICROELECTRONICS GmbH (Germany)",
+  "ownership": "Business of INSYS MICROELECTRONICS GmbH, founded and managed by Eduard B. Wagner; privately held.",
+  "classification": "eu-hq",
+  "classificationNote": "German owner-managed company; development and manufacturing in Germany.",
+  "categories": [
+   "Networking Hardware",
+   "OT Security"
+  ],
+  "description": "Regensburg maker of industrial routers (4G, 5G, LTE450, fibre) for machine builders, utilities and critical infrastructure, with the icom Router Management platform and iCS-VPN remote access. States that its products are developed and manufactured in Germany (\"Made in Germany\").",
+  "products": [
+   "MRX.neo modular routers (5G, LTE450)",
+   "MOROS.neo 4G routers",
+   "icom Router Management",
+   "iCS-VPN"
+  ],
+  "deployment": [
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.insys-icom.com",
+  "evaluating": [
+   "Industrial 4G/5G and LTE450 routers",
+   "Secure remote maintenance"
+  ],
+  "sources": [
+   "https://www.insys-icom.com/en/",
+   "https://www.insys-icom.com/en/company/about-us/"
+  ],
+  "lastVerified": "2026-12-11",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-insys-icom",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/insys-icom.json"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "paessler",
+  "name": "Paessler (PRTG)",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Nuremberg, Germany",
+  "parentCompany": "Turn/River Capital (United States), investor since 2024",
+  "ownership": "In May 2024 San Francisco-based private equity firm Turn/River Capital made a strategic investment in Paessler AG (now Paessler GmbH); some reports describe it as a majority stake, while Paessler's release does not state the size.",
+  "classification": "mixed",
+  "classificationNote": "German HQ and development, but a US private equity firm holds a significant (reportedly majority) stake.",
+  "categories": [
+   "Monitoring",
+   "OT Security"
+  ],
+  "description": "Develops PRTG, a network, infrastructure and OT monitoring product available on-premises and as a hosted service.",
+  "products": [
+   "PRTG Network Monitor",
+   "PRTG Hosted Monitor",
+   "PRTG Enterprise Monitor",
+   "UVexplorer"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.paessler.com",
+  "evaluating": [
+   "Infrastructure and network monitoring tools such as SolarWinds or Datadog"
+  ],
+  "sources": [
+   "https://paessler.com/press/pressreleases/paessler-secures-strategic-investment-from-turn-river-capital",
+   "https://orrick.com/News/2024/05/IT-and-OT-Monitoring-Turn-River-Capital-Makes-Strategic-Investment-in-Paessler-AG"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-paessler",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/paessler.json"
+ }
+}

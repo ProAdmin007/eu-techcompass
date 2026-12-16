@@ -1,0 +1,52 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "nitrokey",
+  "name": "Nitrokey",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Teltow (near Berlin), Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held German GmbH founded in 2015 (roots in the Crypto Stick open-source project)",
+  "classification": "eu-hq",
+  "classificationNote": "German HQ and German private ownership.",
+  "categories": [
+   "Cybersecurity",
+   "Identity",
+   "Encryption",
+   "Open Source"
+  ],
+  "description": "German maker of open-source security hardware: USB security keys (FIDO2, OpenPGP), a network HSM, and hardened laptops and phones. Firmware and hardware designs are published.",
+  "products": [
+   "Nitrokey 3",
+   "Nitrokey Passkey",
+   "NetHSM",
+   "NitroPad",
+   "NitroPhone"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://www.nitrokey.com",
+  "evaluating": [
+   "FIDO2 / OpenPGP hardware security keys",
+   "Network hardware security modules (HSM)",
+   "Hardened endpoints for high-risk users"
+  ],
+  "sources": [
+   "https://nitrokey.com/about",
+   "https://nitrokey.com/node/665"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nitrokey",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nitrokey.json"
+ }
+}

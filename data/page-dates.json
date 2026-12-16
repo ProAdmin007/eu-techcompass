@@ -7,6 +7,10 @@
   "hash": "707a868c2cf8cdf7",
   "date": "2026-12-11"
  },
+ "changes.html": {
+  "hash": "ee2ec5eebf9d926b",
+  "date": "2026-12-16"
+ },
  "cloud-exit-plan.html": {
   "hash": "ae1f83bed7322477",
   "date": "2026-12-13"
@@ -26,6 +30,10 @@
  "de/alternatives.html": {
   "hash": "d4a5ca897e57817d",
   "date": "2026-12-11"
+ },
+ "de/changes.html": {
+  "hash": "97041a62225ebf90",
+  "date": "2026-12-16"
  },
  "de/cloud-exit-plan.html": {
   "hash": "afcd6c4d9b24e128",
@@ -127,6 +135,10 @@
   "hash": "050ee018f526e1f5",
   "date": "2026-12-14"
  },
+ "de/open-data.html": {
+  "hash": "39604b350d777ed7",
+  "date": "2026-12-16"
+ },
  "de/procurement.html": {
   "hash": "c8ba6f2ed4a355d9",
   "date": "2026-12-14"
@@ -144,7 +156,7 @@
   "date": "2026-12-14"
  },
  "de/updates.html": {
-  "hash": "8d17a33760923249",
+  "hash": "4b1007e3ebb3c57f",
   "date": "2026-12-16"
  },
  "de/why-europe.html": {
@@ -166,6 +178,10 @@
  "es/alternatives.html": {
   "hash": "f9b222bde402244d",
   "date": "2026-12-11"
+ },
+ "es/changes.html": {
+  "hash": "190f6b3003b4509d",
+  "date": "2026-12-16"
  },
  "es/cloud-exit-plan.html": {
   "hash": "f213a72fdb6d42bc",
@@ -267,6 +283,10 @@
   "hash": "a02e80dd2cae9ee2",
   "date": "2026-12-14"
  },
+ "es/open-data.html": {
+  "hash": "9df10a0f03905d37",
+  "date": "2026-12-16"
+ },
  "es/procurement.html": {
   "hash": "abef871164316349",
   "date": "2026-12-14"
@@ -284,7 +304,7 @@
   "date": "2026-12-14"
  },
  "es/updates.html": {
-  "hash": "18453bd833cc8ac2",
+  "hash": "01e4e6b7bb1f20e5",
   "date": "2026-12-16"
  },
  "es/why-europe.html": {
@@ -306,6 +326,10 @@
  "fr/alternatives.html": {
   "hash": "03324fac3eb73684",
   "date": "2026-12-11"
+ },
+ "fr/changes.html": {
+  "hash": "7eea5afc88783ab0",
+  "date": "2026-12-16"
  },
  "fr/cloud-exit-plan.html": {
   "hash": "a6530bb90c40c5d9",
@@ -407,6 +431,10 @@
   "hash": "2b46abb408fab795",
   "date": "2026-12-14"
  },
+ "fr/open-data.html": {
+  "hash": "58f0de723c1a74ec",
+  "date": "2026-12-16"
+ },
  "fr/procurement.html": {
   "hash": "dfac63c2d0a3a515",
   "date": "2026-12-14"
@@ -424,7 +452,7 @@
   "date": "2026-12-14"
  },
  "fr/updates.html": {
-  "hash": "2c53df47fda0140b",
+  "hash": "d00f45aa259568cf",
   "date": "2026-12-16"
  },
  "fr/why-europe.html": {
@@ -506,6 +534,10 @@
  "it/alternatives.html": {
   "hash": "64b46acd493c24f8",
   "date": "2026-12-11"
+ },
+ "it/changes.html": {
+  "hash": "5daa08953010d63f",
+  "date": "2026-12-16"
  },
  "it/cloud-exit-plan.html": {
   "hash": "2cd32c4c18e1979f",
@@ -607,6 +639,10 @@
   "hash": "c4b7fa16485c65b8",
   "date": "2026-12-14"
  },
+ "it/open-data.html": {
+  "hash": "746615f3c1cf5ec0",
+  "date": "2026-12-16"
+ },
  "it/procurement.html": {
   "hash": "6cf27fd3f7906483",
   "date": "2026-12-14"
@@ -624,7 +660,7 @@
   "date": "2026-12-14"
  },
  "it/updates.html": {
-  "hash": "107a4c5dc94e8aa0",
+  "hash": "3a71b443e112da78",
   "date": "2026-12-16"
  },
  "it/why-europe.html": {
@@ -642,6 +678,10 @@
  "nl/alternatives.html": {
   "hash": "9bbda0aaab6b66ac",
   "date": "2026-12-11"
+ },
+ "nl/changes.html": {
+  "hash": "2f2ada50fa60658c",
+  "date": "2026-12-16"
  },
  "nl/cloud-exit-plan.html": {
   "hash": "07ad47a5da8f1865",
@@ -743,6 +783,10 @@
   "hash": "2c644ff1bf8e50e0",
   "date": "2026-12-14"
  },
+ "nl/open-data.html": {
+  "hash": "7d7058daf8c8a9ec",
+  "date": "2026-12-16"
+ },
  "nl/procurement.html": {
   "hash": "11fc53035c679a74",
   "date": "2026-12-14"
@@ -760,12 +804,16 @@
   "date": "2026-12-14"
  },
  "nl/updates.html": {
-  "hash": "9d7489c4519c6439",
+  "hash": "39500932639bbe1b",
   "date": "2026-12-16"
  },
  "nl/why-europe.html": {
   "hash": "b4671aa3ff1e060e",
   "date": "2026-11-18"
+ },
+ "open-data.html": {
+  "hash": "4d9b508786c2a78f",
+  "date": "2026-12-16"
  },
  "pl/about.html": {
   "hash": "d2223f327e6c5c1b",
@@ -774,6 +822,10 @@
  "pl/alternatives.html": {
   "hash": "378fda357e2a483c",
   "date": "2026-12-11"
+ },
+ "pl/changes.html": {
+  "hash": "e8749135909e0df0",
+  "date": "2026-12-16"
  },
  "pl/cloud-exit-plan.html": {
   "hash": "2d17a45a586d5b3a",
@@ -875,6 +927,10 @@
   "hash": "aad86f9ce6a8da72",
   "date": "2026-12-14"
  },
+ "pl/open-data.html": {
+  "hash": "21a4a3ce7a8c6358",
+  "date": "2026-12-16"
+ },
  "pl/procurement.html": {
   "hash": "e9115440f5cf651c",
   "date": "2026-12-14"
@@ -892,7 +948,7 @@
   "date": "2026-12-14"
  },
  "pl/updates.html": {
-  "hash": "ffe50a31d74ed372",
+  "hash": "5978abe32522b9ec",
   "date": "2026-12-16"
  },
  "pl/why-europe.html": {
@@ -916,7 +972,7 @@
   "date": "2026-12-13"
  },
  "updates.html": {
-  "hash": "4cb1dda7fc723785",
+  "hash": "185b5f3b0c83c674",
   "date": "2026-12-16"
  },
  "why-europe.html": {

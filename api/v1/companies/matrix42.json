@@ -1,0 +1,54 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "matrix42",
+  "name": "Matrix42",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Frankfurt am Main, Germany",
+  "parentCompany": "Corten Capital (London, United Kingdom)",
+  "ownership": "Majority owned since July 2021 by London-based private equity firm Corten Capital, which bought the stake from EMERAM; acquired Finnish service-management vendor Efecte in 2024",
+  "classification": "eu-hq",
+  "classificationNote": "German HQ and management; the majority owner is a UK (European, non-EU) private equity firm. Its documentation states that cloud environments are hosted on Microsoft Azure.",
+  "categories": [
+   "Cybersecurity",
+   "Endpoint Security",
+   "Infrastructure",
+   "Cloud"
+  ],
+  "description": "German vendor of unified endpoint management (client management with Empirum and mobile management with Silverback), endpoint security and IT service management software.",
+  "products": [
+   "Matrix42 Unified Endpoint Management",
+   "Matrix42 Silverback (mobile)",
+   "Matrix42 Enterprise Service Management",
+   "Efecte"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Optional",
+  "cloud": "Optional",
+  "website": "https://www.matrix42.com",
+  "evaluating": [
+   "Unified endpoint management such as Microsoft Intune or Ivanti",
+   "Mobile device management (MDM)",
+   "IT service management platforms"
+  ],
+  "sources": [
+   "https://www.matrix42.com/en/imprint",
+   "https://emeram.com/en/presse-news/investment-company-emeram-sells-its-portfolio-company-matrix42-corten-capital",
+   "https://www.cortencapital.com/",
+   "https://docs.matrix42.com/en_US/3655519_matrix42-companion-privacy-policy"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-matrix42",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/matrix42.json"
+ }
+}

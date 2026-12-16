@@ -1,0 +1,54 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "eset",
+  "name": "ESET",
+  "country": "Slovakia",
+  "countryCode": "SK",
+  "headquarters": "Bratislava, Slovakia",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held by its founders and a small group of owners (Board of Shareholders); no venture capital, no IPO",
+  "classification": "eu-hq",
+  "classificationNote": "Headquartered in Bratislava and owned by Slovak individuals; the company states it has no outside investors.",
+  "categories": [
+   "Cybersecurity",
+   "Endpoint Security",
+   "Encryption"
+  ],
+  "description": "Slovak security software vendor founded in 1992, known for its NOD32 antivirus engine. Offers endpoint protection, EDR/XDR, encryption and managed detection services for consumers and businesses.",
+  "products": [
+   "ESET PROTECT Platform",
+   "ESET Inspect (XDR)",
+   "ESET Endpoint Security",
+   "ESET Full Disk Encryption",
+   "ESET MDR"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Optional",
+  "cloud": "Optional",
+  "website": "https://www.eset.com",
+  "evaluating": [
+   "Endpoint protection platforms (EPP)",
+   "EDR/XDR platforms",
+   "Managed detection and response (MDR)",
+   "Full disk encryption"
+  ],
+  "sources": [
+   "https://web.archive.org/web/20260718173023/https://www.eset.com/ca/about/newsroom/corporate-blog/why-being-a-privately-held-cybersecurity-company-matters/",
+   "https://web.archive.org/web/20250320185921/https://www.eset.com/int/about/newsroom/press-releases/company/cybersecurity-firm-eset-welcomes-new-member-of-the-board/",
+   "https://www.eset.com/us/about/newsroom/company/eset-2025-annual-report/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-eset",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/eset.json"
+ }
+}

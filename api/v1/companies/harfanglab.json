@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "harfanglab",
+  "name": "HarfangLab",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Paris, France",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held, venture-backed; Series A (2023) led by Credit Mutuel Innovation with Elaia and MassMutual Ventures (US) among investors",
+  "classification": "eu-hq",
+  "classificationNote": "French HQ and French lead investors; a US venture investor holds a minority stake (size not disclosed).",
+  "categories": [
+   "Cybersecurity",
+   "Endpoint Security"
+  ],
+  "description": "French developer of endpoint detection and response software founded in 2018. Its EDR was certified by the French cybersecurity agency ANSSI.",
+  "products": [
+   "HarfangLab EDR",
+   "HarfangLab EPP",
+   "HarfangLab Scout (Attack Surface Management)",
+   "HarfangLab ITDR",
+   "HarfangLab Email Security"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Optional",
+  "cloud": "Optional",
+  "website": "https://harfanglab.io",
+  "evaluating": [
+   "EDR/XDR platforms",
+   "Endpoint protection platforms (EPP)",
+   "Air-gapped / on-premises EDR"
+  ],
+  "sources": [
+   "https://harfanglab.io/press/cybersecurity-company-harfanglab-raises-e25-million-to-expand-in-europe/",
+   "https://www.creditmutuel-equity.eu/en/news/press-releases/harfanglab.html"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-harfanglab",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/harfanglab.json"
+ }
+}

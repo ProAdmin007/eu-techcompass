@@ -1,0 +1,49 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "yeswehack",
+  "name": "YesWeHack",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Paris, France",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held, venture-backed; EUR 26M Series C (2024) with investors including Seventure and Wendel Growth; acquired French audit firm Sekost in 2025",
+  "classification": "eu-hq",
+  "classificationNote": "French HQ and French lead investors.",
+  "categories": [
+   "Cybersecurity",
+   "Cloud"
+  ],
+  "description": "French bug bounty and vulnerability management platform connecting organisations with ethical hackers; also offers vulnerability disclosure programmes and pentest management.",
+  "products": [
+   "YesWeHack Bug Bounty",
+   "Vulnerability Disclosure Policy (VDP)",
+   "Pentest Management",
+   "Attack Surface Management"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.yeswehack.com",
+  "evaluating": [
+   "Bug bounty platforms",
+   "Vulnerability disclosure programme (VDP) platforms",
+   "Penetration testing as a service (PTaaS)"
+  ],
+  "sources": [
+   "https://www.yeswehack.com/news/yeswehack-completes-first-acquisition-sekost",
+   "https://webdisclosure.com/article/wendel-investissement-epa-mf-wendel-growth-invests-in-cybersecurity-firm-yeswehack-8OPnQtRk1xQ",
+   "https://en.wikipedia.org/wiki/YesWeHack"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-yeswehack",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/yeswehack.json"
+ }
+}

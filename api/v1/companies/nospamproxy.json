@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "nospamproxy",
+  "name": "NoSpamProxy (Net at Work)",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Paderborn, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Developed by Net at Work GmbH, an independent, owner-managed company",
+  "classification": "eu-hq",
+  "classificationNote": "German owner-managed company.",
+  "categories": [
+   "Cybersecurity",
+   "Email",
+   "Encryption"
+  ],
+  "description": "German email security suite covering spam and malware filtering, email encryption (S/MIME, PGP), large file transfer and digital signatures, available on-premises or as a cloud service.",
+  "products": [
+   "NoSpamProxy Protection",
+   "NoSpamProxy Encryption",
+   "NoSpamProxy Large Files",
+   "NoSpamProxy Cloud"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.nospamproxy.de",
+  "evaluating": [
+   "Secure email gateways",
+   "Email encryption gateways",
+   "Secure large file transfer"
+  ],
+  "sources": [
+   "https://www.nospamproxy.de/en/digital-sovereignty-from-europe-why-nospam-proxy-is-more-than-just-email-security/",
+   "https://www.channelpartner.de/article/4224252/nospamproxy-jetzt-organisatorisch-eigenstandig.html"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nospamproxy",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nospamproxy.json"
+ }
+}

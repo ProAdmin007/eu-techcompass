@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "greenbone",
+  "name": "Greenbone (OpenVAS)",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Osnabruck, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held German stock corporation (Greenbone AG, registered at Osnabruck local court); shareholder structure not publicly disclosed",
+  "classification": "eu-hq",
+  "classificationNote": "German company that develops the OpenVAS open-source scanner; no evidence of non-European control, but shareholders were not publicly verifiable.",
+  "categories": [
+   "Cybersecurity",
+   "Open Source",
+   "Monitoring"
+  ],
+  "description": "German developer of the OpenVAS vulnerability scanner. Offers a free community edition and commercial appliances and cloud services with an enterprise vulnerability feed.",
+  "products": [
+   "OPENVAS SCAN",
+   "Greenbone Enterprise Appliance",
+   "Greenbone Cloud Service",
+   "Greenbone Community Edition"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Partly",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.greenbone.net",
+  "evaluating": [
+   "Vulnerability scanners",
+   "Vulnerability management platforms"
+  ],
+  "sources": [
+   "https://www.greenbone.net/en/about-greenbone/",
+   "https://www.greenbone.net/en/imprint/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-greenbone",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/greenbone.json"
+ }
+}

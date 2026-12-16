@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "opnsense-deciso",
+  "name": "OPNsense (Deciso)",
+  "country": "Netherlands",
+  "countryCode": "NL",
+  "headquarters": "Middelharnis, Netherlands",
+  "parentCompany": "None (independent)",
+  "ownership": "Deciso B.V. is privately held; Dutch private equity firm Nordian made a strategic investment in 2026 (stake not disclosed)",
+  "classification": "eu-hq",
+  "classificationNote": "Dutch company that leads the OPNsense open-source firewall project; investor is also Dutch.",
+  "categories": [
+   "Cybersecurity",
+   "Network Security",
+   "Open Source"
+  ],
+  "description": "OPNsense is an open-source firewall and routing platform (forked from pfSense in 2015) led by Dutch company Deciso, which sells a Business Edition, support and hardware appliances.",
+  "products": [
+   "OPNsense Community Edition",
+   "OPNsense Business Edition",
+   "Deciso DEC appliances"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance",
+   "Private cloud"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://opnsense.org",
+  "evaluating": [
+   "Next-generation / UTM firewalls",
+   "Open-source firewall platforms",
+   "VPN gateways"
+  ],
+  "sources": [
+   "https://deciso.com/nordian_partners_with_deciso/",
+   "https://www.emerce.nl/wire/deciso-lanceert-opnsense-nieuw-open-source-firewall-initiatief",
+   "https://shop.opnsense.com/contact"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-opnsense-deciso",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/opnsense-deciso.json"
+ }
+}

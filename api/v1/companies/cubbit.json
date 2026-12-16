@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "cubbit",
+  "name": "Cubbit",
+  "country": "Italy",
+  "countryCode": "IT",
+  "headquarters": "Bologna, Italy",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held, venture-backed; its 2024 USD 12.5M round was co-led by UK investors LocalGlobe and ETF Partners. EIC Scaling Up programme alumnus.",
+  "classification": "eu-hq",
+  "classificationNote": "Italian company with European investors.",
+  "categories": [
+   "Cloud",
+   "Backup",
+   "Infrastructure"
+  ],
+  "description": "Provides geo-distributed, S3-compatible object storage in which data is encrypted, fragmented and replicated across a network of nodes; service providers can build their own storage offerings with it.",
+  "products": [
+   "Cubbit DS3",
+   "DS3 Composer"
+  ],
+  "deployment": [
+   "Public cloud / SaaS",
+   "Private cloud",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Optional",
+  "cloud": "Yes",
+  "website": "https://www.cubbit.io",
+  "evaluating": [
+   "Object storage services such as Amazon S3 or Azure Blob Storage",
+   "Backup storage targets"
+  ],
+  "sources": [
+   "https://tech.eu/2024/07/16/cubbit-raises-125m-for-geo-distributed-cloud-storage-solution/",
+   "https://blog.cubbit.io/cubbit-round/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-cubbit",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/cubbit.json"
+ }
+}

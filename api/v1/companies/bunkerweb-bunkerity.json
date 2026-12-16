@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "bunkerweb-bunkerity",
+  "name": "BunkerWeb (Bunkerity)",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Agen, France",
+  "parentCompany": "None (independent)",
+  "ownership": "Bunkerity SAS (RCS Agen 902 545 128, share capital €75,000) is privately held; CEO Florian Pitance. Shareholders not publicly disclosed.",
+  "classification": "eu-hq",
+  "classificationNote": "French company that develops the BunkerWeb open-source WAF; shareholder structure not published.",
+  "categories": [
+   "Cybersecurity",
+   "Network Security",
+   "Open Source"
+  ],
+  "description": "BunkerWeb is an open-source web application firewall built on NGINX (AGPLv3), with bot protection and rate limiting; Bunkerity sells a PRO edition, support and a managed cloud service.",
+  "products": [
+   "BunkerWeb (community, AGPLv3)",
+   "BunkerWeb PRO",
+   "BunkerWeb Cloud"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Partly",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.bunkerweb.io",
+  "evaluating": [
+   "Web application firewalls (WAF/WAAP)",
+   "Open-source WAF and reverse proxies"
+  ],
+  "sources": [
+   "https://www.bunkerweb.io/legal-notice",
+   "https://github.com/bunkerity/bunkerweb",
+   "https://docs.bunkerweb.io/1.6.4/about/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-bunkerweb-bunkerity",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/bunkerweb-bunkerity.json"
+ }
+}

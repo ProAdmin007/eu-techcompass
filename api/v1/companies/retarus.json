@@ -1,0 +1,49 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "retarus",
+  "name": "Retarus",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Munich, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Family-owned and founder-managed (founder Martin Hager) since 1992",
+  "classification": "eu-hq",
+  "classificationNote": "German HQ and German family ownership.",
+  "categories": [
+   "Cybersecurity",
+   "Email",
+   "Cloud"
+  ],
+  "description": "German provider of cloud-based enterprise messaging services, including email security, secure email transport, fax, SMS and e-invoicing, operated from its own data centres.",
+  "products": [
+   "Retarus Secure Email Platform",
+   "Retarus Email Security",
+   "Retarus Enterprise SMS",
+   "Retarus E-Invoicing"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.retarus.com",
+  "evaluating": [
+   "Secure email gateways",
+   "Email continuity and archiving services",
+   "Enterprise messaging infrastructure"
+  ],
+  "sources": [
+   "https://www.retarus.com/wp-content/uploads/2026/03/2026_retarus_ESG-Report_260304.pdf",
+   "https://en.wikipedia.org/wiki/Retarus"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-retarus",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/retarus.json"
+ }
+}

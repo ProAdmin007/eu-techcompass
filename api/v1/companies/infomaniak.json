@@ -1,0 +1,53 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "infomaniak",
+  "name": "Infomaniak",
+  "country": "Switzerland",
+  "countryCode": "CH",
+  "headquarters": "Geneva, Switzerland",
+  "parentCompany": "None (controlled by the Swiss public-interest Infomaniak Foundation)",
+  "ownership": "Since May 2026 the Infomaniak Foundation holds all Class A shares (63.3% of voting rights for 14.7% of capital), and no takeover is possible without its consent. Infomaniak SA has been listed on SIX Swiss Exchange (ticker INFO) since 1 October 2026 via a reverse takeover of Perrot Duval Holding.",
+  "classification": "european-hq",
+  "classificationNote": "Swiss headquartered and controlled by a Swiss foundation.",
+  "categories": [
+   "Cloud",
+   "Hosting",
+   "Email",
+   "Collaboration"
+  ],
+  "description": "Provides web hosting, public cloud, email and a collaboration suite (kSuite) from data centres in Switzerland.",
+  "products": [
+   "kSuite",
+   "kDrive",
+   "Infomaniak Mail",
+   "Public Cloud (OpenStack)",
+   "Web hosting",
+   "kChat"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.infomaniak.com",
+  "evaluating": [
+   "Office and collaboration suites such as Microsoft 365 or Google Workspace",
+   "Hyperscale public cloud (IaaS/PaaS)",
+   "Web hosting providers"
+  ],
+  "sources": [
+   "https://www.infomaniak.com/en/investors/corporate-governance",
+   "https://www.six-group.com/en/newsroom/media-releases/2026/20261001-infomaniak-listing.html",
+   "https://news.infomaniak.com/en/infomaniak-foundation-sovereign-cloud/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-infomaniak",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/infomaniak.json"
+ }
+}

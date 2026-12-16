@@ -53,6 +53,8 @@ PAGES = [
     ("european-electronics-manufacturing.html", "0.8"),
     ("elastic-sovereignty.html", "0.8"),
     ("deep-dives.html", "0.7"),
+    ("changes.html", "0.6"),
+    ("open-data.html", "0.6"),
     ("search.html", "0.3"),
 ]
 # Topic guides ("European alternatives to ..."): editorial text per language in guide-*.html, with a comparison
@@ -69,6 +71,10 @@ ARTICLE_FILES = set(GUIDE_FILES) | set(DEEP_DIVE_FILES) | {
     "why-europe.html", "cybersecurity.html", "procurement.html", "netherlands-public-sector.html",
     "cloud-sovereignty-framework.html", "cloud-exit-plan.html"}
 PUBLISHED: dict[str, str] = {}
+# Database log (changes.html, api/v1/changes.json): data/changes.json, newest first.
+CHANGES: list[dict] = json.loads((ROOT / "data/changes.json").read_text(encoding="utf-8"))["changes"]
+API_DIR = "api/v1/"
+GENERATED: set[str] = set()  # files the build writes after the link check (API), valid link targets
 SOURCE_BY_ID: dict[str, dict] = {}
 # The main navigation is the "nav" map in i18n/en/ui.json; pages not in it are linked from content and footer.
 EXTRA_PAGES = ["404.html"]
@@ -370,6 +376,8 @@ def footer(ui: dict, kofi: str = "", ads: bool = False, sa_domain: str = "") -> 
           <li><a href="about.html">{esc(t['about'])}</a></li>
           <li><a href="sources.html">{esc(t['sources'])}</a></li>
           <li><a href="updates.html">{esc(t['whatsNew'])}</a></li>
+          <li><a href="changes.html">{esc(t['changes'])}</a></li>
+          <li><a href="open-data.html">{esc(t['openData'])}</a></li>
           <li><a href="feed.xml" type="application/rss+xml">{esc(t['rss'])}</a></li>
           <li><a href="about.html#corrections">{esc(t['corrections'])}</a></li>
           <li><a href="about.html#privacy">{esc(t['privacy'])}</a></li>{consent}
@@ -648,6 +656,74 @@ def render_deep_dives(seo: dict, ui: dict, lang: str) -> str:
             f'  </a>\n'
             f'</article>')
     return '<div class="dd-grid">\n' + "\n".join(tiles) + "\n</div>"
+
+
+def render_changes(ui: dict, lang: str) -> str:
+    """The database log on changes.html: one dated list item per change, company names linked to their card."""
+    t = ui["changes"]
+    by_id = {c["id"]: c for c in COMPANIES}
+    out = []
+    for c in CHANGES:
+        typ = c["type"]
+        if typ == "watchlist":
+            names = ", ".join(esc(n) for n in c.get("companies", []))
+        else:
+            names = ", ".join(f'<a href="alternatives.html#c-{esc(i)}">{esc(by_id[i]["name"])}</a>' if i in by_id else esc(i)
+                              for i in c.get("companies", []))
+        if typ == "correction":
+            line = f"<strong>{esc(t['correction'])}</strong> "
+        elif typ in ("review", "launch"):
+            line = esc(fmt(t[typ], n=c.get("count", ""), w=c.get("watchlist", "")))
+        elif typ == "updated":
+            fields = ", ".join(t["fields"].get(f, f) for f in c.get("fields", []))
+            line = esc(t["updated"]).replace("{fields}", esc(fields)).replace("{list}", names)
+        else:
+            line = esc(t[typ]).replace("{list}", names)
+        note = (c.get("text") or {})
+        note = note.get(lang) or note.get(DEFAULT_LANG) or ""
+        if note:
+            line += (" " if line else "") + note
+        out.append(f'<li><time datetime="{c["date"]}">{esc(format_date(c["date"], lang))}</time> {line}</li>')
+    return '<ul class="changes-log">\n' + "\n".join(out) + "\n</ul>"
+
+
+def render_badge_options(lang: str) -> str:
+    """Company <option>s for the badge code picker on open-data.html."""
+    return "\n".join(f'<option value="{esc(c["id"])}">{esc(c["name"])}</option>'
+                     for c in sorted(COMPANIES, key=lambda x: x.get("name", "").lower()))
+
+
+def api_files(site_url: str, companies: list[dict], watchlist: list[dict], sources: list[dict], meta: dict) -> dict[str, str]:
+    """Static, versioned JSON API under api/v1/ (CC BY 4.0). Fields are only ever added in v1, never removed or renamed."""
+    base = site_url + API_DIR
+
+    def dump(obj) -> str:
+        return json.dumps(obj, ensure_ascii=False, indent=1) + "\n"
+
+    def company(c: dict) -> dict:
+        return {**{k: v for k, v in c.items()}, "profileUrl": page_url(site_url, DEFAULT_LANG, "alternatives.html") + "#c-" + c["id"],
+                "apiUrl": f"{base}companies/{c['id']}.json"}
+
+    common = {"licence": "CC BY 4.0", "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+              "attribution": f"{BRAND} ({site_url})", "documentation": page_url(site_url, DEFAULT_LANG, "open-data.html"),
+              "lastUpdated": meta.get("lastUpdated", "")}
+    ordered = sorted(companies, key=lambda x: x.get("name", "").lower())
+    files = {
+        API_DIR + "index.json": dump({
+            "name": f"{BRAND} open data API", "version": "1", **common,
+            "counts": {"companies": len(companies), "watchlist": len(watchlist), "sources": len(sources), "changes": len(CHANGES)},
+            "endpoints": {"companies": base + "companies.json", "company": base + "companies/{id}.json",
+                          "watchlist": base + "watchlist.json", "sources": base + "sources.json", "changes": base + "changes.json"},
+            "badge": {"light": site_url + "assets/badge/listed-light.svg", "dark": site_url + "assets/badge/listed-dark.svg"},
+            "note": meta.get("description", "")}),
+        API_DIR + "companies.json": dump({**common, "count": len(companies), "companies": [company(c) for c in ordered]}),
+        API_DIR + "watchlist.json": dump({**common, "count": len(watchlist), "watchlist": watchlist}),
+        API_DIR + "sources.json": dump({**common, "count": len(sources), "sources": sources}),
+        API_DIR + "changes.json": dump({**common, "count": len(CHANGES), "changes": CHANGES}),
+    }
+    for c in ordered:
+        files[f"{API_DIR}companies/{c['id']}.json"] = dump({**common, "company": company(c)})
+    return files
 
 
 def render_updates(updates: list[dict], lang: str) -> str:
@@ -970,7 +1046,8 @@ def localise_paths(text: str, lang: str, prefix: str) -> str:
     hl = next(h for c, _, h, _ in LANGUAGES if c == lang)
     text = re.sub(r"<html lang=\"[^\"]*\"", f'<html lang="{hl}"', text, count=1)
     if prefix:
-        text = re.sub(r'(\s(?:href|src)=")(?:\.\./)*(assets|data)/', rf"\1{prefix}\2/", text)
+        text = re.sub(r'(\s(?:href|src)=")(?:\.\./)*(assets|data|api)/', rf"\1{prefix}\2/", text)
+        text = re.sub(r'(\shref=")(?:\.\./)*(llms(?:-full)?\.txt)"', rf'\1{prefix}\2"', text)
     text = re.sub(r'<script src="[^"]*assets/js/i18n/[a-z]+\.js"></script>\n', "", text)
     main = f'<script src="{prefix}assets/js/main.js"></script>'
     if main not in text:
@@ -1252,7 +1329,7 @@ def check_links(files: dict[str, str], source_ids: set[str]) -> None:
             if target.startswith(".."):
                 errors.append(f"{f}: link leaves the site: {url}")
                 continue
-            if path and not (ROOT / target).exists():
+            if path and not (ROOT / target).exists() and target not in GENERATED:
                 errors.append(f"{f}: broken {attr} -> {url}")
                 continue
             if anchor and target.endswith(".html"):
@@ -1317,10 +1394,18 @@ def main() -> int:
     COMPANY_COUNT = len(companies)
     COMPANIES = companies
     known = {c["id"] for c in companies}
+    for ch in CHANGES:
+        if ch.get("type") not in ("added", "removed", "updated", "classification", "watchlist", "review", "correction", "launch"):
+            errors.append(f"data/changes.json: unknown type '{ch.get('type')}' ({ch.get('date')})")
+        if ch.get("type") in ("added", "updated", "classification"):
+            for i in ch.get("companies", []):
+                if i not in known:
+                    errors.append(f"data/changes.json: unknown company id '{i}' ({ch.get('date')})")
     for g in GUIDES:
         for i in g["companies"]:
             if i not in known:
                 errors.append(f"data/guides.json: {g['file']} lists unknown company id '{i}'")
+    GENERATED.update(api_files(site_url, companies, watchlist, sources, (cdata or {}).get("meta") or {}))
     ORG = {"email": config.get("contactEmail", ""), "sameAs": [repo_url] if repo_url.startswith("https://github.com/") and repo_url != "https://github.com/" else []}
 
     dates: dict = load_json(DATES_FILE, required=False) or {}
@@ -1368,6 +1453,11 @@ def main() -> int:
                 text = replace_block(text, "updates", render_updates(updates, lang), rel)
             if f == "deep-dives.html":
                 text = replace_block(text, "deep-dives", render_deep_dives(seo, ui, lang), rel)
+            if f == "changes.html":
+                text = replace_block(text, "changes", render_changes(ui, lang), rel)
+                text = replace_block(text, "watchlist", render_watchlist(watchlist, ui, lang), rel)
+            if f == "open-data.html":
+                text = replace_block(text, "badge-companies", render_badge_options(lang), rel)
             if f == "alternatives.html" and "<!-- BEGIN:guides -->" in text:
                 text = replace_block(text, "guides", render_guide_cards(seo, lang), rel)
             if f in GUIDE_FILES:
@@ -1426,6 +1516,7 @@ def main() -> int:
     cmeta = (cdata or {}).get("meta") or {}
     gen["llms.txt"] = llms_txt(site_url, repo_url, companies, sources, cmeta, ui_en, seo, langs)
     gen["llms-full.txt"] = llms_full_txt(site_url, companies, watchlist, sources, cmeta, ui_en, langs)
+    gen.update(api_files(site_url, companies, watchlist, sources, cmeta))
     for lang, *_ in langs:
         ui = uis.get(lang, ui_en)
         pre = "" if lang == DEFAULT_LANG else f"{lang}/"
@@ -1464,6 +1555,7 @@ def main() -> int:
         (ROOT / f).write_text(text, encoding="utf-8", newline="\n")
     for f, text in gen.items():
         if f in stale:
+            (ROOT / f).parent.mkdir(parents=True, exist_ok=True)
             (ROOT / f).write_text(text, encoding="utf-8", newline="\n")
     print(f"Built {len(outputs)} pages — {summary}. All links valid.")
     return 0

@@ -1,0 +1,52 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "genua",
+  "name": "genua",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Kirchheim bei Munchen, Germany",
+  "parentCompany": "Bundesdruckerei Gruppe (Germany)",
+  "ownership": "100% owned by Bundesdruckerei since 1 January 2020; Bundesdruckerei Gruppe GmbH is wholly owned by the German federal government",
+  "classification": "european-subsidiary",
+  "classificationNote": "German operating company whose ultimate parent is the German federal state via Bundesdruckerei.",
+  "categories": [
+   "Cybersecurity",
+   "Network Security",
+   "OT Security"
+  ],
+  "description": "German developer of BSI-approved IT security products such as high-assurance firewalls, data diodes, VPN gateways and remote maintenance systems, used by government and critical infrastructure operators.",
+  "products": [
+   "genugate firewall",
+   "genucrypt VPN",
+   "cyber-diode (data diode)",
+   "genubox remote maintenance",
+   "vs-top / genuscreen"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://www.genua.eu",
+  "evaluating": [
+   "High-assurance firewalls",
+   "Data diodes",
+   "VPN gateways for classified data",
+   "Secure remote maintenance for OT"
+  ],
+  "sources": [
+   "https://www.bundesdruckerei.de/en/group/group-structure",
+   "https://www.lobbyregister.bundestag.de/media/8e/05/774461/2025_BDr-Gruppe-GmbH_Testat-KA.pdf"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-genua",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/genua.json"
+ }
+}

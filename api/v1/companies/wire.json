@@ -1,0 +1,49 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "wire",
+  "name": "Wire",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Berlin, Germany",
+  "parentCompany": "Wire Group Holdings GmbH (Germany)",
+  "ownership": "Parent company Wire Group Holdings GmbH is registered in Berlin; Wire states that European institutional investors hold over 90% and that a US holding entity created in 2019 was unwound by August 2020. Subsidiaries are in Switzerland, Germany and France.",
+  "classification": "eu-hq",
+  "classificationNote": "Holding company is in Berlin and the company reports European ownership and control; a 2019-2020 US holding structure has been unwound.",
+  "categories": [
+   "Collaboration",
+   "Encryption",
+   "Open Source"
+  ],
+  "description": "Provides end-to-end encrypted messaging, calling, video conferencing and file sharing for enterprises and government, based on the Messaging Layer Security (MLS) standard. Acquired French file-sharing company Pydio in 2025.",
+  "products": [
+   "Wire",
+   "Pydio Cells"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Optional",
+  "cloud": "Yes",
+  "website": "https://wire.com",
+  "evaluating": [
+   "Team messaging platforms such as Microsoft Teams or Slack",
+   "Secure messaging for government"
+  ],
+  "sources": [
+   "https://wire.com/en/about",
+   "https://www.cipiopartners.com/news/2026-08-04-uniting-capital-and-innovation-to-strengthen-digital-independence",
+   "https://techcrunch.com/2019/11/13/messaging-app-wire-confirms-8-2m-raise-responds-to-privacy-concerns-after-moving-holding-company-to-the-us"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-wire",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/wire.json"
+ }
+}

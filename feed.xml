@@ -7,9 +7,16 @@
   <description>An independent information resource on European IT and cybersecurity procurement and digital sovereignty, funded by advertising and donations.</description>
   <language>en</language>
   <item>
-    <title>How European is Elastic? And a new section for deep dives</title>
+    <title>Open data API, a badge for listed companies and a database log</title>
     <link>https://eu-techcompass.eu/updates.html#u-2026-12-16</link>
     <guid isPermaLink="false">https://eu-techcompass.eu/#en-u-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+    <description>The company database, the ownership watchlist, the change log and all sources are now available as a free &lt;a href=&quot;https://eu-techcompass.eu/open-data.html&quot;&gt;JSON API&lt;/a&gt; under CC BY 4.0, without a key. Companies in the database can show a “Listed on EU Tech Compass” badge that links to their profile. A new &lt;a href=&quot;https://eu-techcompass.eu/changes.html&quot;&gt;database log&lt;/a&gt; lists every addition, ownership update, correction and review since the launch, together with the European companies that came under non-European ownership. Our plans for the coming months are in the &lt;a href=&quot;https://github.com/ProAdmin007/eu-techcompass/blob/main/ROADMAP.md&quot;&gt;roadmap&lt;/a&gt;.</description>
+  </item>
+  <item>
+    <title>How European is Elastic? And a new section for deep dives</title>
+    <link>https://eu-techcompass.eu/updates.html#u-2026-12-16-2</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#en-u-2026-12-16-2</guid>
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
     <description>A new background article asks &lt;a href=&quot;https://eu-techcompass.eu/elastic-sovereignty.html&quot;&gt;how European Elastic is&lt;/a&gt;, the company behind Elasticsearch, Kibana and Elastic Security. It covers the company structure, contracts and jurisdiction, licences and the OpenSearch fork, Elastic Cloud, running it yourself, how to leave, and European alternatives. Longer articles like this are now collected under &lt;a href=&quot;https://eu-techcompass.eu/deep-dives.html&quot;&gt;Deep dives&lt;/a&gt; in the main menu. The &lt;a href=&quot;https://eu-techcompass.eu/guide-siem-soc.html&quot;&gt;SIEM and SOC guide&lt;/a&gt; links to the new article.</description>
   </item>

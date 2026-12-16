@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "teldat",
+  "name": "Teldat",
+  "country": "Spain",
+  "countryCode": "ES",
+  "headquarters": "Tres Cantos (Madrid), Spain",
+  "parentCompany": "Grupo Teldat (Spanish holding, Tres Cantos)",
+  "ownership": "Teldat S.A. is owned by the Spanish holding Grupo Teldat (Tres Cantos, Madrid), which according to GLEIF is not consolidated by any higher parent. The holding's individual shareholders are not published; founder Antonio Garcia Marcos is reported as chairman. No sale to a non-European owner was found for 2025-2026.",
+  "classification": "eu-hq",
+  "classificationNote": "Spanish HQ and development; Spanish holding at the top of the registered ownership chain. Individual owners not confirmed from primary sources.",
+  "categories": [
+   "Networking Hardware",
+   "Network Security"
+  ],
+  "description": "Spanish developer of enterprise and industrial routers, SD-WAN, 4G/5G and Wi-Fi equipment for businesses, public bodies and critical infrastructure; states that its technology is developed in-house within Europe. Where devices are manufactured is not published. Former parent of German bintec elmeg (ceased operations 2024). Joined the SAFENet alliance in September 2026.",
+  "products": [
+   "Teldat enterprise and industrial routers",
+   "4G/5G routers",
+   "SD-WAN",
+   "Wi-Fi"
+  ],
+  "deployment": [
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.teldat.com",
+  "evaluating": [
+   "Branch and SD-WAN routers",
+   "4G/5G business routers",
+   "Routers for public sector (ENS)"
+  ],
+  "sources": [
+   "https://api.gleif.org/api/v1/lei-records/959800JQLK8QE6TAT747",
+   "https://api.gleif.org/api/v1/lei-records/959800JQLK8QE6TAT747/ultimate-parent-reporting-exception",
+   "https://teldat.com/all-teldat-world-offices",
+   "https://www.interempresas.net/TIC/662923-Teldat-se-incorpora-a-SAFENet-para-reforzar-la-soberania-digital-europea.html"
+  ],
+  "lastVerified": "2026-12-11",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-teldat",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/teldat.json"
+ }
+}

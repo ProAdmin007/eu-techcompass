@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "yubico",
+  "name": "Yubico",
+  "country": "Sweden",
+  "countryCode": "SE",
+  "headquarters": "Stockholm, Sweden (co-headquarters in Santa Clara, USA and, since 2026, Singapore)",
+  "parentCompany": "None (independent)",
+  "ownership": "Listed on Nasdaq Stockholm (YUBICO)",
+  "classification": "eu-hq",
+  "classificationNote": "Swedish listed company with registered address in Stockholm; note it operates co-headquarters in the USA and Singapore and substantial operations outside Europe.",
+  "categories": [
+   "Cybersecurity",
+   "Identity",
+   "Encryption"
+  ],
+  "description": "Swedish maker of YubiKey hardware security keys for phishing-resistant authentication (FIDO2/WebAuthn, smart card, OTP) and of the YubiHSM hardware security module.",
+  "products": [
+   "YubiKey 5 Series",
+   "YubiKey Bio",
+   "Security Key Series",
+   "YubiHSM 2",
+   "YubiEnterprise Delivery"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://www.yubico.com",
+  "evaluating": [
+   "Phishing-resistant MFA / FIDO2 hardware keys",
+   "Smart card / PIV authentication",
+   "Small-form-factor HSMs"
+  ],
+  "sources": [
+   "https://investors.yubico.com/sv/yubico-establishes-singapore-as-third-global-headquarters-accelerating-asia-pacific-growth/",
+   "https://www.placera.se/pressmeddelanden/yubico-jerrod-chong-appointed-ceo-of-yubico-20260504"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-yubico",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/yubico.json"
+ }
+}

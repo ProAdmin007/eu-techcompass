@@ -1,0 +1,108 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "count": 9,
+ "changes": [
+  {
+   "date": "2026-12-11",
+   "type": "added",
+   "companies": [
+    "fritz",
+    "insys-icom",
+    "mb-connect-line",
+    "mikrotik",
+    "nokia-fixed-networks-cpe",
+    "nordic-semiconductor",
+    "sagemcom",
+    "sequans",
+    "teldat",
+    "teltonika-networks",
+    "welotec",
+    "westermo"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "type": "watchlist",
+   "companies": [
+    "u-blox",
+    "Cinterion (Thales cellular IoT modules)",
+    "Nokia fixed wireless access CPE (FastMile)"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "type": "added",
+   "companies": [
+    "deepl",
+    "langdock",
+    "lighton",
+    "mistral-ai"
+   ]
+  },
+  {
+   "date": "2026-12-11",
+   "type": "watchlist",
+   "companies": [
+    "Silo AI",
+    "Aleph Alpha"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "type": "added",
+   "companies": [
+    "baramundi",
+    "bunkerweb-bunkerity",
+    "bunny-net",
+    "cdn77",
+    "cortado",
+    "link11",
+    "matrix42",
+    "pradeo",
+    "relution"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "type": "watchlist",
+   "companies": [
+    "Miradore",
+    "Wandera",
+    "Secusmart"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "type": "updated",
+   "fields": [
+    "ownership"
+   ],
+   "companies": [
+    "withsecure",
+    "eviden-atos",
+    "ovhcloud",
+    "exoscale",
+    "securepoint",
+    "clavister",
+    "scaleway",
+    "element",
+    "paessler"
+   ]
+  },
+  {
+   "date": "2026-12-06",
+   "type": "review",
+   "count": 110
+  },
+  {
+   "date": "2026-11-12",
+   "type": "launch",
+   "count": 110,
+   "watchlist": 15
+  }
+ ]
+}

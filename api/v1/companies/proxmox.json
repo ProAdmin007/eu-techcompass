@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "proxmox",
+  "name": "Proxmox Server Solutions",
+  "country": "Austria",
+  "countryCode": "AT",
+  "headquarters": "Vienna, Austria",
+  "parentCompany": "None (independent)",
+  "ownership": "Proxmox Server Solutions GmbH (FN 258879f, Vienna), founded in 2005 by Martin and Dietmar Maurer; described as founder-owned with no outside investors.",
+  "classification": "eu-hq",
+  "classificationNote": "Austrian founder-owned company.",
+  "categories": [
+   "Infrastructure",
+   "Backup",
+   "Network Security",
+   "Open Source"
+  ],
+  "description": "Develops open-source virtualisation, backup and email security software, sold with optional enterprise support subscriptions.",
+  "products": [
+   "Proxmox Virtual Environment",
+   "Proxmox Backup Server",
+   "Proxmox Mail Gateway",
+   "Proxmox Datacenter Manager"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://www.proxmox.com",
+  "evaluating": [
+   "Server virtualisation platforms such as VMware vSphere or Microsoft Hyper-V",
+   "Backup software"
+  ],
+  "sources": [
+   "https://www.proxmox.com/legal",
+   "https://proxmox.com/en/about/company-details/media-kit",
+   "https://proxmox.com/en/news/press-releases/10-years-of-proxmox"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-proxmox",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/proxmox.json"
+ }
+}

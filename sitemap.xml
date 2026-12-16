@@ -1345,6 +1345,174 @@
     <xhtml:link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/deep-dives.html"/>
   </url>
   <url>
+    <loc>https://eu-techcompass.eu/changes.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/changes.html"/>
+  </url>
+  <url>
+    <loc>https://eu-techcompass.eu/de/changes.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/changes.html"/>
+  </url>
+  <url>
+    <loc>https://eu-techcompass.eu/fr/changes.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/changes.html"/>
+  </url>
+  <url>
+    <loc>https://eu-techcompass.eu/es/changes.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/changes.html"/>
+  </url>
+  <url>
+    <loc>https://eu-techcompass.eu/it/changes.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/changes.html"/>
+  </url>
+  <url>
+    <loc>https://eu-techcompass.eu/pl/changes.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/changes.html"/>
+  </url>
+  <url>
+    <loc>https://eu-techcompass.eu/nl/changes.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/changes.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/changes.html"/>
+  </url>
+  <url>
+    <loc>https://eu-techcompass.eu/open-data.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/open-data.html"/>
+  </url>
+  <url>
+    <loc>https://eu-techcompass.eu/de/open-data.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/open-data.html"/>
+  </url>
+  <url>
+    <loc>https://eu-techcompass.eu/fr/open-data.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/open-data.html"/>
+  </url>
+  <url>
+    <loc>https://eu-techcompass.eu/es/open-data.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/open-data.html"/>
+  </url>
+  <url>
+    <loc>https://eu-techcompass.eu/it/open-data.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/open-data.html"/>
+  </url>
+  <url>
+    <loc>https://eu-techcompass.eu/pl/open-data.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/open-data.html"/>
+  </url>
+  <url>
+    <loc>https://eu-techcompass.eu/nl/open-data.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://eu-techcompass.eu/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://eu-techcompass.eu/de/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://eu-techcompass.eu/fr/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://eu-techcompass.eu/es/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="it" href="https://eu-techcompass.eu/it/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="pl" href="https://eu-techcompass.eu/pl/open-data.html"/>
+    <xhtml:link rel="alternate" hreflang="nl" href="https://eu-techcompass.eu/nl/open-data.html"/>
+  </url>
+  <url>
     <loc>https://eu-techcompass.eu/guide-microsoft-365.html</loc>
     <lastmod>2026-12-06</lastmod>
     <priority>0.8</priority>

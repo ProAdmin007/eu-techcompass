@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "f-secure",
+  "name": "F-Secure",
+  "country": "Finland",
+  "countryCode": "FI",
+  "headquarters": "Helsinki, Finland",
+  "parentCompany": "None (independent)",
+  "ownership": "Listed on Nasdaq Helsinki; no change-of-control announcement found for 2025-2026",
+  "classification": "eu-hq",
+  "classificationNote": "Finnish listed company, independent of WithSecure since the 2022 demerger; no controlling non-European shareholder identified.",
+  "categories": [
+   "Cybersecurity",
+   "Endpoint Security"
+  ],
+  "description": "Finnish consumer cybersecurity company, demerged from WithSecure in 2022. Sells security, identity-protection and scam-protection products to consumers, largely via telecom operators and other partners.",
+  "products": [
+   "F-Secure Total",
+   "F-Secure Internet Security",
+   "F-Secure ID Protection",
+   "F-Secure Scam Protection"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.f-secure.com",
+  "evaluating": [
+   "Consumer endpoint security suites",
+   "Operator-delivered (B2B2C) security services"
+  ],
+  "sources": [
+   "https://www.inderes.dk/en/releases/f-secure-corporation-managers-transactions-nina-lehto",
+   "https://financialreports.eu/filings/f-secure-oyj/directors-dealing/2025/8063870/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-f-secure",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/f-secure.json"
+ }
+}

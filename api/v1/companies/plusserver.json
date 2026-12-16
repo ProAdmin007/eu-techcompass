@@ -1,0 +1,49 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "plusserver",
+  "name": "plusserver",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Cologne, Germany",
+  "parentCompany": "Funds advised by BC Partners (United Kingdom)",
+  "ownership": "Acquired from GoDaddy by funds advised by London-based private equity firm BC Partners in 2017. A sale process was reported in 2023; no completed change of control was found.",
+  "classification": "european-subsidiary",
+  "classificationNote": "German operating company owned by a UK-based private equity investor; current ownership should be re-checked if a sale is announced.",
+  "categories": [
+   "Cloud",
+   "Hosting",
+   "Infrastructure"
+  ],
+  "description": "Provides managed hosting, private cloud and the OpenStack-based pluscloud open sovereign cloud from data centres in Germany.",
+  "products": [
+   "pluscloud open",
+   "pluscloud VMware",
+   "Managed hosting"
+  ],
+  "deployment": [
+   "Private cloud",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.plusserver.com",
+  "evaluating": [
+   "Hyperscale public cloud (IaaS/PaaS)",
+   "Managed private cloud and hosting"
+  ],
+  "sources": [
+   "https://www.bcpartners.com/?p=1496",
+   "https://www.unquote.com/dach/news/3029833/plusserver-owner-bc-partners-seeks-sale-via-jefferies-as-loan-maturity-looms"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-plusserver",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/plusserver.json"
+ }
+}

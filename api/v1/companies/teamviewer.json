@@ -1,0 +1,52 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "teamviewer",
+  "name": "TeamViewer",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Goppingen, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Listed on the Frankfurt Stock Exchange; former majority owner Permira sold its final shares in September 2025; widely held",
+  "classification": "eu-hq",
+  "classificationNote": "German listed company with dispersed ownership; it owns UK-based 1E (acquired 2024/2025).",
+  "categories": [
+   "Infrastructure",
+   "Monitoring",
+   "Cloud"
+  ],
+  "description": "German provider of remote access, remote support and IT/OT device management software, extended with digital employee experience tools through the 1E acquisition.",
+  "products": [
+   "TeamViewer Remote",
+   "TeamViewer Tensor",
+   "TeamViewer DEX (1E)",
+   "TeamViewer Frontline"
+  ],
+  "deployment": [
+   "Public cloud / SaaS",
+   "On-premises",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Optional",
+  "cloud": "Yes",
+  "website": "https://www.teamviewer.com",
+  "evaluating": [
+   "Remote access and remote support tools",
+   "Digital employee experience (DEX) platforms",
+   "Remote monitoring and management (RMM)"
+  ],
+  "sources": [
+   "https://permira.com/news-and-insights/announcements/tigerluxone-successfully-places-125-million-shares-of-teamviewer-se-with-institutional-investors",
+   "https://www.permira.com/portfolio/our-portfolio/teamviewer",
+   "https://theprint.in/tech/teamviewer-acquires-london-based-1e-in-720-million-deal/2396052"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-teamviewer",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/teamviewer.json"
+ }
+}

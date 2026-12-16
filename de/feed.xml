@@ -7,9 +7,16 @@
   <description>Eine unabhängige Informationsquelle zur Beschaffung europäischer IT und Cybersicherheit und zur digitalen Souveränität, finanziert durch Werbung und Spenden.</description>
   <language>de</language>
   <item>
-    <title>Wie europäisch ist Elastic? Und ein neuer Bereich für Hintergründe</title>
+    <title>Offene Daten per API, ein Badge für gelistete Unternehmen und ein Datenbank-Protokoll</title>
     <link>https://eu-techcompass.eu/de/updates.html#u-2026-12-16</link>
     <guid isPermaLink="false">https://eu-techcompass.eu/#de-u-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Die Unternehmensdatenbank, die beobachteten Eigentümerwechsel, das Änderungsprotokoll und alle Quellen sind jetzt als kostenlose &lt;a href=&quot;https://eu-techcompass.eu/de/open-data.html&quot;&gt;JSON-API&lt;/a&gt; unter CC BY 4.0 verfügbar, ohne Schlüssel. Unternehmen in der Datenbank können ein Badge „Listed on EU Tech Compass“ zeigen, das auf ihr Profil verlinkt. Ein neues &lt;a href=&quot;https://eu-techcompass.eu/de/changes.html&quot;&gt;Datenbank-Protokoll&lt;/a&gt; listet jede Aufnahme, Eigentümeraktualisierung, Korrektur und Prüfung seit dem Start auf, zusammen mit den europäischen Unternehmen, die unter nichteuropäische Kontrolle kamen. Unsere Pläne für die kommenden Monate stehen in der &lt;a href=&quot;https://github.com/ProAdmin007/eu-techcompass/blob/main/ROADMAP.md&quot;&gt;Roadmap&lt;/a&gt;.</description>
+  </item>
+  <item>
+    <title>Wie europäisch ist Elastic? Und ein neuer Bereich für Hintergründe</title>
+    <link>https://eu-techcompass.eu/de/updates.html#u-2026-12-16-2</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#de-u-2026-12-16-2</guid>
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
     <description>Ein neuer Hintergrundartikel fragt, &lt;a href=&quot;https://eu-techcompass.eu/de/elastic-sovereignty.html&quot;&gt;wie europäisch Elastic ist&lt;/a&gt;, das Unternehmen hinter Elasticsearch, Kibana und Elastic Security. Er behandelt die Unternehmensstruktur, Verträge und Gerichtsstand, Lizenzen und den OpenSearch-Fork, Elastic Cloud, den Eigenbetrieb, den Ausstieg und europäische Alternativen. Ausführliche Artikel wie dieser sind jetzt im Hauptmenü unter &lt;a href=&quot;https://eu-techcompass.eu/de/deep-dives.html&quot;&gt;Hintergründe&lt;/a&gt; gesammelt. Der &lt;a href=&quot;https://eu-techcompass.eu/de/guide-siem-soc.html&quot;&gt;Leitfaden zu SIEM und SOC&lt;/a&gt; verweist auf den neuen Artikel.</description>
   </item>

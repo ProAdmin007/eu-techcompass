@@ -1,0 +1,43 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "stackfield",
+  "name": "Stackfield",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Munich, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Stackfield GmbH (HRB 199536, Munich); Munich growth investor Nordwind Growth invested a double-digit million euro amount in 2024. Stake size not disclosed.",
+  "classification": "eu-hq",
+  "classificationNote": "German company with a German growth investor.",
+  "categories": [
+   "Collaboration",
+   "Encryption"
+  ],
+  "description": "Provides a collaboration platform combining team chat, task and project management, file sharing and video calls, hosted in Germany with optional end-to-end encryption.",
+  "products": [
+   "Stackfield"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.stackfield.com",
+  "evaluating": [
+   "Team collaboration tools such as Microsoft Teams, Slack, Asana or Trello"
+  ],
+  "sources": [
+   "https://munich-startup.de/news/stackfield-investment-nordwind-growth",
+   "https://www.lobbyregister.bundestag.de/suche/R007875/72881"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-stackfield",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/stackfield.json"
+ }
+}

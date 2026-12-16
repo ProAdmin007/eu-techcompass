@@ -1,0 +1,49 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "fudo-security",
+  "name": "Fudo Security",
+  "country": "Poland",
+  "countryCode": "PL",
+  "headquarters": "Warsaw, Poland",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held, venture-backed (about USD 10M raised in January 2025); also has a US entity, Fudo Security Inc. (Newark, California)",
+  "classification": "eu-hq",
+  "classificationNote": "Company states it is headquartered in Warsaw after moving its HQ back from Silicon Valley; a US subsidiary remains and some directories still list the US address.",
+  "categories": [
+   "Cybersecurity",
+   "PAM",
+   "Identity"
+  ],
+  "description": "Polish developer of privileged access management with session recording and AI-based behavioural analysis.",
+  "products": [
+   "Fudo Enterprise (PAM)",
+   "Fudo One"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://fudosecurity.com",
+  "evaluating": [
+   "Privileged access management (PAM)",
+   "Privileged session monitoring and recording"
+  ],
+  "sources": [
+   "https://web.archive.org/web/20250512235026/https://fudosecurity.com/blog/2025/01/21/fudo-security-secures-10-million-to-drive-technological-advancements-in-the-multibillion-dollar-pam-market/",
+   "https://hbs.fudosecurity.com/portal-registration-form"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-fudo-security",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/fudo-security.json"
+ }
+}

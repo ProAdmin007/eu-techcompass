@@ -1,0 +1,46 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "codeberg-forgejo",
+  "name": "Codeberg / Forgejo",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Berlin, Germany",
+  "parentCompany": "None (non-profit association)",
+  "ownership": "Codeberg e.V. is a registered non-profit association in Berlin, funded by donations and member contributions. It operates Codeberg.org and is the custodian of the Forgejo project.",
+  "classification": "european-open-source",
+  "classificationNote": "Community-governed German non-profit and open-source project.",
+  "categories": [
+   "Infrastructure",
+   "Collaboration",
+   "Open Source"
+  ],
+  "description": "Codeberg.org is a community-run code hosting service for open-source projects built on Forgejo, a self-hostable Git forge created in 2022 as a community fork of Gitea.",
+  "products": [
+   "Codeberg.org",
+   "Forgejo"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://codeberg.org",
+  "evaluating": [
+   "Code hosting and DevOps platforms such as GitHub or GitLab"
+  ],
+  "sources": [
+   "https://docs.codeberg.org/getting-started/what-is-codeberg/",
+   "https://forgejo.org/2022-12-15-hello-forgejo/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-codeberg-forgejo",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/codeberg-forgejo.json"
+ }
+}

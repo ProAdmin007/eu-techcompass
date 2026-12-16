@@ -49,7 +49,9 @@
     "nlPublic": "Dla niderlandzkich podmiotów publicznych",
     "hardware": "Jak europejski jest Twój sprzęt?",
     "elastic": "Na ile europejski jest Elastic?",
-    "deepDives": "Analizy"
+    "deepDives": "Analizy",
+    "openData": "Otwarte dane, API i odznaka",
+    "changes": "Zmiany w bazie danych"
   },
   "citeLabel": "Źródło {n}",
   "companies": {
@@ -218,6 +220,23 @@
       "company": "Profil firmy",
       "hardware": "Łańcuch dostaw",
       "money": "Przykład praktyczny"
+    }
+  },
+  "changes": {
+    "added": "Dodano do bazy danych: {list}.",
+    "removed": "Usunięto z bazy danych: {list}.",
+    "updated": "Zaktualizowano ({fields}): {list}.",
+    "classification": "Zmieniono klasyfikację: {list}.",
+    "watchlist": "Dodano do obserwowanych zmian własności: {list}.",
+    "review": "Pełny przegląd: wszystkie {n} firm ponownie sprawdzono na podstawie oficjalnych źródeł.",
+    "launch": "Pierwsza wersja bazy danych: {n} firm i {w} obserwowanych zmian własności.",
+    "correction": "Korekta:",
+    "fields": {
+      "ownership": "własność",
+      "products": "produkty",
+      "sources": "źródła",
+      "website": "strona internetowa",
+      "headquarters": "siedziba"
     }
   }
 }

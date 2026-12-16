@@ -1,0 +1,52 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "elastic",
+  "name": "Elastic",
+  "country": "Netherlands",
+  "countryCode": "NL",
+  "headquarters": "Amsterdam, Netherlands (registered); describes itself as a distributed company with no principal executive office",
+  "parentCompany": "None (listed on NYSE)",
+  "ownership": "Elastic N.V. is incorporated in the Netherlands and listed on the New York Stock Exchange (ESTC). Its SEC filings give an Amsterdam business address and a San Francisco mailing address, and state that it has no principal executive office.",
+  "classification": "mixed",
+  "classificationNote": "Dutch-incorporated with European roots, but US-listed with substantial US operations and investor base.",
+  "categories": [
+   "Monitoring",
+   "SIEM",
+   "Endpoint Security",
+   "Open Source"
+  ],
+  "description": "Develops Elasticsearch and the Elastic Stack for search, observability and security analytics (SIEM and endpoint protection), self-managed or as Elastic Cloud.",
+  "products": [
+   "Elasticsearch",
+   "Kibana",
+   "Elastic Observability",
+   "Elastic Security",
+   "Elastic Cloud"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "Partly",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.elastic.co",
+  "evaluating": [
+   "Observability platforms such as Datadog or Splunk",
+   "SIEM platforms such as Microsoft Sentinel or Splunk Enterprise Security"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1707753/000170775325000021/0001707753-25-000021-index.html",
+   "https://s206.q4cdn.com/471820867/files/doc_events/2026/Oct/15/Elastic-N-V-Annual-Report-2026.pdf"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-elastic",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/elastic.json"
+ }
+}

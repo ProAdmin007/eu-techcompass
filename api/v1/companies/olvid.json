@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "olvid",
+  "name": "Olvid",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Paris, France",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held Olvid SAS; early investors listed include French Tech-related funds. No parent company identified.",
+  "classification": "eu-hq",
+  "classificationNote": "French company headquartered in Paris with no non-European owner identified.",
+  "categories": [
+   "Collaboration",
+   "Encryption",
+   "Open Source"
+  ],
+  "description": "Develops an end-to-end encrypted messenger that works without a phone number or central directory. Olvid has ANSSI CSPN certification and in 2023 the French government directed ministers to use it in place of foreign messaging apps.",
+  "products": [
+   "Olvid",
+   "Olvid for business"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Partly",
+  "onPremises": "Optional",
+  "cloud": "Yes",
+  "website": "https://www.olvid.io",
+  "evaluating": [
+   "Consumer and business messengers such as WhatsApp, Signal or Telegram"
+  ],
+  "sources": [
+   "https://messervices.cyber.gouv.fr/visas/ANSSI-CSPN-2021-12-rapport.pdf",
+   "https://www.publicsenat.fr/actualites/societe/elisabeth-borne-demande-aux-ministres-de-supprimer-whatsapp-signal-et-telegram-de-leurs-telephones-et-dutiliser-olvid",
+   "https://apps.apple.com/FR/app/id1414865219"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-olvid",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/olvid.json"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "ionos",
+  "name": "IONOS",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Montabaur, Germany",
+  "parentCompany": "United Internet AG (Germany)",
+  "ownership": "IONOS Group SE is listed in Frankfurt; United Internet AG held 63.8% at 31 December 2025. US investor Warburg Pincus has reduced its minority stake since the 2023 IPO.",
+  "classification": "european-subsidiary",
+  "classificationNote": "Listed operating company majority-owned by the German United Internet group.",
+  "categories": [
+   "Cloud",
+   "Hosting",
+   "Infrastructure"
+  ],
+  "description": "Provides web hosting, domains, dedicated servers and an infrastructure cloud (IONOS Cloud) for small businesses and enterprises, with data centres in Europe and the US.",
+  "products": [
+   "IONOS Cloud (Compute Engine, Managed Kubernetes, S3 Object Storage)",
+   "Web hosting",
+   "Dedicated servers",
+   "IONOS Private Cloud"
+  ],
+  "deployment": [
+   "Public cloud / SaaS",
+   "Private cloud"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.ionos.com",
+  "evaluating": [
+   "Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud",
+   "Web hosting providers"
+  ],
+  "sources": [
+   "https://www.ionos-group.com/fileadmin/Publications/Berichte/FY_2025/IONOS_Group_SE_Financial_Statements_2025.pdf",
+   "https://www.ionos-group.com/investor-relations/share/details-on-the-share.html"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-ionos",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/ionos.json"
+ }
+}

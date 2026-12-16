@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "univention",
+  "name": "Univention",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Bremen, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Univention GmbH (HRB 20755, Bremen), managed by Peter H. Ganten and Stefan Gohmann. Shareholders are not published on the company website; no parent company identified.",
+  "classification": "eu-hq",
+  "classificationNote": "Bremen-based GmbH with no non-European owner identified.",
+  "categories": [
+   "Identity",
+   "Infrastructure",
+   "Operating Systems",
+   "Open Source"
+  ],
+  "description": "Develops Univention Corporate Server and the Nubus identity and access management platform, used for central user and rights management in schools, public administration and businesses. Nubus is the identity component of openDesk.",
+  "products": [
+   "Univention Corporate Server (UCS)",
+   "Nubus"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.univention.com",
+  "evaluating": [
+   "Directory and identity services such as Microsoft Active Directory or Entra ID"
+  ],
+  "sources": [
+   "https://www.univention.com/imprint/",
+   "https://web.archive.org/web/20260712023455/https://www.univention.com/blog-en/2026/06/univention-makes-nubus-the-brand-for-identity-access-management/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-univention",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/univention.json"
+ }
+}

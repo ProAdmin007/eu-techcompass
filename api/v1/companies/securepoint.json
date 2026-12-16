@@ -1,0 +1,58 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "securepoint",
+  "name": "Securepoint",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Luneburg, Germany",
+  "parentCompany": "Maxburg continuation fund (Germany), led by Accel-KKR (United States)",
+  "ownership": "In June 2026 a single-asset continuation fund of Munich private equity firm Maxburg, with US private equity firm Accel-KKR as lead investor, agreed to take over Securepoint from the founders and Maxburg's earlier fund; the transaction closed on 30 September 2026",
+  "classification": "mixed",
+  "classificationNote": "German company managed by a German PE firm, but the vehicle's lead investor is a US private equity firm.",
+  "categories": [
+   "Cybersecurity",
+   "Network Security",
+   "Endpoint Security",
+   "Email",
+   "Backup"
+  ],
+  "description": "German vendor of UTM firewalls, VPN, endpoint antivirus, email security and backup aimed at SMBs and sold through IT resellers.",
+  "products": [
+   "Securepoint UTM firewalls",
+   "Securepoint Antivirus Pro",
+   "Securepoint Mail Security",
+   "Securepoint Unified Backup",
+   "SecuLution application control"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.securepoint.de",
+  "evaluating": [
+   "UTM / next-generation firewalls for SMBs",
+   "Email security gateways",
+   "SMB endpoint protection",
+   "Backup for SMBs"
+  ],
+  "sources": [
+   "https://accel-kkr.com/accel-kkr-acts-as-lead-investor-in-maxburgs-continuation-fund-to-support-securepoints-next-phase-of-growth",
+   "https://www.taylorwessing.com/en/insights-and-events/news/media-centre/press-releases/2026/06/taylor-wessing-advises-founding-partners-of-securepoint",
+   "https://www.pplaw.com/en/transactions/poellath-advises-maxburg-closing-accel-kkr-led-continuation-fund-support-next-growth",
+   "https://www.goodwinlaw.com/en/news-and-events/news/2026/11/announcements-privateequity-ares-acquisition-financing-securepoint"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-securepoint",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/securepoint.json"
+ }
+}

@@ -1,0 +1,43 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "nokia-fixed-networks-cpe",
+  "name": "Nokia (fixed networks home devices)",
+  "country": "Finland",
+  "countryCode": "FI",
+  "headquarters": "Espoo, Finland",
+  "parentCompany": "Nokia Oyj (Finland, listed)",
+  "ownership": "Business line of Nokia Oyj, listed in Helsinki and New York with a broad shareholder base.",
+  "classification": "eu-hq",
+  "classificationNote": "Finnish listed group without a controlling shareholder.",
+  "categories": [
+   "Networking Hardware"
+  ],
+  "description": "Nokia's fixed networks unit supplies fibre ONTs and Beacon Wi-Fi gateways to telecom operators alongside its PON access equipment. Nokia sold its 5G fixed-wireless (FastMile) CPE business to Inseego (United States), completed on 1 October 2026; fibre ONTs and Beacon gateways remain with Nokia. Where the devices are made is not published in the sources checked.",
+  "products": [
+   "Fibre ONTs (GPON, XGS-PON, 25G PON)",
+   "Beacon Wi-Fi 7 gateways"
+  ],
+  "deployment": [
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.nokia.com/broadband-access",
+  "evaluating": [
+   "Operator fibre ONTs and home gateways"
+  ],
+  "sources": [
+   "https://www.nokia.com/newsroom/nokia-brings-wi-fi-7-to-all-with-launch-of-beacon-4-and-9-home-devices/",
+   "https://inseego.com/company/press-releases/inseego-completes-acquisition-nokias-fixed-wireless-access/"
+  ],
+  "lastVerified": "2026-12-11",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nokia-fixed-networks-cpe",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nokia-fixed-networks-cpe.json"
+ }
+}

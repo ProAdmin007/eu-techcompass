@@ -1,0 +1,54 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "airlock-ergon",
+  "name": "Airlock (Ergon Informatik)",
+  "country": "Switzerland",
+  "countryCode": "CH",
+  "headquarters": "Zurich, Switzerland",
+  "parentCompany": "Afinum (German-Swiss private equity)",
+  "ownership": "Afinum became majority shareholder of Ergon Informatik AG in January 2026, replacing the founder and anchor shareholders; management and many employees remain shareholders",
+  "classification": "european-hq",
+  "classificationNote": "Swiss HQ with a European private equity majority owner.",
+  "categories": [
+   "Cybersecurity",
+   "Identity",
+   "Network Security",
+   "Cloud"
+  ],
+  "description": "Airlock is the security product line of Swiss software company Ergon, combining a web application and API firewall with customer identity and access management; an IAM-as-a-Service offering launched in 2026.",
+  "products": [
+   "Airlock Gateway (WAF)",
+   "Airlock IAM",
+   "Airlock Microgateway",
+   "Airlock IAM as a Service"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.airlock.com",
+  "evaluating": [
+   "Web application firewalls (WAF/WAAP)",
+   "Customer identity and access management (CIAM)",
+   "API gateways and API security"
+  ],
+  "sources": [
+   "https://www.ergon.ch/en/news/2026/ergon-informatik-ag-gains-a-new-majority-shareholder-in-afinum",
+   "https://www.itreseller.ch/Artikel/104678/Ergon_Informatik_bekommt_neuen_Mehrheitsbesitzer.html",
+   "https://www.netzwoche.ch/news/2026-05-12/airlock-iam-as-a-service-sicherheit-aus-der-cloud"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-airlock-ergon",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/airlock-ergon.json"
+ }
+}

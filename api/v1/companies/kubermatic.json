@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "kubermatic",
+  "name": "Kubermatic",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Hamburg, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Kubermatic GmbH, founded in 2016 (as Loodse) by Sebastian Scheele and Julian Hansert; seed funding led by Nauta Capital with btov Partners. Equity split not published.",
+  "classification": "eu-hq",
+  "classificationNote": "German venture-backed company with European investors.",
+  "categories": [
+   "Infrastructure",
+   "Cloud",
+   "Open Source"
+  ],
+  "description": "Develops an open-source platform for automating the deployment and operation of many Kubernetes clusters across clouds, on-premises and edge.",
+  "products": [
+   "Kubermatic Kubernetes Platform (KKP)",
+   "KubeOne",
+   "Kubermatic Developer Platform"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Hybrid"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.kubermatic.com",
+  "evaluating": [
+   "Kubernetes management platforms such as Red Hat OpenShift, VMware Tanzu or managed Kubernetes from hyperscalers"
+  ],
+  "sources": [
+   "https://www.kubermatic.com/company/about-us/",
+   "https://medium.com/nauta-capital/living-on-the-edge-or-why-we-invested-in-kubermatic-be90269e9beb"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-kubermatic",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/kubermatic.json"
+ }
+}

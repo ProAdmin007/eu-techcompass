@@ -1,0 +1,53 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "acronis",
+  "name": "Acronis",
+  "country": "Switzerland",
+  "countryCode": "CH",
+  "headquarters": "Schaffhausen, Switzerland",
+  "parentCompany": "EQT (Sweden)",
+  "ownership": "Majority owned by EQT X fund (Swedish private equity) since 2025; founders, management and investors including CVC and BlackRock Private Equity Partners retain minority stakes",
+  "classification": "european-hq",
+  "classificationNote": "Swiss HQ with a Swedish majority owner; some minority investors are non-European.",
+  "categories": [
+   "Cybersecurity",
+   "Backup",
+   "Endpoint Security",
+   "Cloud"
+  ],
+  "description": "Swiss-headquartered (Singapore co-founded) vendor of backup, disaster recovery and integrated endpoint security, sold mainly through managed service providers.",
+  "products": [
+   "Acronis Cyber Protect Cloud",
+   "Acronis Cyber Protect",
+   "Acronis EDR / XDR",
+   "Acronis True Image"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Optional",
+  "cloud": "Yes",
+  "website": "https://www.acronis.com",
+  "evaluating": [
+   "Backup and disaster recovery platforms",
+   "MSP security platforms",
+   "EDR/XDR for SMBs"
+  ],
+  "sources": [
+   "https://www.acronis.com/en-gb/pr/2024/eqt-to-acquire-a-majority-stake-in-acronis/",
+   "https://en.wikipedia.org/wiki/Acronis",
+   "https://www.greaterzuricharea.com/en/news/eqt-acquire-majority-stake-acronis"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-acronis",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/acronis.json"
+ }
+}

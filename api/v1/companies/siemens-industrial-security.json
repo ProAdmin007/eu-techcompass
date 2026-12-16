@@ -1,0 +1,53 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "siemens-industrial-security",
+  "name": "Siemens (industrial cybersecurity)",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Munich, Germany",
+  "parentCompany": "None (Siemens AG is the group parent)",
+  "ownership": "Siemens AG is listed on the Frankfurt Stock Exchange and widely held",
+  "classification": "eu-hq",
+  "classificationNote": "German listed industrial group; the entry covers its OT security portfolio only.",
+  "categories": [
+   "Cybersecurity",
+   "OT Security",
+   "Network Security",
+   "Monitoring"
+  ],
+  "description": "Siemens offers OT security products for industrial automation networks, including SCALANCE firewall/VPN appliances and SINEC software for vulnerability management and anomaly detection.",
+  "products": [
+   "SCALANCE S industrial security appliances",
+   "SINEC Security Guard",
+   "SINEC Security Inspector",
+   "SINEC Security Monitor",
+   "SINEC NMS"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.siemens.com",
+  "evaluating": [
+   "Industrial firewalls and VPN",
+   "OT asset and vulnerability management",
+   "OT network anomaly detection"
+  ],
+  "sources": [
+   "https://www.siemens.com/en-us/products/scalance/s-industrial-security-appliance",
+   "https://www.geartechnology.com/siemens-software-automatically-identifies-vulnerable-production-assets"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-siemens-industrial-security",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/siemens-industrial-security.json"
+ }
+}

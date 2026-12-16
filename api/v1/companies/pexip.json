@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "pexip",
+  "name": "Pexip",
+  "country": "Norway",
+  "countryCode": "NO",
+  "headquarters": "Oslo, Norway",
+  "parentCompany": "None (listed on Oslo Børs)",
+  "ownership": "Pexip Holding ASA is listed on the Oslo Stock Exchange (PEXIP).",
+  "classification": "eu-hq",
+  "classificationNote": "Listed company headquartered in Norway (EEA).",
+  "categories": [
+   "Collaboration"
+  ],
+  "description": "Provides video conferencing software for self-hosted, private cloud and secure deployments, and interoperability services connecting meeting-room systems to platforms such as Microsoft Teams.",
+  "products": [
+   "Pexip Infinity",
+   "Pexip Secure Meetings",
+   "Pexip Connected Spaces"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.pexip.com",
+  "evaluating": [
+   "Video conferencing platforms such as Zoom, Webex or Microsoft Teams meetings",
+   "Self-hosted secure video for government and defence"
+  ],
+  "sources": [
+   "https://live.euronext.com/en/products/equities/company-news/2026-03-27-pexip-holding-asa-annual-report-2025",
+   "https://investor.pexip.com/hubfs/investor-resources/reports-and-presentations/2026/AGM-2026/2025-Pexip-Annual-Report.pdf"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-pexip",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/pexip.json"
+ }
+}

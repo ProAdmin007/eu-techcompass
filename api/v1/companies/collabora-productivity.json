@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "collabora-productivity",
+  "name": "Collabora Productivity",
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "headquarters": "Cambridge, United Kingdom",
+  "parentCompany": "Collabora Limited (United Kingdom), controlled by Canadian holding interests",
+  "ownership": "Companies House lists Collabora Limited and Cloudblue IT Limited (controlled by Michael and Julia Meeks, UK) as persons with significant control of Collabora Productivity Limited. Collabora Limited's person with significant control is Philippe Kalaf and his Canadian holding company.",
+  "classification": "mixed",
+  "classificationNote": "UK-headquartered with UK management shareholding, but its parent Collabora Limited is controlled by a Canada-resident individual and Canadian holding company.",
+  "categories": [
+   "Collaboration",
+   "Open Source"
+  ],
+  "description": "Develops Collabora Online and Collabora Office, enterprise editions of LibreOffice technology for browser-based and desktop document editing, integrated into platforms such as Nextcloud and openDesk.",
+  "products": [
+   "Collabora Online",
+   "Collabora Office"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.collaboraonline.com",
+  "evaluating": [
+   "Office and collaboration suites such as Microsoft 365 or Google Workspace"
+  ],
+  "sources": [
+   "https://find-and-update.company-information.service.gov.uk/company/08644931/persons-with-significant-control",
+   "https://find-and-update.company-information.service.gov.uk/company/05513718/persons-with-significant-control",
+   "https://find-and-update.company-information.service.gov.uk/company/08627499/persons-with-significant-control"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-collabora-productivity",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/collabora-productivity.json"
+ }
+}

@@ -1,0 +1,49 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "threema",
+  "name": "Threema",
+  "country": "Switzerland",
+  "countryCode": "CH",
+  "headquarters": "Pfäffikon SZ, Switzerland",
+  "parentCompany": "Comitis Capital GmbH (Germany)",
+  "ownership": "At the beginning of 2026 ownership of Threema Holding AG passed from Afinum to Frankfurt-based investment firm Comitis Capital. Threema states that its infrastructure remains in Switzerland.",
+  "classification": "european-hq",
+  "classificationNote": "Headquartered in Switzerland and owned by a German investment firm, so control remains European.",
+  "categories": [
+   "Collaboration",
+   "Encryption",
+   "Open Source"
+  ],
+  "description": "Provides an end-to-end encrypted messenger that does not require a phone number, with a business edition (Threema Work) and a government edition. The apps are open source.",
+  "products": [
+   "Threema",
+   "Threema Work",
+   "Threema OnPrem",
+   "Threema Broadcast"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Partly",
+  "onPremises": "Optional",
+  "cloud": "Yes",
+  "website": "https://threema.com",
+  "evaluating": [
+   "Consumer and business messengers such as WhatsApp or Microsoft Teams chat"
+  ],
+  "sources": [
+   "https://threema.com/en/faq/owners",
+   "https://heise.de/-11138748",
+   "https://www.privacyguides.org/news/2026/01/16/another-private-equity-firm-acquires-threema/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-threema",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/threema.json"
+ }
+}

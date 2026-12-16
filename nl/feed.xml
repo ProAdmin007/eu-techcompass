@@ -7,9 +7,16 @@
   <description>Een onafhankelijke informatiebron over de inkoop van Europese IT en cybersecurity en over digitale soevereiniteit, gefinancierd met advertenties en donaties.</description>
   <language>nl</language>
   <item>
-    <title>Hoe Europees is Elastic? En een nieuwe rubriek Verdieping</title>
+    <title>Open-data-API, een badge voor opgenomen bedrijven en een databaselogboek</title>
     <link>https://eu-techcompass.eu/nl/updates.html#u-2026-12-16</link>
     <guid isPermaLink="false">https://eu-techcompass.eu/#nl-u-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+    <description>De bedrijvendatabase, de eigendomswijzigingen om te volgen, het wijzigingenlogboek en alle bronnen zijn nu beschikbaar via een gratis &lt;a href=&quot;https://eu-techcompass.eu/nl/open-data.html&quot;&gt;JSON-API&lt;/a&gt; onder CC BY 4.0, zonder sleutel. Bedrijven in de database kunnen een badge “Listed on EU Tech Compass” tonen die naar hun profiel linkt. Een nieuw &lt;a href=&quot;https://eu-techcompass.eu/nl/changes.html&quot;&gt;databaselogboek&lt;/a&gt; toont elke toevoeging, eigendomsupdate, correctie en controle sinds de lancering, samen met de Europese bedrijven die onder niet-Europese zeggenschap kwamen. Onze plannen voor de komende maanden staan in de &lt;a href=&quot;https://github.com/ProAdmin007/eu-techcompass/blob/main/ROADMAP.md&quot;&gt;roadmap&lt;/a&gt;.</description>
+  </item>
+  <item>
+    <title>Hoe Europees is Elastic? En een nieuwe rubriek Verdieping</title>
+    <link>https://eu-techcompass.eu/nl/updates.html#u-2026-12-16-2</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#nl-u-2026-12-16-2</guid>
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
     <description>Een nieuw achtergrondartikel onderzoekt &lt;a href=&quot;https://eu-techcompass.eu/nl/elastic-sovereignty.html&quot;&gt;hoe Europees Elastic is&lt;/a&gt;, het bedrijf achter Elasticsearch, Kibana en Elastic Security. Het behandelt de bedrijfsstructuur, contracten en rechtsmacht, licenties en de OpenSearch-fork, Elastic Cloud, zelf beheren, vertrekken en Europese alternatieven. Uitgebreide artikelen zoals dit staan nu in het hoofdmenu onder &lt;a href=&quot;https://eu-techcompass.eu/nl/deep-dives.html&quot;&gt;Verdieping&lt;/a&gt;. De &lt;a href=&quot;https://eu-techcompass.eu/nl/guide-siem-soc.html&quot;&gt;gids over SIEM en SOC&lt;/a&gt; verwijst naar het nieuwe artikel.</description>
   </item>

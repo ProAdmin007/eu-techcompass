@@ -1,0 +1,46 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "anydesk",
+  "name": "AnyDesk",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Stuttgart, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held, venture-backed; investors include EQT Ventures (Sweden), Insight Partners (US) and General Atlantic (US, led 2021 Series C); shareholdings not disclosed",
+  "classification": "mixed",
+  "classificationNote": "German HQ, but US growth investors (Insight Partners, General Atlantic) hold significant stakes of undisclosed size; control could not be verified as European.",
+  "categories": [
+   "Infrastructure",
+   "Cloud"
+  ],
+  "description": "German remote desktop and remote support software available as a cloud service or as an on-premises deployment.",
+  "products": [
+   "AnyDesk (cloud)",
+   "AnyDesk On-Premises"
+  ],
+  "deployment": [
+   "Public cloud / SaaS",
+   "On-premises"
+  ],
+  "openSource": "No",
+  "onPremises": "Optional",
+  "cloud": "Yes",
+  "website": "https://anydesk.com",
+  "evaluating": [
+   "Remote access and remote support tools"
+  ],
+  "sources": [
+   "https://www.generalatlantic.com/media-article/anydesk-raises-over-e60m-70m-in-series-c-round-led-by-general-atlantic/",
+   "https://www.insightpartners.com/about-us/news-press/global-software-innovator-anydesk-launches-expansion-with-leading-growth-equity-investor-insight-partners/",
+   "https://anydesk.com/data-processing-agreement"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-anydesk",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/anydesk.json"
+ }
+}

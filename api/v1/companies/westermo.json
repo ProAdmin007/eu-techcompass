@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "westermo",
+  "name": "Westermo",
+  "country": "Sweden",
+  "countryCode": "SE",
+  "headquarters": "Vasteras, Sweden",
+  "parentCompany": "Ependion AB (Sweden, formerly Beijer Electronics Group)",
+  "ownership": "Wholly owned by Ependion AB, listed on Nasdaq Stockholm; largest shareholder Stena Adactum (Sweden) with about 29% of capital and votes (market data via Inderes).",
+  "classification": "european-subsidiary",
+  "classificationNote": "Swedish operating company within the Swedish listed Ependion group.",
+  "categories": [
+   "Networking Hardware",
+   "OT Security"
+  ],
+  "description": "Swedish maker of industrial data-communication equipment (switches, routers, 4G/5G cellular routers, rail on-board networking) for rail, energy, water and process industries. Company states development and manufacturing take place in Sweden (Stora Sundby and Vasteras); cellular remote-access technology centre in Dublin (ex-Virtual Access).",
+  "products": [
+   "Industrial Ethernet switches",
+   "Industrial routers incl. 4G/5G",
+   "WeOS",
+   "Rail on-board 5G routers"
+  ],
+  "deployment": [
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.westermo.com",
+  "evaluating": [
+   "Industrial and rail networking",
+   "Cellular routers for utilities"
+  ],
+  "sources": [
+   "https://westermo.com/about-us/company-in-brief",
+   "https://www.inderes.se/en/companies/Ependion/ownership"
+  ],
+  "lastVerified": "2026-12-11",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-westermo",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/westermo.json"
+ }
+}

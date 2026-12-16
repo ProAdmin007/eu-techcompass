@@ -1,0 +1,46 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "icinga",
+  "name": "Icinga",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Nuremberg, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Icinga GmbH, founded in 2018 in Nuremberg to fund development of the Icinga open-source project; closely associated with NETWAYS, which provides consulting, training and hosting. Shareholders not published.",
+  "classification": "european-open-source",
+  "classificationNote": "European-developed open-source monitoring project with a Nuremberg-based company behind it.",
+  "categories": [
+   "Monitoring",
+   "Open Source"
+  ],
+  "description": "Open-source monitoring system for infrastructure and services, originally forked from Nagios, with commercial subscriptions from Icinga GmbH.",
+  "products": [
+   "Icinga 2",
+   "Icinga Web",
+   "Icinga DB",
+   "Icinga for Windows"
+  ],
+  "deployment": [
+   "On-premises"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://icinga.com",
+  "evaluating": [
+   "Infrastructure monitoring tools such as Nagios XI, SolarWinds or PRTG"
+  ],
+  "sources": [
+   "https://icinga.com/about/",
+   "https://netways.de/en/company/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-icinga",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/icinga.json"
+ }
+}

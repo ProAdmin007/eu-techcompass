@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "opendesk",
+  "name": "openDesk (ZenDiS)",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Berlin, Germany",
+  "parentCompany": "Federal Republic of Germany (via ZenDiS GmbH)",
+  "ownership": "Public-sector project: developed and distributed by ZenDiS (Zentrum für Digitale Souveränität der Öffentlichen Verwaltung) GmbH, which is wholly owned by the German federal government.",
+  "classification": "european-open-source",
+  "classificationNote": "German public-sector open-source workplace suite built from European open-source components.",
+  "categories": [
+   "Collaboration",
+   "Email",
+   "Open Source"
+  ],
+  "description": "Public-sector open-source workplace suite combining email, calendar, files, office editing, chat, video conferencing, wiki and project management from components such as Nextcloud, Open-Xchange, Collabora, Element, OpenProject, XWiki and Univention. Since 2026 it can also be offered by approved private-sector partners.",
+  "products": [
+   "openDesk"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.opendesk.eu",
+  "evaluating": [
+   "Office and collaboration suites such as Microsoft 365 or Google Workspace"
+  ],
+  "sources": [
+   "https://www.opendesk.eu/en/about",
+   "https://cybernews.com/tech/opendesk-private-sector/",
+   "https://www.cloudmagazin.com/en/2026/09/27/opening-desk-for-private-cloud-providers/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-opendesk",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/opendesk.json"
+ }
+}

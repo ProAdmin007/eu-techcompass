@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "xwiki-cryptpad",
+  "name": "XWiki SAS (XWiki and CryptPad)",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Paris, France",
+  "parentCompany": "None (independent)",
+  "ownership": "Self-funded company whose shareholders are employees, former employees or open-source contributors, according to the company.",
+  "classification": "eu-hq",
+  "classificationNote": "French employee-owned company.",
+  "categories": [
+   "Collaboration",
+   "Encryption",
+   "Open Source"
+  ],
+  "description": "Develops XWiki, an open-source enterprise wiki and knowledge management platform, and CryptPad, an end-to-end encrypted collaborative office suite.",
+  "products": [
+   "XWiki",
+   "CryptPad"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://xwiki.com",
+  "evaluating": [
+   "Wiki and knowledge platforms such as Confluence or SharePoint",
+   "Online document editors such as Google Docs"
+  ],
+  "sources": [
+   "https://xwiki.com/en/about",
+   "https://cryptpad.org/about",
+   "https://web.archive.org/web/20250221083538/https://fosdem.org/2025/events/attachments/fosdem-2025-4601-20-years-of-hacking-the-funding-of-xwiki-and-cryptpad/slides/237318/FOSDEM-25_oKohxQK.pdf"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-xwiki-cryptpad",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/xwiki-cryptpad.json"
+ }
+}

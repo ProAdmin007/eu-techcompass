@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "hetzner",
+  "name": "Hetzner",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Gunzenhausen, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held Hetzner Online GmbH; managing directors include founder Martin Hetzner. No parent company is named; shareholder details are not published on the company website.",
+  "classification": "eu-hq",
+  "classificationNote": "German privately held company with no parent company or non-European owner identified.",
+  "categories": [
+   "Cloud",
+   "Hosting",
+   "Infrastructure"
+  ],
+  "description": "Provides dedicated servers, cloud servers, object storage, web hosting and colocation from data centres in Germany and Finland, with additional cloud locations in the US and Singapore.",
+  "products": [
+   "Hetzner Cloud",
+   "Dedicated servers",
+   "Object Storage",
+   "Storage Box",
+   "Web hosting"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.hetzner.com",
+  "evaluating": [
+   "Hyperscale public cloud (IaaS) such as AWS EC2 or DigitalOcean-style virtual servers",
+   "Dedicated server providers"
+  ],
+  "sources": [
+   "https://www.hetzner.com/legal/legal-notice/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-hetzner",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/hetzner.json"
+ }
+}

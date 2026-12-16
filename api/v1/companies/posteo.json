@@ -1,0 +1,42 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "posteo",
+  "name": "Posteo",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Berlin, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Registered as Posteo e.K. (Berlin-Charlottenburg, HRA 47592 B), a sole-proprietorship business form; the company describes itself as independent, self-financed and ad-free.",
+  "classification": "eu-hq",
+  "classificationNote": "Independent German business with no outside owner.",
+  "categories": [
+   "Email"
+  ],
+  "description": "Provides paid, ad-free email, calendar and address book services with encryption options, operated from Germany.",
+  "products": [
+   "Posteo email",
+   "Posteo calendar and contacts"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://posteo.de",
+  "evaluating": [
+   "Consumer and small-business email services such as Gmail or Outlook.com"
+  ],
+  "sources": [
+   "https://posteo.de/en/site/legal_notice"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-posteo",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/posteo.json"
+ }
+}

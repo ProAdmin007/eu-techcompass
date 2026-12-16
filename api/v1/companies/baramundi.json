@@ -1,0 +1,52 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "baramundi",
+  "name": "baramundi software",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Augsburg, Germany",
+  "parentCompany": "WITTENSTEIN SE (Igersheim, Germany)",
+  "ownership": "Wholly owned since 2017 by WITTENSTEIN SE, a family-owned, unlisted German mechatronics group; converted from AG to GmbH in 2023",
+  "classification": "european-subsidiary",
+  "classificationNote": "Augsburg-based software company that is a wholly owned subsidiary of a German family-owned industrial group.",
+  "categories": [
+   "Cybersecurity",
+   "Endpoint Security",
+   "Infrastructure"
+  ],
+  "description": "German vendor of unified endpoint management software (founded 2000) for Windows, macOS, Linux and mobile devices, including software distribution, patch and vulnerability management and mobile device management.",
+  "products": [
+   "baramundi Management Suite",
+   "baramundi Mobile Devices",
+   "baramundi Management Suite as a Service"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.baramundi.com",
+  "evaluating": [
+   "Unified endpoint management such as Microsoft Intune / Configuration Manager or Ivanti",
+   "Mobile device management (MDM)",
+   "Patch and vulnerability management"
+  ],
+  "sources": [
+   "https://www.wittenstein-group.com/int-en/press/article/investment-in-the-future",
+   "https://www.wittenstein.de/fileadmin/06-Downloads/WITTENSTEIN-SE/Unternehmensprofil/wse-company-profile-2025-08-en.pdf",
+   "https://www.baramundi.com/en/company/history/",
+   "https://www.baramundi.com/en-gb/mobile-device-management/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-baramundi",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/baramundi.json"
+ }
+}

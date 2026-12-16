@@ -1,0 +1,46 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "opencloud",
+  "name": "OpenCloud",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Berlin, Germany",
+  "parentCompany": "Heinlein Group (Germany)",
+  "ownership": "OpenCloud GmbH was founded in September 2024 within the Heinlein Group and began operations in January 2025.",
+  "classification": "european-subsidiary",
+  "classificationNote": "Subsidiary of the German Heinlein Group.",
+  "categories": [
+   "Collaboration",
+   "Cloud",
+   "Open Source"
+  ],
+  "description": "Develops OpenCloud, an open-source file sharing and collaboration platform forked from ownCloud Infinite Scale by its former developers; licensed under Apache 2.0.",
+  "products": [
+   "OpenCloud"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://opencloud.eu",
+  "evaluating": [
+   "File sharing services such as Dropbox, Box or OneDrive/SharePoint"
+  ],
+  "sources": [
+   "https://opencloud.eu/en/news/heinlein-group-strengthens-open-source-ecosystem-germany-founding-opencloud-gmbh",
+   "https://heise.de/-10254438"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-opencloud",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/opencloud.json"
+ }
+}

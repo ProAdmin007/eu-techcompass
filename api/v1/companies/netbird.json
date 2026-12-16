@@ -1,0 +1,49 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "netbird",
+  "name": "NetBird",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Berlin, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held, venture-backed; USD 10M Series A (January 2026) led by Pace Capital (US) with Nauta Capital, InReach Ventures and Antler",
+  "classification": "eu-hq",
+  "classificationNote": "Berlin-based founder-led start-up; its latest round was led by a US venture firm (minority stake, size not disclosed).",
+  "categories": [
+   "Cybersecurity",
+   "Network Security",
+   "Open Source"
+  ],
+  "description": "Berlin-based open-source overlay network and zero-trust access platform built on WireGuard, available self-hosted or as a managed cloud service.",
+  "products": [
+   "NetBird (self-hosted)",
+   "NetBird Cloud"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://netbird.io",
+  "evaluating": [
+   "Zero trust network access (ZTNA)",
+   "Mesh VPN / overlay networks",
+   "Remote-access VPN"
+  ],
+  "sources": [
+   "https://tech.eu/2026/01/13/netbird-announces-10m-series-a-to-expand-open-source-vpn-alternative/",
+   "https://tech.eu/2024/12/03/netbird-raises-4m-for-open-source-cybersecurity-platform/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-netbird",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/netbird.json"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "proton",
+  "name": "Proton",
+  "country": "Switzerland",
+  "countryCode": "CH",
+  "headquarters": "Plan-les-Ouates (Geneva), Switzerland",
+  "parentCompany": "Proton Foundation (Switzerland)",
+  "ownership": "Swiss non-profit Proton Foundation has been the largest voting shareholder of Proton AG since June 2024; no change of control is possible without its consent",
+  "classification": "european-hq",
+  "classificationNote": "Swiss HQ controlled by a Swiss foundation.",
+  "categories": [
+   "Cybersecurity",
+   "Email",
+   "Encryption",
+   "Collaboration",
+   "Cloud",
+   "Open Source"
+  ],
+  "description": "Swiss provider of end-to-end encrypted email, calendar, file storage, VPN and password management; client applications are open source.",
+  "products": [
+   "Proton Mail",
+   "Proton Drive",
+   "Proton VPN",
+   "Proton Pass",
+   "Proton Calendar"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Partly",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://proton.me",
+  "evaluating": [
+   "Encrypted email services",
+   "Business email and collaboration suites",
+   "Password managers",
+   "VPN services"
+  ],
+  "sources": [
+   "https://proton.me/nb/blog/proton-non-profit-foundation",
+   "https://techcrunch.com/2024/06/17/privacy-app-maker-proton-transitions-to-non-profit-foundation-structure/embed/",
+   "https://startupticker.ch/en/news/proton-founders-establish-foundation-as-primary-shareholder"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-proton",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/proton.json"
+ }
+}

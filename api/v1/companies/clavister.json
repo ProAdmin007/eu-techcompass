@@ -1,0 +1,55 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "clavister",
+  "name": "Clavister",
+  "country": "Sweden",
+  "countryCode": "SE",
+  "headquarters": "Ornskoldsvik, Sweden",
+  "parentCompany": "None (independent)",
+  "ownership": "Listed on Nasdaq First North Growth Market as Clavister AB (renamed from Clavister Holding AB in 2025); largest shareholder Per Anders Bendt held 16.0% at the end of 2025; widely held, no controlling shareholder identified",
+  "classification": "eu-hq",
+  "classificationNote": "Swedish listed company with dispersed ownership.",
+  "categories": [
+   "Cybersecurity",
+   "Network Security",
+   "Identity"
+  ],
+  "description": "Swedish developer of next-generation firewalls and identity/access products, with a focus on telecom and defence customers in Europe.",
+  "products": [
+   "Clavister NetShield (NGFW)",
+   "Clavister NetWall",
+   "Clavister CyberArmour (defence)",
+   "Clavister IdAuth (MFA)",
+   "Clavister TactiGate XD (cross-domain)"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance",
+   "Private cloud",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.clavister.com",
+  "evaluating": [
+   "Next-generation firewalls",
+   "Ruggedised firewalls for defence",
+   "Remote-access VPN",
+   "Multi-factor authentication"
+  ],
+  "sources": [
+   "https://www.clavister.com/wp-content/uploads/2026/04/Clavister-Annual-Report-2025.pdf",
+   "https://stockanalysis.com/quote/sto/CLAV/company/",
+   "https://www.clavister.com/products/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-clavister",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/clavister.json"
+ }
+}

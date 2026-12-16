@@ -1,0 +1,44 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "zammad",
+  "name": "Zammad",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Berlin, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "The source code is owned by the non-profit Zammad Foundation; Zammad GmbH (Berlin, managing director Martin Edenhofer) provides hosting, support and services.",
+  "classification": "european-open-source",
+  "classificationNote": "European open-source project whose code is held by a foundation, with a Berlin-based commercial company.",
+  "categories": [
+   "Collaboration",
+   "Open Source"
+  ],
+  "description": "Open-source helpdesk and customer support ticketing system licensed under the AGPLv3, available self-hosted or as a hosted service.",
+  "products": [
+   "Zammad"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://zammad.com",
+  "evaluating": [
+   "Helpdesk and ticketing systems such as Zendesk, Freshdesk or ServiceNow"
+  ],
+  "sources": [
+   "https://docs.zammad.org/en/latest/about/zammad.html",
+   "https://zammad.com/media/pages/company/press/cf32d36080-1698589020/presse-kit_en.pdf"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-zammad",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/zammad.json"
+ }
+}

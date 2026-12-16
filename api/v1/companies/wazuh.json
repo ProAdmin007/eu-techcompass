@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "wazuh",
+  "name": "Wazuh",
+  "country": "United States",
+  "countryCode": "US",
+  "headquarters": "San Jose, California, United States (with a large team in Spain)",
+  "parentCompany": "None (independent)",
+  "ownership": "Wazuh Inc., a privately held Delaware corporation",
+  "classification": "mixed",
+  "classificationNote": "Open-source project with substantial European (Spanish) development roots, but the company is incorporated in Delaware and headquartered in California.",
+  "categories": [
+   "Cybersecurity",
+   "SIEM",
+   "Endpoint Security",
+   "Open Source"
+  ],
+  "description": "Free, open-source security platform providing SIEM and XDR functions (log analysis, intrusion detection, file integrity monitoring, vulnerability detection), originally forked from OSSEC; a commercial cloud service and support are offered.",
+  "products": [
+   "Wazuh (open source)",
+   "Wazuh Cloud"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://wazuh.com",
+  "evaluating": [
+   "SIEM platforms",
+   "Open-source XDR / host intrusion detection",
+   "File integrity monitoring"
+  ],
+  "sources": [
+   "https://wazuh.com/docs/WAZUH-PCI-DSS-v4-0-1-ROC-AOC-2024.pdf",
+   "https://wazuh.com/blog/wazuh-and-cloud-carib-join-forces-to-enhance-soc-services/",
+   "https://www.noze.it/en/insights/wazuh-open-source/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-wazuh",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/wazuh.json"
+ }
+}

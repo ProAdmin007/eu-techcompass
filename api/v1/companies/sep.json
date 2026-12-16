@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "sep",
+  "name": "SEP",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Holzkirchen, Germany",
+  "parentCompany": "BIP Investment Partners (Luxembourg)",
+  "ownership": "Majority owned by Luxembourg investment firm BIP since November 2024 (bought from the founding family and other shareholders)",
+  "classification": "eu-hq",
+  "classificationNote": "German HQ with a Luxembourg majority owner.",
+  "categories": [
+   "Backup",
+   "Infrastructure"
+  ],
+  "description": "German developer of the SEP sesam backup and disaster recovery software for heterogeneous on-premises and virtualised environments, including SAP HANA.",
+  "products": [
+   "SEP sesam",
+   "SEP sesam Backup Server",
+   "SEP Hybrid Backup"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.sep.de",
+  "evaluating": [
+   "Enterprise backup and recovery software",
+   "Backup for SAP HANA and databases"
+  ],
+  "sources": [
+   "https://cms.law/en/deu/news-information/cms-advises-bip-on-the-acquisition-of-a-majority-stake-in-sep-ag",
+   "https://bip.lu/wp-content/uploads/BIP-Press-Release-SEP_GER_FINAL.pdf"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-sep",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/sep.json"
+ }
+}

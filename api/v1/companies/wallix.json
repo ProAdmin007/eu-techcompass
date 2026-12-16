@@ -1,0 +1,54 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "wallix",
+  "name": "WALLIX",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Paris, France",
+  "parentCompany": "None (independent)",
+  "ownership": "Listed on Euronext Growth Paris; founders/managers and Thierry Dassault Holding (T.D.H.) are the historic reference shareholders; NextStage AM increased its stake in 2026",
+  "classification": "eu-hq",
+  "classificationNote": "French listed company with French reference shareholders; no public tender offer found in 2026.",
+  "categories": [
+   "Cybersecurity",
+   "PAM",
+   "Identity",
+   "OT Security"
+  ],
+  "description": "French vendor of privileged access management and identity/access security software, including products adapted for industrial (OT) environments.",
+  "products": [
+   "WALLIX PAM",
+   "WALLIX One (SaaS)",
+   "WALLIX IDaaS / Trustelem",
+   "WALLIX OT"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS",
+   "Hybrid",
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.wallix.com",
+  "evaluating": [
+   "Privileged access management (PAM)",
+   "Identity-as-a-Service / SSO",
+   "Secure remote access for OT"
+  ],
+  "sources": [
+   "https://www.abcbourse.com/marches/nextstage-am-renforce-son-engagement-au-capital-pour-soutenir-la-strategie-de-co_701203",
+   "https://live.euronext.com/en/products/equities/company-news/2026-03-19-second-half-operating-margin-close-10-positive-full-year",
+   "https://www.abcbourse.com/marches/descriptif-du-programme-de-rachat-d-actions_697853"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-wallix",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/wallix.json"
+ }
+}

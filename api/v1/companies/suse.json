@@ -1,0 +1,53 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "suse",
+  "name": "SUSE",
+  "country": "Luxembourg",
+  "countryCode": "LU",
+  "headquarters": "Luxembourg (legal seat); operational headquarters Nuremberg, Germany",
+  "parentCompany": "EQT Private Equity funds (Sweden)",
+  "ownership": "Majority-owned by funds of Swedish investment firm EQT, which took SUSE private and delisted it from the Frankfurt Stock Exchange in 2023. In March 2026 Reuters reported that EQT was exploring a sale; no completed sale was found as of verification.",
+  "classification": "eu-hq",
+  "classificationNote": "Legal seat in Luxembourg, operations led from Nuremberg, and owned by a Swedish investor; a possible future sale is a watch point.",
+  "categories": [
+   "Operating Systems",
+   "Infrastructure",
+   "Open Source"
+  ],
+  "description": "Develops enterprise Linux distributions and open-source infrastructure software for Kubernetes management, edge and security.",
+  "products": [
+   "SUSE Linux Enterprise Server",
+   "openSUSE (community)",
+   "Rancher Prime",
+   "SUSE Multi-Linux Support",
+   "NeuVector"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.suse.com",
+  "evaluating": [
+   "Enterprise Linux distributions such as Red Hat Enterprise Linux",
+   "Kubernetes management platforms"
+  ],
+  "sources": [
+   "https://www.theregister.com/2023/08/18/suse_delisting/",
+   "https://elvingerhoss.lu/news/categories/selected-deals/elvinger-hoss-prussen-advised-eqt-private-equity-voluntary-purchase",
+   "https://www.phoronix.com/news/SUSE-Possibly-For-Sale-2026"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-suse",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/suse.json"
+ }
+}

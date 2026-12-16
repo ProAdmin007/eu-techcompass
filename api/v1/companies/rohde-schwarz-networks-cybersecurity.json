@@ -1,0 +1,62 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "rohde-schwarz-networks-cybersecurity",
+  "name": "Rohde & Schwarz Networks and Cybersecurity (incl. LANCOM)",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Wurselen (near Aachen), Germany",
+  "parentCompany": "Rohde & Schwarz GmbH & Co. KG (Germany)",
+  "ownership": "Wholly owned subsidiary of the privately held, family-owned Rohde & Schwarz group (Munich); formed in July 2026 by merging LANCOM Systems and Rohde & Schwarz Cybersecurity",
+  "classification": "european-subsidiary",
+  "classificationNote": "German operating company within the family-owned German Rohde & Schwarz group.",
+  "categories": [
+   "Cybersecurity",
+   "Networking Hardware",
+   "Network Security",
+   "Encryption",
+   "Infrastructure",
+   "Cloud"
+  ],
+  "description": "German supplier of networking and security products created in 2026 from the merger of LANCOM Systems and Rohde & Schwarz Cybersecurity. Portfolio spans routers, SD-WAN, switches, Wi-Fi, unified firewalls, cloud management and BSI-approved encryption. States that its LANCOM routers, switches, Wi-Fi and firewalls are developed and manufactured in Germany; founding member of the SAFENet router alliance (2026).",
+  "products": [
+   "R&S LANCOM Unified Firewalls",
+   "LANCOM SD-WAN gateways and routers",
+   "LANCOM switches and Wi-Fi 7 access points",
+   "R&S LANCOM Management Cloud",
+   "R&S Trusted Disk",
+   "R&S Browser in the Box"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://rs-nc.rohde-schwarz.com",
+  "evaluating": [
+   "Next-generation / UTM firewalls",
+   "SD-WAN",
+   "Enterprise switching and Wi-Fi",
+   "Disk encryption for classified data (VS-NfD)",
+   "Browser isolation"
+  ],
+  "sources": [
+   "https://rs-nc.rohde-schwarz.com/en/newsroom/press/press-release/lancom-systems-und-rohde-schwarz-cybersecurity-schliessen-sich-zur-rohde-schwarz-networks-and-cybersecurity-gmbh-zusammen",
+   "https://rs-nc.rohde-schwarz.com/en/company/contact-and-offices",
+   "https://www.dutchitchannel.nl/news/763649/rohde-schwarz-presenteert-ge%C3%AFntegreerd-it-portfolio-en-schijfencryptie",
+   "https://rs-nc.rohde-schwarz.com/en/company/profile",
+   "https://rs-nc.rohde-schwarz.com/en/europe-unites"
+  ],
+  "lastVerified": "2026-12-11",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-rohde-schwarz-networks-cybersecurity",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/rohde-schwarz-networks-cybersecurity.json"
+ }
+}

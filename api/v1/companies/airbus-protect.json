@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "airbus-protect",
+  "name": "Airbus Protect",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "France (Airbus group; offices in France, Germany, Spain and the UK)",
+  "parentCompany": "Airbus (Netherlands/France)",
+  "ownership": "Wholly owned Airbus subsidiary launched in 2022",
+  "classification": "european-subsidiary",
+  "classificationNote": "Services subsidiary of the European Airbus group.",
+  "categories": [
+   "Cybersecurity",
+   "OT Security",
+   "Monitoring"
+  ],
+  "description": "Airbus subsidiary providing cybersecurity, safety and sustainability consulting and managed services, including SOC operations for airports and critical infrastructure.",
+  "products": [
+   "Managed SOC services",
+   "Cybersecurity consulting and audits",
+   "OT/industrial cybersecurity services"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Optional",
+  "cloud": "Optional",
+  "website": "https://www.protect.airbus.com",
+  "evaluating": [
+   "Managed security service providers (MSSP)",
+   "Managed SOC services",
+   "OT security consulting"
+  ],
+  "sources": [
+   "https://www.protect.airbus.com/about-us/",
+   "https://www.protect.airbus.com/soc-services-cologne-bonn-airport/",
+   "https://www.asdnews.com/news/aerospace/2022/07/01/airbus-protect-new-global-player-cybersecurity-safety-sustainability-services"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-airbus-protect",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/airbus-protect.json"
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "ovhcloud",
+  "name": "OVHcloud",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Roubaix, France",
+  "parentCompany": "None (independent; listed on Euronext Paris)",
+  "ownership": "Listed company majority-controlled by the founding Klaba family (74.27% of capital and 74.54% of voting rights at 23 October 2026, down from about 81% after the buyback offer of January 2025, following share placements in December 2025 and October 2026); free float about 23.5%. Octave Klaba became Chairman and CEO in October 2025.",
+  "classification": "eu-hq",
+  "classificationNote": "French listed company controlled by its founding family.",
+  "categories": [
+   "Cloud",
+   "Hosting",
+   "Infrastructure"
+  ],
+  "description": "Operates public cloud, private cloud, bare-metal servers and web hosting from its own data centres, mainly in Europe, with SecNumCloud-qualified offerings for regulated workloads.",
+  "products": [
+   "Public Cloud",
+   "Hosted Private Cloud",
+   "Bare Metal servers",
+   "Web hosting",
+   "SecNumCloud-qualified cloud",
+   "Anti-DDoS (included with all services)"
+  ],
+  "deployment": [
+   "Public cloud / SaaS",
+   "Private cloud",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.ovhcloud.com",
+  "evaluating": [
+   "Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud",
+   "Dedicated server and hosting providers"
+  ],
+  "sources": [
+   "https://corporate.ovhcloud.com/en/investor-relations/shareholders-and-governance/",
+   "https://live.euronext.com/en/products/equities/company-news/2025-12-05-ovhcloud-sale-shares-deep-code-sas",
+   "https://bdif.amf-france.org/back/api/v1/documents/2024/224C2704/80A928C312F8E25A4183820EFA356B0A939DE9FEEC075680BB7E362F0A876159.pdf",
+   "https://corporate.ovhcloud.com/en/newsroom/news/octave-klaba-chairman-ceo/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-ovhcloud",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/ovhcloud.json"
+ }
+}

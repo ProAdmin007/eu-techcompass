@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "link11",
+  "name": "Link11",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Frankfurt am Main, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held GmbH managed by Jens-Philipp Jung and Karsten Desler; Dutch IT investor Pride Capital Partners, an investor since 2019, took a minority stake as part of a €26.5 million financing in December 2023. Pride Capital described the two founders as majority shareholders in February 2024.",
+  "classification": "eu-hq",
+  "classificationNote": "German HQ and founder control; the minority investor is Dutch. Acquired DOSarrest (Canada, 2021) and Reblaze (Israel, 2024), now merged into the Link11 brand.",
+  "categories": [
+   "Cybersecurity",
+   "Network Security",
+   "Cloud"
+  ],
+  "description": "German provider of a web application and API protection (WAAP) platform combining WAF, API security, bot management and DDoS protection, plus a secure CDN, operated from its own cloud.",
+  "products": [
+   "Link11 WAAP (WAF, API security, bot management)",
+   "Link11 DDoS Protection",
+   "Link11 Secure CDN"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.link11.com",
+  "evaluating": [
+   "DDoS protection services",
+   "Cloud WAF / WAAP",
+   "Bot management",
+   "Content delivery networks (CDN)"
+  ],
+  "sources": [
+   "https://www.link11.com/en/imprint/",
+   "https://www.lw.com/en/news/2023/12/latham-advises-link11-on-financing",
+   "https://www.prnewswire.com/il/news-releases/link11-brings-three-brands-together-on-one-platform-with-new-branding-302441824.html",
+   "https://www.dutchitchannel.nl/news/421188/pride-capital-partners-ondersteunt-overname-reblaze-technologies"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-link11",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/link11.json"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "outpost24",
+  "name": "Outpost24",
+  "country": "Sweden",
+  "countryCode": "SE",
+  "headquarters": "Karlskrona / Stockholm, Sweden",
+  "parentCompany": "Vitruvian Partners (United Kingdom)",
+  "ownership": "Majority owned by UK private equity firm Vitruvian Partners since July 2022 (bought from Monterro)",
+  "classification": "eu-hq",
+  "classificationNote": "Swedish HQ; majority owner is a European but non-EU (UK) private equity firm.",
+  "categories": [
+   "Cybersecurity",
+   "Identity",
+   "Cloud"
+  ],
+  "description": "Swedish provider of exposure management, including external attack surface management, application security testing, vulnerability management and password/identity security (Specops).",
+  "products": [
+   "Outpost24 Exposure Management Platform (CyberFlex, EASM)",
+   "Outscan / HIAB vulnerability scanning",
+   "Specops Password Policy",
+   "Specops uReset"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Optional",
+  "cloud": "Yes",
+  "website": "https://outpost24.com",
+  "evaluating": [
+   "External attack surface management (EASM)",
+   "Vulnerability management",
+   "Penetration testing as a service (PTaaS)",
+   "Active Directory password security"
+  ],
+  "sources": [
+   "https://outpost24.com/about",
+   "https://careers.outpost24.com/locations/karlskrona",
+   "https://www.msspalert.com/news/outpost24-charts-cybersecurity-market-growth-following-acquisition-by-vitruvian-partners"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-outpost24",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/outpost24.json"
+ }
+}

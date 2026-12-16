@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "sagemcom",
+  "name": "Sagemcom",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Bois-Colombes, France",
+  "parentCompany": "Charterhouse Capital Partners (United Kingdom), with employee shareholders",
+  "ownership": "Charterhouse is the major shareholder (fifth LBO in 2024, via a Charterhouse continuation vehicle backed by AlpInvest); employees hold about 30% of the capital.",
+  "classification": "eu-hq",
+  "classificationNote": "French HQ and R&D; majority owner is a UK private equity firm, employees hold about 30%. Investors in the continuation vehicle include AlpInvest (part of US-based Carlyle) as a limited partner, which does not give it control.",
+  "categories": [
+   "Networking Hardware"
+  ],
+  "description": "French maker of broadband gateways (DSL, fibre, cable, FWA), Wi-Fi extenders, set-top boxes and smart meters, sold mainly to telecom operators. About 6,500 employees and EUR 2.4 billion revenue in 2025 (company figures). Manufactures in its own factories (including two sites in Tunisia producing internet boxes, video hubs and smart meters) and with industrial partners.",
+  "products": [
+   "Broadband gateways (xDSL, xPON, DOCSIS, FWA)",
+   "Wi-Fi extenders",
+   "Set-top boxes",
+   "Smart meters"
+  ],
+  "deployment": [
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://www.sagemcom.com",
+  "evaluating": [
+   "Operator-supplied home gateways",
+   "Fibre ONT/gateway CPE",
+   "Wi-Fi extenders"
+  ],
+  "sources": [
+   "https://sagemcom.com/en/about-us",
+   "https://charterhouse.co.uk/news/charterhouse-capital-partners-and-sagemcom-extend-their-partnership",
+   "https://sagemcom.com/sites/default/files/Sagemcom_CSR_report_2023.pdf"
+  ],
+  "lastVerified": "2026-12-11",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-sagemcom",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/sagemcom.json"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "teltonika-networks",
+  "name": "Teltonika Networks",
+  "country": "Lithuania",
+  "countryCode": "LT",
+  "headquarters": "Kaunas/Vilnius, Lithuania",
+  "parentCompany": "Teltonika IoT Group (Lithuania)",
+  "ownership": "Part of Teltonika IoT Group, a family business mainly owned by founder Arvydas Paukstys (management handed to Marius Derencius in August 2024).",
+  "classification": "eu-hq",
+  "classificationNote": "Lithuanian group, privately held by its founder's family; development and manufacturing in Lithuania.",
+  "categories": [
+   "Networking Hardware",
+   "OT Security"
+  ],
+  "description": "Lithuanian maker of industrial 4G/5G routers, gateways, modems and switches with the RutOS firmware and RMS remote management platform. Company states that all its devices are manufactured in the Teltonika EMS facility in Vilnius and that R&D is in Lithuania.",
+  "products": [
+   "RUT/RUTX/RUTM industrial 4G/5G routers",
+   "TRB gateways",
+   "TSW switches",
+   "RMS remote management"
+  ],
+  "deployment": [
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://teltonika-networks.com",
+  "evaluating": [
+   "Industrial and IoT 4G/5G routers",
+   "Remote device management"
+  ],
+  "sources": [
+   "https://teltonika-networks.com/newsroom/what-does-it-take-to-build-a-router",
+   "https://teltonika-iot-group.com/newsroom/teltonika-starts-a-new-phase-of-business-development-changing-the-manager-and-forming-new-company-groups",
+   "https://teltonika-iot-group.com/who-we-are/faq"
+  ],
+  "lastVerified": "2026-12-11",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-teltonika-networks",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/teltonika-networks.json"
+ }
+}

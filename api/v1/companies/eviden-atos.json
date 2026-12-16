@@ -1,0 +1,58 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "eviden-atos",
+  "name": "Eviden (Atos cybersecurity products)",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Bezons (Paris area), France",
+  "parentCompany": "Atos Group (France)",
+  "ownership": "Eviden is the product brand of Atos Group (named Atos SE until May 2026; listed on Euronext Paris). After the 2024 financial restructuring the shares are widely held; the largest disclosed shareholders at the end of August 2026 were Melqart Asset Management (UK, about 8.9%), D. E. Shaw (US, about 7.9%) and Tresidor (UK, about 6.3%). Atos sold its Advanced Computing (Bull) unit to the French State in March 2026 and kept cybersecurity products as core",
+  "classification": "european-subsidiary",
+  "classificationNote": "Product line of the French Atos group; Atos is a widely held listed company whose largest disclosed shareholders (each under 10%) are UK and US investment firms, none holding control.",
+  "categories": [
+   "Cybersecurity",
+   "Encryption",
+   "Identity",
+   "PAM"
+  ],
+  "description": "Atos' cybersecurity product portfolio covering hardware security modules and encryptors (Trustway), identity and access management (formerly Evidian) and PKI/digital identity (IDnomic).",
+  "products": [
+   "Trustway Proteccio HSM",
+   "Trustway IP Protect",
+   "Eviden Identity Governance and Administration (formerly Evidian)",
+   "IDnomic PKI",
+   "Orbion"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://eviden.com",
+  "evaluating": [
+   "Hardware security modules (HSM)",
+   "Identity governance and administration (IGA)",
+   "PKI and certificate management",
+   "Network encryptors"
+  ],
+  "sources": [
+   "https://live.euronext.com/en/products/equities/company-news/2026-03-23-eviden-receives-france-cybersecurity-label-three-its-key",
+   "https://www.atosgroup.com/en/press/atos-group-completes-sale-bull-its-advanced-computing-activities-french-state",
+   "https://www.atosgroup.com/en/press/atos-opens-a-new-chapter-with-the-successful-closing-of-its-financial-restructuring",
+   "https://www.atosgroup.com/en/press/combined-general-meeting-may-22-2026",
+   "https://www.atosgroup.com/en/investors/capital-structure"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-eviden-atos",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/eviden-atos.json"
+ }
+}

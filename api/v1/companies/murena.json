@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "murena",
+  "name": "Murena (/e/OS)",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Paris, France",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held company founded by Gaël Duval; disclosed seed investors include Normandie Participations. /e/OS is developed with the separate non-profit e Foundation.",
+  "classification": "eu-hq",
+  "classificationNote": "French company with no non-European owner identified.",
+  "categories": [
+   "Operating Systems",
+   "Cloud",
+   "Open Source"
+  ],
+  "description": "Sells smartphones and services running /e/OS, a de-Googled Android-based open-source mobile operating system, together with Murena Workspace cloud email and storage.",
+  "products": [
+   "/e/OS",
+   "Murena smartphones",
+   "Murena Workspace"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Optional",
+  "cloud": "Yes",
+  "website": "https://murena.com",
+  "evaluating": [
+   "Mobile operating systems such as Android with Google services or iOS"
+  ],
+  "sources": [
+   "https://murena.com/legal-notice/",
+   "https://ngi.eu/ngi-interviews/2024/11/22/gael-duval-allma-project-ngi-search-beneficiary/",
+   "https://www.caplight.com/company/murena"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-murena",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/murena.json"
+ }
+}

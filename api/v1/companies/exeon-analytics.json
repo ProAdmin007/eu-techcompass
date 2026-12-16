@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "exeon-analytics",
+  "name": "Exeon Analytics",
+  "country": "Switzerland",
+  "countryCode": "CH",
+  "headquarters": "Zurich, Switzerland",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held ETH Zurich spin-off; venture-backed (most recent disclosed round 2021); no acquisition found",
+  "classification": "european-hq",
+  "classificationNote": "Swiss HQ and Swiss control (non-EU European country).",
+  "categories": [
+   "Cybersecurity",
+   "Network Security",
+   "Monitoring"
+  ],
+  "description": "Swiss vendor of network detection and response software that analyses network metadata with machine learning; added UEBA and AI-agent monitoring modules in 2026.",
+  "products": [
+   "ExeonTrace / Exeon.NDR",
+   "Exeon.UEBA",
+   "Exeon.AgentGuard"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://exeon.com",
+  "evaluating": [
+   "Network detection and response (NDR)",
+   "User and entity behaviour analytics (UEBA)"
+  ],
+  "sources": [
+   "https://www.startupticker.ch/en/company/exeon-analytics",
+   "https://www.sttinfo.fi/tiedote/72447715/exeon-analytics-introduces-agentguard-for-visibility-and-threat-detection-across-ai-use-and-agent-activity?publisherId=58763726",
+   "https://www.preqin.com/data/profile/asset/exeon-analytics-ag/446597"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-exeon-analytics",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/exeon-analytics.json"
+ }
+}

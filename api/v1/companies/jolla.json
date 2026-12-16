@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "jolla",
+  "name": "Jolla (Sailfish OS)",
+  "country": "Finland",
+  "countryCode": "FI",
+  "headquarters": "Tampere, Finland",
+  "parentCompany": "None (independent)",
+  "ownership": "In November 2023, during corporate restructuring after Jolla Oy sought to separate from Russian-linked ownership, the former management bought the business and staff into a new company. It now trades as Jolla Group Ltd / Jolla Mobile Ltd, chaired by co-founder Antti Saarnio.",
+  "classification": "eu-hq",
+  "classificationNote": "Finnish company owned by its management after the 2023 restructuring.",
+  "categories": [
+   "Operating Systems",
+   "Open Source"
+  ],
+  "description": "Develops Sailfish OS, a Linux-based mobile operating system with Android app compatibility (AppSupport), licensed to device makers and governments and shipped on its own Jolla Phone (announced December 2025).",
+  "products": [
+   "Sailfish OS",
+   "AppSupport",
+   "Jolla Phone"
+  ],
+  "deployment": [
+   "On-premises"
+  ],
+  "openSource": "Partly",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://jolla.com",
+  "evaluating": [
+   "Mobile operating systems such as Android or iOS",
+   "Licensable mobile OS platforms for government devices"
+  ],
+  "sources": [
+   "https://www.sttinfo.fi/tiedote/70063024/teknologiayhtio-jollan-entinen-johto-ostaa-jolla-oyn-liiketoiminnan",
+   "https://jolla.com/about/",
+   "https://www.theregister.com/2025/12/15/jolla_sailfish_5_hands_on/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-jolla",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/jolla.json"
+ }
+}

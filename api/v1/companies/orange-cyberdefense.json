@@ -1,0 +1,52 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "orange-cyberdefense",
+  "name": "Orange Cyberdefense",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Nanterre / La Defense (Paris area), France",
+  "parentCompany": "Orange SA (France)",
+  "ownership": "Wholly owned subsidiary of Orange SA (listed in Paris; the French State is a reference shareholder)",
+  "classification": "european-subsidiary",
+  "classificationNote": "Cybersecurity services arm of the French Orange group.",
+  "categories": [
+   "Cybersecurity",
+   "Monitoring",
+   "Network Security"
+  ],
+  "description": "Managed security services provider of the Orange group, offering SOC/MDR, CERT, threat intelligence, consulting and managed network security across Europe; expanded into Spain in 2026.",
+  "products": [
+   "Managed Detection and Response (MDR)",
+   "Managed firewall and SASE services",
+   "CERT / incident response",
+   "Threat intelligence (Datalake)"
+  ],
+  "deployment": [
+   "Private cloud",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Optional",
+  "cloud": "Yes",
+  "website": "https://www.orangecyberdefense.com",
+  "evaluating": [
+   "Managed security service providers (MSSP)",
+   "Managed detection and response (MDR)",
+   "Incident response retainers"
+  ],
+  "sources": [
+   "https://pappers.fr/entreprise/512664194",
+   "https://www.telecomtv.com/content/security/orange-cyberdefense-expands-into-spain-in-collaboration-with-masorange-55489/amp/",
+   "https://acteurspublics.fr/articles/cybersecurite-orange-cyberdefense-sattaque-au-marche-espagnol-avec-masorange/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-orange-cyberdefense",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/orange-cyberdefense.json"
+ }
+}

@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "checkmk",
+  "name": "Checkmk",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Munich, Germany",
+  "parentCompany": "PSG Equity (United States), majority shareholder",
+  "ownership": "Checkmk GmbH (formerly tribe29 GmbH) received an investment from US-based private equity firm PSG Equity in early 2025, reported as a majority stake.",
+  "classification": "mixed",
+  "classificationNote": "German HQ and development, but majority ownership is reported to sit with a US private equity firm.",
+  "categories": [
+   "Monitoring",
+   "Open Source"
+  ],
+  "description": "Develops Checkmk, an IT infrastructure and application monitoring platform available as an open-source Community edition and commercial editions.",
+  "products": [
+   "Checkmk Community",
+   "Checkmk Pro",
+   "Checkmk Ultimate",
+   "Checkmk Cloud"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Partly",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://checkmk.com",
+  "evaluating": [
+   "Infrastructure monitoring tools such as Datadog, SolarWinds or PRTG"
+  ],
+  "sources": [
+   "https://www.pplaw.com/en/transactions/poellath-advises-shareholders-and-management-checkmk-psg-equity-investment",
+   "https://hengeler-news.com/en/articles/hengeler-mueller-advises-psg-equity-on-investment-in-checkmk",
+   "https://checkmk.com/blog/meet-new-checkmk-lineup"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-checkmk",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/checkmk.json"
+ }
+}

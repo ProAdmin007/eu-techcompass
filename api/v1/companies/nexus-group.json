@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "nexus-group",
+  "name": "Nexus Group",
+  "country": "Sweden",
+  "countryCode": "SE",
+  "headquarters": "Stockholm, Sweden",
+  "parentCompany": "IN Groupe (France)",
+  "ownership": "Part of IN Groupe, the French state-backed secure identity group",
+  "classification": "european-subsidiary",
+  "classificationNote": "Swedish operating company whose ultimate parent is the French IN Groupe.",
+  "categories": [
+   "Cybersecurity",
+   "Identity",
+   "Encryption"
+  ],
+  "description": "Swedish provider of public key infrastructure, certificate management, smart-card/credential management and physical/digital identity solutions.",
+  "products": [
+   "Nexus Smart ID",
+   "Nexus Certificate Manager (PKI)",
+   "Nexus GO Certificate Services",
+   "Nexus Hybrid Access Gateway"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://nexus.ingroupe.com",
+  "evaluating": [
+   "PKI and certificate lifecycle management",
+   "Credential and smart-card management",
+   "IoT device identity"
+  ],
+  "sources": [
+   "https://nexus.ingroupe.com/about/",
+   "https://www.prnewswire.com/news-releases/in-groupe-announces-the-acquisition-of-nexus-to-strengthen-its-position-at-the-heart-of-the-identity-value-chain-in-europe-300998572.html"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nexus-group",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nexus-group.json"
+ }
+}

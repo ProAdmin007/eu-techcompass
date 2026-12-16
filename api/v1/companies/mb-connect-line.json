@@ -1,0 +1,45 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "mb-connect-line",
+  "name": "MB connect line",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Dinkelsbuhl, Germany",
+  "parentCompany": "None",
+  "ownership": "Management buyout on 1 October 2024: managers Timo Bednarek and Alexander Kamm acquired 100% of the shares from HMS (Sweden); the company had been owned by Red Lion Controls (USA) from 2022.",
+  "classification": "eu-hq",
+  "classificationNote": "German, manager-owned since October 2024 after earlier US and Swedish ownership.",
+  "categories": [
+   "Networking Hardware",
+   "OT Security"
+  ],
+  "description": "German maker of industrial routers (mbNET, including 4G) and secure remote-access services (mbCONNECT24) for machine builders and industrial operators. Where devices are manufactured is not published. Joined the SAFENet alliance in September 2026.",
+  "products": [
+   "mbNET industrial routers",
+   "mbNET.rokey",
+   "mbCONNECT24 remote access"
+  ],
+  "deployment": [
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://mbconnectline.com",
+  "evaluating": [
+   "Industrial remote maintenance routers"
+  ],
+  "sources": [
+   "https://mbconnectline.com/mb-connect-line-takes-its-own-path-again/",
+   "https://mbconnectline.com/imprint/"
+  ],
+  "lastVerified": "2026-12-11",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-mb-connect-line",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/mb-connect-line.json"
+ }
+}

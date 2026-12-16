@@ -1,0 +1,54 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "withsecure",
+  "name": "WithSecure",
+  "country": "Finland",
+  "countryCode": "FI",
+  "headquarters": "Helsinki, Finland",
+  "parentCompany": "Diana BidCo Oy (consortium of funds advised by CVC Capital Partners and Risto Siilasmaa)",
+  "ownership": "Wholly owned since 26 March 2026 by Diana BidCo Oy, a vehicle of a consortium formed by funds advised by CVC Capital Partners (European private equity) and WithSecure founder Risto Siilasmaa; after the 2025 tender offer (about 93%) and a squeeze-out, the shares were delisted from Nasdaq Helsinki in March 2026",
+  "classification": "eu-hq",
+  "classificationNote": "HQ in Finland; the 2025-2026 take-private was led by European private equity firm CVC together with the Finnish founder, so control remains European (the bid vehicle sits under a Luxembourg holding).",
+  "categories": [
+   "Cybersecurity",
+   "Endpoint Security",
+   "Cloud"
+  ],
+  "description": "Finnish vendor of business security software and services, formed in 2022 when F-Secure's corporate business was separated and renamed. Provides endpoint protection, XDR, exposure management and co-security services, largely through partners.",
+  "products": [
+   "WithSecure Elements (EPP/EDR/XDR)",
+   "WithSecure Elements Exposure Management",
+   "WithSecure Co-Monitoring / MDR",
+   "WithSecure Elements Mobile Protection"
+  ],
+  "deployment": [
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Optional",
+  "cloud": "Yes",
+  "website": "https://www.withsecure.com",
+  "evaluating": [
+   "EDR/XDR platforms",
+   "Endpoint protection platforms (EPP)",
+   "Exposure and vulnerability management",
+   "Managed detection and response (MDR)"
+  ],
+  "sources": [
+   "https://www.investegate.co.uk/announcement/mfn/f-secure-oyj--0eie/withsecure-corporation-notice-pursuant-to-th-/9224552",
+   "https://mfn.se/a/withsecure/final-result-diana-bidco-oy-has-secured-93-1-of-the-shares-in-withsecure-corporation-diana-bidco-oy-completes-the-tender-offer-and-commences-a-subsequent-offer-period-until-3-november-2025",
+   "https://www.investegate.co.uk/announcement/mfn/f-secure-oyj--0eie/inside-information-a-consortium-formed-by-cv-/9036817",
+   "https://www.withsecure.com/en/recommended-cash-tender-offer/the-arbitral-tribunal-confirmed-diana-bidco-oys-redemption-right-over-the-minority-shares/",
+   "https://www.investegate.co.uk/announcement/mfn/f-secure-oyj--0eie/diana-bidco-oy-has-gained-title-to-the-minori-/9494379"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-withsecure",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/withsecure.json"
+ }
+}

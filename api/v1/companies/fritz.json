@@ -1,0 +1,49 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "fritz",
+  "name": "FRITZ! (formerly AVM)",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Berlin, Germany",
+  "parentCompany": "Imker Capital Partners (Europe-based family office of the Dutch van Rappard family)",
+  "ownership": "Majority acquired in 2024 by Imker Capital Partners, described by the company as a Europe-based family office; the three founders kept a minority stake and sit on the advisory board. AVM GmbH renamed itself FRITZ! GmbH in 2025.",
+  "classification": "eu-hq",
+  "classificationNote": "Berlin-based operating company with a European (Dutch family office) majority owner since 2024; reports place the investment vehicle in Luxembourg.",
+  "categories": [
+   "Networking Hardware"
+  ],
+  "description": "Berlin maker of FRITZ!Box routers for DSL, fibre, cable and 4G/5G, plus mesh repeaters and DECT phones, sold at retail and through internet service providers. States that development is in-house in Berlin and that all routers are manufactured in Europe by external manufacturing partners (not named). Founding member of the SAFENet router alliance (2026).",
+  "products": [
+   "FRITZ!Box DSL, fibre and cable routers",
+   "FRITZ!Box 4G/5G routers",
+   "FRITZ!Repeater mesh",
+   "FRITZ!OS"
+  ],
+  "deployment": [
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://fritz.com",
+  "evaluating": [
+   "Home and small-office routers (DSL, fibre, cable)",
+   "Provider-supplied CPE",
+   "Wi-Fi mesh"
+  ],
+  "sources": [
+   "https://about.fritz.com/en/press/press-releases/2024/07/fritzbox-manufacturer-avm-organizes-succession",
+   "https://heise.de/-9796202",
+   "https://heise.de/-10509780",
+   "https://fritz.com/en-uk/pages/made-in-europe"
+  ],
+  "lastVerified": "2026-12-11",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-fritz",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/fritz.json"
+ }
+}

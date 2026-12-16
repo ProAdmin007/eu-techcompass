@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "intigriti",
+  "name": "Intigriti",
+  "country": "Belgium",
+  "countryCode": "BE",
+  "headquarters": "Antwerp, Belgium",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held, founder-led (Stijn Jans); venture-backed by ETF Partners, Octopus Ventures (UK) and others",
+  "classification": "eu-hq",
+  "classificationNote": "Belgian HQ; investors are European (EU and UK).",
+  "categories": [
+   "Cybersecurity",
+   "Cloud"
+  ],
+  "description": "Belgian crowdsourced security platform offering bug bounty, vulnerability disclosure and pentest-as-a-service (PTaaS) programmes.",
+  "products": [
+   "Intigriti Bug Bounty",
+   "Intigriti VDP",
+   "Intigriti Pentest as a Service (PTaaS)"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.intigriti.com",
+  "evaluating": [
+   "Bug bounty platforms",
+   "Vulnerability disclosure programme (VDP) platforms",
+   "Penetration testing as a service (PTaaS)"
+  ],
+  "sources": [
+   "https://tech.eu/2020/06/25/intigriti-funding/",
+   "https://siliconcanals.com/belgian-intigriti-gets-21m/",
+   "https://web.archive.org/web/20260316030758/https://www.belganewsagency.eu/flemish-hacking-platform-gets-largest-crowdsourced-funding-in-the-sector-in-europe"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-intigriti",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/intigriti.json"
+ }
+}

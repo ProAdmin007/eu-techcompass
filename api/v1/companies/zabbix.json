@@ -1,0 +1,45 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "zabbix",
+  "name": "Zabbix",
+  "country": "Latvia",
+  "countryCode": "LV",
+  "headquarters": "Riga, Latvia",
+  "parentCompany": "None (independent)",
+  "ownership": "Zabbix SIA was founded in 2005 by Alexei Vladishev, whom the company describes as its CEO and owner.",
+  "classification": "eu-hq",
+  "classificationNote": "Latvian company owned by its founder.",
+  "categories": [
+   "Monitoring",
+   "Open Source"
+  ],
+  "description": "Develops Zabbix, an open-source monitoring platform for networks, servers, cloud services and applications, with commercial support and services.",
+  "products": [
+   "Zabbix",
+   "Zabbix Cloud"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.zabbix.com",
+  "evaluating": [
+   "Infrastructure monitoring tools such as Datadog, SolarWinds or PRTG"
+  ],
+  "sources": [
+   "https://www.zabbix.com/pr/pr280",
+   "https://assets.zabbix.com/files/company/Zabbix-Alexei-Vladishev-bio.pdf"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-zabbix",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/zabbix.json"
+ }
+}

@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "signicat",
+  "name": "Signicat",
+  "country": "Norway",
+  "countryCode": "NO",
+  "headquarters": "Trondheim, Norway",
+  "parentCompany": "Nordic Capital (Nordic private equity)",
+  "ownership": "Majority owned by Nordic Capital funds since 2019; Viking Venture and employees hold minority stakes",
+  "classification": "eu-hq",
+  "classificationNote": "Norway is in the EEA; majority owner is a Nordic private equity firm.",
+  "categories": [
+   "Cybersecurity",
+   "Identity",
+   "Cloud"
+  ],
+  "description": "Norwegian digital identity company offering identity verification, eID brokering, authentication and e-signature services; has acquired Encap, Dokobit, Connectis, Sphonic and Inverid.",
+  "products": [
+   "Signicat Identity Platform",
+   "Signicat eID Hub",
+   "Signicat Sign",
+   "ReadID (NFC identity verification)"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.signicat.com",
+  "evaluating": [
+   "Identity verification / KYC platforms",
+   "eID and authentication brokers",
+   "Electronic signature services"
+  ],
+  "sources": [
+   "https://www.nordiccapital.com/insights/press-releases/nordic-capital-acquires-digital-identity-pioneer-signicat/",
+   "https://www.nordiccapital.com/insights/press-releases/nordic-capital-backed-signicat-climbs-financial-times-statista-s-europe-s-long-term-growth-champions-ranking-for-third-consecutive-year/",
+   "https://helpx.adobe.com/document-cloud/digital-identity/signicat.html"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-signicat",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/signicat.json"
+ }
+}

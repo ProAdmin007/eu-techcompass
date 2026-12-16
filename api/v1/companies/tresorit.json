@@ -1,0 +1,46 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "tresorit",
+  "name": "Tresorit",
+  "country": "Switzerland",
+  "countryCode": "CH",
+  "headquarters": "Zurich, Switzerland",
+  "parentCompany": "Swiss Post (Switzerland)",
+  "ownership": "Swiss Post acquired a majority stake in July 2021; Tresorit operates as a separate company within the Swiss Post group. Swiss Post is owned by the Swiss Confederation.",
+  "classification": "european-subsidiary",
+  "classificationNote": "Operating company is majority-owned by the Swiss state-owned postal group.",
+  "categories": [
+   "Encryption",
+   "Collaboration",
+   "Cloud"
+  ],
+  "description": "Provides end-to-end encrypted file sharing, sync and content collaboration for businesses. Founded in Hungary, with development in Budapest.",
+  "products": [
+   "Tresorit",
+   "Tresorit Send",
+   "Tresorit email encryption"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://tresorit.com",
+  "evaluating": [
+   "Enterprise file sharing services such as Dropbox, Box or OneDrive"
+  ],
+  "sources": [
+   "https://tresorit.com/blog/end-to-end-encrypted-collaboration-company-tresorit-acquired-by-swiss-post-to-further-its-mission-of-protecting-privacy",
+   "https://tresorit.com/about-us"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-tresorit",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/tresorit.json"
+ }
+}

@@ -7,9 +7,16 @@
   <description>Un recurso informativo independiente sobre la contratación europea de TI y ciberseguridad y sobre la soberanía digital, financiado mediante publicidad y donaciones.</description>
   <language>es</language>
   <item>
-    <title>¿Qué tan europeo es Elastic? Y una nueva sección de análisis</title>
+    <title>API de datos abiertos, insignia para empresas incluidas y registro de la base de datos</title>
     <link>https://eu-techcompass.eu/es/updates.html#u-2026-12-16</link>
     <guid isPermaLink="false">https://eu-techcompass.eu/#es-u-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+    <description>La base de datos de empresas, los cambios de propiedad a vigilar, el registro de cambios y todas las fuentes están ahora disponibles en una &lt;a href=&quot;https://eu-techcompass.eu/es/open-data.html&quot;&gt;API JSON&lt;/a&gt; gratuita con licencia CC BY 4.0, sin clave. Las empresas de la base de datos pueden mostrar una insignia «Listed on EU Tech Compass» que enlaza con su perfil. Un nuevo &lt;a href=&quot;https://eu-techcompass.eu/es/changes.html&quot;&gt;registro de la base de datos&lt;/a&gt; recoge cada incorporación, actualización de propiedad, corrección y revisión desde el lanzamiento, junto con las empresas europeas que pasaron a control no europeo. Nuestros planes para los próximos meses están en la &lt;a href=&quot;https://github.com/ProAdmin007/eu-techcompass/blob/main/ROADMAP.md&quot;&gt;hoja de ruta&lt;/a&gt;.</description>
+  </item>
+  <item>
+    <title>¿Qué tan europeo es Elastic? Y una nueva sección de análisis</title>
+    <link>https://eu-techcompass.eu/es/updates.html#u-2026-12-16-2</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#es-u-2026-12-16-2</guid>
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
     <description>Un nuevo artículo de contexto analiza &lt;a href=&quot;https://eu-techcompass.eu/es/elastic-sovereignty.html&quot;&gt;hasta qué punto es europeo Elastic&lt;/a&gt;, la empresa detrás de Elasticsearch, Kibana y Elastic Security. Trata la estructura de la empresa, los contratos y la jurisdicción, las licencias y la bifurcación OpenSearch, Elastic Cloud, el despliegue propio, cómo salir y las alternativas europeas. Los artículos extensos como este se reúnen ahora en &lt;a href=&quot;https://eu-techcompass.eu/es/deep-dives.html&quot;&gt;Análisis&lt;/a&gt;, en el menú principal. La &lt;a href=&quot;https://eu-techcompass.eu/es/guide-siem-soc.html&quot;&gt;guía de SIEM y SOC&lt;/a&gt; enlaza con el nuevo artículo.</description>
   </item>

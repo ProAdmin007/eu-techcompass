@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "grafana-labs",
+  "name": "Grafana Labs",
+  "country": "United States",
+  "countryCode": "US",
+  "headquarters": "New York, United States",
+  "parentCompany": "None (privately held, venture-backed)",
+  "ownership": "Privately held; investors include US-based Lightspeed, Sequoia, Coatue and CapitalG and Singapore's GIC. The Grafana project originated in Sweden and the company retains a large European workforce.",
+  "classification": "mixed",
+  "classificationNote": "European-origin open-source project, but the company is headquartered in New York and backed mainly by US investors.",
+  "categories": [
+   "Monitoring",
+   "Open Source"
+  ],
+  "description": "Develops Grafana and the LGTM observability stack (Loki, Grafana, Tempo, Mimir), available as open source and as the hosted Grafana Cloud.",
+  "products": [
+   "Grafana",
+   "Grafana Cloud",
+   "Loki",
+   "Mimir",
+   "Tempo",
+   "Grafana Enterprise"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://grafana.com",
+  "evaluating": [
+   "Observability platforms such as Datadog, New Relic or Splunk Observability"
+  ],
+  "sources": [
+   "https://www.businesswire.com/news/home/20250930115320/en/Grafana-Labs-Surpasses-400M-ARR-and-7000-Customers-Gains-New-Investors-to-Accelerate-Global-Expansion",
+   "https://businesswire.com/news/home/20240821710104/en"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-grafana-labs",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/grafana-labs.json"
+ }
+}

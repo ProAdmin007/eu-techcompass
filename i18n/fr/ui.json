@@ -49,7 +49,9 @@
     "nlPublic": "Pour les organismes publics néerlandais",
     "hardware": "Votre matériel est-il vraiment européen ?",
     "elastic": "Elastic est-il vraiment européen ?",
-    "deepDives": "Analyses"
+    "deepDives": "Analyses",
+    "openData": "Données ouvertes, API et badge",
+    "changes": "Modifications de la base de données"
   },
   "citeLabel": "Source {n}",
   "companies": {
@@ -218,6 +220,23 @@
       "company": "Profil d’entreprise",
       "hardware": "Chaîne d’approvisionnement",
       "money": "Exemple chiffré"
+    }
+  },
+  "changes": {
+    "added": "Ajouté à la base de données : {list}.",
+    "removed": "Retiré de la base de données : {list}.",
+    "updated": "Mis à jour ({fields}) : {list}.",
+    "classification": "Classification modifiée : {list}.",
+    "watchlist": "Ajouté aux changements de propriétaire à surveiller : {list}.",
+    "review": "Révision complète : les {n} entreprises ont été revérifiées à partir de sources officielles.",
+    "launch": "Première version de la base de données : {n} entreprises et {w} changements de propriétaire à surveiller.",
+    "correction": "Correction :",
+    "fields": {
+      "ownership": "propriété",
+      "products": "produits",
+      "sources": "sources",
+      "website": "site web",
+      "headquarters": "siège"
     }
   }
 }

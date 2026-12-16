@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "sekoia-io",
+  "name": "Sekoia.io",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Paris, France",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held, venture-backed; EUR 26M Series B (April 2025) led by Revaia with Bright Pixel Capital (Portugal) and existing investors",
+  "classification": "eu-hq",
+  "classificationNote": "French company financed by European investors; no acquisition found.",
+  "categories": [
+   "Cybersecurity",
+   "SIEM",
+   "Cloud"
+  ],
+  "description": "French provider of a cloud-based SOC platform combining SIEM, SOAR and threat intelligence for enterprises and managed security providers.",
+  "products": [
+   "Sekoia SOC Platform (SIEM/XDR)",
+   "Sekoia Intelligence (CTI)"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.sekoia.com",
+  "evaluating": [
+   "Cloud SIEM",
+   "SOAR",
+   "Cyber threat intelligence platforms",
+   "Open XDR"
+  ],
+  "sources": [
+   "https://www.essential-business.pt/2025/04/09/bright-pixel-in-e26-million-investment-round-for-french-cybersecurity-company-sekoia/",
+   "https://www.gide.com/en/news-insights/gide-conseil-de-sekoia-io-dans-le-cadre-de-sa-levee-de-fonds-de-serie-b-de-26-millions-deuros/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-sekoia-io",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/sekoia-io.json"
+ }
+}

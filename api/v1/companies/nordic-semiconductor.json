@@ -1,0 +1,43 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "nordic-semiconductor",
+  "name": "Nordic Semiconductor",
+  "country": "Norway",
+  "countryCode": "NO",
+  "headquarters": "Trondheim, Norway",
+  "parentCompany": "None (listed on Oslo Stock Exchange)",
+  "ownership": "Listed on the Oslo Stock Exchange (OSEBX: NOD) with a broad shareholder base.",
+  "classification": "eu-hq",
+  "classificationNote": "Norwegian (EEA) listed fabless chip company; all development in-house.",
+  "categories": [
+   "Networking Hardware"
+  ],
+  "description": "Norwegian fabless chip company for low-power wireless IoT. Its nRF91 series are LTE-M/NB-IoT (and satellite NTN) cellular modules in system-in-package form with an in-house modem originally developed in Oulu, Finland. Wafers are made by TSMC and GlobalFoundries, with test and packaging by ASE, Amkor and Qorvo (facilities in Taiwan, Germany, the Philippines and China, according to the company).",
+  "products": [
+   "nRF91 Series cellular IoT SiPs (nRF9151, nRF9161)",
+   "nRF Cloud",
+   "Bluetooth LE / Thread SoCs"
+  ],
+  "deployment": [],
+  "openSource": "Partly",
+  "onPremises": "No",
+  "cloud": "No",
+  "website": "https://www.nordicsemi.com",
+  "evaluating": [
+   "Cellular IoT modules (LTE-M/NB-IoT)",
+   "Low-power wireless chips"
+  ],
+  "sources": [
+   "https://www.nordicsemi.com/-/media/Investor-Relations-and-QA/Investor-Presentations/Nordic-at-a-glance/Nordic-at-a-glance-Q1-2026.pdf",
+   "https://www.nordicsemi.com/Nordic-news/2018/11/the-internet-of-finns"
+  ],
+  "lastVerified": "2026-12-11",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nordic-semiconductor",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nordic-semiconductor.json"
+ }
+}

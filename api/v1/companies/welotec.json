@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "welotec",
+  "name": "Welotec",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Laer (near Munster), Germany",
+  "parentCompany": "Westermo / Ependion AB (Sweden)",
+  "ownership": "100% acquired by Westermo (Ependion group) in 2025: agreement signed in April, completion announced by Ependion on 2 June 2025; previously owner-managed.",
+  "classification": "european-subsidiary",
+  "classificationNote": "German operating company within the Swedish listed Ependion group since 2025.",
+  "categories": [
+   "Networking Hardware",
+   "OT Security"
+  ],
+  "description": "German supplier of industrial routers (TK500/TK600/TK800 series, including cellular), edge computers and substation automation, with about 70 employees; part of Westermo since June 2025 and positioned as the group's edge-computing technology centre. Where its devices are manufactured is not published.",
+  "products": [
+   "TK500/TK600/TK800 industrial routers",
+   "Industrial edge computers",
+   "Substation automation"
+  ],
+  "deployment": [
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.welotec.com",
+  "evaluating": [
+   "Industrial cellular routers for energy",
+   "Edge computing"
+  ],
+  "sources": [
+   "https://www.westermo.com/news-and-events/news/2025-04-03-westermo-welotec",
+   "https://news.cision.com/ependion-ab/r/ependion-s-acquisition-of-the-technology-company-welotec-has-been-completed,c4157684",
+   "https://welotec.com/pages/about-us"
+  ],
+  "lastVerified": "2026-12-11",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-welotec",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/welotec.json"
+ }
+}

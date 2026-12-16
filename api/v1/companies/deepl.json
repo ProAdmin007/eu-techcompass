@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "deepl",
+  "name": "DeepL",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Cologne, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "DeepL SE (HRB 104617, Cologne) is privately held and led by founder and CEO Jaroslaw Kutylowski. It is venture-backed: the USD 300 million round of May 2024 was led by Index Ventures, with ICONIQ Growth, Teachers' Venture Growth, IVP, Atomico and WiL; Benchmark is also an investor. Stakes are not published.",
+  "classification": "eu-hq",
+  "classificationNote": "German HQ and founder-led; US and other non-European venture investors hold minority stakes of undisclosed size.",
+  "categories": [
+   "Cloud",
+   "Collaboration"
+  ],
+  "description": "Provides AI translation, writing assistance and an API as a cloud service for businesses and public organisations, covering most European languages including Dutch.",
+  "products": [
+   "DeepL Translator",
+   "DeepL Write",
+   "DeepL Voice",
+   "DeepL API"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.deepl.com",
+  "evaluating": [
+   "Machine translation services such as Google Translate or Microsoft Translator",
+   "AI writing assistants"
+  ],
+  "sources": [
+   "https://www.deepl.com/en/publisher",
+   "https://www.deepl.com/en/press-release/deepl-announces-300-million-investment-at-2-billion-valuation-fueled-by-global-demand-for-ai-language-solutions",
+   "https://www.deepl.com/en/pro-data-security"
+  ],
+  "lastVerified": "2026-12-11",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-deepl",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/deepl.json"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "leaseweb",
+  "name": "Leaseweb",
+  "country": "Netherlands",
+  "countryCode": "NL",
+  "headquarters": "Amsterdam, Netherlands",
+  "parentCompany": "OCOM Group (Netherlands)",
+  "ownership": "Leaseweb Global B.V. is part of the Amsterdam-based OCOM group led by co-founder Con Zwinkels; in 2025 co-CEOs Svenja de Vos and Lex Boost took over Leaseweb's management.",
+  "classification": "european-subsidiary",
+  "classificationNote": "Operating company is part of the Dutch OCOM group.",
+  "categories": [
+   "Hosting",
+   "Cloud",
+   "Infrastructure"
+  ],
+  "description": "Provides dedicated servers, public and private cloud, colocation and CDN services from data centres in Europe, North America and Asia-Pacific.",
+  "products": [
+   "Dedicated servers",
+   "Public cloud",
+   "Private cloud",
+   "Colocation",
+   "CDN",
+   "DDoS IP Protection"
+  ],
+  "deployment": [
+   "Public cloud / SaaS",
+   "Private cloud",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.leaseweb.com",
+  "evaluating": [
+   "Hyperscale public cloud (IaaS)",
+   "Dedicated server and colocation providers"
+  ],
+  "sources": [
+   "https://www.leaseweb.com/en/press/releases/senior-leadership-transition",
+   "https://www.dutchitchannel.nl/news/599119/svenja-de-vos-en-lex-boost-benoemd-tot-co-ceos-van-leaseweb-global",
+   "https://www.newswire.com/newsroom/en/ocom-group-nominated-as-fastest-growing-company-for-technology-fast50-benelux-1257533"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-leaseweb",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/leaseweb.json"
+ }
+}

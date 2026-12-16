@@ -49,7 +49,9 @@
     "nlPublic": "For Dutch public bodies",
     "hardware": "How European is your hardware?",
     "elastic": "How European is Elastic?",
-    "deepDives": "Deep dives"
+    "deepDives": "Deep dives",
+    "openData": "Open data, API & badge",
+    "changes": "Database changes"
   },
   "citeLabel": "Source {n}",
   "companies": {
@@ -218,6 +220,23 @@
       "company": "Company profile",
       "hardware": "Supply chain",
       "money": "Worked example"
+    }
+  },
+  "changes": {
+    "added": "Added to the database: {list}.",
+    "removed": "Removed from the database: {list}.",
+    "updated": "Updated ({fields}): {list}.",
+    "classification": "Classification changed: {list}.",
+    "watchlist": "Added to the ownership changes to watch: {list}.",
+    "review": "Full review: all {n} companies checked again against official sources.",
+    "launch": "First version of the database: {n} companies and {w} ownership changes to watch.",
+    "correction": "Correction:",
+    "fields": {
+      "ownership": "ownership",
+      "products": "products",
+      "sources": "sources",
+      "website": "website",
+      "headquarters": "headquarters"
     }
   }
 }

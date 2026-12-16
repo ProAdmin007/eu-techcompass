@@ -1,0 +1,58 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "thales-cybersecurity",
+  "name": "Thales (Cyber & Digital)",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Meudon, France",
+  "parentCompany": "None (Thales SA is the group parent)",
+  "ownership": "Listed on Euronext Paris; French State about 26.6% and Dassault Aviation about 26.6% (bound by a shareholders' agreement), free float about 44% (as of 30 June 2026)",
+  "classification": "eu-hq",
+  "classificationNote": "French group under French state and industrial reference shareholders; note that part of its cyber portfolio (Imperva, acquired 2023 from Thoma Bravo) is a US-based business inside the group, so individual products may be developed and operated outside Europe.",
+  "categories": [
+   "Cybersecurity",
+   "Encryption",
+   "Identity",
+   "Cloud"
+  ],
+  "description": "French aerospace, defence and digital-security group. Its cybersecurity portfolio includes hardware security modules, data encryption and key management, access management and, through Imperva, application and API security.",
+  "products": [
+   "Luna HSM",
+   "CipherTrust Data Security Platform",
+   "SafeNet Trusted Access",
+   "Imperva Application Security (WAF, API, bot protection)",
+   "Imperva Data Security",
+   "Imperva DDoS Protection"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://cpl.thalesgroup.com",
+  "evaluating": [
+   "Hardware security modules (HSM)",
+   "Encryption and key management",
+   "Web application and API protection (WAAP)",
+   "Access management / MFA"
+  ],
+  "sources": [
+   "https://www.thalesgroup.com/en/investor-relations/share-and-shareholding",
+   "https://stockanalysis.com/quote/epa/HO/company",
+   "https://ibsintelligence.com/?p=549279",
+   "https://www.thalesgroup.com/en/news-centre/press-releases/thales-launches-imperva-aws-help-organizations-protect-applications-and"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-thales-cybersecurity",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/thales-cybersecurity.json"
+ }
+}

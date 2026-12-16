@@ -1,0 +1,54 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "secunet",
+  "name": "secunet Security Networks",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Essen, Germany",
+  "parentCompany": "Giesecke+Devrient (Germany)",
+  "ownership": "Listed in Frankfurt; Giesecke+Devrient GmbH (Munich) holds a direct majority stake of 75.12%",
+  "classification": "european-subsidiary",
+  "classificationNote": "German listed company majority-owned by the German G+D group.",
+  "categories": [
+   "Cybersecurity",
+   "Network Security",
+   "Encryption",
+   "Identity",
+   "Cloud"
+  ],
+  "description": "German IT security provider and security partner of the German federal government. Supplies high-assurance network encryption (SINA), border control and identity solutions, and sovereign cloud infrastructure.",
+  "products": [
+   "SINA (Workstation, Communicator, L2/L3 Box)",
+   "secunet konnektor (health telematics)",
+   "secunet easygate (border control)",
+   "SecuStack (sovereign cloud)"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance",
+   "Private cloud"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.secunet.com",
+  "evaluating": [
+   "High-assurance network encryptors",
+   "Secure workstations for classified data",
+   "Sovereign private cloud platforms",
+   "Biometric border control"
+  ],
+  "sources": [
+   "https://www.secunet.com/en/about-us/company",
+   "https://www.secunet.com/fileadmin/user_upload/02_Downloads/IR/Finanzpublikationen/2026/Gesch%C3%A4ftsbericht_2025/Jahresabschluss_2025_e.pdf"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-secunet",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/secunet.json"
+ }
+}

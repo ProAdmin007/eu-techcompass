@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "detectify",
+  "name": "Detectify",
+  "country": "Sweden",
+  "countryCode": "SE",
+  "headquarters": "Stockholm, Sweden",
+  "parentCompany": "Insight Partners (United States)",
+  "ownership": "Majority owned by US investment firm Insight Partners since October 2024; Balderton remains a minority shareholder",
+  "classification": "mixed",
+  "classificationNote": "Swedish HQ and engineering, but majority control rests with a US investor.",
+  "categories": [
+   "Cybersecurity",
+   "Cloud"
+  ],
+  "description": "Swedish attack surface management and web application scanning service that uses vulnerability research contributed by ethical hackers.",
+  "products": [
+   "Detectify Surface Monitoring",
+   "Detectify Application Scanning",
+   "Detectify API Scanning",
+   "Detectify Internal Scanning"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://detectify.com",
+  "evaluating": [
+   "External attack surface management (EASM)",
+   "Dynamic application security testing (DAST)"
+  ],
+  "sources": [
+   "https://www.privateequityinternational.com/insight-partners-picks-up-majority-stake-in-detectify/",
+   "https://www.govinfosecurity.com/detectify-eyes-appsec-expansion-after-insight-partners-buy-a-26689",
+   "https://www.businesswire.com/news/home/20260203913772/en"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-detectify",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/detectify.json"
+ }
+}

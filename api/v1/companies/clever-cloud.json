@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "clever-cloud",
+  "name": "Clever Cloud",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Nantes, France",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held French company founded in 2010; investors listed include Kima Ventures, Daphni and French Tech DeepNum20.",
+  "classification": "eu-hq",
+  "classificationNote": "French company with French investors and no non-European owner identified.",
+  "categories": [
+   "Cloud",
+   "Hosting"
+  ],
+  "description": "Provides a platform-as-a-service for deploying and running applications and managed databases. In April 2026 it was part of a consortium with OVHcloud and DEEP selected for a European Commission sovereign cloud framework.",
+  "products": [
+   "Clever Cloud PaaS",
+   "Managed databases",
+   "Clever AI"
+  ],
+  "deployment": [
+   "Public cloud / SaaS",
+   "Private cloud"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.clever.cloud",
+  "evaluating": [
+   "Platform-as-a-service offerings such as Heroku, AWS Elastic Beanstalk or Azure App Service"
+  ],
+  "sources": [
+   "https://www.clever.cloud/about/",
+   "https://live.euronext.com/en/products/equities/company-news/2026-04-17-deep-ovhcloud-and-clever-cloud-consortium-selected",
+   "https://www.cbinsights.com/company/clever-cloud"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-clever-cloud",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/clever-cloud.json"
+ }
+}

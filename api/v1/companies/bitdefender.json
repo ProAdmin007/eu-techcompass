@@ -1,0 +1,53 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "bitdefender",
+  "name": "Bitdefender",
+  "country": "Romania",
+  "countryCode": "RO",
+  "headquarters": "Bucharest, Romania",
+  "parentCompany": "Bitdefender Holding B.V. (Netherlands)",
+  "ownership": "Privately held; founders Florin and Mariuca Talpes reported to control about 55%; UK private equity firm Vitruvian Partners holds about 30% (since 2017); not listed",
+  "classification": "eu-hq",
+  "classificationNote": "Romanian operations under a Dutch holding company, founder-controlled; second-largest shareholder is a UK (European, non-EU) investor. Shareholding figures come from press reports, not company disclosures.",
+  "categories": [
+   "Cybersecurity",
+   "Endpoint Security",
+   "Cloud"
+  ],
+  "description": "Romanian cybersecurity vendor founded in 2001, offering consumer and business endpoint protection, EDR/XDR, cloud security and MDR. Its scanning engines are also licensed to other vendors.",
+  "products": [
+   "GravityZone (EPP/EDR/XDR)",
+   "GravityZone Cloud Security",
+   "Bitdefender MDR",
+   "Bitdefender Total Security"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Optional",
+  "cloud": "Optional",
+  "website": "https://www.bitdefender.com",
+  "evaluating": [
+   "EDR/XDR platforms",
+   "Endpoint protection platforms (EPP)",
+   "Cloud workload protection",
+   "Managed detection and response (MDR)"
+  ],
+  "sources": [
+   "https://www.zf.ro/business-hi-tech/exclusiv-zf-bitdefender-una-dintre-cele-succes-companii-it-pornita-23188666",
+   "https://cursdeguvernare.ro/british-vitruvian-partners-bought-30-of-bitdefender.html",
+   "https://www.revenuememo.com/p/who-owns-bitdefender"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-bitdefender",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/bitdefender.json"
+ }
+}

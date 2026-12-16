@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "exoscale",
+  "name": "Exoscale",
+  "country": "Switzerland",
+  "countryCode": "CH",
+  "headquarters": "Lausanne, Switzerland",
+  "parentCompany": "A1 Digital / A1 Telekom Austria Group (Austria), majority-owned by América Movil (Mexico)",
+  "ownership": "A1 Digital, a subsidiary of Telekom Austria (A1 Group), acquired Exoscale in 2017. América Movil (Mexico) increased its stake in Telekom Austria from 51% to 56.55% in 2023 and is named as controlling shareholder in A1 Group's 2025 corporate governance report, which puts the free float at around 11%. The Austrian state holding ÖBAG holds about 28% under a shareholder agreement renewed in 2023 for ten years.",
+  "classification": "mixed",
+  "classificationNote": "Operations and HQ are European, but the ultimate majority shareholder of the parent group is Mexico-based América Movil.",
+  "categories": [
+   "Cloud",
+   "Infrastructure"
+  ],
+  "description": "Provides public cloud infrastructure including compute, S3-compatible object storage, managed Kubernetes (SKS) and managed databases, from data centres in Switzerland, Austria, Germany, Bulgaria, Croatia and Spain.",
+  "products": [
+   "Compute instances",
+   "Simple Object Storage",
+   "Scalable Kubernetes Service (SKS)",
+   "DBaaS"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.exoscale.com",
+  "evaluating": [
+   "Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud"
+  ],
+  "sources": [
+   "https://www.netzwoche.ch/news/2017-09-01/telekom-austria-uebernimmt-exoscale",
+   "https://www.telecomtv.com/content/industry-announcements/a1-digital-acquires-swiss-cloud-provider-exoscale-28170/",
+   "https://www.rcrwireless.com/20230726/featured/america-movil-increases-ownership-telekom-austria",
+   "https://s22.q4cdn.com/604986553/files/doc_news/2023/02/ER-Telekom-Austria-acuerdo-de-accionistas-ENG-(VF).pdf",
+   "https://a1.com/wp-content/uploads/sites/6/2026/05/A1-Group-Corporate-Governance-Report-2025.pdf",
+   "https://www.exoscale.com/datacenters/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-exoscale",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/exoscale.json"
+ }
+}

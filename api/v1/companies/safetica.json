@@ -1,0 +1,49 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "safetica",
+  "name": "Safetica",
+  "country": "United States",
+  "countryCode": "US",
+  "headquarters": "San Jose, California, United States (development in Brno and Prague, Czech Republic)",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held; Czech investor Ondrej Tomek reported as majority shareholder (about 55%), founder Jakub Mahdal about 30%",
+  "classification": "mixed",
+  "classificationNote": "Czech-founded and largely Czech-owned, but the company moved its headquarters to the USA (Safetica Technologies Inc., San Jose); development remains in the Czech Republic.",
+  "categories": [
+   "Cybersecurity",
+   "Endpoint Security",
+   "Cloud"
+  ],
+  "description": "Data loss prevention and insider-risk software originally developed in Brno. Monitors and controls data flows on endpoints and in cloud applications.",
+  "products": [
+   "Safetica ONE (DLP)",
+   "Safetica NXT (cloud DLP)"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Optional",
+  "cloud": "Optional",
+  "website": "https://www.safetica.com",
+  "evaluating": [
+   "Data loss prevention (DLP)",
+   "Insider risk management"
+  ],
+  "sources": [
+   "https://www.safetica.com/contact",
+   "https://www.e15.cz/byznys/tomek-k-odchodu-safeticy-do-usa-nechceme-si-tu-dal-podrezavat-perspektivu-firmy-1421823",
+   "https://forbes.cz/kyberbezpecnost-po-cesku-na-ai-expanzi-do-usa-dostava-safetica-4-miliony-dolaru/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-safetica",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/safetica.json"
+ }
+}

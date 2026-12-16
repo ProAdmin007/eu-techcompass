@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "vates",
+  "name": "Vates (XCP-ng / Xen Orchestra)",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Grenoble, France",
+  "parentCompany": "None (independent)",
+  "ownership": "Co-founders remain majority shareholders after a EUR 30M first outside round led by IRIS (Growth fund) and Bpifrance (Large Venture fund).",
+  "classification": "eu-hq",
+  "classificationNote": "French company majority-owned by its founders with French minority investors.",
+  "categories": [
+   "Infrastructure",
+   "Backup",
+   "Open Source"
+  ],
+  "description": "Develops the XCP-ng hypervisor and Xen Orchestra management and backup platform, marketed together as Vates VMS.",
+  "products": [
+   "XCP-ng",
+   "Xen Orchestra",
+   "Vates VMS"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://vates.tech",
+  "evaluating": [
+   "Server virtualisation platforms such as VMware vSphere or Microsoft Hyper-V"
+  ],
+  "sources": [
+   "https://techfundingnews.com/vates-snaps-e30m-from-iris-and-bpifrance-to-transform-enterprise-virtualisation-with-open-source-technology/",
+   "https://www.startupresearcher.com/news/vates-raises-30-million-in-first-funding-round",
+   "https://vates.tech/de/ueber-vates"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-vates",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/vates.json"
+ }
+}

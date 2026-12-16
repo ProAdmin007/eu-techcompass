@@ -1,0 +1,53 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "aruba",
+  "name": "Aruba S.p.A.",
+  "country": "Italy",
+  "countryCode": "IT",
+  "headquarters": "Ponte San Pietro (Bergamo), Italy",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held Italian company founded in 1994, led by CEO Stefano Cecconi; press coverage associates the company with the Cecconi family. No non-European owner identified.",
+  "classification": "eu-hq",
+  "classificationNote": "Italian privately held company with no non-European owner identified.",
+  "categories": [
+   "Cloud",
+   "Hosting",
+   "Email",
+   "Infrastructure"
+  ],
+  "description": "Provides cloud, data centre, web hosting, email, certified email (PEC) and domain services from its own data centres in Italy and the Czech Republic.",
+  "products": [
+   "Aruba Cloud",
+   "Web hosting",
+   "PEC certified email",
+   "Colocation"
+  ],
+  "deployment": [
+   "Public cloud / SaaS",
+   "Private cloud",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.aruba.it",
+  "evaluating": [
+   "Hyperscale public cloud (IaaS/PaaS)",
+   "Web hosting and email providers",
+   "Colocation data centres"
+  ],
+  "sources": [
+   "https://www.arubacloud.com/infrastructures.aspx",
+   "https://www.datacentermap.com/c/aruba-s-p-a/",
+   "https://www.lanazione.it/arezzo/cronaca/il-sindaco-vagnoli-e-il-vice-sindaco-caporali-a-roma-a-portare-il-saluto-dellamministrazione-allinaugurazione-dellyper-cloud-data-center-di-aruba-yz8vl4cn"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-aruba",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/aruba.json"
+ }
+}

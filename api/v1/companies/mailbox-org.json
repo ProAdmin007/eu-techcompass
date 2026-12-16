@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "mailbox-org",
+  "name": "mailbox (mailbox.org)",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Berlin, Germany",
+  "parentCompany": "Heinlein Group (Germany)",
+  "ownership": "Operated by Heinlein Hosting GmbH (Berlin), a subsidiary of Heinlein Support GmbH, part of the founder-led Heinlein Group (CEO Peer Heinlein; co-CEO Jutta Horstmann since 2025).",
+  "classification": "eu-hq",
+  "classificationNote": "German company within a German founder-led group.",
+  "categories": [
+   "Email",
+   "Collaboration",
+   "Encryption",
+   "Open Source"
+  ],
+  "description": "Provides business and private email, calendar, contacts, cloud storage and office tools hosted in Germany, rebranded in 2025 as a 'digitally sovereign workplace'.",
+  "products": [
+   "mailbox Mail",
+   "mailbox Drive",
+   "mailbox Office",
+   "OpenTalk video conferencing"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Partly",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://mailbox.org",
+  "evaluating": [
+   "Office and collaboration suites such as Microsoft 365 or Google Workspace",
+   "Business email services"
+  ],
+  "sources": [
+   "https://mailbox.org/en/legal-information",
+   "https://www.mailbox.org/en/news/spin-out-mailboxorg-separate-limited-liability-company-gmbh",
+   "https://mailbox.org/en/news/jutta-horstmann-joins-heinleins-leadership-team-co-ceo/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-mailbox-org",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/mailbox-org.json"
+ }
+}

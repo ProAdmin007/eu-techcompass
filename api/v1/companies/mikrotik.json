@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "mikrotik",
+  "name": "MikroTik",
+  "country": "Latvia",
+  "countryCode": "LV",
+  "headquarters": "Riga, Latvia",
+  "parentCompany": "None",
+  "ownership": "SIA Mikrotikls, a privately held Latvian company co-founded in 1996 by John Tully and Arnis Riekstins, who are reported to hold 50% each (Latvian press citing the Lursoft register). No corporate or non-European investor found.",
+  "classification": "eu-hq",
+  "classificationNote": "Latvian company owned by its two co-founders; design and prototyping in Riga.",
+  "categories": [
+   "Networking Hardware"
+  ],
+  "description": "Latvian maker of routers, switches, wireless and LTE/5G equipment running its own RouterOS, widely used by internet service providers, small businesses and network professionals. States that the full cycle from prototypes to finished products takes place in the EU; a 2025 factory visit by ServeTheHome found most production at a contract manufacturer in Latvia, with a smaller share in Southeast Asia.",
+  "products": [
+   "RouterOS",
+   "RouterBOARD/CCR routers",
+   "Cloud Router Switches",
+   "LTE/5G routers and modems",
+   "Wireless (60 GHz, 5 GHz)"
+  ],
+  "deployment": [
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://mikrotik.com",
+  "evaluating": [
+   "ISP and SMB routers",
+   "LTE/5G routers",
+   "Low-cost switching and wireless backhaul"
+  ],
+  "sources": [
+   "https://mikrotik.com/aboutus",
+   "https://mikrotik.com/aboutus/company",
+   "https://www.servethehome.com/touring-mikrotik-in-latvia-to-see-how-they-make-networking-gear/",
+   "https://www.lsm.lv/raksts/zinas/ekonomika/pern-visvairak-nopelnija-mikrotikla-lidzipasnieks-riekstins-3015-miljonus-eiro.a197904/"
+  ],
+  "lastVerified": "2026-12-11",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-mikrotik",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/mikrotik.json"
+ }
+}

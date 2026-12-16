@@ -1,0 +1,27 @@
+{
+ "name": "EU Tech Compass open data API",
+ "version": "1",
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "counts": {
+  "companies": 135,
+  "watchlist": 23,
+  "sources": 280,
+  "changes": 9
+ },
+ "endpoints": {
+  "companies": "https://eu-techcompass.eu/api/v1/companies.json",
+  "company": "https://eu-techcompass.eu/api/v1/companies/{id}.json",
+  "watchlist": "https://eu-techcompass.eu/api/v1/watchlist.json",
+  "sources": "https://eu-techcompass.eu/api/v1/sources.json",
+  "changes": "https://eu-techcompass.eu/api/v1/changes.json"
+ },
+ "badge": {
+  "light": "https://eu-techcompass.eu/assets/badge/listed-light.svg",
+  "dark": "https://eu-techcompass.eu/assets/badge/listed-dark.svg"
+ },
+ "note": "European technology alternatives database for EU Tech Compass. Inclusion is not an endorsement. Verify current ownership with the supplier."
+}

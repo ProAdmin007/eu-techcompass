@@ -1,0 +1,52 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "mistral-ai",
+  "name": "Mistral AI",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Paris, France",
+  "parentCompany": "None (independent)",
+  "ownership": "Mistral AI SAS (Paris) is privately held and venture-backed. ASML (Netherlands) led the €1.7 billion Series C in September 2025 and then held about 11% on a fully diluted basis; Samsung Electronics (South Korea) led the €3 billion Series D in September 2026, co-led by the EQT-managed Scaleup Europe Fund and PSG Equity (United States). Other investors include Bpifrance, a16z, General Catalyst, Lightspeed and NVIDIA. Founder and investor stakes are not published.",
+  "classification": "eu-hq",
+  "classificationNote": "French company; its largest disclosed shareholder after the 2025 round was Dutch ASML. Many non-European investors hold minority stakes of undisclosed size; no non-European controlling shareholder identified.",
+  "categories": [
+   "Cloud",
+   "Open Source"
+  ],
+  "description": "Develops large language models, several released as open weights under the Apache 2.0 licence, and offers them through an API, the Vibe assistant (formerly Le Chat) and enterprise deployments in Mistral's cloud, a private cloud or on-premises.",
+  "products": [
+   "Vibe (formerly Le Chat)",
+   "Mistral API and Studio",
+   "Open-weight models (e.g. Mistral Small 4, Ministral 3)",
+   "Mistral Compute"
+  ],
+  "deployment": [
+   "Public cloud / SaaS",
+   "Private cloud",
+   "On-premises"
+  ],
+  "openSource": "Partly",
+  "onPremises": "Optional",
+  "cloud": "Yes",
+  "website": "https://mistral.ai",
+  "evaluating": [
+   "Generative AI models and APIs such as OpenAI or Google Gemini",
+   "AI assistants such as ChatGPT Enterprise or Microsoft 365 Copilot"
+  ],
+  "sources": [
+   "https://legal.mistral.ai/legal-notice",
+   "https://www.asml.com/en/news/press-releases/2025/asml-mistral-ai-enter-strategic-partnership",
+   "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+   "https://mistral.ai/news/mistral-3/",
+   "https://mistral.ai/products/vibe/"
+  ],
+  "lastVerified": "2026-12-11",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-mistral-ai",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/mistral-ai.json"
+ }
+}

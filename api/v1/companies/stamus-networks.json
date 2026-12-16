@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "stamus-networks",
+  "name": "Stamus Networks",
+  "country": "United States",
+  "countryCode": "US",
+  "headquarters": "Indianapolis, Indiana, United States and Paris, France (dual base)",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held; operates through Stamus Networks, Inc. (Indianapolis) and Stamus Networks SAS (Paris)",
+  "classification": "mixed",
+  "classificationNote": "French-founded company built on the Suricata open-source engine, but with a US corporate entity listed as headquarters alongside the Paris entity.",
+  "categories": [
+   "Cybersecurity",
+   "Network Security",
+   "Open Source"
+  ],
+  "description": "Network detection and response vendor built on the open-source Suricata engine, with a free open-source distribution (SELKS / Clear NDR Community) and a commercial platform.",
+  "products": [
+   "Clear NDR",
+   "Clear NDR Community (formerly SELKS)"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance",
+   "Private cloud"
+  ],
+  "openSource": "Partly",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.stamus-networks.com",
+  "evaluating": [
+   "Network detection and response (NDR)",
+   "Intrusion detection systems (Suricata-based)"
+  ],
+  "sources": [
+   "https://go.stamus-networks.com/contact-us",
+   "https://www.stamus-networks.com/about-us"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-stamus-networks",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/stamus-networks.json"
+ }
+}

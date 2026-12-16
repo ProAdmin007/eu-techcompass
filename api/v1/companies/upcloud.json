@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "upcloud",
+  "name": "UpCloud",
+  "country": "Finland",
+  "countryCode": "FI",
+  "headquarters": "Helsinki, Finland",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held UpCloud Oy; investors include Finnish and Dutch venture firms (Inventure, Connected Capital) and the Finnish state investor Tesi.",
+  "classification": "eu-hq",
+  "classificationNote": "Finnish company backed by European investors.",
+  "categories": [
+   "Cloud",
+   "Hosting",
+   "Infrastructure"
+  ],
+  "description": "Provides cloud servers, managed Kubernetes, managed databases and object storage, with data centres in Europe and other regions.",
+  "products": [
+   "Cloud Servers",
+   "Managed Kubernetes",
+   "Managed Databases",
+   "Managed Object Storage"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://upcloud.com",
+  "evaluating": [
+   "Hyperscale public cloud (IaaS) such as AWS, Azure or DigitalOcean-style virtual servers"
+  ],
+  "sources": [
+   "https://news.cision.com/upcloud/r/upcloud-secures-18-million-euro-funding-boost,c3012057",
+   "https://www.castren.fi/cases/inventure-investment-in-upcloud/",
+   "https://www.solita.fi/news/solita-partners-with-upcloud-to-strengthen-europes-digital-sovereignty/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-upcloud",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/upcloud.json"
+ }
+}

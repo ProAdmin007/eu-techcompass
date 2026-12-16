@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "cdn77",
+  "name": "CDN77 (DataCamp)",
+  "country": "Czech Republic",
+  "countryCode": "CZ",
+  "headquarters": "Prague, Czech Republic (contracting entity DataCamp Limited, London, United Kingdom)",
+  "parentCompany": "None (independent)",
+  "ownership": "Founded in 2011 by Zdeněk Cendra, who is CEO and majority owner. In September 2026 CVC agreed, through its Strategic Opportunities platform, to acquire a minority stake (first external investment; subject to regulatory approvals).",
+  "classification": "eu-hq",
+  "classificationNote": "Prague-based and controlled by its Czech founder; customer contracts are concluded with DataCamp Limited, a UK company, with DataCamp s.r.o. (Prague) as EU contact point.",
+  "categories": [
+   "Cloud",
+   "Infrastructure",
+   "Network Security"
+  ],
+  "description": "Czech content delivery network focused on video and high-volume delivery, with 235 points of presence, DDoS protection, signed URLs, media processing and cloud computing.",
+  "products": [
+   "CDN77 Content Delivery",
+   "Video streaming and on-the-fly encoding",
+   "DDoS protection",
+   "Cloud computing"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.cdn77.com",
+  "evaluating": [
+   "Content delivery networks (CDN)",
+   "Video delivery platforms",
+   "DDoS protection services"
+  ],
+  "sources": [
+   "https://www.cvc.com/media/news/2026/cdn77-agrees-partnership-with-cvc-for-the-next-stage-of-its-infrastructure-growth/",
+   "https://www.cdn77.com/legal/terms-and-conditions/dsa-policy",
+   "https://www.cdn77.com/",
+   "https://therecursive.com/czech-cdn77-sells-miniority-stake-to-cvc-surpassing-unicorn-level-valuation"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-cdn77",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/cdn77.json"
+ }
+}

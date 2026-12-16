@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "cryptomator",
+  "name": "Cryptomator (Skymatic)",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Bonn, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Developed by Skymatic GmbH, a small privately held company in Bonn led by co-founder Tobias Hagemann",
+  "classification": "eu-hq",
+  "classificationNote": "German HQ and German private ownership.",
+  "categories": [
+   "Cybersecurity",
+   "Encryption",
+   "Cloud",
+   "Open Source"
+  ],
+  "description": "Open-source client-side encryption for files stored in any cloud storage service, with a commercial Hub for team key and access management.",
+  "products": [
+   "Cryptomator (desktop and mobile)",
+   "Cryptomator Hub"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Optional",
+  "cloud": "Optional",
+  "website": "https://cryptomator.org",
+  "evaluating": [
+   "Client-side cloud file encryption",
+   "Encrypted file sharing for teams"
+  ],
+  "sources": [
+   "https://implisense.com/de/companies/skymatic-gmbh-bonn-DEGNFF9H6X78",
+   "https://cryptomator.org/presskit"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-cryptomator",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/cryptomator.json"
+ }
+}

@@ -1,0 +1,58 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "ssh-communications-security",
+  "name": "SSH Communications Security",
+  "country": "Finland",
+  "countryCode": "FI",
+  "headquarters": "Helsinki, Finland",
+  "parentCompany": "None (independent)",
+  "ownership": "Listed on Nasdaq Helsinki (SSH1V); Italian defence group Leonardo S.p.A. became the largest shareholder in Q4 2025 after a EUR 20M investment",
+  "classification": "eu-hq",
+  "classificationNote": "Finnish listed company whose largest shareholder is a European (Italian) industrial group.",
+  "categories": [
+   "Cybersecurity",
+   "PAM",
+   "Identity",
+   "Encryption",
+   "Collaboration"
+  ],
+  "description": "Finnish company founded by the inventor of the SSH protocol. Develops privileged access management, SSH key management and quantum-safe secure communications products.",
+  "products": [
+   "PrivX (PAM)",
+   "Universal SSH Key Manager (UKM)",
+   "NQX (quantum-safe encryption)",
+   "SalaxSecure Collaboration",
+   "Tectia SSH"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS",
+   "Hybrid",
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.ssh.com",
+  "evaluating": [
+   "Privileged access management (PAM)",
+   "SSH key and machine identity management",
+   "Secure messaging and collaboration for regulated sectors",
+   "Network encryption"
+  ],
+  "sources": [
+   "https://quartr.com/events/ssh-communications-security-ssh1v-q4-2025_3YuZ9qGb",
+   "https://www.placera.se/pressmeddelanden/ssh-communications-security-ssh-communications-security-corporations-annual-report-2025-has-been-published-20260312",
+   "https://financialreports.eu/filings/ssh-communications-security/governance-information/2026/32903009/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-ssh-communications-security",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/ssh-communications-security.json"
+ }
+}

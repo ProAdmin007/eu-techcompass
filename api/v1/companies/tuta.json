@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "tuta",
+  "name": "Tuta",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Hanover, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Tutao GmbH is wholly owned by its two founders, Arne Mohle and Matthias Pfau; no venture capital (company statement)",
+  "classification": "eu-hq",
+  "classificationNote": "German HQ and German founder ownership (per company statement; commercial register not checked).",
+  "categories": [
+   "Cybersecurity",
+   "Email",
+   "Encryption",
+   "Collaboration",
+   "Cloud",
+   "Open Source"
+  ],
+  "description": "German end-to-end encrypted email and calendar service (formerly Tutanota) with open-source clients, hosted in data centres in Germany.",
+  "products": [
+   "Tuta Mail",
+   "Tuta Calendar",
+   "Tuta Business"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Partly",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://tuta.com",
+  "evaluating": [
+   "Encrypted email services",
+   "Business email and calendar services"
+  ],
+  "sources": [
+   "https://tuta.com/blog/tutanota-not-a-honeypot",
+   "https://tuta.com/privacy-policy",
+   "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/tutanota"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-tuta",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/tuta.json"
+ }
+}

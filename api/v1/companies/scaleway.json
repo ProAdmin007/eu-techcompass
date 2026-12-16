@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "scaleway",
+  "name": "Scaleway",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Paris, France",
+  "parentCompany": "iliad Group (France)",
+  "ownership": "Cloud and AI subsidiary of the French telecom group iliad. In July 2026 Scaleway acquired French HPC specialist Qarnot.",
+  "classification": "european-subsidiary",
+  "classificationNote": "Operating company is a subsidiary of the French iliad Group.",
+  "categories": [
+   "Cloud",
+   "Hosting",
+   "Infrastructure"
+  ],
+  "description": "Provides public cloud services including compute, GPU instances for AI, object storage, managed Kubernetes and databases, and bare-metal servers, with regions in France, the Netherlands, Poland and Italy.",
+  "products": [
+   "Scaleway Instances",
+   "GPU Instances",
+   "Object Storage",
+   "Kubernetes Kapsule",
+   "Dedibox",
+   "Generative APIs"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://www.scaleway.com",
+  "evaluating": [
+   "Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud",
+   "GPU cloud for AI workloads"
+  ],
+  "sources": [
+   "https://www.scaleway.com/en/news/european-cloud-and-ai-strategic-autonomy-moves-from-intent-to-action-as-leading-organizations-choose-scaleway/",
+   "https://www-uploads.scaleway.com/Press_Release_Scaleway_Qarnot_ENG_46780f6c89.pdf",
+   "https://www.telecomtv.com/content/ai/iliad-s-scaleway-bangs-the-digital-sovereignty-drum-56463/amp/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-scaleway",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/scaleway.json"
+ }
+}

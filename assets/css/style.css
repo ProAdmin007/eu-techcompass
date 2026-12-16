@@ -883,3 +883,20 @@ main { position: relative; }
 .dd-body p:not(.dd-meta) { color: var(--text-muted); margin: 0 0 1rem; }
 .dd-more { margin-top: auto; font-weight: 600; color: var(--link); }
 .dd-tile a:hover .dd-more { text-decoration: underline; }
+
+/* ---------- Database log (changes.html) and open data (open-data.html) ---------- */
+.changes-log { list-style: none; margin: 0; padding: 0; }
+.changes-log li { padding: .75rem 0; border-bottom: 1px solid var(--border); }
+.changes-log time { display: block; font-size: .875rem; font-weight: 600; color: var(--text-muted); margin-bottom: .2rem; }
+.code-block { background: var(--navy); color: #e8ecf6; border-radius: var(--radius-sm); padding: 1rem 1.25rem; overflow-x: auto; font-size: .875rem; line-height: 1.5; }
+.code-block code { background: none; padding: 0; color: inherit; }
+.badge-previews { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 1.5rem; }
+.badge-previews img { display: block; }
+.badge-dark-bg { padding: .5rem; background: var(--navy); border-radius: var(--radius-sm); box-sizing: content-box; }
+.badge-picker { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.25rem 1.4rem; }
+.badge-picker select, .badge-picker textarea { width: 100%; max-width: 100%; font: inherit; padding: .5rem .6rem; border: 1px solid var(--border); border-radius: var(--radius-sm); background: var(--bg); color: var(--text); }
+.badge-picker textarea { font-family: var(--font-mono); font-size: .85rem; resize: vertical; }
+.badge-picker fieldset { border: 0; padding: 0; margin: 0 0 1rem; }
+.badge-picker legend { font-weight: 600; margin-bottom: .3rem; }
+.badge-picker fieldset label { margin-right: 1.25rem; }
+.badge-picker label[for] { font-weight: 600; }

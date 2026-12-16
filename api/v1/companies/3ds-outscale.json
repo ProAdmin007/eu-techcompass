@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "3ds-outscale",
+  "name": "3DS OUTSCALE",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Paris region, France",
+  "parentCompany": "Dassault Systèmes (France)",
+  "ownership": "OUTSCALE SASU is a brand and subsidiary of Dassault Systèmes.",
+  "classification": "european-subsidiary",
+  "classificationNote": "Operating company is part of the French Dassault Systèmes group.",
+  "categories": [
+   "Cloud",
+   "Infrastructure"
+  ],
+  "description": "Provides IaaS cloud services, including SecNumCloud 3.2-qualified regions, managed Kubernetes (OKS) and hosted Mistral AI models, aimed at public sector, healthcare and financial services.",
+  "products": [
+   "OUTSCALE Cloud",
+   "OUTSCALE Kubernetes as a Service (OKS)",
+   "LLM as a Service"
+  ],
+  "deployment": [
+   "Public cloud / SaaS",
+   "Private cloud"
+  ],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://en.outscale.com",
+  "evaluating": [
+   "Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud",
+   "Sovereign cloud for regulated workloads (SecNumCloud)"
+  ],
+  "sources": [
+   "https://en.outscale.com/",
+   "https://www.3ds.com/newsroom/press-releases/outscale-achieves-soc-2-type-2-attestation-strengthening-transparency-and-confidence-its-security-controls"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-3ds-outscale",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/3ds-outscale.json"
+ }
+}

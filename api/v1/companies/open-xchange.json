@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "open-xchange",
+  "name": "Open-Xchange (OX)",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Cologne, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held Open-Xchange AG (HRB 95366, Cologne). Supervisory board includes representatives of European venture investors eCAPITAL and Iris; no acquisition by a parent company found. The OX group includes Dovecot and PowerDNS.",
+  "classification": "eu-hq",
+  "classificationNote": "German AG headquartered in Cologne with European venture investors and no non-European controlling owner identified.",
+  "categories": [
+   "Email",
+   "Collaboration",
+   "Infrastructure",
+   "Open Source"
+  ],
+  "description": "Provides email and productivity software (OX App Suite, Dovecot Pro) and DNS software (PowerDNS), mainly sold to telecom operators, hosting providers and public-sector customers.",
+  "products": [
+   "OX App Suite",
+   "Dovecot Pro",
+   "PowerDNS"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Partly",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://ox.io",
+  "evaluating": [
+   "Email and groupware platforms such as Microsoft Exchange or Gmail",
+   "Carrier-grade mail servers",
+   "Authoritative and recursive DNS software"
+  ],
+  "sources": [
+   "https://ox.io/legal",
+   "https://ox.io/about"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-open-xchange",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/open-xchange.json"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "elastx",
+  "name": "Elastx",
+  "country": "Sweden",
+  "countryCode": "SE",
+  "headquarters": "Stockholm, Sweden",
+  "parentCompany": "Sobro (Sweden), reported majority owner",
+  "ownership": "Privately held Elastx AB; Swedish investment company Sobro lists Elastx as a portfolio company and is reported as its majority owner since 2020.",
+  "classification": "eu-hq",
+  "classificationNote": "Swedish company owned by a Swedish investor.",
+  "categories": [
+   "Cloud",
+   "Infrastructure",
+   "Open Source"
+  ],
+  "description": "Provides OpenStack-based cloud infrastructure and managed Kubernetes from data centres in the Stockholm area.",
+  "products": [
+   "Elastx Cloud Platform (OpenStack)",
+   "Elastx Private Kubernetes",
+   "DBaaS"
+  ],
+  "deployment": [
+   "Public cloud / SaaS",
+   "Private cloud"
+  ],
+  "openSource": "Partly",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://elastx.se",
+  "evaluating": [
+   "Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud"
+  ],
+  "sources": [
+   "https://elastx.se/en/about",
+   "https://effso.se/en/blog/2023/11/16/effso-group-brings-in-sobro-as-a-partner-for-continued-growth"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-elastx",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/elastx.json"
+ }
+}

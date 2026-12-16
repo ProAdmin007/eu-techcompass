@@ -40,6 +40,12 @@ The script asks every field, validates the answers and inserts the entry alphabe
 
 No translations are needed: company data is shown in English on every language version. Rebuild and check.
 
+**Log every database change** in `data/changes.json` (newest first): `added`, `removed`, `updated` (with `fields`), `classification`, `watchlist`, `review` or `correction` (with a `text` note per language). It feeds the public log on `changes.html` and `api/v1/changes.json`; the build checks the company ids. Also set `meta.lastUpdated` in `data/companies.json`.
+
+## Open data API and badge
+
+`tools/build.py` writes a static JSON API to `api/v1/` (index, companies, one file per company, watchlist, changes, sources) from the data files; never edit those files by hand. Version 1 is a promise: fields may be added, never renamed or removed. The badge for listed companies is `assets/badge/listed-light.svg` / `listed-dark.svg`; the code picker on `open-data.html` uses `assets/js/open-data.js`. When a company is removed, its `api/v1/companies/<id>.json` stays on disk until deleted: delete it in the same commit. The web server sends `Access-Control-Allow-Origin: *` for `/api/` so browser apps can use it.
+
 ## Processing an acquisition or ownership change
 
 1. Confirm the change with an official source (press release of buyer or seller, regulator, register).

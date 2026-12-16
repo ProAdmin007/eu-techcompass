@@ -7,9 +7,16 @@
   <description>Niezależny serwis informacyjny o zakupach europejskich rozwiązań IT i cyberbezpieczeństwa oraz o suwerenności cyfrowej, finansowany z reklam i darowizn.</description>
   <language>pl</language>
   <item>
-    <title>Na ile europejski jest Elastic? Oraz nowa sekcja z analizami</title>
+    <title>API otwartych danych, odznaka dla firm z bazy i rejestr zmian bazy danych</title>
     <link>https://eu-techcompass.eu/pl/updates.html#u-2026-12-16</link>
     <guid isPermaLink="false">https://eu-techcompass.eu/#pl-u-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Baza firm, obserwowane zmiany własności, rejestr zmian i wszystkie źródła są teraz dostępne w bezpłatnym &lt;a href=&quot;https://eu-techcompass.eu/pl/open-data.html&quot;&gt;API JSON&lt;/a&gt; na licencji CC BY 4.0, bez klucza. Firmy z bazy mogą umieścić na swojej stronie odznakę „Listed on EU Tech Compass” z linkiem do swojego profilu. Nowy &lt;a href=&quot;https://eu-techcompass.eu/pl/changes.html&quot;&gt;rejestr zmian bazy danych&lt;/a&gt; zawiera każde dodanie, aktualizację własności, korektę i przegląd od uruchomienia serwisu, a także europejskie firmy, które przeszły pod kontrolę spoza Europy. Nasze plany na najbliższe miesiące są w &lt;a href=&quot;https://github.com/ProAdmin007/eu-techcompass/blob/main/ROADMAP.md&quot;&gt;planie rozwoju&lt;/a&gt;.</description>
+  </item>
+  <item>
+    <title>Na ile europejski jest Elastic? Oraz nowa sekcja z analizami</title>
+    <link>https://eu-techcompass.eu/pl/updates.html#u-2026-12-16-2</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#pl-u-2026-12-16-2</guid>
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
     <description>Nowy artykuł tła sprawdza, &lt;a href=&quot;https://eu-techcompass.eu/pl/elastic-sovereignty.html&quot;&gt;na ile europejski jest Elastic&lt;/a&gt;, firma stojąca za Elasticsearch, Kibana i Elastic Security. Omawia strukturę firmy, umowy i jurysdykcję, licencje i fork OpenSearch, Elastic Cloud, samodzielne utrzymanie, wyjście oraz europejskie alternatywy. Obszerne artykuły tego rodzaju są teraz zebrane w menu głównym w sekcji &lt;a href=&quot;https://eu-techcompass.eu/pl/deep-dives.html&quot;&gt;Analizy&lt;/a&gt;. &lt;a href=&quot;https://eu-techcompass.eu/pl/guide-siem-soc.html&quot;&gt;Poradnik SIEM i SOC&lt;/a&gt; odsyła do nowego artykułu.</description>
   </item>

@@ -1,0 +1,46 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "sequans",
+  "name": "Sequans Communications",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Colombes, France",
+  "parentCompany": "None (ADS listed on NYSE)",
+  "ownership": "French societe anonyme whose American Depositary Shares trade on the NYSE; no controlling shareholder identified in sources checked.",
+  "classification": "eu-hq",
+  "classificationNote": "French HQ and R&D; US-listed (NYSE) with mainly international investors. Sold its 4G IoT technology to Qualcomm in 2024 while keeping a perpetual licence and its 5G technology.",
+  "categories": [
+   "Networking Hardware"
+  ],
+  "description": "French fabless maker of 4G/5G cellular IoT chips and modules (LTE-M/NB-IoT, Cat 1bis, 5G RedCap/eRedCap). Sold its 4G IoT technology to Qualcomm (completed 30 September 2024) but keeps a perpetual licence for its Monarch and Calliope products and owns its 5G technology. Ran a bitcoin treasury from July 2025, fully unwound by September 2026, and says it is refocusing on IoT semiconductors. Foundry and packaging partners are not published in the sources checked.",
+  "products": [
+   "Monarch 2 LTE-M/NB-IoT",
+   "Calliope 2 LTE Cat 1bis",
+   "5G RedCap/eRedCap platforms",
+   "Cellular modules"
+  ],
+  "deployment": [],
+  "openSource": "No",
+  "onPremises": "No",
+  "cloud": "No",
+  "website": "https://www.sequans.com",
+  "evaluating": [
+   "Cellular IoT chips and modules",
+   "5G RedCap for IoT"
+  ],
+  "sources": [
+   "https://www.sec.gov/Archives/edgar/data/1383395/000138339525000094/sequans-formfx3asraugust20.htm",
+   "https://www.qualcomm.com/news/releases/2024/09/qualcomm-and-sequans-complete-sale-of-4g-iot-technology",
+   "https://sequans.com/sequans-announces-filing-and-availability-of-2025-annual-report-on-form-20-f/",
+   "https://www.theblock.co/post/402883/sequans-completes-bitcoin-treasury-unwind-refocuses-iot-semiconductors"
+  ],
+  "lastVerified": "2026-12-11",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-sequans",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/sequans.json"
+ }
+}

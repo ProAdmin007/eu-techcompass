@@ -49,7 +49,9 @@
     "nlPublic": "Voor Nederlandse overheidsorganisaties",
     "hardware": "Hoe Europees is uw hardware?",
     "elastic": "Hoe Europees is Elastic?",
-    "deepDives": "Verdieping"
+    "deepDives": "Verdieping",
+    "openData": "Open data, API en badge",
+    "changes": "Wijzigingen in de database"
   },
   "citeLabel": "Bron {n}",
   "companies": {
@@ -218,6 +220,23 @@
       "company": "Bedrijfsprofiel",
       "hardware": "Toeleveringsketen",
       "money": "Uitgewerkt voorbeeld"
+    }
+  },
+  "changes": {
+    "added": "Toegevoegd aan de database: {list}.",
+    "removed": "Verwijderd uit de database: {list}.",
+    "updated": "Bijgewerkt ({fields}): {list}.",
+    "classification": "Classificatie gewijzigd: {list}.",
+    "watchlist": "Toegevoegd aan de eigendomswijzigingen om te volgen: {list}.",
+    "review": "Volledige controle: alle {n} bedrijven opnieuw gecontroleerd aan de hand van officiële bronnen.",
+    "launch": "Eerste versie van de database: {n} bedrijven en {w} eigendomswijzigingen om te volgen.",
+    "correction": "Correctie:",
+    "fields": {
+      "ownership": "eigendom",
+      "products": "producten",
+      "sources": "bronnen",
+      "website": "website",
+      "headquarters": "hoofdkantoor"
     }
   }
 }

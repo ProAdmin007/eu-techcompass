@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "rhebo",
+  "name": "Rhebo",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Leipzig, Germany",
+  "parentCompany": "Landis+Gyr (Switzerland), sale to Everfield pending",
+  "ownership": "Owned by Landis+Gyr (Swiss, listed) since 2021; in April 2026 Landis+Gyr agreed to sell Rhebo to Everfield, a London-based software group formed by US private equity firm Aquiline Capital Partners; closing was subject to regulatory approvals and was not confirmed in sources found",
+  "classification": "mixed",
+  "classificationNote": "German company whose pending new owner is a European software holding formed and controlled by a US private equity firm; re-check the closing status before publishing.",
+  "categories": [
+   "Cybersecurity",
+   "OT Security",
+   "Monitoring"
+  ],
+  "description": "German provider of OT network monitoring and anomaly detection for industrial and energy-sector networks.",
+  "products": [
+   "Rhebo Industrial Protector",
+   "Rhebo OT Security Assessment"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://rhebo.com",
+  "evaluating": [
+   "OT network monitoring and intrusion detection",
+   "Industrial anomaly detection"
+  ],
+  "sources": [
+   "https://www.aap.com.au/aapreleases/cision20260430ae46762/",
+   "https://cms.law/en/deu/news-information/cms-advises-everfield-on-the-proposed-acquisition-of-ot-security-specialist-rhebo",
+   "https://www.aquiline.com/portfolio/everfield"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-rhebo",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/rhebo.json"
+ }
+}

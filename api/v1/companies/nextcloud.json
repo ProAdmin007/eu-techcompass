@@ -1,0 +1,53 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "nextcloud",
+  "name": "Nextcloud",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Stuttgart, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Nextcloud GmbH is founder-controlled; in October 2026 Munich-based Armira Growth joined as a minority shareholder (terms undisclosed). The company states it has not taken venture capital.",
+  "classification": "eu-hq",
+  "classificationNote": "Headquartered in Germany and majority-controlled by its founders, with a German minority investor.",
+  "categories": [
+   "Collaboration",
+   "Cloud",
+   "Open Source"
+  ],
+  "description": "Develops Nextcloud Hub, a self-hostable platform for file sync and share, groupware, chat and video calls and online office integration. The software is open source under the AGPL.",
+  "products": [
+   "Nextcloud Hub",
+   "Nextcloud Files",
+   "Nextcloud Talk",
+   "Nextcloud Groupware",
+   "Nextcloud Office"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS",
+   "Hybrid"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://nextcloud.com",
+  "evaluating": [
+   "File sharing and sync services",
+   "Office and collaboration suites such as Microsoft 365 or Google Workspace",
+   "Team chat and video conferencing platforms"
+  ],
+  "sources": [
+   "https://nextcloud.com/blog/press_releases/nextcloud-and-armira-growth-team-up-to-build-digital-sovereignty-champion/",
+   "https://webhosting.today/2026/10/14/nextcloud-takes-its-first-outside-investor-armira-growth-joins-as-a-minority-shareholder/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nextcloud",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nextcloud.json"
+ }
+}

@@ -7,9 +7,16 @@
   <description>Une ressource d’information indépendante sur les achats informatiques et de cybersécurité européens et sur la souveraineté numérique, financée par la publicité et les dons.</description>
   <language>fr</language>
   <item>
-    <title>Elastic est-il vraiment européen ? Et une nouvelle rubrique Analyses</title>
+    <title>API de données ouvertes, badge pour les entreprises référencées et journal de la base de données</title>
     <link>https://eu-techcompass.eu/fr/updates.html#u-2026-12-16</link>
     <guid isPermaLink="false">https://eu-techcompass.eu/#fr-u-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
+    <description>La base de données des entreprises, les changements de propriétaire à surveiller, le journal des modifications et toutes les sources sont désormais disponibles via une &lt;a href=&quot;https://eu-techcompass.eu/fr/open-data.html&quot;&gt;API JSON&lt;/a&gt; gratuite sous licence CC BY 4.0, sans clé. Les entreprises de la base peuvent afficher un badge « Listed on EU Tech Compass » qui renvoie vers leur profil. Un nouveau &lt;a href=&quot;https://eu-techcompass.eu/fr/changes.html&quot;&gt;journal de la base de données&lt;/a&gt; recense chaque ajout, mise à jour de propriété, correction et révision depuis le lancement, ainsi que les entreprises européennes passées sous contrôle non européen. Nos projets pour les mois à venir figurent dans la &lt;a href=&quot;https://github.com/ProAdmin007/eu-techcompass/blob/main/ROADMAP.md&quot;&gt;feuille de route&lt;/a&gt;.</description>
+  </item>
+  <item>
+    <title>Elastic est-il vraiment européen ? Et une nouvelle rubrique Analyses</title>
+    <link>https://eu-techcompass.eu/fr/updates.html#u-2026-12-16-2</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#fr-u-2026-12-16-2</guid>
     <pubDate>Wed, 16 Dec 2026 09:00:00 +0000</pubDate>
     <description>Un nouvel article de contexte examine &lt;a href=&quot;https://eu-techcompass.eu/fr/elastic-sovereignty.html&quot;&gt;dans quelle mesure Elastic est européen&lt;/a&gt;, l’entreprise derrière Elasticsearch, Kibana et Elastic Security. Il traite de la structure de l’entreprise, des contrats et de la juridiction, des licences et du fork OpenSearch, d’Elastic Cloud, de l’auto-hébergement, de la sortie et des alternatives européennes. Les articles approfondis de ce type sont désormais regroupés dans la rubrique &lt;a href=&quot;https://eu-techcompass.eu/fr/deep-dives.html&quot;&gt;Analyses&lt;/a&gt; du menu principal. Le &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-siem-soc.html&quot;&gt;guide SIEM et SOC&lt;/a&gt; renvoie au nouvel article.</description>
   </item>

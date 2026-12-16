@@ -1,0 +1,45 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "openproject",
+  "name": "OpenProject",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Berlin, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "OpenProject GmbH (HRB 117935 B, Berlin), led by CEO Niels Lindenthal. Shareholders are not published on the company website; no parent company identified.",
+  "classification": "eu-hq",
+  "classificationNote": "Berlin-based GmbH developing the software; no non-European owner identified.",
+  "categories": [
+   "Collaboration",
+   "Open Source"
+  ],
+  "description": "Develops OpenProject, open-source project management software covering planning, task tracking, agile boards and time tracking. It is a component of the openDesk public-sector workplace.",
+  "products": [
+   "OpenProject Community",
+   "OpenProject Enterprise"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.openproject.org",
+  "evaluating": [
+   "Project management tools such as Jira, Microsoft Project or Asana"
+  ],
+  "sources": [
+   "https://www.openproject.org/imprint",
+   "https://www.openproject.org/blog/openproject-msg-partnership/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-openproject",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/openproject.json"
+ }
+}

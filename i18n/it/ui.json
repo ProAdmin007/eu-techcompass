@@ -49,7 +49,9 @@
     "nlPublic": "Per gli enti pubblici dei Paesi Bassi",
     "hardware": "Quanto è europeo il vostro hardware?",
     "elastic": "Quanto è europeo Elastic?",
-    "deepDives": "Approfondimenti"
+    "deepDives": "Approfondimenti",
+    "openData": "Dati aperti, API e badge",
+    "changes": "Modifiche alla banca dati"
   },
   "citeLabel": "Fonte {n}",
   "companies": {
@@ -218,6 +220,23 @@
       "company": "Profilo aziendale",
       "hardware": "Catena di fornitura",
       "money": "Esempio pratico"
+    }
+  },
+  "changes": {
+    "added": "Aggiunto alla banca dati: {list}.",
+    "removed": "Rimosso dalla banca dati: {list}.",
+    "updated": "Aggiornato ({fields}): {list}.",
+    "classification": "Classificazione modificata: {list}.",
+    "watchlist": "Aggiunto ai cambi di proprietà da tenere d’occhio: {list}.",
+    "review": "Revisione completa: tutte le {n} aziende ricontrollate su fonti ufficiali.",
+    "launch": "Prima versione della banca dati: {n} aziende e {w} cambi di proprietà da tenere d’occhio.",
+    "correction": "Correzione:",
+    "fields": {
+      "ownership": "proprietà",
+      "products": "prodotti",
+      "sources": "fonti",
+      "website": "sito web",
+      "headquarters": "sede"
     }
   }
 }

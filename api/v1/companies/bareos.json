@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "bareos",
+  "name": "Bareos",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Cologne, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Bareos GmbH & Co. KG is a privately held, founder-managed company that maintains the AGPLv3 Bareos project",
+  "classification": "european-open-source",
+  "classificationNote": "European-developed open-source backup project with a German company providing subscriptions and support.",
+  "categories": [
+   "Backup",
+   "Open Source",
+   "Infrastructure"
+  ],
+  "description": "Open-source network backup software (a 2010 fork of Bacula) licensed under AGPLv3; the Cologne company sells subscriptions, support and feature co-funding.",
+  "products": [
+   "Bareos (community)",
+   "Bareos Subscription"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Hybrid"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.bareos.com",
+  "evaluating": [
+   "Enterprise backup and recovery software",
+   "Open-source backup platforms"
+  ],
+  "sources": [
+   "https://bareos.com/company",
+   "https://www.bareos.com/product"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-bareos",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/bareos.json"
+ }
+}

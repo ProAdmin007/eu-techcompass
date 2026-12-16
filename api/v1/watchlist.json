@@ -1,0 +1,217 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "count": 23,
+ "watchlist": [
+  {
+   "name": "Hornetsecurity",
+   "origin": "Germany",
+   "event": "Acquired by Proofpoint (United States) for about USD 1.8 billion; completed 8 December 2025. Hornetsecurity continues as a separate unit.",
+   "year": 2025,
+   "newOwnerCountry": "United States",
+   "source": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-hornetsecurity",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "Vade",
+   "origin": "France",
+   "event": "Acquired by Hornetsecurity (Germany) in March 2024; came under US ownership when Proofpoint (United States) completed its acquisition of Hornetsecurity in December 2025.",
+   "year": 2025,
+   "newOwnerCountry": "United States",
+   "source": "https://www.bankinfosecurity.com/hornetsecurity-buys-vade-to-fuel-strength-in-france-germany-a-24523",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "Nozomi Networks",
+   "origin": "Italy",
+   "event": "Founded in Italy and later US-headquartered; acquired by Mitsubishi Electric (Japan), announced September 2025 and completed 28 January 2026.",
+   "year": 2026,
+   "newOwnerCountry": "Japan",
+   "source": "https://www.businesswire.com/news/home/20260128042624/en/Mitsubishi-Electric-Completes-Full-Acquisition-of-Nozomi-Networks",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "Zivver",
+   "origin": "Netherlands",
+   "event": "Amsterdam-based secure email provider acquired by Kiteworks (United States), announced June 2025.",
+   "year": 2025,
+   "newOwnerCountry": "United States",
+   "source": "https://www.kiteworks.com/company/press-releases/kiteworks-acquires-zivver-expanding-private-data-network-with-zero-knowledge-encryption/",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "Tessian",
+   "origin": "United Kingdom",
+   "event": "Acquired by Proofpoint (United States); completed 19 December 2023.",
+   "year": 2023,
+   "newOwnerCountry": "United States",
+   "source": "https://www.proofpoint.com/au/newsroom/press-releases/proofpoint-closes-acquisition-tessian",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "Boxcryptor (Secomba)",
+   "origin": "Germany",
+   "event": "Dropbox (United States) acquired the key technology and IP assets of Boxcryptor from Secomba GmbH, announced November 2022; the standalone Boxcryptor service was discontinued.",
+   "year": 2022,
+   "newOwnerCountry": "United States",
+   "source": "https://www.storagenewsletter.com/?p=256535",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "Avast",
+   "origin": "Czech Republic",
+   "event": "Merged into NortonLifeLock (United States, renamed Gen Digital); completed 12 September 2022.",
+   "year": 2022,
+   "newOwnerCountry": "United States",
+   "source": "https://investor.gendigital.com/news/news-details/2022/NortonLifeLock-Completes-Merger-with-Avast/default.aspx",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "PrimeKey",
+   "origin": "Sweden",
+   "event": "Merged into Keyfactor (United States, backed by Insight Partners) under the Keyfactor brand; finalised 30 June / 1 July 2021 after Swedish national-security review.",
+   "year": 2021,
+   "newOwnerCountry": "United States",
+   "source": "https://www.keyfactor.com/press-releases/keyfactor-primekey-finalize-merger",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "Avira",
+   "origin": "Germany",
+   "event": "Acquired by NortonLifeLock (United States, now Gen Digital) from Investcorp; completed 8 January 2021.",
+   "year": 2021,
+   "newOwnerCountry": "United States",
+   "source": "https://www.sec.gov/Archives/edgar/data/849399/000084939921000010/nlok-20210402.htm",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "Veeam",
+   "origin": "Switzerland",
+   "event": "Acquired by Insight Partners (United States) for about USD 5 billion, completed 2 March 2020; the company subsequently became a US-based company with US leadership.",
+   "year": 2020,
+   "newOwnerCountry": "United States",
+   "source": "https://www.veeam.com/company/press-release/insight-partners-completes-acquisition-of-cloud-data-management-leader-veeam-for-a-value-of-5-billion-dollars.html",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "Sentryo",
+   "origin": "France",
+   "event": "Lyon-based OT security start-up acquired by Cisco (United States); announced June 2019, completed August 2019; its technology became Cisco Cyber Vision.",
+   "year": 2019,
+   "newOwnerCountry": "United States",
+   "source": "https://blogs.cisco.com/news/securing-the-internet-of-things-cisco-announces-intent-to-acquire-sentryo",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "Skype",
+   "origin": "Luxembourg / Estonia",
+   "event": "Luxembourg-based Skype Global (software developed largely in Estonia) acquired by Microsoft (United States) for USD 8.5 billion; completed 13 October 2011.",
+   "year": 2011,
+   "newOwnerCountry": "United States",
+   "source": "https://news.microsoft.com/2011/10/13/microsoft-officially-welcomes-skype",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "Wunderlist (6Wunderkinder)",
+   "origin": "Germany (Berlin)",
+   "event": "Microsoft acquired Berlin-based 6Wunderkinder, maker of Wunderlist, in June 2015 and shut the app down on 6 May 2020 in favour of Microsoft To Do.",
+   "year": 2015,
+   "newOwnerCountry": "United States",
+   "source": "https://www.windowscentral.com/wunderlist-will-official-shut-down-may-6-2020",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "Mojang (Minecraft)",
+   "origin": "Sweden (Stockholm)",
+   "event": "Microsoft agreed in September 2014 to acquire Stockholm-based Mojang and the Minecraft franchise for USD 2.5 billion.",
+   "year": 2014,
+   "newOwnerCountry": "United States",
+   "source": "https://news.microsoft.com/2014/09/15/minecraft-to-join-microsoft/",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "ownCloud",
+   "origin": "Germany (Nuremberg)",
+   "event": "US-based Kiteworks announced a combination with ownCloud and Regensburg-based DRACOON in November 2023, bringing both German file-sharing vendors under Kiteworks.",
+   "year": 2023,
+   "newOwnerCountry": "United States",
+   "source": "https://www.pplaw.com/en/transactions/poellath-advises-shareholders-owncloud-merger-kiteworks",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "Miradore",
+   "origin": "Finland",
+   "event": "Finnish cloud mobile device management provider acquired by GoTo (United States, formerly LogMeIn); announced July 2022 and completed 28 September 2022.",
+   "year": 2022,
+   "newOwnerCountry": "United States",
+   "source": "https://www.goto.com/blog/goto-acquires-miradore",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "Wandera",
+   "origin": "United Kingdom",
+   "event": "London-founded mobile threat defence and zero trust access provider acquired by Jamf (United States) for about USD 400 million; announced May 2021 and completed 1 July 2021.",
+   "year": 2021,
+   "newOwnerCountry": "United States",
+   "source": "https://www.jamf.com/resources/press-releases/jamf-completes-acquisition-of-wandera/",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "Secusmart",
+   "origin": "Germany",
+   "event": "German secure-phone encryption specialist used for German government communications; acquisition by BlackBerry (Canada) announced July 2014 and completed 19 December 2014 after German regulatory approval. It remains part of BlackBerry's secure communications business.",
+   "year": 2014,
+   "newOwnerCountry": "Canada",
+   "source": "https://www.securityweek.com/blackberry-completes-acquisition-german-anti-eavesdropping-firm",
+   "lastVerified": "2026-12-06"
+  },
+  {
+   "name": "Silo AI",
+   "origin": "Finland",
+   "event": "Helsinki-based AI lab, maker of the open Poro and Viking language models, acquired by AMD (United States) for about USD 665 million; completed 12 August 2024.",
+   "year": 2024,
+   "newOwnerCountry": "United States",
+   "source": "https://ir.amd.com/news-events/press-releases/detail/1210/amd-completes-acquisition-of-silo-ai",
+   "lastVerified": "2026-12-11"
+  },
+  {
+   "name": "Aleph Alpha",
+   "origin": "Germany",
+   "event": "Heidelberg-based AI developer agreed to combine with Cohere (Canada); announced April 2026, definitive agreement signed 16 September 2026. The combined company is to operate as Cohere with headquarters in Toronto and Berlin; closing was subject to regulatory approval and was not confirmed in sources found.",
+   "year": 2026,
+   "newOwnerCountry": "Canada",
+   "source": "https://thenextweb.com/news/cohere-aleph-alpha-definitive-agreement-transatlantic-sovereign-ai",
+   "lastVerified": "2026-12-11"
+  },
+  {
+   "name": "u-blox",
+   "origin": "Switzerland",
+   "event": "Thalwil-based positioning and wireless module maker taken private by Advent International (United States): tender offer settled 26 November 2025, Advent holding more than 98%; shares delisted from SIX in May 2026. u-blox had already announced in January 2025 that it was exiting cellular IoT modules.",
+   "year": 2025,
+   "newOwnerCountry": "United States",
+   "source": "https://adventinternational.com/news/advent-completes-acquisition-of-u-blox",
+   "lastVerified": "2026-12-11"
+  },
+  {
+   "name": "Cinterion (Thales cellular IoT modules)",
+   "origin": "Germany",
+   "event": "German-origin cellular module business (Cinterion, later part of Gemalto and Thales) combined with Telit to form Telit Cinterion as of 1 January 2023; Thales received a 25% stake, DBAY Advisors is the majority owner, and the company's global headquarters is in Boca Raton, Florida (United States).",
+   "year": 2023,
+   "newOwnerCountry": "United States",
+   "source": "https://www.rcrwireless.com/20230103/internet-of-things/telit-concludes-acquisition-thales-cinterion-iot-business",
+   "lastVerified": "2026-12-11"
+  },
+  {
+   "name": "Nokia fixed wireless access CPE (FastMile)",
+   "origin": "Finland",
+   "event": "Nokia's 5G fixed-wireless access CPE business (FastMile) sold to Inseego (United States); announced 30 April 2026 and completed 1 October 2026 for Inseego shares and warrants, giving Nokia a minority stake of about 11% in Inseego.",
+   "year": 2026,
+   "newOwnerCountry": "United States",
+   "source": "https://inseego.com/company/press-releases/inseego-completes-acquisition-nokias-fixed-wireless-access/",
+   "lastVerified": "2026-12-11"
+  }
+ ]
+}

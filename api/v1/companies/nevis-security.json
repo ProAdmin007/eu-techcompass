@@ -1,0 +1,49 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "nevis-security",
+  "name": "Nevis Security",
+  "country": "Switzerland",
+  "countryCode": "CH",
+  "headquarters": "Zurich, Switzerland",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held; spun off from AdNovum Informatik in 2020; Swiss IHAG Holding reported as an investor (stake not disclosed)",
+  "classification": "european-hq",
+  "classificationNote": "Swiss HQ; ownership details beyond the AdNovum origin and Swiss investor are not publicly disclosed.",
+  "categories": [
+   "Cybersecurity",
+   "Identity"
+  ],
+  "description": "Swiss vendor of customer identity and access management (CIAM) and passwordless authentication, widely used by banks and insurers.",
+  "products": [
+   "Nevis Identity Suite",
+   "Nevis ID (SaaS CIAM)",
+   "Nevis Authentication Cloud",
+   "Nevis Access App"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "Optional",
+  "cloud": "Optional",
+  "website": "https://www.nevis.net",
+  "evaluating": [
+   "Customer identity and access management (CIAM)",
+   "Passwordless / FIDO2 authentication"
+  ],
+  "sources": [
+   "https://pitchbook.com/profiles/company/493235-38",
+   "https://cybersectools.com/companies/nevis-security-ag"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nevis-security",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nevis-security.json"
+ }
+}

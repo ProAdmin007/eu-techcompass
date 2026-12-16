@@ -1,0 +1,44 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "the-document-foundation",
+  "name": "The Document Foundation (LibreOffice)",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Berlin, Germany",
+  "parentCompany": "None (independent foundation)",
+  "ownership": "Non-profit foundation under German civil law (Stiftung des bürgerlichen Rechts), incorporated in Berlin in February 2012 with charitable status.",
+  "classification": "european-open-source",
+  "classificationNote": "German non-profit foundation stewarding a European-led open-source project.",
+  "categories": [
+   "Collaboration",
+   "Open Source"
+  ],
+  "description": "Stewards LibreOffice, a free and open-source office suite with word processing, spreadsheets and presentations using the OpenDocument Format.",
+  "products": [
+   "LibreOffice"
+  ],
+  "deployment": [
+   "On-premises"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://www.documentfoundation.org",
+  "evaluating": [
+   "Desktop office suites such as Microsoft Office"
+  ],
+  "sources": [
+   "https://en.wikipedia.org/wiki/The_Document_Foundation",
+   "https://listarchives.tdf.io/i/OE8JLluT_lODezKdy1MrYI8G",
+   "https://lwn.net/Articles/1066418/"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-the-document-foundation",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/the-document-foundation.json"
+ }
+}

@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-11",
+ "company": {
+  "id": "relution",
+  "name": "Relution",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Stuttgart, Germany",
+  "parentCompany": "MWAY GROUP GmbH (Stuttgart)",
+  "ownership": "Relution GmbH (founded 2021) is part of the Stuttgart-based MWAY GROUP; founder Volker Hahn is managing director. A new holding, Relution Group GmbH, was registered in 2025; shareholdings are not published",
+  "classification": "eu-hq",
+  "classificationNote": "German HQ, with development and support in Stuttgart; the known owner (MWAY GROUP) is German. Exact shareholdings are not published.",
+  "categories": [
+   "Cybersecurity",
+   "Endpoint Security",
+   "Infrastructure"
+  ],
+  "description": "German mobile device and unified endpoint management platform for Apple, Android, Windows and other devices, widely used by schools, public administrations and businesses.",
+  "products": [
+   "Relution MDM / UEM"
+  ],
+  "deployment": [
+   "On-premises",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "Optional",
+  "cloud": "Optional",
+  "website": "https://relution.io",
+  "evaluating": [
+   "Mobile device management (MDM) such as Microsoft Intune, Jamf or Workspace ONE",
+   "Unified endpoint management for schools and public administration"
+  ],
+  "sources": [
+   "https://relution.io/en/imprint/",
+   "https://relution.io/en/relution/",
+   "https://www.northdata.com/Relution+Group+GmbH"
+  ],
+  "lastVerified": "2026-12-06",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-relution",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/relution.json"
+ }
+}
