@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-11",
+ "lastUpdated": "2026-12-17",
  "company": {
   "id": "rohde-schwarz-networks-cybersecurity",
   "name": "Rohde & Schwarz Networks and Cybersecurity (incl. LANCOM)",
@@ -51,7 +51,6 @@
   "sources": [
    "https://rs-nc.rohde-schwarz.com/en/newsroom/press/press-release/lancom-systems-und-rohde-schwarz-cybersecurity-schliessen-sich-zur-rohde-schwarz-networks-and-cybersecurity-gmbh-zusammen",
    "https://rs-nc.rohde-schwarz.com/en/company/contact-and-offices",
-   "https://www.dutchitchannel.nl/news/763649/rohde-schwarz-presenteert-ge%C3%AFntegreerd-it-portfolio-en-schijfencryptie",
    "https://rs-nc.rohde-schwarz.com/en/company/profile",
    "https://rs-nc.rohde-schwarz.com/en/europe-unites"
   ],

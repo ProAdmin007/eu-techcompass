@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-11",
+ "lastUpdated": "2026-12-17",
  "company": {
   "id": "collabora-productivity",
   "name": "Collabora Productivity",
@@ -31,7 +31,7 @@
   "openSource": "Yes",
   "onPremises": "Yes",
   "cloud": "Optional",
-  "website": "https://www.collaboraonline.com",
+  "website": "https://www.collaboraoffice.com",
   "evaluating": [
    "Office and collaboration suites such as Microsoft 365 or Google Workspace"
   ],

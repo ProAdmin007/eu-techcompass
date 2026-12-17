@@ -4,7 +4,7 @@
 
 Key facts:
 - Website: https://eu-techcompass.eu/ (English is the default; also available in Deutsch, Français, Español, Italiano, Polski, Nederlands).
-- Company database: 135 European technology companies, last updated 2026-12-11. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
+- Company database: 135 European technology companies, last updated 2026-12-17. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
 - Categories: Cybersecurity (62), Cloud (54), Open Source (45), Infrastructure (34), Collaboration (28), Encryption (26), Network Security (25), Endpoint Security (19), Identity (16), Email (14), OT Security (13), Monitoring (13), Networking Hardware (13), Hosting (11), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
 - Classification by ownership:
   - EU/EEA headquartered: 81
@@ -321,7 +321,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Deployment: On-premises; Private cloud; Public cloud / SaaS
 - Open source: Yes; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: Office and collaboration suites such as Microsoft 365 or Google Workspace
-- Website: https://www.collaboraonline.com
+- Website: https://www.collaboraoffice.com
 - Verified against: https://find-and-update.company-information.service.gov.uk/company/08644931/persons-with-significant-control; https://find-and-update.company-information.service.gov.uk/company/05513718/persons-with-significant-control; https://find-and-update.company-information.service.gov.uk/company/08627499/persons-with-significant-control
 - Last verified: 2026-12-06
 
@@ -898,7 +898,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: No; on-premises: No; cloud: Yes
 - European option to consider when evaluating: Hyperscale public cloud (IaaS); Dedicated server and colocation providers
 - Website: https://www.leaseweb.com
-- Verified against: https://www.leaseweb.com/en/press/releases/senior-leadership-transition; https://www.dutchitchannel.nl/news/599119/svenja-de-vos-en-lex-boost-benoemd-tot-co-ceos-van-leaseweb-global; https://www.newswire.com/newsroom/en/ocom-group-nominated-as-fastest-growing-company-for-technology-fast50-benelux-1257533
+- Verified against: https://www.leaseweb.com/en/press/releases/senior-leadership-transition; https://www.newswire.com/newsroom/en/ocom-group-nominated-as-fastest-growing-company-for-technology-fast50-benelux-1257533
 - Last verified: 2026-12-06
 
 ### LightOn
@@ -922,7 +922,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Country: Germany (headquarters: Frankfurt am Main, Germany)
 - Classification: EU/EEA headquartered. German HQ and founder control; the minority investor is Dutch. Acquired DOSarrest (Canada, 2021) and Reblaze (Israel, 2024), now merged into the Link11 brand.
 - Parent company: None (independent)
-- Ownership: Privately held GmbH managed by Jens-Philipp Jung and Karsten Desler; Dutch IT investor Pride Capital Partners, an investor since 2019, took a minority stake as part of a €26.5 million financing in December 2023. Pride Capital described the two founders as majority shareholders in February 2024.
+- Ownership: Privately held GmbH managed by Jens-Philipp Jung and Karsten Desler; Dutch IT investor Pride Capital Partners, an investor since 2019, took a minority stake as part of a €26.5 million financing in December 2023. Pride Capital described the two founders as majority shareholders in January 2024.
 - Categories: Cybersecurity, Network Security, Cloud
 - Description: German provider of a web application and API protection (WAAP) platform combining WAF, API security, bot management and DDoS protection, plus a secure CDN, operated from its own cloud.
 - Products: Link11 WAAP (WAF, API security, bot management); Link11 DDoS Protection; Link11 Secure CDN
@@ -930,7 +930,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: No; on-premises: No; cloud: Yes
 - European option to consider when evaluating: DDoS protection services; Cloud WAF / WAAP; Bot management; Content delivery networks (CDN)
 - Website: https://www.link11.com
-- Verified against: https://www.link11.com/en/imprint/; https://www.lw.com/en/news/2023/12/latham-advises-link11-on-financing; https://www.prnewswire.com/il/news-releases/link11-brings-three-brands-together-on-one-platform-with-new-branding-302441824.html; https://www.dutchitchannel.nl/news/421188/pride-capital-partners-ondersteunt-overname-reblaze-technologies
+- Verified against: https://www.link11.com/en/imprint/; https://www.lw.com/en/news/2023/12/latham-advises-link11-on-financing; https://www.prnewswire.com/il/news-releases/link11-brings-three-brands-together-on-one-platform-with-new-branding-302441824.html; https://www.pridecapital.nl/news/pride-capital-partners-supports-link11-group-to-acquire-reblaze-technologies
 - Last verified: 2026-12-06
 
 ### mailbox (mailbox.org)
@@ -1505,7 +1505,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: No; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: Next-generation / UTM firewalls; SD-WAN; Enterprise switching and Wi-Fi; Disk encryption for classified data (VS-NfD); Browser isolation
 - Website: https://rs-nc.rohde-schwarz.com
-- Verified against: https://rs-nc.rohde-schwarz.com/en/newsroom/press/press-release/lancom-systems-und-rohde-schwarz-cybersecurity-schliessen-sich-zur-rohde-schwarz-networks-and-cybersecurity-gmbh-zusammen; https://rs-nc.rohde-schwarz.com/en/company/contact-and-offices; https://www.dutchitchannel.nl/news/763649/rohde-schwarz-presenteert-ge%C3%AFntegreerd-it-portfolio-en-schijfencryptie; https://rs-nc.rohde-schwarz.com/en/company/profile; https://rs-nc.rohde-schwarz.com/en/europe-unites
+- Verified against: https://rs-nc.rohde-schwarz.com/en/newsroom/press/press-release/lancom-systems-und-rohde-schwarz-cybersecurity-schliessen-sich-zur-rohde-schwarz-networks-and-cybersecurity-gmbh-zusammen; https://rs-nc.rohde-schwarz.com/en/company/contact-and-offices; https://rs-nc.rohde-schwarz.com/en/company/profile; https://rs-nc.rohde-schwarz.com/en/europe-unites
 - Last verified: 2026-12-11
 
 ### Safetica

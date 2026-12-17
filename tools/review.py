@@ -43,6 +43,8 @@ REMINDERS = ROOT / "data" / "reminders.json"
 # those are reported separately as "check by hand", not as broken.
 USER_AGENT = "Mozilla/5.0 (compatible; EUTechCompass-LinkCheck/1.0)"
 TIMEOUT = 20
+# Second try for sites that refuse unknown clients (see check_url).
+BROWSER_AGENT = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
 
 
 def load(path: Path) -> dict:
@@ -112,20 +114,33 @@ def base_domain(host: str) -> str:
 
 
 def check_url(url: str) -> tuple[str, int | None, str]:
-    """Return (status, http_code, final_url). status: ok | broken | blocked | error."""
+    """Return (status, http_code, final_url). status: ok | broken | blocked | error.
+    Some sites answer scripts with 404/400/500 or a bot-protection page while browsers get the document,
+    so a failure is retried once with a browser-like client before it counts as broken."""
+    status, code, final = _check_url(url, USER_AGENT)
+    if status in ("broken", "error"):
+        s2, c2, f2 = _check_url(url, BROWSER_AGENT)
+        if s2 == "ok":
+            return s2, c2, f2
+        if "cookie-check" in f2 or "cookie-check" in final:
+            return "blocked", c2 or code, url
+    return status, code, final
+
+
+def _check_url(url: str, agent: str) -> tuple[str, int | None, str]:
     ctx = ssl.create_default_context()
     last_error = ""
     for method in ("HEAD", "GET"):
-        req = urllib.request.Request(url, method=method, headers={"User-Agent": USER_AGENT, "Accept": "*/*"})
+        req = urllib.request.Request(url, method=method, headers={"User-Agent": agent, "Accept": "*/*"})
         try:
             with urllib.request.urlopen(req, timeout=TIMEOUT, context=ctx) as resp:
                 return "ok", resp.status, resp.geturl()
         except urllib.error.HTTPError as e:
-            if method == "HEAD" and e.code in (400, 403, 405, 406, 429, 500, 501, 503):
+            if method == "HEAD" and e.code in (400, 403, 404, 405, 406, 410, 429, 500, 501, 503):
                 continue  # many servers reject HEAD; retry with GET
             if e.code in (401, 403, 429, 451, 503):
                 return "blocked", e.code, url
-            return "broken", e.code, url
+            return "broken", e.code, e.geturl() or url
         except (urllib.error.URLError, TimeoutError, ssl.SSLError, ConnectionError, OSError) as e:
             last_error = str(getattr(e, "reason", e))
             if "CERTIFICATE_VERIFY_FAILED" in last_error or isinstance(getattr(e, "reason", None), ssl.SSLError):

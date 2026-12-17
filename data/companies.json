@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "European technology alternatives database for EU Tech Compass. Inclusion is not an endorsement. Verify current ownership with the supplier.",
-    "lastUpdated": "2026-12-11",
+    "lastUpdated": "2026-12-17",
     "licence": "CC BY 4.0"
   },
   "companies": [
@@ -783,7 +783,7 @@
       "openSource": "Yes",
       "onPremises": "Yes",
       "cloud": "Optional",
-      "website": "https://www.collaboraonline.com",
+      "website": "https://www.collaboraoffice.com",
       "evaluating": [
         "Office and collaboration suites such as Microsoft 365 or Google Workspace"
       ],
@@ -2260,7 +2260,6 @@
       ],
       "sources": [
         "https://www.leaseweb.com/en/press/releases/senior-leadership-transition",
-        "https://www.dutchitchannel.nl/news/599119/svenja-de-vos-en-lex-boost-benoemd-tot-co-ceos-van-leaseweb-global",
         "https://www.newswire.com/newsroom/en/ocom-group-nominated-as-fastest-growing-company-for-technology-fast50-benelux-1257533"
       ],
       "lastVerified": "2026-12-06"
@@ -2313,7 +2312,7 @@
       "countryCode": "DE",
       "headquarters": "Frankfurt am Main, Germany",
       "parentCompany": "None (independent)",
-      "ownership": "Privately held GmbH managed by Jens-Philipp Jung and Karsten Desler; Dutch IT investor Pride Capital Partners, an investor since 2019, took a minority stake as part of a €26.5 million financing in December 2023. Pride Capital described the two founders as majority shareholders in February 2024.",
+      "ownership": "Privately held GmbH managed by Jens-Philipp Jung and Karsten Desler; Dutch IT investor Pride Capital Partners, an investor since 2019, took a minority stake as part of a €26.5 million financing in December 2023. Pride Capital described the two founders as majority shareholders in January 2024.",
       "classification": "eu-hq",
       "classificationNote": "German HQ and founder control; the minority investor is Dutch. Acquired DOSarrest (Canada, 2021) and Reblaze (Israel, 2024), now merged into the Link11 brand.",
       "categories": [
@@ -2344,7 +2343,7 @@
         "https://www.link11.com/en/imprint/",
         "https://www.lw.com/en/news/2023/12/latham-advises-link11-on-financing",
         "https://www.prnewswire.com/il/news-releases/link11-brings-three-brands-together-on-one-platform-with-new-branding-302441824.html",
-        "https://www.dutchitchannel.nl/news/421188/pride-capital-partners-ondersteunt-overname-reblaze-technologies"
+        "https://www.pridecapital.nl/news/pride-capital-partners-supports-link11-group-to-acquire-reblaze-technologies"
       ],
       "lastVerified": "2026-12-06"
     },
@@ -3801,7 +3800,6 @@
       "sources": [
         "https://rs-nc.rohde-schwarz.com/en/newsroom/press/press-release/lancom-systems-und-rohde-schwarz-cybersecurity-schliessen-sich-zur-rohde-schwarz-networks-and-cybersecurity-gmbh-zusammen",
         "https://rs-nc.rohde-schwarz.com/en/company/contact-and-offices",
-        "https://www.dutchitchannel.nl/news/763649/rohde-schwarz-presenteert-ge%C3%AFntegreerd-it-portfolio-en-schijfencryptie",
         "https://rs-nc.rohde-schwarz.com/en/company/profile",
         "https://rs-nc.rohde-schwarz.com/en/europe-unites"
       ],
