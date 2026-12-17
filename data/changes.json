@@ -3,6 +3,13 @@
   "changes": [
     {
       "date": "2026-12-17",
+      "type": "added",
+      "companies": [
+        "otconnect"
+      ]
+    },
+    {
+      "date": "2026-12-17",
       "type": "updated",
       "fields": [
         "sources",

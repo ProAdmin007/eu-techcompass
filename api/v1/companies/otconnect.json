@@ -1,0 +1,53 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-17",
+ "company": {
+  "id": "otconnect",
+  "name": "OTconnect",
+  "country": "Netherlands",
+  "countryCode": "NL",
+  "headquarters": "Roermond, Netherlands",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately held Dutch B.V. (OTconnect B.V., KvK 87876248, also trading as IT4OT); the public register extract and the company website name no parent company or shareholders.",
+  "classification": "eu-hq",
+  "classificationNote": "Dutch private company in Roermond; no non-European owner identified. Shareholders are not published in the public register extract.",
+  "categories": [
+   "Cybersecurity",
+   "OT Security",
+   "Monitoring",
+   "Network Security"
+  ],
+  "description": "Dutch OT security specialist for industrial companies (manufacturing, food and beverage, energy and renewables): OT monitoring, secure remote access, incident response and training. Its OT monitoring service is based on the open-source Malcolm platform, installed and maintained on the customer's own site so that network data stays local.",
+  "products": [
+   "OT Monitoring as a Service (based on open-source Malcolm, on-premises)",
+   "OT monitoring",
+   "Secure remote access for OT",
+   "OT incident response",
+   "OT Security Starter Package and training"
+  ],
+  "deployment": [
+   "On-premises"
+  ],
+  "openSource": "Partly",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://www.otconnect.nl",
+  "evaluating": [
+   "OT/ICS network monitoring services",
+   "Secure remote access for industrial sites",
+   "OT incident response and NIS2 preparation"
+  ],
+  "sources": [
+   "https://openkvk.nl/kvk/87876248",
+   "https://www.otconnect.nl/privacy-verklaring/",
+   "https://www.otconnect.nl/over-ons/",
+   "https://www.otconnect.nl/ot-monitoring-as-a-service/"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-otconnect",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/otconnect.json"
+ }
+}

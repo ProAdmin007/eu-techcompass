@@ -4,8 +4,15 @@
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
  "lastUpdated": "2026-12-17",
- "count": 10,
+ "count": 11,
  "changes": [
+  {
+   "date": "2026-12-17",
+   "type": "added",
+   "companies": [
+    "otconnect"
+   ]
+  },
   {
    "date": "2026-12-17",
    "type": "updated",

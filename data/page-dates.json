@@ -4,11 +4,11 @@
   "date": "2026-12-16"
  },
  "alternatives.html": {
-  "hash": "4c1093216ce0acd3",
+  "hash": "51d1acc460ec053e",
   "date": "2026-12-17"
  },
  "changes.html": {
-  "hash": "70c1c5cc54e5638d",
+  "hash": "b6c9f60bed76ab41",
   "date": "2026-12-17"
  },
  "cloud-exit-plan.html": {
@@ -28,11 +28,11 @@
   "date": "2026-12-16"
  },
  "de/alternatives.html": {
-  "hash": "fe17c3f932fc2307",
+  "hash": "ef603ba5805d0d02",
   "date": "2026-12-17"
  },
  "de/changes.html": {
-  "hash": "bb348b1cfeb6373d",
+  "hash": "e8837876c1583149",
   "date": "2026-12-17"
  },
  "de/cloud-exit-plan.html": {
@@ -128,16 +128,16 @@
   "date": "2026-12-11"
  },
  "de/index.html": {
-  "hash": "9b152a79fee1f5a2",
-  "date": "2026-12-11"
+  "hash": "c32f50f013a7a30e",
+  "date": "2026-12-17"
  },
  "de/netherlands-public-sector.html": {
   "hash": "050ee018f526e1f5",
   "date": "2026-12-14"
  },
  "de/open-data.html": {
-  "hash": "39604b350d777ed7",
-  "date": "2026-12-16"
+  "hash": "f77806cd20058d1c",
+  "date": "2026-12-17"
  },
  "de/procurement.html": {
   "hash": "c8ba6f2ed4a355d9",
@@ -176,11 +176,11 @@
   "date": "2026-12-16"
  },
  "es/alternatives.html": {
-  "hash": "fee361bd8a2f4405",
+  "hash": "e437db6f17444613",
   "date": "2026-12-17"
  },
  "es/changes.html": {
-  "hash": "543fe59867360336",
+  "hash": "3c2265ea68985d85",
   "date": "2026-12-17"
  },
  "es/cloud-exit-plan.html": {
@@ -276,16 +276,16 @@
   "date": "2026-12-11"
  },
  "es/index.html": {
-  "hash": "b9f8363ac295d360",
-  "date": "2026-12-11"
+  "hash": "20253f93ac2f3429",
+  "date": "2026-12-17"
  },
  "es/netherlands-public-sector.html": {
   "hash": "a02e80dd2cae9ee2",
   "date": "2026-12-14"
  },
  "es/open-data.html": {
-  "hash": "9df10a0f03905d37",
-  "date": "2026-12-16"
+  "hash": "ad8ddc4a246b41b5",
+  "date": "2026-12-17"
  },
  "es/procurement.html": {
   "hash": "abef871164316349",
@@ -324,11 +324,11 @@
   "date": "2026-12-16"
  },
  "fr/alternatives.html": {
-  "hash": "a119c2b483a7d40b",
+  "hash": "5cf58763d05f5bb1",
   "date": "2026-12-17"
  },
  "fr/changes.html": {
-  "hash": "3ef372a0d7002069",
+  "hash": "82994996c72dd3c5",
   "date": "2026-12-17"
  },
  "fr/cloud-exit-plan.html": {
@@ -424,16 +424,16 @@
   "date": "2026-12-11"
  },
  "fr/index.html": {
-  "hash": "959d93fb2e9aa8ef",
-  "date": "2026-12-11"
+  "hash": "c0d7294c282bedc3",
+  "date": "2026-12-17"
  },
  "fr/netherlands-public-sector.html": {
   "hash": "2b46abb408fab795",
   "date": "2026-12-14"
  },
  "fr/open-data.html": {
-  "hash": "58f0de723c1a74ec",
-  "date": "2026-12-16"
+  "hash": "038a9715309a9abe",
+  "date": "2026-12-17"
  },
  "fr/procurement.html": {
   "hash": "dfac63c2d0a3a515",
@@ -524,19 +524,19 @@
   "date": "2026-12-11"
  },
  "index.html": {
-  "hash": "985cdf5b83ea44ff",
-  "date": "2026-12-11"
+  "hash": "c207d1f342c3086f",
+  "date": "2026-12-17"
  },
  "it/about.html": {
   "hash": "719f60db6d493834",
   "date": "2026-12-16"
  },
  "it/alternatives.html": {
-  "hash": "ef6cbbb7e753794d",
+  "hash": "1af6ac7e2607fb43",
   "date": "2026-12-17"
  },
  "it/changes.html": {
-  "hash": "4d08ed9538f4e363",
+  "hash": "a84542e01352d1a9",
   "date": "2026-12-17"
  },
  "it/cloud-exit-plan.html": {
@@ -632,16 +632,16 @@
   "date": "2026-12-11"
  },
  "it/index.html": {
-  "hash": "2b367f65a9394d7d",
-  "date": "2026-12-11"
+  "hash": "cda3f914c550061f",
+  "date": "2026-12-17"
  },
  "it/netherlands-public-sector.html": {
   "hash": "c4b7fa16485c65b8",
   "date": "2026-12-14"
  },
  "it/open-data.html": {
-  "hash": "746615f3c1cf5ec0",
-  "date": "2026-12-16"
+  "hash": "21ed804a8a05a54d",
+  "date": "2026-12-17"
  },
  "it/procurement.html": {
   "hash": "6cf27fd3f7906483",
@@ -676,11 +676,11 @@
   "date": "2026-12-16"
  },
  "nl/alternatives.html": {
-  "hash": "11da86cb3763625a",
+  "hash": "6f38c8d5a65ef6fc",
   "date": "2026-12-17"
  },
  "nl/changes.html": {
-  "hash": "6c8dfaf940b17e72",
+  "hash": "384cc47e8f64bcbc",
   "date": "2026-12-17"
  },
  "nl/cloud-exit-plan.html": {
@@ -776,16 +776,16 @@
   "date": "2026-12-11"
  },
  "nl/index.html": {
-  "hash": "95e62d533fa3ba39",
-  "date": "2026-12-11"
+  "hash": "6a5dc29f2bec4a30",
+  "date": "2026-12-17"
  },
  "nl/netherlands-public-sector.html": {
   "hash": "2c644ff1bf8e50e0",
   "date": "2026-12-14"
  },
  "nl/open-data.html": {
-  "hash": "7d7058daf8c8a9ec",
-  "date": "2026-12-16"
+  "hash": "0b59bd470617ff43",
+  "date": "2026-12-17"
  },
  "nl/procurement.html": {
   "hash": "11fc53035c679a74",
@@ -812,19 +812,19 @@
   "date": "2026-11-18"
  },
  "open-data.html": {
-  "hash": "4d9b508786c2a78f",
-  "date": "2026-12-16"
+  "hash": "5690f78acee17832",
+  "date": "2026-12-17"
  },
  "pl/about.html": {
   "hash": "d2223f327e6c5c1b",
   "date": "2026-12-16"
  },
  "pl/alternatives.html": {
-  "hash": "6d1a8f93f4377057",
+  "hash": "e4e91a404073bb10",
   "date": "2026-12-17"
  },
  "pl/changes.html": {
-  "hash": "5358f38a9498909b",
+  "hash": "35f27e7aec0f9582",
   "date": "2026-12-17"
  },
  "pl/cloud-exit-plan.html": {
@@ -920,16 +920,16 @@
   "date": "2026-12-11"
  },
  "pl/index.html": {
-  "hash": "7c0e41083534c0b0",
-  "date": "2026-12-11"
+  "hash": "773094a09c1d7f46",
+  "date": "2026-12-17"
  },
  "pl/netherlands-public-sector.html": {
   "hash": "aad86f9ce6a8da72",
   "date": "2026-12-14"
  },
  "pl/open-data.html": {
-  "hash": "21a4a3ce7a8c6358",
-  "date": "2026-12-16"
+  "hash": "49b3b4d62ffa80f1",
+  "date": "2026-12-17"
  },
  "pl/procurement.html": {
   "hash": "e9115440f5cf651c",
