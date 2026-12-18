@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "checkmk",
   "name": "Checkmk",
@@ -42,6 +42,29 @@
    "https://checkmk.com/blog/meet-new-checkmk-lineup"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Checkmk GmbH, Kellerstrasse 27, 81667 Munich, Germany (Munich District Court, HRB 165902).",
+    "source": "https://checkmk.com/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Partly",
+    "basis": "German management, but US private equity firm PSG Equity made a strategic investment in February 2025, reportedly a majority stake; the exact size is not disclosed in the deal announcements.",
+    "source": "https://www.hengeler.com/en/work/hengeler-mueller-advises-psg-equity-on-investment-in-checkmk",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Checkmk Cloud (SaaS) runs on AWS in Frankfurt (EU) or Northern Virginia (US), at the customer's choice; the Community/Pro/Ultimate editions can also be self-hosted.",
+    "source": "https://checkmk.com/product/checkmk-cloud",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-checkmk",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/checkmk.json"
  }

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "wire",
   "name": "Wire",
@@ -43,6 +43,29 @@
    "https://techcrunch.com/2019/11/13/messaging-app-wire-confirms-8-2m-raise-responds-to-privacy-concerns-after-moving-holding-company-to-the-us"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Service provider is Wire Swiss GmbH, Untermüli 9, 6300 Zug, Switzerland; the parent Wire Group Holdings GmbH is registered in Berlin (Amtsgericht Charlottenburg HRB 223199 B).",
+    "source": "https://wire.com/en/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Wire Group Holdings GmbH (Berlin) is more than 90% owned by European institutional investors, according to Wire; a 2019 US holding entity (Wire Holdings Inc., Delaware) was unwound.",
+    "source": "https://wire.com/en/about-us",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Unknown",
+    "basis": "Wire's cloud servers are in Germany with backups in Ireland, but Wire does not name the infrastructure provider. Self-hosted and private-cloud deployments are also offered.",
+    "source": "https://support.wire.com/hc/en-us/articles/10959657970845-Server-locations",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-wire",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/wire.json"
  }

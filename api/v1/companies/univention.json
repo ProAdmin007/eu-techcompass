@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "univention",
   "name": "Univention",
@@ -41,6 +41,29 @@
    "https://web.archive.org/web/20260712023455/https://www.univention.com/blog-en/2026/06/univention-makes-nubus-the-brand-for-identity-access-management/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office in Bremen, Germany (Univention GmbH, Commercial Register Bremen HRB 20755).",
+    "source": "https://www.univention.com/imprint/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Managed by Peter H. Ganten and Stefan Gohmann; shareholders are not published, and no non-European owner has been identified.",
+    "source": "https://www.univention.com/imprint/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Univention Corporate Server and Nubus are downloadable software that customers run on premises or in a cloud of their choice.",
+    "source": "https://www.univention.com/products/ucs/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-univention",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/univention.json"
  }

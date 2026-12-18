@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "signicat",
   "name": "Signicat",
@@ -44,6 +44,29 @@
    "https://helpx.adobe.com/document-cloud/digital-identity/signicat.html"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Signicat AS, Beddingen 16, Trondheim, Norway (org. no. 989 584 022, Brønnøysund Register).",
+    "source": "https://data.brreg.no/enhetsregisteret/api/enheter/989584022",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Nordic Capital (Sweden-based) acquired Signicat in 2019 together with existing shareholder Viking Venture (Norway) and management. The current holder Cidron Signicat Bidco AS is a Nordic Capital acquisition vehicle.",
+    "source": "https://www.nordiccapital.com/insights/press-releases/nordic-capital-acquires-digital-identity-pioneer-signicat/",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Signicat's sub-processor list (v3.0, effective 1 July 2026) names Google Cloud EMEA Limited as the provider of hosting and core systems for all products, with data in the EU/EEA.",
+    "source": "https://developer.signicat.com/terms/agreements/appendix-9-sub-processors/version-3.0.html",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-signicat",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/signicat.json"
  }

@@ -3,9 +3,31 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
- "count": 20,
+ "lastUpdated": "2026-12-19",
+ "count": 23,
  "changes": [
+  {
+   "date": "2026-12-19",
+   "type": "review",
+   "count": 156
+  },
+  {
+   "date": "2026-12-19",
+   "type": "classification",
+   "companies": [
+    "veracrypt"
+   ]
+  },
+  {
+   "date": "2026-12-19",
+   "type": "updated",
+   "fields": [
+    "ownership"
+   ],
+   "companies": [
+    "ionos"
+   ]
+  },
   {
    "date": "2026-12-18",
    "type": "added",

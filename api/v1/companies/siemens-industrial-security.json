@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "siemens-industrial-security",
   "name": "Siemens (industrial cybersecurity)",
@@ -47,6 +47,29 @@
    "https://www.geartechnology.com/siemens-software-automatically-identifies-vulnerable-production-assets"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered offices: Berlin and Munich, Germany (Siemens AG, HRB 12300 Berlin-Charlottenburg and HRB 6684 Munich).",
+    "source": "https://www.siemens.com/global/en/general/legal.html",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Listed and widely held: as of August 2026, 66% institutional, 21% private investors and 6% Siemens family; regionally 27% Germany, 27% USA, 10% UK.",
+    "source": "https://assets.new.siemens.com/siemens/assets/api/uuid:20a19116-4bc9-4f37-93d4-47530969aa3e/Siemens-shareholder-structure-EN.pdf",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "SCALANCE appliances and SINEC NMS/Security Monitor run at the customer; the SINEC Security Guard SaaS is deployed on AWS (region not stated).",
+    "source": "https://aws.amazon.com/marketplace/pp/prodview-yasqgvt3h446i",
+    "sourceType": "third-party",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-siemens-industrial-security",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/siemens-industrial-security.json"
  }

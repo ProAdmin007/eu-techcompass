@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "safetica",
   "name": "Safetica",
@@ -43,6 +43,29 @@
    "https://forbes.cz/kyberbezpecnost-po-cesku-na-ai-expanzi-do-usa-dostava-safetica-4-miliony-dolaru/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "No",
+    "basis": "Safetica moved its headquarters and part of its management to the United States in January 2025 (North America HQ in San Jose, CA; site operated by Safetica Technologies Inc.); development stays in Brno and Prague.",
+    "source": "https://www.e15.cz/byznys/tomek-k-odchodu-safeticy-do-usa-nechceme-si-tu-dal-podrezavat-perspektivu-firmy-1421823",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Czech investor Ondrej Tomek, personally and via Impulse Capital, reportedly owns almost 60%; about half of management is now American.",
+    "source": "https://www.e15.cz/byznys/tomek-k-odchodu-safeticy-do-usa-nechceme-si-tu-dal-podrezavat-perspektivu-firmy-1421823",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Safetica Platform runs on Microsoft Azure (EU: West Europe, Netherlands; also US West 2 and Brazil South); an on-premises edition is also available.",
+    "source": "https://support.safetica.com/en/knowledge-base/faq-cloud-data-centers",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-safetica",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/safetica.json"
  }

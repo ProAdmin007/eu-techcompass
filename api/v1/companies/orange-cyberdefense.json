@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "orange-cyberdefense",
   "name": "Orange Cyberdefense",
@@ -46,6 +46,27 @@
    "https://acteurspublics.fr/articles/cybersecurite-orange-cyberdefense-sattaque-au-marche-espagnol-avec-masorange/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Orange Cyberdefense SA (SIREN 892 377 532) and its French operating company Orange Cyberdefense France (SIREN 512 664 194) are both registered at 54 place de l'Ellipse, 92000 Nanterre (Paris La Défense), France.",
+    "source": "https://recherche-entreprises.api.gouv.fr/search?q=892377532",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "LEI data name Orange SA (France) as the direct and ultimate parent of Orange Cyberdefense France. Orange is listed in Paris, and the French State with Bpifrance is its largest shareholder (about 20.4% after a July 2026 sale).",
+    "source": "https://api.gleif.org/api/v1/lei-records/549300HIWIIHS7325470/ultimate-parent",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Unknown",
+    "basis": "Orange Cyberdefense is a managed security services provider running SOCs and CERTs mainly in Europe. Where its SOC and MDR platform tooling is hosted is not publicly stated.",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-orange-cyberdefense",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/orange-cyberdefense.json"
  }

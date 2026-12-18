@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "opnsense-deciso",
   "name": "OPNsense (Deciso)",
@@ -45,6 +45,29 @@
    "https://shop.opnsense.com/contact"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Deciso B.V. is based at Edison 43, 3241 LS Middelharnis, the Netherlands (KvK number not stated on the site).",
+    "source": "https://www.deciso.com/get-in-touch/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Privately held Dutch company; Dutch private equity firm Nordian made a strategic investment (stake not disclosed).",
+    "source": "https://www.deciso.com/nordian_partners_with_deciso/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "OPNsense is open-source firewall software run on the customer's own hardware or VMs, or on Deciso appliances designed and produced in-house.",
+    "source": "https://www.deciso.com/hardware/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-opnsense-deciso",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/opnsense-deciso.json"
  }

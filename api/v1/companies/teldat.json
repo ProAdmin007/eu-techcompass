@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "teldat",
   "name": "Teldat",
@@ -44,6 +44,29 @@
    "https://www.interempresas.net/TIC/662923-Teldat-se-incorpora-a-SAFENet-para-reforzar-la-soberania-digital-europea.html"
   ],
   "lastVerified": "2026-12-11",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Grupo Teldat, Isaac Newton 10, Edificio Teldat, 28760 Tres Cantos (Madrid), Spain, per its GLEIF LEI record; the operating company is Teldat S.A.",
+    "source": "https://api.gleif.org/api/v1/lei-records/959800JQLK8QE6TAT747",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "GLEIF reports that Grupo Teldat is not consolidated by any higher parent (reporting exception: NON_CONSOLIDATING); founder Antonio García Marcos is reported as chairman.",
+    "source": "https://api.gleif.org/api/v1/lei-records/959800JQLK8QE6TAT747/ultimate-parent-reporting-exception",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Unknown",
+    "basis": "Routers and appliances are run by customers; the Cloud Net Manager runs either on 'Teldat's public cloud' or privately in the customer's data centre, but Teldat does not state whose infrastructure or which regions host its public cloud.",
+    "source": "https://www.teldat.com/solutions/advanced-networking/cloud-net-manager-public-private-cloud-network-monitoring-one-cloud-console/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-teldat",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/teldat.json"
  }

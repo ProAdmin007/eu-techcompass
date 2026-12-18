@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "abb-automation",
   "name": "ABB (process and industrial automation)",
@@ -43,6 +43,29 @@
    "https://www.hitachienergy.com/products-and-solutions/substation-automation-protection-and-control/products/remote-terminal-units"
   ],
   "lastVerified": "2026-12-18",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "ABB's legal notice names ABB Asea Brown Boveri Ltd, Affolternstrasse 44, 8050 Zurich, Switzerland (commercial register Zurich, CHE-106.239.600). The listed parent ABB Ltd is registered at the same address.",
+    "source": "https://www.abb.com/global/en/company/provider-information",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "ABB Ltd is listed on SIX Swiss Exchange and Nasdaq Stockholm and widely held. Its largest shareholder is Investor AB (Sweden), with 14.6% of voting rights at 30 September 2026. BlackRock (US) notified 4.17% in 2023 and UBS Fund Management (Switzerland) 5.001%.",
+    "source": "https://www.abb.com/global/en/company/investors/equity-info/major-shareholders",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Freelance and System 800xA are distributed control systems that the customer installs and runs in its own plants.",
+    "source": "https://www.abb.com/global/en/areas/automation/control-systems/freelance",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-abb-automation",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/abb-automation.json"
  }

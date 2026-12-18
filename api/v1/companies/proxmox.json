@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "proxmox",
   "name": "Proxmox Server Solutions",
@@ -45,6 +45,29 @@
    "https://proxmox.com/en/news/press-releases/10-years-of-proxmox"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Proxmox Server Solutions GmbH, Bräuhausgasse 37, 1050 Vienna, Austria (FN 258879f, Handelsgericht Wien).",
+    "source": "https://www.proxmox.com/en/legal",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Founded in 2005 by Martin and Dietmar Maurer and described by the company as independent and profitable; no outside investors are known.",
+    "source": "https://proxmox.com/en/about/company-details/press-releases/10-years-of-proxmox",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Proxmox VE, Backup Server and Mail Gateway are software that customers install on their own hardware; Proxmox sells subscriptions and support, not a hosted service.",
+    "source": "https://proxmox.com/en/about/company-details/media-kit",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-proxmox",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/proxmox.json"
  }

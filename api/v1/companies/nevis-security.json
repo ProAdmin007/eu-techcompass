@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "nevis-security",
   "name": "Nevis Security",
@@ -43,6 +43,29 @@
    "https://cybersectools.com/companies/nevis-security-ag"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Nevis Security AG, Birmensdorferstrasse 94, 8003 Zurich, Switzerland (headquarters).",
+    "source": "https://www.nevis.net/en/legal",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Nevis was spun off from AdNovum in 2020 and, like AdNovum at the time, remained owned by Swiss IHAG Holding (Bührle family).",
+    "source": "https://www.itreseller.ch/Artikel/90592/Adnovum_stellt_sich_neu_auf_entlaesst_Nevis_in_die_Unabhaengigkeit.html",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Nevis ID runs as SaaS on Microsoft Azure, with a dedicated instance per customer. Customers choose the region, including Switzerland, Germany, France, the EU and the UK, and US and Southeast Asia regions are also offered. Customers can also run Nevis on premises or in a private cloud.",
+    "source": "https://docs.nevis.net/nevisid/deployment",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nevis-security",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nevis-security.json"
  }

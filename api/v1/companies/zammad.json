@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "zammad",
   "name": "Zammad",
@@ -38,6 +38,29 @@
    "https://zammad.com/media/pages/company/press/cf32d36080-1698589020/presse-kit_en.pdf"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Zammad GmbH, Marienstraße 18, 10117 Berlin, Germany (Amtsgericht Charlottenburg HRB 163946 B), which sells the hosted service; the code is held by the Zammad-Stiftung (Berlin).",
+    "source": "https://zammad.com/en/company/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "The Zammad source code and trademarks are owned by the non-profit Zammad Foundation (Zammad-Stiftung), independent of Zammad GmbH, which develops the software with the community.",
+    "source": "https://docs.zammad.org/en/latest/about/zammad.html",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Hosted Zammad runs only in German data centres of Hetzner Online GmbH (Gunzenhausen), the sole listed subcontractor in Zammad's sample DPA; self-hosting is also available.",
+    "source": "https://support.zammad.com/api/v1/attachments/935269",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-zammad",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/zammad.json"
  }

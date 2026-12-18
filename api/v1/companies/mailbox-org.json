@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "mailbox-org",
   "name": "mailbox (mailbox.org)",
@@ -44,6 +44,29 @@
    "https://mailbox.org/en/news/jutta-horstmann-joins-heinleins-leadership-team-co-ceo/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Heinlein Hosting GmbH, Schwedter Strasse 8/9A, 10119 Berlin, Germany (Amtsgericht Berlin-Charlottenburg HRB 220010 B).",
+    "source": "https://mailbox.org/en/legal-information/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Heinlein Hosting GmbH is a 100% subsidiary of Heinlein Support GmbH (Berlin), part of the founder-led Heinlein Group (CEO Peer Heinlein).",
+    "source": "https://www.mailbox.org/en/news/spin-out-mailboxorg-separate-limited-liability-company-gmbh",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "mailbox.org runs its own servers in two separate Berlin data centres (colocation at IPB and Lumen) with its own data lines; it does not rent servers from hosting companies.",
+    "source": "https://mailbox.org/en/news/why-mailboxorg-operates-two-data-centers/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-mailbox-org",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/mailbox-org.json"
  }

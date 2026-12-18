@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "g-data",
   "name": "G DATA CyberDefense",
@@ -47,6 +47,29 @@
    "https://www.lobbyregister.bundestag.de/media/d9/8d/857096/JA-Offenlegung-31-12-2024.pdf"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Königsallee 178 a, 44799 Bochum, Germany (G DATA CyberDefense AG, Bochum commercial register HRB 6886).",
+    "source": "https://www.gdata.de/en/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "An unlisted German AG whose shareholder list is not published; co-founder Andreas Lüning is on the management board. In 2012 the Russian entrepreneur Natalya Kaspersky reportedly acquired 16.8% of the shares. Whether she still holds them is not public. A reported 16.8% stake bought by Natalya Kaspersky in 2012 is a minority holding; whether it still exists is not public.",
+    "source": "https://www.itreseller.ch/Artikel/71341/Kaspersky_steigt_bei_G_Data_ein.html",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "For its managed XDR/EDR services, G DATA says data is stored only on servers in Germany: its own in Bochum, Glasfaser Ruhr in Bochum and Herne, and IONOS in Frankfurt and Berlin. The endpoint software itself runs on customer devices.",
+    "source": "https://www.gdata.de/en/business/mxdr",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-g-data",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/g-data.json"
  }

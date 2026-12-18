@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "pexip",
   "name": "Pexip",
@@ -41,6 +41,29 @@
    "https://investor.pexip.com/hubfs/investor-resources/reports-and-presentations/2026/AGM-2026/2025-Pexip-Annual-Report.pdf"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Pexip Holding ASA (org. no. 919 850 175), registered at Lilleakerveien 2A, Oslo, Norway.",
+    "source": "https://virksomhet.brreg.no/nb/oppslag/enheter/919850175",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Listed on Oslo Børs; the largest shareholders at 31 December 2025 were mainly Norwegian (Holmen Spesialfond 8.3%, T.D. Veen AS 5.9%, DNB SMB 4.1%), with no controlling owner.",
+    "source": "https://investor.pexip.com/hubfs/investor-resources/reports-and-presentations/2026/AGM-2026/2025-Pexip-Annual-Report.pdf",
+    "sourceType": "annual-report",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "The hosted Pexip Service (PoPs, Teams/Google Meet gateways, VMR hosting) runs on Google Cloud Platform and Microsoft Azure, with EU/EEA regions plus regions in the US, Asia and elsewhere. Pexip Infinity / Secure Meetings can be self-hosted on premises or in a private cloud.",
+    "source": "https://help.pexip.com/service/subprocessors.htm",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-pexip",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/pexip.json"
  }

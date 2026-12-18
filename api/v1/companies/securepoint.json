@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "securepoint",
   "name": "Securepoint",
@@ -52,6 +52,29 @@
    "https://www.goodwinlaw.com/en/news-and-events/news/2026/11/announcements-privateequity-ares-acquisition-financing-securepoint"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Securepoint GmbH, Bleckeder Landstraße 28, 21337 Lüneburg, Germany (head office); Registergericht Lüneburg, HRB 1776.",
+    "source": "https://www.securepoint.de/impressum",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Partly",
+    "basis": "Owned since 2026 by a single-asset continuation fund of Munich private equity firm Maxburg, with US private equity firm Accel-KKR as lead investor alongside other institutional investors and Maxburg Fund IV.",
+    "source": "https://www.accel-kkr.com/accel-kkr-acts-as-lead-investor-in-maxburgs-continuation-fund-to-support-securepoints-next-phase-of-growth/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Securepoint's cloud services (Unified Backup, Cloud Shield) run on Securepoint servers in German data centres, with geo-redundant backup at several German locations; data-centre operator not named. UTM firewalls are also sold as on-premises appliances.",
+    "source": "https://www.securepoint.de/en/for-companies/backup",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-securepoint",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/securepoint.json"
  }

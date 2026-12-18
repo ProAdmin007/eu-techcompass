@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "gatewatcher",
   "name": "Gatewatcher",
@@ -44,6 +44,29 @@
    "https://www.frenchweb.fr/gatewatcher-leve-25-millions-deuros-pour-devenir-un-pilier-strategique-de-la-cybersecurite-europeenne/455781"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Gatewatcher, 75 Boulevard Haussmann, 75008 Paris, France (legal notice; SIREN 810 505 248 in the French company directory).",
+    "source": "https://www.gatewatcher.com/en/legal-notices/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Privately held and founder-led (Jacques de La Riviere); its EUR 25M round included EUR 15M equity from European investor Move Capital. No non-European controlling shareholder found.",
+    "source": "https://www.keplercheuvreux.com/en/kcf-advised-gatewatcher/",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "The NDR platform is deployed on premises or within the customer's own cloud instances; no Gatewatcher-operated SaaS hosting location is published.",
+    "source": "https://www.gatewatcher.com/wp-content/uploads/2026/03/GW_PO_NDR_2026_vEN.pdf",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-gatewatcher",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/gatewatcher.json"
  }

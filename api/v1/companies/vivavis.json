@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "vivavis",
   "name": "VIVAVIS (formerly IDS GmbH)",
@@ -44,6 +44,29 @@
    "https://www.lobbyregister.bundestag.de/media/02/f8/399073/Jahresabschluss-VIVAVIS-2023.pdf"
   ],
   "lastVerified": "2026-12-17",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "VIVAVIS AG, Nobelstr. 18, 76275 Ettlingen, Germany (Amtsgericht Mannheim HRB 737454).",
+    "source": "https://www.vivavis.com/en/service/imprint/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "VIVAVIS AG is consolidated into the group accounts of Kajo Neukirchen GmbH, Eschborn, Germany, whose managing directors sit on its supervisory board (2024 annual financial statements).",
+    "source": "https://www.lobbyregister.bundestag.de/media/11/17/662481/VIVAVIS-AG_0000691962_10_1_FinB_QES2.pdf",
+    "sourceType": "annual-report",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "The V-Stack OT operating platform runs in data centres and an OpenStack sovereign cloud of TelemaxX (Karlsruhe, owned by regional municipal utilities), with VIVAVIS operating the platform; SCADA and telecontrol products are also installed on customer premises.",
+    "source": "https://www.vivavis.com/en/digital-sovereignty-for-the-energy-sector-vivavis-and-telemaxx-join-forces-to-ensure-the-secure-operation-of-critical-ot-applications/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-vivavis",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/vivavis.json"
  }

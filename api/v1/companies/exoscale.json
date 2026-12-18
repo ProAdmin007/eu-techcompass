@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "exoscale",
   "name": "Exoscale",
@@ -44,6 +44,29 @@
    "https://www.exoscale.com/datacenters/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "The contracting party ('Supplier') is Akenes SA, Boulevard de Grancy 19A, 1006 Lausanne, Switzerland.",
+    "source": "https://www.exoscale.com/terms/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Partly",
+    "basis": "Exoscale belongs to A1 Digital (A1 Group/Telekom Austria). A1 Group names América Movil (Mexico) as controlling shareholder, under a syndicate agreement with the Austrian state holding ÖBAG.",
+    "source": "https://a1.com/wp-content/uploads/sites/6/2026/05/A1-Group-Corporate-Governance-Report-2025.pdf",
+    "sourceType": "annual-report",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Exoscale runs its own cloud zones in Europe only: Geneva, Zurich, Vienna (2), Frankfurt, Munich and Sofia, among others. These are housed in colocation facilities such as Equinix Frankfurt.",
+    "source": "https://www.exoscale.com/datacenters/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-exoscale",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/exoscale.json"
  }

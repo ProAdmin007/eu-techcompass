@@ -134,6 +134,11 @@ CATEGORIES = [
     "Monitoring", "Backup", "Open Source",
 ]
 CLASSIFICATIONS = ["eu-hq", "european-hq", "european-subsidiary", "european-open-source", "mixed"]
+# Three separate checks per company (methodology/01): legal seat, control and hosting, each with a result, the
+# basis, a dated source and the type of that source. Optional while the database is being filled in.
+CHECK_KEYS = ("seat", "control", "hosting")
+CHECK_RESULTS = ("Yes", "Partly", "No", "Unknown", "Customer")
+SOURCE_TYPES = ("register", "annual-report", "filing", "regulator", "company", "press", "third-party")
 TRISTATE = {"openSource": {"Yes", "No", "Partly"}, "onPremises": {"Yes", "No", "Optional"}, "cloud": {"Yes", "No", "Optional"}}
 COMPANY_KEYS = [
     "id", "name", "country", "countryCode", "headquarters", "parentCompany", "ownership", "classification",
@@ -426,6 +431,25 @@ def validate_companies(data) -> list[dict]:
             errors.append(f"companies.json: '{cid}' website must use https://")
         if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(c.get("lastVerified", ""))):
             errors.append(f"companies.json: '{cid}' lastVerified must be YYYY-MM-DD")
+        if "checks" in c:
+            for k in CHECK_KEYS:
+                ck = c["checks"].get(k)
+                if not isinstance(ck, dict):
+                    errors.append(f"companies.json: '{cid}' checks.{k} missing")
+                    continue
+                if ck.get("result") not in CHECK_RESULTS:
+                    errors.append(f"companies.json: '{cid}' checks.{k}.result must be one of {CHECK_RESULTS}")
+                if not ck.get("basis"):
+                    errors.append(f"companies.json: '{cid}' checks.{k}.basis is empty")
+                if ck.get("result") not in ("Unknown", "Customer") or ck.get("source"):
+                    if not str(ck.get("source", "")).startswith("https://"):
+                        errors.append(f"companies.json: '{cid}' checks.{k}.source must be an https:// URL")
+                    if ck.get("sourceType") not in SOURCE_TYPES:
+                        errors.append(f"companies.json: '{cid}' checks.{k}.sourceType must be one of {SOURCE_TYPES}")
+                if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(ck.get("checked", ""))):
+                    errors.append(f"companies.json: '{cid}' checks.{k}.checked must be YYYY-MM-DD")
+            for k in set(c["checks"]) - set(CHECK_KEYS):
+                errors.append(f"companies.json: '{cid}' unknown check '{k}'")
     return sorted(companies, key=lambda c: c.get("name", "").lower())
 
 
@@ -470,6 +494,44 @@ def check_vocabulary(ui: dict, companies, watchlist, sources) -> None:
 
 
 # --------------------------------------------------------------------------- renderers
+_CHECKS_ANCHOR: dict[str, bool] = {}
+
+
+def checks_href(lang: str) -> str:
+    """Link to the explanation of the three checks; falls back to English while a translation lacks the section."""
+    if lang not in _CHECKS_ANCHOR:
+        f = ROOT / page_path(lang, "alternatives.html")
+        _CHECKS_ANCHOR[lang] = f.exists() and 'id="checks"' in f.read_text(encoding="utf-8")
+    return "alternatives.html#checks" if _CHECKS_ANCHOR[lang] else "../alternatives.html#checks"
+
+
+def render_checks(c: dict, ui: dict, lang: str) -> tuple[str, str]:
+    """The three checks: a compact row on the card and the details (basis, typed and dated source) in the fold-out."""
+    C = ui["checks"]
+    en = ' lang="en"' if lang != DEFAULT_LANG else ""
+    checks = c.get("checks")
+    if not checks:
+        return (f'<p class="ck-none"><strong>{esc(C["title"])}:</strong> {esc(C["notChecked"])}</p>', "")
+    icon = {"Yes": "✓", "Partly": "◐", "No": "✕", "Unknown": "?", "Customer": "⌂"}
+    row, details = [], []
+    for k in CHECK_KEYS:
+        ck = checks[k]
+        r = ck["result"]
+        row.append(f'<li class="ck ck-{r.lower()}"><span class="ck-name">{esc(C[k])}</span> '
+                   f'<span class="ck-result"><span aria-hidden="true">{icon[r]}</span> {esc(C["results"][r])}</span></li>')
+        src = ""
+        if ck.get("source"):
+            label = re.sub(r"^https?://(www\.)?", "", ck["source"])[:60]
+            src = (f' <a href="{esc(ck["source"])}" rel="noopener noreferrer">{esc(label)}</a>'
+                   f' ({esc(C["sourceTypes"][ck["sourceType"]])}, {esc(fmt(C["checkedOn"], date=ck["checked"]))})')
+        details.append(f'<li><strong>{esc(C[k])}: {esc(C["results"][r])}.</strong> <span{en}>{esc(ck["basis"])}</span>{src}</li>')
+    head = (f'<div class="ck-box"><p class="ck-title"><strong>{esc(C["title"])}</strong> '
+            f'<a href="{checks_href(lang)}">{esc(C["how"])}</a></p>'
+            f'<ul class="ck-list">{"".join(row)}</ul></div>')
+    fold = f'<p><strong>{esc(C["title"])}</strong></p><ul class="ck-details">{"".join(details)}</ul>'
+    return head, fold
+
+
 def render_company(c: dict, ui: dict, lang: str) -> str:
     T = ui["companies"]
     en = ' lang="en"' if lang != DEFAULT_LANG else ""  # data text is English on every language version
@@ -488,6 +550,7 @@ def render_company(c: dict, ui: dict, lang: str) -> str:
     )
     evaluating = "".join(f"<li>{esc(e)}</li>" for e in c.get("evaluating", []))
     V = ui["values"]
+    checks_row, checks_fold = render_checks(c, ui, lang)
     return f"""<article class="card company" id="c-{esc(c['id'])}" data-categories="{esc('|'.join(cats))}" data-country="{esc(c.get('country', ''))}" data-class="{esc(cls)}" data-opensource="{esc(c.get('openSource'))}" data-onprem="{esc(c.get('onPremises'))}" data-search="{esc(search)}">
   <div class="company-head">
     <div>
@@ -507,10 +570,12 @@ def render_company(c: dict, ui: dict, lang: str) -> str:
     <dt>{esc(T['onPremises'])}</dt><dd>{esc(V[c.get('onPremises')])}</dd>
     <dt>{esc(T['cloud'])}</dt><dd>{esc(V[c.get('cloud')])}</dd>
   </dl>
+  {checks_row}
   <details>
     <summary>{esc(T['detailsSummary'])}</summary>
     <p><strong>{esc(T['ownership'])}</strong> <span{en}>{esc(c.get('ownership', ''))}</span></p>
     <p><strong>{esc(T['classification'])}</strong> <span{en}>{esc(c.get('classificationNote', ''))}</span></p>
+    {checks_fold}
     <p><strong>{esc(T['evaluating'])}</strong></p>
     <ul{en}>{evaluating}</ul>
     <p><strong>{esc(T['verifiedAgainst'])}</strong></p>

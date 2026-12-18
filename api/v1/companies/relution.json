@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "relution",
   "name": "Relution",
@@ -41,6 +41,29 @@
    "https://www.northdata.com/Relution+Group+GmbH"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Daimlerstrasse 133, 70372 Stuttgart, Germany (Relution GmbH, Amtsgericht Stuttgart HRB 778857).",
+    "source": "https://relution.io/en/imprint/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Founder Volker Hahn is managing director; a holding, Relution Group GmbH (Karlsruhe, formerly shelf company Blitz 25-938 GmbH), was set up in 2025-2026 and its shareholders are not published.",
+    "source": "https://www.northdata.com/Relution+Group+GmbH",
+    "sourceType": "third-party",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Relution states its cloud is a German encrypted cloud with development, support and hosting in Germany and no dependency on American cloud providers (provider not named); on-premises operation is also possible.",
+    "source": "https://relution.io/en/security/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-relution",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/relution.json"
  }

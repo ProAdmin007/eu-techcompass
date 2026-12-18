@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "suse",
   "name": "SUSE",
@@ -47,6 +47,29 @@
    "https://www.phoronix.com/news/SUSE-Possibly-For-Sale-2026"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "SUSE S.A., headquarters and registered office 11-13 Boulevard de la Foire, L-1528 Luxembourg; R.C.S. Luxembourg B279240.",
+    "source": "https://www.suse.com/contact/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Majority-owned by funds of Swedish investment firm EQT, which took SUSE private through a voluntary purchase offer and delisted it from the Frankfurt Stock Exchange in 2023.",
+    "source": "https://elvingerhoss.lu/news/categories/selected-deals/elvinger-hoss-prussen-advised-eqt-private-equity-voluntary-purchase",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "SUSE Linux Enterprise, Rancher and related products are software that customers run on premises or in a cloud of their choice.",
+    "source": "https://www.suse.com/products/server/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-suse",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/suse.json"
  }

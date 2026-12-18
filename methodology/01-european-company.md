@@ -50,6 +50,22 @@ Apply from top to bottom; the first rule that fits decides.
 
 **What is never enough on its own:** a European office, European data centres, a European sales subsidiary, European customers or a European founder. A European subsidiary of a non-European group (for example Fortinet's French subsidiary) is not listed.
 
+## Three checks per company
+
+The classification is one judgement. To make it explainable, each entry gets three separate checks (field `checks` in `data/companies.json`), each with a result, a one-sentence basis, the strongest available source, the type of that source and the date of the check:
+
+| Check | Question | `Yes` (Europe) | `Partly` | `No` (outside Europe) |
+|---|---|---|---|---|
+| `seat` | Where is the company registered, and which entity signs the customer contract? | Registered office in a European country (EU, EEA, Switzerland or UK) | European seat, but customer contracts with a non-European entity, or no principal office named | Registered outside Europe |
+| `control` | Who ultimately owns and controls the company? | European founders, families, state, dispersed shareholders or a European group | European management, but a controlling or significant non-European owner, or a large stake of unknown size | Controlled from outside Europe |
+| `hosting` | Where does the service run, and on whose infrastructure? | Can run entirely in Europe, in data centres run by the company or another European-controlled provider (regions elsewhere are mentioned in the basis) | Only on a non-European cloud provider, or some parts necessarily outside Europe | Runs outside Europe |
+
+`Unknown` means the facts are not public (no source needed). `Customer` (shown as "Your choice") is used for hosting when the product is software or hardware the customer runs itself; when a vendor offers both, the check judges its hosted service and the basis mentions the self-hosted option. A `Customer` result may go without a source when it follows from the product type (hardware, installable software).
+
+**Source type** (`sourceType`), strongest first: `register` (official company register), `annual-report`, `filing` (stock exchange or SEC filing), `regulator`, `press`, `third-party` (databases such as North Data or Pappers), `company` (the company's own website or statement). A company's own statement is used only when nothing better exists.
+
+The control check must agree with the classification (`mixed` normally means `Partly`). If the evidence disagrees, the classification is reviewed, not the check. Checks are added step by step; entries without them show "not done yet".
+
 ## What the classification does not say
 
 - **Control is not independence.** A European company may build on non-European cloud platforms, chips, operating systems or open-source libraries, and may have international investors. The classification describes control, not complete technological independence — which almost no company anywhere has.

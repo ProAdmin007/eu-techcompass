@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "nospamproxy",
   "name": "NoSpamProxy (Net at Work)",
@@ -44,6 +44,29 @@
    "https://www.channelpartner.de/article/4224252/nospamproxy-jetzt-organisatorisch-eigenstandig.html"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "NoSpamProxy GmbH, Am Hoppenhof 32 A, 33104 Paderborn, Germany (HRB 2663, Paderborn District Court).",
+    "source": "https://www.nospamproxy.de/en/imprint/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Described as developed by an independent, owner-managed company from Paderborn (Net at Work); in September 2026 the NoSpamProxy business was split into its own GmbH. Exact shareholders not published.",
+    "source": "https://www.channelpartner.de/article/4224252/nospamproxy-jetzt-organisatorisch-eigenstandig.html",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "NoSpamProxy Cloud runs on servers in Germany across two availability zones; the cloud terms list Amazon EU S.a r.l. (AWS) as sub-processor. NoSpamProxy Server can also be run on premises.",
+    "source": "https://www.nospamproxy.de/wp-content/uploads/Service-Terms-NoSpamProxy-Cloud-AV-Vertrag.pdf",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nospamproxy",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nospamproxy.json"
  }

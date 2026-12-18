@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "stamus-networks",
   "name": "Stamus Networks",
@@ -42,6 +42,29 @@
    "https://www.stamus-networks.com/about-us"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Partly",
+    "basis": "Two head offices: Stamus Networks, Inc. (Indianapolis, US) and Stamus Networks SAS (Paris, France). Customers outside the US, Canada and Mexico contract with the French SAS; which entity is the parent is not stated.",
+    "source": "https://www.stamus-networks.com/privacy-policy/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Partly",
+    "basis": "Privately held and venture-backed; the 2020 seed round was co-led by Indianapolis-based VisionTech Angels and Elevate Ventures, and later rounds reportedly by Chicago-based First Analysis. Stakes and founder holdings are not disclosed.",
+    "source": "https://www.prnewswire.com/news-releases/stamus-networks-closes-on-1-5-million-seed-investment-to-accelerate-growth-301038345.html",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Clear NDR and the open-source Clear NDR Community (SELKS) are deployed by the customer on its own network, including air-gapped environments.",
+    "source": "https://www.stamus-networks.com/about-us",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-stamus-networks",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/stamus-networks.json"
  }

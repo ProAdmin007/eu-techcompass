@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "posteo",
   "name": "Posteo",
@@ -36,6 +36,29 @@
    "https://posteo.de/en/site/legal_notice"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Posteo e.K., Methfesselstr. 38, 10965 Berlin, Germany; Handelsregister Berlin-Charlottenburg HRA 47592 B.",
+    "source": "https://posteo.de/en/site/legal_notice",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Registered sole proprietorship (e.K.); Posteo states it has no investors and is financed solely by customer fees.",
+    "source": "https://posteo.de/en/site/features",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Posteo states its own servers (energy-efficient hardware, AES-encrypted disks) are located in a highly secure German data centre.",
+    "source": "https://posteo.de/en/site/features",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-posteo",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/posteo.json"
  }

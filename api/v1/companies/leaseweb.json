@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "leaseweb",
   "name": "Leaseweb",
@@ -46,6 +46,29 @@
    "https://www.newswire.com/newsroom/en/ocom-group-nominated-as-fastest-growing-company-for-technology-fast50-benelux-1257533"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "LeaseWeb Netherlands B.V., Hessenbergweg 95, 1101 CX Amsterdam, Netherlands (KvK 30141839). The group entity Leaseweb Global B.V. (KvK 60593652) is at the same address.",
+    "source": "https://api.gleif.org/api/v1/lei-records/72450035HURHH68XLR23",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "LEI data show LeaseWeb Netherlands B.V. is ultimately consolidated by Ocom B.V. (Hessenbergweg 95, Amsterdam), which reports no consolidating parent. OCOM is the group of co-founder Con Zwinkels.",
+    "source": "https://api.gleif.org/api/v1/lei-records/72450035HURHH68XLR23/ultimate-parent",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Leaseweb runs its own infrastructure in Leaseweb data centres: 6 in Europe (Netherlands, Germany, UK), 12 in North America and 7 in Asia-Pacific. Customers can stay entirely in Europe.",
+    "source": "https://kb.leaseweb.com/products/colocation",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-leaseweb",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/leaseweb.json"
  }

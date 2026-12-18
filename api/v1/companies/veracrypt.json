@@ -3,17 +3,17 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "veracrypt",
   "name": "VeraCrypt (IDRIX)",
-  "country": "France",
-  "countryCode": "FR",
-  "headquarters": "Paris, France",
+  "country": "Japan",
+  "countryCode": "JP",
+  "headquarters": "Kobe, Japan (AM Crypto); originally IDRIX, Paris, France",
   "parentCompany": "None (independent)",
-  "ownership": "Maintained by IDRIX, a small French company founded by lead developer Mounir Idrassi",
-  "classification": "european-open-source",
-  "classificationNote": "European-developed open-source project maintained by a French micro-company.",
+  "ownership": "Developed and published by lead developer Mounir Idrassi through his business AM Crypto in Kobe, Japan; the project was previously maintained by his French company IDRIX, which the VeraCrypt website no longer names.",
+  "classification": "mixed",
+  "classificationNote": "Open-source project with French roots (IDRIX), but now developed and published from Japan by AM Crypto.",
   "categories": [
    "Cybersecurity",
    "Encryption",
@@ -35,10 +35,34 @@
    "Encrypted containers / volumes"
   ],
   "sources": [
-   "https://veracrypt.io/en/Authors.html",
+   "https://veracrypt.io/en/Home.html",
+   "https://amcrypto.jp/",
    "https://www.ossir.org/paris/supports/2016/2016-05-10/VeraCrypt-IDRIX-presentation.pdf"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-19",
+  "checks": {
+   "seat": {
+    "result": "No",
+    "basis": "VeraCrypt is now 'brought to you by AM Crypto', the business of lead developer Mounir Idrassi based in Kobe, Japan; IDRIX (France) is no longer named on the VeraCrypt site.",
+    "source": "https://veracrypt.io/en/Home.html",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "No",
+    "basis": "The project is governed by its creator Mounir Idrassi through AM Crypto (Kobe, Japan).",
+    "source": "https://amcrypto.jp/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Disk-encryption software that users install and run on their own Windows, macOS and Linux devices.",
+    "source": "https://veracrypt.io/en/Home.html",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-veracrypt",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/veracrypt.json"
  }

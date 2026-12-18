@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "phoenix-contact",
   "name": "Phoenix Contact",
@@ -45,6 +45,29 @@
    "https://www.phoenixcontact.com/en-us/industries/automation-solution-energy-industry"
   ],
   "lastVerified": "2026-12-17",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Phoenix Contact GmbH & Co. KG, Flachsmarktstrasse 8, 32825 Blomberg, Germany (Local court Lemgo, HRA 3746).",
+    "source": "https://www.phoenixcontact.com/en-pc/impressum",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Family-owned company since 1923, headquartered in Blomberg and run by a group executive board; the split among family shareholders is not disclosed.",
+    "source": "https://www.phoenixcontact.com/en-us/company/phoenix-contact-group",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "PLCnext controllers, I/O systems and mGuard routers are hardware installed and run by the customer.",
+    "source": "https://www.phoenixcontact.com/en-us/industries/automation-solution-energy-industry",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-phoenix-contact",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/phoenix-contact.json"
  }

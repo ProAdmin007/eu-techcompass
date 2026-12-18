@@ -19,7 +19,7 @@ A company or project is included when **all** of the following apply:
 
 ## Required fields
 
-Every entry has: `id`, `name`, `country`, `countryCode`, `headquarters`, `parentCompany`, `ownership`, `classification`, `classificationNote`, `categories`, `description`, `products`, `deployment`, `openSource`, `onPremises`, `cloud`, `website`, `evaluating`, `sources`, `lastVerified`. The build script (`tools/build.py`) rejects entries with missing or invalid fields.
+Every entry has: `id`, `name`, `country`, `countryCode`, `headquarters`, `parentCompany`, `ownership`, `classification`, `classificationNote`, `categories`, `description`, `products`, `deployment`, `openSource`, `onPremises`, `cloud`, `website`, `evaluating`, `sources`, `lastVerified`. The build script (`tools/build.py`) rejects entries with missing or invalid fields. Optional: `checks` (the three checks for legal seat, control and hosting, see [01](01-european-company.md#three-checks-per-company)); the build validates them when present.
 
 ## Verification
 

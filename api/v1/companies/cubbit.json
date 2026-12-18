@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "cubbit",
   "name": "Cubbit",
@@ -42,6 +42,29 @@
    "https://blog.cubbit.io/cubbit-round/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Cubbit S.r.l., via della Zecca 1, 40121 Bologna, Italy (VAT 03562001200), as stated in the website footer.",
+    "source": "https://www.cubbit.io/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Privately held and venture-backed. The 2024 USD 12.5M round was co-led by the UK investors LocalGlobe and ETF Partners. Stakes are not disclosed.",
+    "source": "https://blog.cubbit.io/cubbit-round/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "DS3 Cloud stores data in partners' certified data centres in the EU or the UK, localised in the regions the customer selects. DS3 Composer is also offered as software customers run themselves.",
+    "source": "https://www.cubbit.io/pricing",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-cubbit",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/cubbit.json"
  }

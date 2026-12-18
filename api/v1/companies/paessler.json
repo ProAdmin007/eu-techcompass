@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "paessler",
   "name": "Paessler (PRTG)",
@@ -41,6 +41,29 @@
    "https://orrick.com/News/2024/05/IT-and-OT-Monitoring-Turn-River-Capital-Makes-Strategic-Investment-in-Paessler-AG"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Paessler GmbH, Thurn-und-Taxis-Str. 14, 90411 Nuremberg, Germany (Amtsgericht Nuremberg HRB 43342); managing director Jason Teichman.",
+    "source": "https://www.paessler.com/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Partly",
+    "basis": "San Francisco-based Turn/River Capital made a strategic investment in Paessler in May 2024; the size of the stake is not disclosed (some reports call it a majority).",
+    "source": "https://www.paessler.com/press/pressreleases/paessler-secures-strategic-investment-from-turn-river-capital",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "PRTG Hosted Monitor runs on AWS servers in the region of the customer's choice; PRTG Network Monitor can also be run on premises by the customer.",
+    "source": "https://www.paessler.com/prtg/prtg-hosted-monitor/faq",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-paessler",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/paessler.json"
  }

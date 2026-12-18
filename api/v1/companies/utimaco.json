@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "utimaco",
   "name": "Utimaco",
@@ -48,6 +48,29 @@
    "https://www.bloomberg.com/news/articles/2021-08-13/eqt-sells-cybersecurity-firm-utimaco-to-sgt-in-500-million-deal"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "The website operator is Utimaco Management Services GmbH, Krefelder Strasse 220, 52070 Aachen, Germany (Amtsgericht Aachen HRB 26615). The group is co-headquartered in Aachen and Campbell, California.",
+    "source": "https://utimaco.com/legal",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Partly",
+    "basis": "SGT Capital took a majority stake in 2021/22, and EQT stayed on as a minority owner. The investment is managed by SGT Capital Pte Ltd, a private equity asset manager headquartered in Singapore and a subsidiary of SGT German Private Equity (Frankfurt).",
+    "source": "https://privateequitywire.com/news/sgt-capital-acquires-utimaco",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Unknown",
+    "basis": "Utimaco mainly sells HSMs and key-management software that customers run on premises. Its hosted Trust as a Service runs HSMs in 'Utimaco's data centers', but the locations are not published apart from two new sites in India (Mumbai and Delhi, November 2026).",
+    "source": "https://utimaco.com/data-protection/trust-as-a-service/general-purpose-hsm-as-a-service",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-utimaco",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/utimaco.json"
  }

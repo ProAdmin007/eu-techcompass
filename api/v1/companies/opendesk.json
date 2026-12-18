@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "opendesk",
   "name": "openDesk (ZenDiS)",
@@ -41,6 +41,29 @@
    "https://www.cloudmagazin.com/en/2026/09/27/opening-desk-for-private-cloud-providers/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Zentrum für Digitale Souveränität der Öffentlichen Verwaltung GmbH (ZenDiS), Suttner-Nobel-Allee 4, 44803 Bochum, Germany (HRB 21488, Amtsgericht Bochum).",
+    "source": "https://www.zendis.de/impressum",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "ZenDiS is a wholly owned federal limited liability company of the German government.",
+    "source": "https://www.opendesk.eu/en/about",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "openDesk is software run on premises by the customer or as SaaS from partner providers ('national hyperscalers'), or in a 'Confidential Cloud' on an international hyperscaler; ZenDiS does not state that it runs a hosted service itself.",
+    "source": "https://www.opendesk.eu/en/operating-models",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-opendesk",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/opendesk.json"
  }

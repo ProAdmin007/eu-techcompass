@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "f-secure",
   "name": "F-Secure",
@@ -41,6 +41,29 @@
    "https://financialreports.eu/filings/f-secure-oyj/directors-dealing/2025/8063870/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "F-Secure Oyj (business ID 3269349-7), Tammasaarenkatu 7, Helsinki, Finland.",
+    "source": "https://tietopalvelu.ytj.fi/yritys/3269349-7",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Listed on Nasdaq Helsinki; founder Risto Siilasmaa owned 34.36% of the shares on 31 December 2025.",
+    "source": "https://investors.f-secure.com/files/documents/Corporate%20Governance%20Statement%202025.pdf",
+    "sourceType": "annual-report",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Products are installed on consumer devices but rely on F-Secure's cloud backend; an F-Secure moderator states its URL reputation cloud is hosted on Amazon, and the privacy policy names AWS Translate and EU-US DPF transfers. Regions not disclosed.",
+    "source": "https://community.f-secure.com/en/discussion/127965/amazon-aws-and-f-secure",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-f-secure",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/f-secure.json"
  }

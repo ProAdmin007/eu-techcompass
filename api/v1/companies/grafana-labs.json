@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "grafana-labs",
   "name": "Grafana Labs",
@@ -44,6 +44,29 @@
    "https://businesswire.com/news/home/20240821710104/en"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "No",
+    "basis": "Contracts are concluded with Grafana Labs Inc., 165 Broadway, New York, NY, USA; EU customers get Irish governing law but the same US contracting entity.",
+    "source": "https://grafana.com/legal/msa/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "No",
+    "basis": "Privately held, venture-backed US company; investors include Lightspeed, Sequoia, Coatue, CapitalG, Lead Edge, Sapphire, Tiger Global, Ontario Teachers' Pension Plan and Singapore's GIC.",
+    "source": "https://grafana.com/press/2025/09/30/grafana-labs-surpasses-400m-arr-and-7000-customers-gains-new-investors-to-accelerate-global-expansion/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Grafana Cloud runs only on AWS, Google Cloud and Azure; EU regions include AWS Frankfurt, Paris, Ireland and Stockholm, GCP Belgium and Azure Netherlands, alongside regions outside Europe. The open-source stack can also be self-hosted.",
+    "source": "https://grafana.com/docs/grafana-cloud/platform/security-and-account-management/account-management/regional-availability/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-grafana-labs",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/grafana-labs.json"
  }

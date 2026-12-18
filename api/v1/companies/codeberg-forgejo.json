@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "codeberg-forgejo",
   "name": "Codeberg / Forgejo",
@@ -40,6 +40,29 @@
    "https://forgejo.org/2022-12-15-hello-forgejo/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Codeberg.org is operated by Codeberg e.V., a registered non-profit association based in Berlin, Germany.",
+    "source": "https://docs.codeberg.org/getting-started/what-is-codeberg/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Codeberg e.V. is a member-run non-profit association; members take part in decisions and fund it through contributions and donations.",
+    "source": "https://docs.codeberg.org/getting-started/what-is-codeberg/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Most Codeberg services run on Codeberg's own hardware in a rented facility in Berlin; backups and some tasks are offloaded to netcup and Hetzner (Germany). Forgejo itself can also be self-hosted.",
+    "source": "https://docs.codeberg.org/getting-started/faq/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-codeberg-forgejo",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/codeberg-forgejo.json"
  }

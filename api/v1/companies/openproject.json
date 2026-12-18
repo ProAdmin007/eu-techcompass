@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "openproject",
   "name": "OpenProject",
@@ -39,6 +39,29 @@
    "https://www.openproject.org/blog/openproject-msg-partnership/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "OpenProject GmbH, Zimmerstraße 78, 10117 Berlin, Germany (Amtsgericht Charlottenburg HRB 117935 B).",
+    "source": "https://www.openproject.org/legal/imprint/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Berlin GmbH led by CEO Niels Lindenthal; shareholders are not published and no parent company is known.",
+    "source": "https://www.openproject.org/legal/imprint/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "The EU shard OpenProject.eu runs on Scaleway (France) with only EU sub-processors; the global shard OpenProject.com runs on AWS. Self-hosted on-premises editions are also available.",
+    "source": "https://www.openproject.org/legal/data-processing-agreement-overview/cloud/sub-processors/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-openproject",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/openproject.json"
  }

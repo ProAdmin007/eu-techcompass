@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "stackit",
   "name": "STACKIT",
@@ -39,6 +39,29 @@
    "https://schwarz-digits.de/en/presse/archive/2026/digital-sovereignty-bsi-and-schwarz-digits-enter-into-strategic-partnership"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Am Campus 1, 74177 Bad Friedrichshall, Germany (Schwarz Digits Cloud GmbH & Co. KG, Amtsgericht Stuttgart HRA 741347). Its general partner is STACKIT Beteiligungs-GmbH, Neckarsulm.",
+    "source": "https://stackit.com/en/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Part of Schwarz Digits, the IT division of the German Schwarz Group (Lidl, Kaufland). The company says it has no external investors and no non-European parent.",
+    "source": "https://stackit.com/en/facts",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Runs its infrastructure only in its own European data centres: seven in Germany and Austria, for example Neckarsulm, Ellhofen and Ostermiething.",
+    "source": "https://stackit.com/en/facts",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-stackit",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/stackit.json"
  }

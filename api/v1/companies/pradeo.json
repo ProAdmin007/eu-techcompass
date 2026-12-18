@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "pradeo",
   "name": "Pradeo",
@@ -42,6 +42,29 @@
    "https://www.cfnews.net/L-actualite/Capital-innovation-developpement/Operations/Amorcage/Pradeo-securise-son-amorcage-142746"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: 37 boulevard Berthelot, 34000 Montpellier, France (Pradeo Security Systems SAS, RCS Montpellier 525 074 092).",
+    "source": "https://www.pradeo.com/fr/mentions-legales/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Led by co-founder and president Clément Saad; privately held with early regional investors; shareholder list not published, no non-European owner identified.",
+    "source": "https://www.pradeo.com/fr/mentions-legales/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Pradeo states customer data is hosted in Europe with a European provider not subject to extraterritorial laws; the provider is not named (the website is hosted by OVH).",
+    "source": "https://www.pradeo.com/fr/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-pradeo",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/pradeo.json"
  }

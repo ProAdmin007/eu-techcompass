@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "la-suite-numerique",
   "name": "La Suite numérique (DINUM)",
@@ -44,6 +44,29 @@
    "https://www.frenchtechjournal.com/la-suite-life-inside-the-states-plan-to-swap-big-tech-for-open-source/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Published by the Direction interministérielle du numérique (DINUM), 20 avenue de Ségur, 75007 Paris, part of the French Prime Minister's general secretariat (SIREN 120 001 011).",
+    "source": "https://lasuite.numerique.gouv.fr/mentions-legales",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "A French government service: DINUM is an interministerial directorate of the French state, headed by the Interministerial Digital Director.",
+    "source": "https://lasuite.numerique.gouv.fr/mentions-legales",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Visio is hosted in France on infrastructure operated by Outscale (Dassault Systèmes), which holds ANSSI SecNumCloud qualification; hosting of the other La Suite services is not stated per service, but Outscale says its SecNumCloud platform supports DINUM's solutions.",
+    "source": "https://www.heise.de/en/news/France-replaces-MS-Teams-and-Zoom-with-its-own-video-conferencing-software-11155347.html",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-la-suite-numerique",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/la-suite-numerique.json"
  }

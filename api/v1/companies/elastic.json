@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "elastic",
   "name": "Elastic",
@@ -48,6 +48,29 @@
    "https://s206.q4cdn.com/471820867/files/doc_events/2026/Oct/15/Elastic-N-V-Annual-Report-2026.pdf"
   ],
   "lastVerified": "2026-12-18",
+  "checks": {
+   "seat": {
+    "result": "Partly",
+    "basis": "Elastic N.V. is registered with the Dutch Chamber of Commerce (54655870) with its registered office at Keizersgracht 281, Amsterdam, but its FY2026 Form 10-K states it is a distributed company with no principal executive office.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000018/0001707753-26-000018-index.html",
+    "sourceType": "filing",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Partly",
+    "basis": "Listed on the New York Stock Exchange (ESTC) with no controlling shareholder disclosed; shares are held mainly via brokers and institutions, and the 10-K says executive officers and directors together hold a significant stake.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000018/0001707753-26-000018-index.html",
+    "sourceType": "filing",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Elastic Cloud runs on AWS, Google Cloud and Microsoft Azure; customers choose regions, including in Europe. A self-managed option is available for running on the customer's own infrastructure.",
+    "source": "https://www.elastic.co/docs/reference/cloud/cloud-hosted/ec-regions-templates-instances",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-elastic",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/elastic.json"
  }

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "aiven",
   "name": "Aiven",
@@ -45,6 +45,29 @@
    "https://aiven.io/press/Aiven-raises-210M-to-invest-in-sustainable-open-source-cloud"
   ],
   "lastVerified": "2026-12-18",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Finnish trade register: Aiven Oy (Aiven Ltd), business ID 2795743-5, limited company, address Antinkatu 1, 00100 Helsinki. Customers are invoiced by a local Aiven entity per country (e.g. Aiven Oy, Aiven Deutschland GmbH, Aiven Inc in the US).",
+    "source": "https://avoindata.prh.fi/opendata-ytj-api/v3/companies?businessId=2795743-5",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Partly",
+    "basis": "Founder-led Finnish company, but its 2020 Series B was led by Silicon Valley-based IVP, and other US investors also hold stakes; shareholdings are not disclosed.",
+    "source": "https://aiven.io/press/aiven-raises-dollar40m-series-b-to-accelerate-open-source-cloud-platform",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Aiven services run on clouds the customer chooses: Amazon Web Services, Google Cloud, Microsoft Azure and DigitalOcean, plus the European providers UpCloud and OVHcloud, with regions in Europe and elsewhere. European regions on UpCloud or OVHcloud are available; whether Aiven's own management systems also run in Europe is not stated.",
+    "source": "https://aiven.io/docs/platform/reference/list_of_clouds",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-aiven",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/aiven.json"
  }

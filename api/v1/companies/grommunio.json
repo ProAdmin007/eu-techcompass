@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "grommunio",
   "name": "grommunio",
@@ -40,6 +40,29 @@
    "https://opensource.com/article/21/9/open-source-groupware-grommunio"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Donau-City-Str. 7, DC Tower, 1220 Vienna, Austria (grommunio GmbH, Handelsgericht Wien FN 538037g).",
+    "source": "https://grommunio.com/legal-notice/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Privately held GmbH with five registered shareholders whose names are not visible in free sources; no non-European owner has been identified.",
+    "source": "https://www.northdata.com/grommunio+GmbH,+Wien/538037g",
+    "sourceType": "third-party",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "grommunio is open-source groupware deployed on premises, in a private cloud or via certified (largely European) hosting partners; grommunio itself does not store customer data.",
+    "source": "https://grommunio.com/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-grommunio",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/grommunio.json"
  }

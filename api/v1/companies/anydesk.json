@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "anydesk",
   "name": "AnyDesk",
@@ -40,6 +40,29 @@
    "https://anydesk.com/data-processing-agreement"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Türlenstraße 2, 70191 Stuttgart, Germany (AnyDesk Software GmbH, Amtsgericht Stuttgart HRB 748838); the same entity is the processor in the customer DPA.",
+    "source": "https://anydesk.com/en/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Partly",
+    "basis": "Privately held and venture-backed; the 2021 Series C was led by US growth investor General Atlantic with existing investors Insight Partners (US), EQT Ventures (Sweden) and Possible Ventures. Shareholdings are not disclosed.",
+    "source": "https://www.generalatlantic.com/media-article/anydesk-raises-over-e60m-70m-in-series-c-round-led-by-general-atlantic/",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "The cloud service uses Amazon Web Services alongside the European providers OVHcloud and Hetzner as infrastructure-hosting sub-processors; server locations are not stated. An on-premises version is also available.",
+    "source": "https://trust.anydesk.com/subprocessors",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-anydesk",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/anydesk.json"
  }

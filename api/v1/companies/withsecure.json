@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "withsecure",
   "name": "WithSecure",
@@ -48,6 +48,29 @@
    "https://www.investegate.co.uk/announcement/mfn/f-secure-oyj--0eie/diana-bidco-oy-has-gained-title-to-the-minori-/9494379"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "WithSecure Corporation, a Finnish corporation (Business ID 0705579-2), headquartered in Helsinki, Finland.",
+    "source": "https://www.withsecure.com/en/corporate-privacy/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Since 26 March 2026 wholly owned by Diana BidCo Oy (consortium of funds advised by CVC Capital Partners and founder Risto Siilasmaa) after the tender offer and squeeze-out; delisted from Nasdaq Helsinki.",
+    "source": "https://www.investegate.co.uk/announcement/mfn/f-secure-oyj--0eie/diana-bidco-oy-has-gained-title-to-the-minori-/9494379",
+    "sourceType": "filing",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "WithSecure Elements is a cloud service on AWS; the Elements privacy policy states that data is processed in AWS in Europe. WithSecure has also announced onboarding to the AWS European Sovereign Cloud.",
+    "source": "https://www.withsecure.com/en/withsecure-elements-privacy-policy/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-withsecure",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/withsecure.json"
  }

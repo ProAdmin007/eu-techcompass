@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "cdn77",
   "name": "CDN77 (DataCamp)",
@@ -45,6 +45,29 @@
    "https://therecursive.com/czech-cdn77-sells-miniority-stake-to-cvc-surpassing-unicorn-level-valuation"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Customer contracts are concluded with DataCamp Limited, registered in England and Wales (no. 07489096), 9 Coldbath Square, London; the operational headquarters is in Prague, Czech Republic.",
+    "source": "https://www.cdn77.com/legal/terms-and-conditions",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Founder and CEO Zdeněk Cendra retains a majority stake; CVC (European private equity) agreed in 2026 to acquire a minority stake via its Strategic Opportunities platform, subject to regulatory approval.",
+    "source": "https://www.cvc.com/media/news/2026/cdn77-agrees-partnership-with-cvc-for-the-next-stage-of-its-infrastructure-growth/",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Runs its own network of 235 PoPs in 135 countries (including Europe) with a private backbone and cache servers embedded in ISP data centres; PoPs outside Europe also exist.",
+    "source": "https://www.cdn77.com/network",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-cdn77",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/cdn77.json"
  }

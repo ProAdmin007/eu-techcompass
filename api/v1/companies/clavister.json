@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "clavister",
   "name": "Clavister",
@@ -49,6 +49,29 @@
    "https://www.clavister.com/products/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Sjögatan 6 J, 891 60 Örnsköldsvik, Sweden (Clavister AB, corporate ID 556917-6612, a public limited company incorporated in Sweden).",
+    "source": "https://www.clavister.com/wp-content/uploads/2026/04/Clavister-Annual-Report-2025.pdf",
+    "sourceType": "annual-report",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Listed on Nasdaq First North Growth Market and widely held: the largest shareholder, Per Anders Bendt, held 16.0% and the next, Avanza Pension, 5.8% at the end of 2025; there is no controlling shareholder.",
+    "source": "https://www.clavister.com/wp-content/uploads/2026/04/Clavister-Annual-Report-2025.pdf",
+    "sourceType": "annual-report",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Firewalls and identity products are mainly appliances or software that customers run themselves. Clavister's cloud services, such as IdAuth Cloud, run on the Swedish provider Cleura's public cloud from nodes in Sweden; the Cleura customer page is undated.",
+    "source": "https://cleura.com/customers/clavister/",
+    "sourceType": "third-party",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-clavister",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/clavister.json"
  }

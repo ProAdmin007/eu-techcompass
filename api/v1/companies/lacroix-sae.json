@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "lacroix-sae",
   "name": "LACROIX SAE (formerly SAE IT-systems)",
@@ -44,6 +44,29 @@
    "https://www.lacroix-environment.com/smart-grids/"
   ],
   "lastVerified": "2026-12-17",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "LACROIX SAE GmbH & Co. KG, Im Gewerbegebiet Pesch 14, 50767 Cologne, Germany.",
+    "source": "https://www.lacroix-environment.com/contact-us/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "LACROIX Group (Saint-Herblain, France) bought 70% in 2019 and the remaining 30% in 2022, and indirectly holds all limited partner interests in the company.",
+    "source": "https://www.luther-lawfirm.com/en/newsroom/press-releases/detail/smart-grids-luther-advises-once-again-lacroix-group-on-the-acquisition-of-shares-in-sae-it-systems",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Telecontrol RTUs, bay and station controllers and configuration software installed in the customer's substations and networks.",
+    "source": "https://www.lacroix-environment.com/smart-grids/our-offers/station-control/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-lacroix-sae",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/lacroix-sae.json"
  }

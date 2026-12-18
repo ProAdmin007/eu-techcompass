@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "murena",
   "name": "Murena (/e/OS)",
@@ -41,6 +41,29 @@
    "https://www.cfnews.net/L-actualite/Capital-innovation/Operations/1er-tour/Murena-recoit-un-appel-de-sa-communaute-492352"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Headquarters: 31 Avenue de Ségur, 75007 Paris, France (Murena Retail SAS, SIRET 883 789 398 00012).",
+    "source": "https://murena.com/legal-notice/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Legal representative and publisher is founder Gaël Duval; privately held, reportedly with a 2024 community funding round; no non-European owner identified (shareholdings not published).",
+    "source": "https://murena.com/legal-notice/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Murena states all its servers are hosted in the EU, with email and cloud servers in Finland; the provider is not named on that page (the website itself is hosted by Hetzner).",
+    "source": "https://murena.com/workspace/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-murena",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/murena.json"
  }

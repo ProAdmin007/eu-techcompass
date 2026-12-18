@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "deepl",
   "name": "DeepL",
@@ -42,6 +42,29 @@
    "https://www.deepl.com/en/pro-data-security"
   ],
   "lastVerified": "2026-12-11",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Operated by DeepL SE, Maarweg 165, 50825 Cologne, Germany (Amtsgericht Köln, HRB 104617).",
+    "source": "https://www.deepl.com/en/publisher",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Founder-led (CEO Jaroslaw Kutylowski) and privately held; the 2024 USD 300 million round was led by Index Ventures with ICONIQ Growth, IVP, Teachers' Venture Growth, Atomico and WiL. Stake sizes are not disclosed.",
+    "source": "https://www.deepl.com/en/press-release/deepl-announces-300-million-investment-at-2-billion-valuation-fueled-by-global-demand-for-ai-language-solutions",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "DeepL is moving to a hybrid model: its own data centres in Iceland and Sweden serve research, training and free users, while business and enterprise customer content is processed on AWS, globally across AWS regions by default unless the Data Residency add-on is bought.",
+    "source": "https://trust.deepl.com",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-deepl",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/deepl.json"
  }

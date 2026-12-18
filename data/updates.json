@@ -2,6 +2,27 @@
   "_comment": "The 'What's new' page (updates.html). Newest entries are shown first. Each entry: date (YYYY-MM-DD), title and text per language code; English is used where a language is missing. Text may contain links relative to the site root, e.g. <a href=\"alternatives.html\">.",
   "updates": [
     {
+      "date": "2026-12-19",
+      "title": {
+        "en": "Three checks for every company: legal seat, control and hosting",
+        "de": "Drei Prüfungen für jedes Unternehmen: Rechtssitz, Kontrolle und Hosting",
+        "fr": "Trois vérifications pour chaque entreprise : siège légal, contrôle et hébergement",
+        "es": "Tres comprobaciones para cada empresa: sede legal, control y alojamiento",
+        "it": "Tre verifiche per ogni azienda: sede legale, controllo e hosting",
+        "pl": "Trzy kontrole każdej firmy: siedziba prawna, kontrola i hosting",
+        "nl": "Drie controles voor elk bedrijf: juridische zetel, zeggenschap en hosting"
+      },
+      "text": {
+        "en": "Every company in the <a href=\"alternatives.html\">database</a> now shows three separate checks behind its classification: where it is legally registered, who ultimately controls it, and whether its service can run entirely in Europe on European-controlled infrastructure. Each check has a short explanation, the strongest available source with its type (company register, annual report, stock exchange filing or the company's own statement) and the date of the check. <a href=\"alternatives.html#checks\">How we check</a> explains what each result means.",
+        "de": "Jedes Unternehmen in der <a href=\"alternatives.html\">Datenbank</a> zeigt jetzt hinter seiner Klassifizierung drei getrennte Prüfungen: wo es rechtlich eingetragen ist, wer es letztlich kontrolliert und ob sein Dienst vollständig in Europa auf europäisch kontrollierter Infrastruktur laufen kann. Jede Prüfung hat eine kurze Erklärung, die stärkste verfügbare Quelle mit ihrem Typ (Handelsregister, Geschäftsbericht, Börsenmitteilung oder eigene Angabe des Unternehmens) und das Datum der Prüfung. <a href=\"alternatives.html#checks\">So prüfen wir</a> erklärt, was die einzelnen Ergebnisse bedeuten.",
+        "fr": "Chaque entreprise de la <a href=\"alternatives.html\">base de données</a> affiche désormais trois vérifications distinctes derrière sa classification : où elle est légalement immatriculée, qui la contrôle en dernier ressort, et si son service peut fonctionner entièrement en Europe sur une infrastructure sous contrôle européen. Chaque vérification comporte une courte explication, la meilleure source disponible avec son type (registre des sociétés, rapport annuel, dépôt auprès de la bourse ou déclaration de l’entreprise elle-même) et la date de la vérification. <a href=\"alternatives.html#checks\">Comment nous vérifions</a> explique la signification de chaque résultat.",
+        "es": "Cada empresa de la <a href=\"alternatives.html\">base de datos</a> muestra ahora tres comprobaciones independientes detrás de su clasificación: dónde está registrada legalmente, quién la controla en última instancia y si su servicio puede ejecutarse íntegramente en Europa, en una infraestructura bajo control europeo. Cada comprobación incluye una breve explicación, la fuente más sólida disponible con su tipo (registro mercantil, informe anual, comunicación a la bolsa o declaración de la propia empresa) y la fecha de la comprobación. <a href=\"alternatives.html#checks\">Cómo comprobamos</a> explica qué significa cada resultado.",
+        "it": "Ogni azienda del <a href=\"alternatives.html\">database</a> mostra ora tre verifiche distinte alla base della sua classificazione: dove è registrata legalmente, chi la controlla in ultima istanza e se il suo servizio può funzionare interamente in Europa su un’infrastruttura sotto controllo europeo. Ogni verifica ha una breve spiegazione, la fonte più solida disponibile con il suo tipo (registro delle imprese, relazione annuale, comunicazione alla borsa o dichiarazione dell’azienda stessa) e la data della verifica. <a href=\"alternatives.html#checks\">Come verifichiamo</a> spiega che cosa significa ogni risultato.",
+        "pl": "Każda firma w <a href=\"alternatives.html\">bazie danych</a> ma teraz za swoją klasyfikacją trzy osobne kontrole: gdzie jest zarejestrowana prawnie, kto ostatecznie ją kontroluje i czy jej usługa może działać w całości w Europie, na infrastrukturze pod europejską kontrolą. Każda kontrola ma krótkie wyjaśnienie, najlepsze dostępne źródło wraz z jego rodzajem (rejestr spółek, sprawozdanie roczne, zawiadomienie giełdowe lub własne oświadczenie firmy) oraz datę sprawdzenia. <a href=\"alternatives.html#checks\">Jak sprawdzamy</a> wyjaśnia, co oznacza każdy wynik.",
+        "nl": "Elk bedrijf in de <a href=\"alternatives.html\">database</a> toont nu drie afzonderlijke controles achter zijn classificatie: waar het juridisch is geregistreerd, wie er uiteindelijk zeggenschap over heeft en of de dienst volledig in Europa kan draaien op Europees gecontroleerde infrastructuur. Elke controle heeft een korte toelichting, de sterkste beschikbare bron met haar type (bedrijfsregister, jaarverslag, beursmelding of eigen verklaring van het bedrijf) en de datum van de controle. <a href=\"alternatives.html#checks\">Hoe wij controleren</a> legt uit wat elk resultaat betekent."
+      }
+    },
+    {
       "date": "2026-12-18",
       "title": {
         "en": "New category and guide: OT, RTU and SCADA",

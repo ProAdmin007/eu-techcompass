@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "nextcloud",
   "name": "Nextcloud",
@@ -47,6 +47,29 @@
    "https://webhosting.today/2026/10/14/nextcloud-takes-its-first-outside-investor-armira-growth-joins-as-a-minority-shareholder/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Legal notice: Nextcloud GmbH, Hauptmannsreute 44a, 70192 Stuttgart, Germany; commercial register HRB 227086 (registration court stated as AG München); managing director Frank Karlitschek.",
+    "source": "https://nextcloud.com/impressum/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Founder Frank Karlitschek leads the company; Munich-based Armira Growth joined in October 2026 as a long-term minority shareholder (financial terms not disclosed).",
+    "source": "https://nextcloud.com/blog/press_releases/nextcloud-and-armira-growth-team-up-to-build-digital-sovereignty-champion/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Nextcloud Hub is open-source software the customer runs on its own servers or with a hosting partner; the free hosted accounts offered via nextcloud.com are provided by partner providers, not by Nextcloud GmbH.",
+    "source": "https://nextcloud.com/sign-up/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nextcloud",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nextcloud.json"
  }

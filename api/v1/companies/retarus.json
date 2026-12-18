@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "retarus",
   "name": "Retarus",
@@ -43,6 +43,29 @@
    "https://en.wikipedia.org/wiki/Retarus"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "retarus GmbH, Aschauer Straße 30, 81549 Munich, Germany (HRB München 101134). Managing director: Martin Hager.",
+    "source": "https://www.retarus.com/de/impressum/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Retarus describes itself as a family-owned company; founder Martin Hager is CEO.",
+    "source": "https://www.retarus.com/wp-content/uploads/2026/03/2026_retarus_ESG-Report_260304.pdf",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Retarus runs its services from its own globally distributed data centres with regional processing. In July 2025 its Munich data centre moved to noris network's MUC5 colocation facility. There are also sites outside Europe, such as the US and Singapore.",
+    "source": "https://www.retarus.com/wp-content/uploads/2026/03/2026_retarus_ESG-Report_260304.pdf",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-retarus",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/retarus.json"
  }

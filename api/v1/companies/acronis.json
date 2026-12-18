@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "acronis",
   "name": "Acronis",
@@ -47,6 +47,29 @@
    "https://www.greaterzuricharea.com/en/news/eqt-acquire-majority-stake-acronis"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Acronis International GmbH, Rheinweg 9, 8200 Schaffhausen, Switzerland, is named as the company behind the website and its legal terms.",
+    "source": "https://www.acronis.com/en/legal/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Swedish private equity firm EQT (EQT X fund) agreed in 2024 to buy a majority stake; founders, management and existing investors kept minority stakes.",
+    "source": "https://www.acronis.com/en-gb/pr/2024/eqt-to-acquire-a-majority-stake-in-acronis/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Acronis Cyber Cloud runs in Acronis-operated data centres, including Frankfurt, Strasbourg, London, Sofia and Lisbon. Some regions run on Microsoft Azure or Google Cloud, and there are regions outside Europe. On-premises backup software is also available.",
+    "source": "https://www.acronis.com/en/data-centers/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-acronis",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/acronis.json"
  }

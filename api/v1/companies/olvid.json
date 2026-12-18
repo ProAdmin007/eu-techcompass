@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "olvid",
   "name": "Olvid",
@@ -41,6 +41,29 @@
    "https://apps.apple.com/FR/app/id1414865219"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: 26 rue Vignon, 75009 Paris, France (Olvid SAS, SIREN 850 667 171).",
+    "source": "https://recherche-entreprises.api.gouv.fr/search?q=850667171",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Privately held French SAS whose president is co-founder Thomas Baignères; no parent company appears. Shareholders are not published.",
+    "source": "https://recherche-entreprises.api.gouv.fr/search?q=850667171",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Messages are end-to-end encrypted, but Olvid's privacy policy says it uses AWS servers. It does not state the region.",
+    "source": "https://www.olvid.io/privacy/en/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-olvid",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/olvid.json"
  }

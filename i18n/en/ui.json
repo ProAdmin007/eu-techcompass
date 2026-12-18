@@ -76,6 +76,31 @@
     "showingAll": "Showing all {total} entries",
     "englishNote": ""
   },
+  "checks": {
+    "title": "Three checks",
+    "how": "How we check",
+    "seat": "Legal seat",
+    "control": "Control",
+    "hosting": "Hosting",
+    "results": {
+      "Yes": "Europe",
+      "Partly": "Partly",
+      "No": "Outside Europe",
+      "Unknown": "Unknown",
+      "Customer": "Your choice"
+    },
+    "notChecked": "not done yet for this entry",
+    "checkedOn": "checked {date}",
+    "sourceTypes": {
+      "register": "company register",
+      "annual-report": "annual report",
+      "filing": "stock exchange filing",
+      "regulator": "regulator",
+      "company": "company's own statement",
+      "press": "press report",
+      "third-party": "third-party database"
+    }
+  },
   "filters": {
     "formLabel": "Filter European technology alternatives",
     "search": "Search",

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "thales-cybersecurity",
   "name": "Thales (Cyber & Digital)",
@@ -52,6 +52,29 @@
    "https://www.thalesgroup.com/en/news-centre/press-releases/thales-launches-imperva-aws-help-organizations-protect-applications-and"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Thales SA, 4 rue de la Verrerie, 92190 Meudon, France (RCS 552 059 024).",
+    "source": "https://api.gleif.org/api/v1/lei-records/529900FNDVTQJOVVPZ19",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Thales is listed on Euronext Paris. At 30 June 2026 the French State held 26.60% and Dassault Aviation 26.59% (bound by a shareholders' agreement); the free float is about 47%.",
+    "source": "https://www.thalesgroup.com/en/investor-relations/share-and-shareholding",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Unknown",
+    "basis": "Most of the portfolio (Luna HSMs, CipherTrust) is deployed by customers. For its hosted services (Data Protection on Demand / Luna Cloud HSM), Thales says they run in 'trusted, audited data centers' positioned globally, including an EU region, but does not name the operator. Imperva's cloud WAF runs on Imperva's own global network and is also offered on AWS and Google Cloud.",
+    "source": "https://thalesdocs.com/dpod/resources/white_papers/platform_white_paper/index.html",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-thales-cybersecurity",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/thales-cybersecurity.json"
  }

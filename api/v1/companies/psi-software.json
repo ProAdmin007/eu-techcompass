@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "psi-software",
   "name": "PSI Software",
@@ -40,6 +40,29 @@
    "https://www.kirkland.com/news/press-release/2026/11/kirkland-advises-warburg-pincus-on-psi-software-delisting-offer-and-briarwood-reinvestment"
   ],
   "lastVerified": "2026-12-17",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "PSI Software SE, Dircksenstraße 42-44, 10178 Berlin, Germany (Amtsgericht Charlottenburg, register no. 255242).",
+    "source": "https://www.psi.de/en/imprint/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Partly",
+    "basis": "Funds managed by US private equity firm Warburg Pincus (via Zest Bidco) hold 83.03% according to WpHG voting rights notifications (16 Nov 2026); an adviser release reports 95.49% after the delisting offer. Management remains in Germany.",
+    "source": "https://www.psi.de/en/company/investor-relations/share",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Grid control systems (PSIcontrol, PSIprins) are mainly run in the operator's own control centres; PSI also offers cloud options, e.g. PSIprins cloud capability on Google Cloud Platform.",
+    "source": "https://www.psi.de/en/company/newsroom/press-releases/psi-launches-release-9-of-the-psiprins-network-control-system",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-psi-software",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/psi-software.json"
  }

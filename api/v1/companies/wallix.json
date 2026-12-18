@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "wallix",
   "name": "WALLIX",
@@ -48,6 +48,29 @@
    "https://www.abcbourse.com/marches/descriptif-du-programme-de-rachat-d-actions_697853"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "WALLIX GROUP SA, 250 bis rue du Faubourg Saint-Honoré, 75008 Paris, France (RCS Paris 428 753 149). The operating company WALLIX SARL (RCS Paris 450 401 153) is at the same address.",
+    "source": "https://api.gleif.org/api/v1/lei-records/969500Y014KR9K8QM551",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "WALLIX is listed on Euronext Growth Paris and led by its founder and CEO Jean-Noël de Galzain. French historic shareholder NextStage AM increased its stake in August 2026 by converting bonds into 312,499 new shares. No non-European controlling shareholder is disclosed.",
+    "source": "https://www.abcbourse.com/marches/nextstage-am-renforce-son-engagement-au-capital-pour-soutenir-la-strategie-de-co_701203",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Unknown",
+    "basis": "WALLIX PAM and IAM products are mostly run by customers on premises or in their own cloud. Its SaaS platform WALLIX One is hosted by WALLIX, but WALLIX does not disclose the infrastructure provider or the European locations; a UAE-hosted instance launched in 2025.",
+    "source": "https://www.wallix.com/products/wallix-one/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-wallix",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/wallix.json"
  }

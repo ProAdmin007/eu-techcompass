@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "westermo",
   "name": "Westermo",
@@ -42,6 +42,29 @@
    "https://www.inderes.se/en/companies/Ependion/ownership"
   ],
   "lastVerified": "2026-12-11",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Westermo Network Technologies AB, Metallverksgatan 6, 721 30 Vasteras, Sweden (VAT SE556361260401).",
+    "source": "https://www.westermo.com/legal-notice",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Wholly owned by Ependion AB (Malmo, listed on Nasdaq Stockholm); largest shareholders Stena Adactum AB (29.3%) and Svolder (17.6%), both Swedish.",
+    "source": "https://www.inderes.se/en/companies/Ependion/ownership",
+    "sourceType": "third-party",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Industrial switches, routers and WeOS run on the customer's network. Hosting of the WeConnect remote-access service is not stated.",
+    "source": "https://www.westermo.com/about-us/company-in-brief",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-westermo",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/westermo.json"
  }

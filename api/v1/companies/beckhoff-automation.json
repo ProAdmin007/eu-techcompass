@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "beckhoff-automation",
   "name": "Beckhoff Automation",
@@ -42,6 +42,29 @@
    "https://www.beckhoff.com/en-gb/products/product-news/iec-60870-configurator/"
   ],
   "lastVerified": "2026-12-17",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Hülshorstweg 20, 33415 Verl, Germany (Beckhoff Automation GmbH & Co. KG, Amtsgericht Gütersloh HRA 7075; general partner BA Komplementär GmbH, HRB 8353).",
+    "source": "https://www.beckhoff.com/en-en/legal-notice/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Managed by its owner Hans Beckhoff; member of the Beckhoff Family Group, in which the family branches hold minority stakes in each other's companies.",
+    "source": "https://www.beckhoff.com/en-gb/company/beckhoff-group/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "TwinCAT software, Embedded PCs and EtherCAT I/O run on the customer's own hardware; the optional TwinCAT Cloud Engineering service does not state its hosting infrastructure.",
+    "source": "https://www.beckhoff.com/en-gb/products/automation/cloud-engineering/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-beckhoff-automation",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/beckhoff-automation.json"
  }

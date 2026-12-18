@@ -76,6 +76,31 @@
     "showingAll": "Alle vermeldingen worden getoond (totaal: {total})",
     "englishNote": "De bedrijfsgegevens worden alleen in het Engels bijgehouden, zodat ze overal even actueel zijn. Uw browser kan ze zo nodig vertalen."
   },
+  "checks": {
+    "title": "Drie controles",
+    "how": "Hoe wij controleren",
+    "seat": "Juridische zetel",
+    "control": "Zeggenschap",
+    "hosting": "Hosting",
+    "results": {
+      "Yes": "Europa",
+      "Partly": "Deels",
+      "No": "Buiten Europa",
+      "Unknown": "Onbekend",
+      "Customer": "Eigen keuze"
+    },
+    "notChecked": "nog niet gedaan voor deze vermelding",
+    "checkedOn": "gecontroleerd {date}",
+    "sourceTypes": {
+      "register": "bedrijfsregister",
+      "annual-report": "jaarverslag",
+      "filing": "beursmelding",
+      "regulator": "toezichthouder",
+      "company": "eigen verklaring van het bedrijf",
+      "press": "persbericht",
+      "third-party": "database van derden"
+    }
+  },
   "filters": {
     "formLabel": "Europese technologiealternatieven filteren",
     "search": "Zoeken",

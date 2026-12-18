@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "icinga",
   "name": "Icinga",
@@ -40,6 +40,29 @@
    "https://netways.de/en/company/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Icinga GmbH, Deutschherrnstr. 15-19, 90429 Nuremberg, Germany (Amtsgericht Nuremberg HRB 35189).",
+    "source": "https://icinga.com/company/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "The project is run by Icinga GmbH (Nuremberg), founded in 2018 to fund development; managing directors Julian Hein and Bernd Erk. Shareholders are not published.",
+    "source": "https://icinga.com/company/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Icinga is open-source monitoring software that customers install on their own servers or cloud; no hosted service by Icinga GmbH found.",
+    "source": "https://icinga.com/company/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-icinga",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/icinga.json"
  }

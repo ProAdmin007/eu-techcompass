@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "ionos",
   "name": "IONOS",
@@ -11,7 +11,7 @@
   "countryCode": "DE",
   "headquarters": "Montabaur, Germany",
   "parentCompany": "United Internet AG (Germany)",
-  "ownership": "IONOS Group SE is listed in Frankfurt; United Internet AG held 63.8% at 31 December 2025. US investor Warburg Pincus has reduced its minority stake since the 2023 IPO.",
+  "ownership": "IONOS Group SE is listed in Frankfurt; United Internet AG held 63.8% at 31 December 2025. US investor Warburg Pincus, a shareholder since before the 2023 IPO, sold its remaining shares on 27 March 2025.",
   "classification": "european-subsidiary",
   "classificationNote": "Listed operating company majority-owned by the German United Internet group.",
   "categories": [
@@ -43,6 +43,29 @@
    "https://www.ionos-group.com/investor-relations/share/details-on-the-share.html"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Elgendorfer Str. 57, 56410 Montabaur, Germany (IONOS SE, Amtsgericht Montabaur HRB 24498).",
+    "source": "https://www.ionos.de/impressum",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "United Internet AG (Germany) held 63.8% of IONOS Group SE at 31 December 2025; Helikon held 5.0% and 29.8% was free float. Warburg Pincus's vehicle sold its remaining shares on 27 March 2025.",
+    "source": "https://www.ionos-group.com/fileadmin/Publications/Berichte/FY_2025/IONOS_Group_SE_Financial_Statements_2025.pdf",
+    "sourceType": "annual-report",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "IONOS Cloud runs in Germany, France, the UK and Spain, partly in its own or Arsys sites and partly in colocation facilities run by others (Equinix, Digital Realty, VIRTUS). It also has US locations in Las Vegas, Newark and Lenexa.",
+    "source": "https://cloud.ionos.com/data-centers",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-ionos",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/ionos.json"
  }

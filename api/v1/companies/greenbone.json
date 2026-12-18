@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "greenbone",
   "name": "Greenbone (OpenVAS)",
@@ -44,6 +44,29 @@
    "https://www.greenbone.net/en/imprint/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Greenbone AG, Neumarkt 12, 49074 Osnabrück, Germany (Amtsgericht Osnabrück HRB 218768).",
+    "source": "https://www.greenbone.net/en/imprint/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "German stock corporation founded in Germany in 2008 (AG since 2023), led by a German board (CEO Lukas Grunwald); shareholders are not publicly disclosed and no foreign parent is known.",
+    "source": "https://www.greenbone.net/en/imprint/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "OPENVAS products are sold as hardware or virtual appliances that customers run themselves; the products page lists no Greenbone-hosted cloud service.",
+    "source": "https://www.greenbone.net/en/products/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-greenbone",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/greenbone.json"
  }

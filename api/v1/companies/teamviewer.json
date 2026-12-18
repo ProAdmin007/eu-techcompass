@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "teamviewer",
   "name": "TeamViewer",
@@ -46,6 +46,29 @@
    "https://theprint.in/tech/teamviewer-acquires-london-based-1e-in-720-million-deal/2396052"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Customer contracts are with TeamViewer Germany GmbH, Bahnhofsplatz 2, 73033 Göppingen (HRB 534075, Ulm); the listed parent is TeamViewer SE (HRB 745906).",
+    "source": "https://www.teamviewer.com/en/legal/imprint/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Listed on the Frankfurt Stock Exchange with a 100% free float (as of 10 February 2026); BlackRock is shown as a holder above 3%. Permira fully exited in 2025.",
+    "source": "https://ir.teamviewer.com/stock/shareholder-structure",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Hosting subprocessors for the core products are Anexia (Austria), Schwarz Digits (Germany) and also AWS, Microsoft and Google (Irish/Luxembourg entities); DEX services use Microsoft and US providers. Parts of the service therefore run on non-European cloud providers.",
+    "source": "https://media.teamviewer.com/is/content/teamviewergmbh/teamviewer/central-image-hub/pdf/en/teamviewer-dpa-annex-3-subprocessor-list-en.pdf",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-teamviewer",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/teamviewer.json"
  }

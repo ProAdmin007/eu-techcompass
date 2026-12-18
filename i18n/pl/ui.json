@@ -76,6 +76,31 @@
     "showingAll": "Wyświetlane są wszystkie wpisy (łącznie: {total})",
     "englishNote": "Informacje o firmach są aktualizowane wyłącznie w języku angielskim, aby wszędzie były równie aktualne. W razie potrzeby przeglądarka może je przetłumaczyć."
   },
+  "checks": {
+    "title": "Trzy kontrole",
+    "how": "Jak sprawdzamy",
+    "seat": "Siedziba prawna",
+    "control": "Kontrola",
+    "hosting": "Hosting",
+    "results": {
+      "Yes": "Europa",
+      "Partly": "Częściowo",
+      "No": "Poza Europą",
+      "Unknown": "Nieznane",
+      "Customer": "Do wyboru klienta"
+    },
+    "notChecked": "jeszcze nie sprawdzono tego wpisu",
+    "checkedOn": "sprawdzono {date}",
+    "sourceTypes": {
+      "register": "rejestr spółek",
+      "annual-report": "sprawozdanie roczne",
+      "filing": "zawiadomienie giełdowe",
+      "regulator": "organ nadzorczy",
+      "company": "własne oświadczenie firmy",
+      "press": "doniesienie prasowe",
+      "third-party": "zewnętrzna baza danych"
+    }
+  },
   "filters": {
     "formLabel": "Filtruj europejskie alternatywy technologiczne",
     "search": "Szukaj",

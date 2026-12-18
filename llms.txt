@@ -4,14 +4,14 @@
 
 Key facts:
 - Website: https://eu-techcompass.eu/ (English is the default; also available in Deutsch, Français, Español, Italiano, Polski, Nederlands).
-- Company database: 156 European technology companies, last updated 2026-12-18. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
+- Company database: 156 European technology companies, last updated 2026-12-19. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
 - Categories: Cybersecurity (63), Cloud (57), Open Source (49), Infrastructure (40), Collaboration (28), Network Security (26), Encryption (26), OT, RTU & SCADA (22), Endpoint Security (19), Monitoring (19), OT Security (18), Identity (16), Email (14), Networking Hardware (14), Hosting (11), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
 - Classification by ownership:
   - EU/EEA headquartered: 94
   - Part of a European group: 25
-  - Mixed / international ownership: 18
+  - Mixed / international ownership: 19
   - European headquartered (non-EU): 10
-  - European open-source project: 9
+  - European open-source project: 8
 - Every factual claim cites a source; 294 sources are listed with publication and access dates.
 - Inclusion is not an endorsement. Always verify current ownership with the supplier.
 - Editorial independence: funded by advertising and donations; no paid listings; vendors cannot sponsor the site; advertising has no influence on content, inclusion or order.

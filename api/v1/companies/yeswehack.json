@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "yeswehack",
   "name": "YesWeHack",
@@ -43,6 +43,29 @@
    "https://en.wikipedia.org/wiki/YesWeHack"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Yes We Hack S.A.S., head office 14 rue Charles V, 75004 Paris, France; RCS Paris 814 037 214.",
+    "source": "https://www.yeswehack.com/page/legal-notices",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Privately held and venture-backed by European investors (EUR 26M Series C in 2024 including Seventure and Wendel Growth); no non-European controlling shareholder found.",
+    "source": "https://webdisclosure.com/article/wendel-investissement-epa-mf-wendel-growth-invests-in-cybersecurity-firm-yeswehack-8OPnQtRk1xQ",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Since July 2024 the YesWeHack platform runs on an OVHcloud SecNumCloud-qualified private cloud; customer data is stored only within the EU.",
+    "source": "https://www.yeswehack.com/news/critical-infrastructure-yeswehack-cloud-secnumcloud",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-yeswehack",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/yeswehack.json"
  }

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "cleura",
   "name": "Cleura",
@@ -43,6 +43,29 @@
    "https://news.cision.com/iver/r/iver-appoints-par-fors-as-new-ceo,c4350764"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Cleura AB, Blekingegatan 1, SE-371 57 Karlskrona, Sweden (HQ); company reg. no. 556630-7806.",
+    "source": "https://cleura.com/resources/company/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Cleura is an Iver company; in 2021 EQT agreed to sell Iver Holding AB to UK-based Intermediate Capital Group plc (ICG).",
+    "source": "https://eqtgroup.com/news/eqt-private-equity-to-sell-iver-one-of-the-leading-nordic-managed-it-services-providers-2021-07-02",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Cloud regions in Stockholm and Karlskrona (Sweden) and Frankfurt (Germany); infrastructure operated by group company Iver Sverige AB in colocation data centres (Digital Realty provides remote hands), with no third-country transfers stated.",
+    "source": "https://cleura.com/resources/getting-started-with-cleura-cloud/regions-services-sub-processors/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-cleura",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/cleura.json"
  }

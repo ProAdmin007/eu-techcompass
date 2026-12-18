@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "vates",
   "name": "Vates (XCP-ng / Xen Orchestra)",
@@ -42,6 +42,29 @@
    "https://vates.tech/de/ueber-vates"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "VATES, a société par actions simplifiée registered in France; founded in 2012 in Grenoble.",
+    "source": "https://vates.tech/de/legal/legal-notice/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Co-founders remain majority shareholders after a EUR 30M first outside round from IRIS (Growth fund) and Bpifrance (Large Venture fund).",
+    "source": "https://www.startupresearcher.com/news/vates-raises-30-million-in-first-funding-round",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "XCP-ng hypervisor and Xen Orchestra (Vates VMS) are installed and run by customers on their own servers.",
+    "source": "https://vates.tech/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-vates",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/vates.json"
  }

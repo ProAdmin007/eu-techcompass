@@ -30,8 +30,8 @@ In this order, biggest gain first:
 
 | Status | Item |
 |---|---|
-| next | **Three separate checks per company:** legal seat, control (ownership) and hosting, each Yes / Partly / Unknown with a dated source. Makes the classification explainable step by step. |
-| next | **Source type per fact:** company register, annual report, regulator, or the vendor's own claim. |
+| done | **Three separate checks per company:** legal seat, control (ownership) and hosting, each Yes / Partly / Unknown with a dated source. Makes the classification explainable step by step. |
+| done | **Source type per fact:** company register, annual report, regulator, or the vendor's own claim. |
 | next | **Procurement fields per company:** certifications (ISO 27001, BSI C5, SecNumCloud, ENS), data processing agreement and standard contractual clauses available, public sub-processor list, data export and exit terms. |
 | done | **Automatic weekly maintenance on the server:** check source links and company websites for dead links and ownership changes, and send an alert to the maintainer (systemd timer on the web server, every Monday). Includes time-bound checks, such as certification renewals mentioned in articles. |
 | done | **Database log** of additions, removals, ownership changes and corrections on its own page (`changes.html`), also as JSON. |

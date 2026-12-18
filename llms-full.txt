@@ -4,14 +4,14 @@
 
 Key facts:
 - Website: https://eu-techcompass.eu/ (English is the default; also available in Deutsch, Français, Español, Italiano, Polski, Nederlands).
-- Company database: 156 European technology companies, last updated 2026-12-18. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
+- Company database: 156 European technology companies, last updated 2026-12-19. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
 - Categories: Cybersecurity (63), Cloud (57), Open Source (49), Infrastructure (40), Collaboration (28), Network Security (26), Encryption (26), OT, RTU & SCADA (22), Endpoint Security (19), Monitoring (19), OT Security (18), Identity (16), Email (14), Networking Hardware (14), Hosting (11), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
 - Classification by ownership:
   - EU/EEA headquartered: 94
   - Part of a European group: 25
-  - Mixed / international ownership: 18
+  - Mixed / international ownership: 19
   - European headquartered (non-EU): 10
-  - European open-source project: 9
+  - European open-source project: 8
 - Every factual claim cites a source; 294 sources are listed with publication and access dates.
 - Inclusion is not an endorsement. Always verify current ownership with the supplier.
 - Editorial independence: funded by advertising and donations; no paid listings; vendors cannot sponsor the site; advertising has no influence on content, inclusion or order.
@@ -970,7 +970,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Country: Germany (headquarters: Montabaur, Germany)
 - Classification: Part of a European group. Listed operating company majority-owned by the German United Internet group.
 - Parent company: United Internet AG (Germany)
-- Ownership: IONOS Group SE is listed in Frankfurt; United Internet AG held 63.8% at 31 December 2025. US investor Warburg Pincus has reduced its minority stake since the 2023 IPO.
+- Ownership: IONOS Group SE is listed in Frankfurt; United Internet AG held 63.8% at 31 December 2025. US investor Warburg Pincus, a shareholder since before the 2023 IPO, sold its remaining shares on 27 March 2025.
 - Categories: Cloud, Hosting, Infrastructure
 - Description: Provides web hosting, domains, dedicated servers and an infrastructure cloud (IONOS Cloud) for small businesses and enterprises, with data centres in Europe and the US.
 - Products: IONOS Cloud (Compute Engine, Managed Kubernetes, S3 Object Storage); Web hosting; Dedicated servers; IONOS Private Cloud
@@ -2277,10 +2277,10 @@ Source page: https://eu-techcompass.eu/alternatives.html
 
 ### VeraCrypt (IDRIX)
 
-- Country: France (headquarters: Paris, France)
-- Classification: European open-source project. European-developed open-source project maintained by a French micro-company.
+- Country: Japan (headquarters: Kobe, Japan (AM Crypto); originally IDRIX, Paris, France)
+- Classification: Mixed / international ownership. Open-source project with French roots (IDRIX), but now developed and published from Japan by AM Crypto.
 - Parent company: None (independent)
-- Ownership: Maintained by IDRIX, a small French company founded by lead developer Mounir Idrassi
+- Ownership: Developed and published by lead developer Mounir Idrassi through his business AM Crypto in Kobe, Japan; the project was previously maintained by his French company IDRIX, which the VeraCrypt website no longer names.
 - Categories: Cybersecurity, Encryption, Open Source
 - Description: Free, open-source disk encryption software forked from TrueCrypt in 2013, supporting full-disk, partition and container encryption on Windows, macOS and Linux.
 - Products: VeraCrypt
@@ -2288,8 +2288,8 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: Yes; on-premises: Yes; cloud: No
 - European option to consider when evaluating: Full disk encryption; Encrypted containers / volumes
 - Website: https://veracrypt.io
-- Verified against: https://veracrypt.io/en/Authors.html; https://www.ossir.org/paris/supports/2016/2016-05-10/VeraCrypt-IDRIX-presentation.pdf
-- Last verified: 2026-12-06
+- Verified against: https://veracrypt.io/en/Home.html; https://amcrypto.jp/; https://www.ossir.org/paris/supports/2016/2016-05-10/VeraCrypt-IDRIX-presentation.pdf
+- Last verified: 2026-12-19
 
 ### Vespa.ai
 

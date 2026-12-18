@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "sekoia-io",
   "name": "Sekoia",
@@ -50,6 +50,29 @@
    "https://www.essential-business.pt/2025/04/09/bright-pixel-in-e26-million-investment-round-for-french-cybersecurity-company-sekoia/"
   ],
   "lastVerified": "2026-12-18",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: 28 Boulevard du Colombier, 35000 Rennes, France (Sekoia.io SAS, RCS Rennes 913 174 744).",
+    "source": "https://www.sekoia.com/legal-notice",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Venture-backed: EUR 26M Series B (April 2025) led by Revaia with UNEXO, Bright Pixel Capital, Omnes Capital and Bpifrance; all European investors.",
+    "source": "https://www.sekoia.com/newsroom/sekoia-io-secures-e26-million-in-series-b-to-democratize-cyber-operations-with-ai-and-cyber-intelligence",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "SaaS regions include France (FRA1), France SecNumCloud (FRA2) and Monaco (MCO1), plus regions in the UAE, USA and Singapore; the underlying providers are not named (reportedly OVHcloud partner). A self-hosted option also exists.",
+    "source": "https://docs.sekoia.com/getting_started/regions/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-sekoia-io",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/sekoia-io.json"
  }

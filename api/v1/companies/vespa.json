@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "vespa",
   "name": "Vespa.ai",
@@ -45,6 +45,29 @@
    "https://21st.ai/en/companies/1086368/no/trondheim/-/org-number-931605569-vespaai-as/summary"
   ],
   "lastVerified": "2026-12-18",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Vespa.ai AS, Prinsens gate 49, 7011 Trondheim, Norway (org. no. 931 605 569).",
+    "source": "https://virksomhet.brreg.no/en/oppslag/enheter/931605569",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Holding companies of the Norwegian founders and board members reportedly hold about 51.5%, but Yahoo (US) holds about 25% and a board seat, and Blossom Capital (UK) about 23.5%. The Norwegian founders' holding companies reportedly hold about 51.5%; Yahoo's reported 25% (with a board seat) is a minority stake.",
+    "source": "https://21st.ai/en/companies/1086368/no/trondheim/computer-programming-consultancy-and-related-activities/org-number-931605569-vespaai-as/summary",
+    "sourceType": "third-party",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Vespa Cloud runs on AWS, Google Cloud and Azure zones (European zones include AWS Ireland, London, Paris and Frankfurt and GCP europe-west3); the Apache-2.0 engine can also be self-hosted.",
+    "source": "https://docs.vespa.ai/en/operations/zones.html",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-vespa",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/vespa.json"
  }

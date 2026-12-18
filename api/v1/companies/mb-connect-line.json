@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "mb-connect-line",
   "name": "MB connect line",
@@ -40,6 +40,29 @@
    "https://mbconnectline.com/imprint/"
   ],
   "lastVerified": "2026-12-11",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "MB connect line GmbH, Winnettener Strasse 6, 91550 Dinkelsbuehl, Germany (HRB 6133, Ansbach).",
+    "source": "https://mbconnectline.com/imprint/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Management buyout on 1 October 2024: managers Timo Bednarek and Alexander Kamm took over 100% of the shares from HMS; the company is independent again.",
+    "source": "https://mbconnectline.com/mb-connect-line-takes-its-own-path-again/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "The mbCONNECT24 server option is operated by MB connect line at a European hosting provider (ISO 27001/27017; provider not named); the public portal also has US, Asia and Australia locations, and customers can self-host.",
+    "source": "https://mbconnectline.com/remote-service-portal-en/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-mb-connect-line",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/mb-connect-line.json"
  }

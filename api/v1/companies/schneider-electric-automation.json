@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "schneider-electric-automation",
   "name": "Schneider Electric (industrial and grid automation)",
@@ -44,6 +44,29 @@
    "https://www.se.com/uk/en/product-range/62685-easylogic-t150/"
   ],
   "lastVerified": "2026-12-17",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Schneider Electric SE, a French European company listed on Euronext Paris; company headquarters stated as 1884 boulevard de la Defense, 92000 Nanterre, France.",
+    "source": "https://www.se.com/ww/en/about-us/investor-relations/share-information/share-price/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Widely held with no controlling shareholder; the largest holders are institutional investors such as BlackRock (about 7.6%) and Vanguard (about 4%), with an employee fund around 1%.",
+    "source": "https://www.investing.com/equities/schneider-electr-ownership",
+    "sourceType": "third-party",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "EcoStruxure Geo SCADA Expert is SCADA software and the Saitel/EasyLogic range are RTUs, both run by the operator on its own systems; no vendor-hosted variant was found.",
+    "source": "https://www.se.com/nl/en/product-range/61264-ecostruxure-geo-scada-expert",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-schneider-electric-automation",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/schneider-electric-automation.json"
  }

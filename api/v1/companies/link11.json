@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "link11",
   "name": "Link11",
@@ -45,6 +45,29 @@
    "https://www.pridecapital.nl/news/pride-capital-partners-supports-link11-group-to-acquire-reblaze-technologies"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Link11 GmbH, Lindleystraße 12, 60314 Frankfurt am Main, Germany; Amtsgericht Frankfurt/Main HRB 106307.",
+    "source": "https://www.link11.com/en/imprint/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Pride Capital Partners (NL), a minority investor, said in January 2024 that the two founders were still managing directors and majority shareholders.",
+    "source": "https://www.pridecapital.nl/news/pride-capital-partners-supports-link11-group-to-acquire-reblaze-technologies",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Link11 says it runs its own cloud for its DDoS/WAAP services rather than relying on third-party infrastructure such as AWS or Google. The press release does not list data-centre locations.",
+    "source": "https://www.prnewswire.com/il/news-releases/link11-brings-three-brands-together-on-one-platform-with-new-branding-302441824.html",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-link11",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/link11.json"
  }

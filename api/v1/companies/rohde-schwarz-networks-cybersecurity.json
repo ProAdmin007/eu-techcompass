@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "rohde-schwarz-networks-cybersecurity",
   "name": "Rohde & Schwarz Networks and Cybersecurity (incl. LANCOM)",
@@ -55,6 +55,29 @@
    "https://rs-nc.rohde-schwarz.com/en/europe-unites"
   ],
   "lastVerified": "2026-12-11",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Rohde & Schwarz Networks and Cybersecurity GmbH, Adenauerstrasse 20 / B2, 52146 Wuerselen, Germany; County Court Aachen HRB 16976.",
+    "source": "https://rs-nc.rohde-schwarz.com/en/legal-notice",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Formed in 2026 by merging two Rohde & Schwarz subsidiaries, LANCOM Systems and Rohde & Schwarz Cybersecurity, into a single subsidiary of the Munich-based Rohde & Schwarz group.",
+    "source": "https://rs-nc.rohde-schwarz.com/en/newsroom/press/press-release/lancom-systems-und-rohde-schwarz-cybersecurity-schliessen-sich-zur-rohde-schwarz-networks-and-cybersecurity-gmbh-zusammen",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "The public R&S LANCOM Management Cloud is hosted by the German provider SysEleven GmbH in geo-redundant data centres in Berlin and Frankfurt am Main. The firewalls, routers and switches are customer-operated hardware, and the LMC is also offered as a private cloud.",
+    "source": "https://rs-nc.rohde-schwarz.com/fileadmin/pdf/infopaper/LANCOM-Infopaper-LMC-Data-Protection-and-Data-Security.pdf",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-rohde-schwarz-networks-cybersecurity",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/rohde-schwarz-networks-cybersecurity.json"
  }

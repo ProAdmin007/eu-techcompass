@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "bunkerweb-bunkerity",
   "name": "BunkerWeb (Bunkerity)",
@@ -44,6 +44,29 @@
    "https://docs.bunkerweb.io/1.6.4/about/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Bunkerity SAS, 156 avenue Jean Jaures, 47000 Agen, France (RCS Agen B 902 545 128).",
+    "source": "https://www.bunkerweb.io/legal-notice",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Privately held French SAS led by CEO and publication director Florian Pitance. Its shareholders are not disclosed, and no non-European owner was found.",
+    "source": "https://www.bunkerweb.io/legal-notice",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "BunkerWeb CLOUD is a managed SaaS WAF. Cloud provider and region are chosen on request, and SecNumCloud, ISO 27001 or HDS certified infrastructure is offered. The default provider is not named. The open-source and PRO editions can also be self-hosted.",
+    "source": "https://www.bunkerweb.io/saas",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-bunkerweb-bunkerity",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/bunkerweb-bunkerity.json"
  }

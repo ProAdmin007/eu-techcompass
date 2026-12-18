@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "sequans",
   "name": "Sequans Communications",
@@ -40,6 +40,29 @@
    "https://www.theblock.co/post/402883/sequans-completes-bitcoin-treasury-unwind-refocuses-iot-semiconductors"
   ],
   "lastVerified": "2026-12-11",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Sequans Communications S.A., a French société anonyme, registered office 15-55 boulevard Charles de Gaulle, 92700 Colombes, France.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1383395/000138339526000082/sqns-20251231.htm",
+    "sourceType": "filing",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "No controlling shareholder: the 2025 Form 20-F lists only US/Cayman financial investors above 5% (Daniel Asher 12.7%, FMR 9.5%, Oasis 9.4% as of April 2026), and Daniel Asher's stake fell to 2.93% in December 2026; management is French.",
+    "source": "https://www.sec.gov/Archives/edgar/data/1383395/000138339526000082/sqns-20251231.htm",
+    "sourceType": "filing",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Fabless maker of cellular IoT chips and modules built into customers' devices; no hosted service.",
+    "source": "https://sequans.com/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-sequans",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/sequans.json"
  }

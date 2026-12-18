@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "rhebo",
   "name": "Rhebo",
@@ -42,6 +42,29 @@
    "https://www.aquiline.com/portfolio/everfield"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Rhebo GmbH, Spinnereistr. 7, 04179 Leipzig, Germany (District Court of Leipzig, HRB 32587).",
+    "source": "https://rhebo.com/en/imprint/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Partly",
+    "basis": "Owned by Swiss-listed Landis+Gyr since 2021. On 30 April 2026 Landis+Gyr agreed to sell Rhebo to Everfield Germany GmbH, part of a holding formed by US private equity firm Aquiline. Closing was subject to regulatory approvals, and no completion was found as of the check date.",
+    "source": "https://www.aap.com.au/aapreleases/cision20260430ae46762/",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Rhebo Industrial Protector is an OT intrusion detection system installed on premises, without public clouds. Rhebo also offers managed operation of it.",
+    "source": "https://rhebo.com/en/products/rhebo-industrial-protector-nids",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-rhebo",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/rhebo.json"
  }

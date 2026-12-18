@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "eclipse-4diac",
   "name": "Eclipse 4diac",
@@ -41,6 +41,29 @@
    "https://eclipse.dev/4diac/team/"
   ],
   "lastVerified": "2026-12-17",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "The project is hosted by the Eclipse Foundation AISBL, an independent non-profit association based in Brussels, Belgium.",
+    "source": "https://www.eclipse.org/about/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Eclipse 4diac is a project of the Eclipse Foundation (Eclipse IoT) under the Foundation's governance; project lead and most committers are at JKU Linz (Austria) and German organisations (OFFIS, electrify).",
+    "source": "https://projects.eclipse.org/projects/iot.4diac",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Open-source toolchain (4diac IDE and FORTE runtime, EPL-2.0) that users run on their own engineering PCs and controllers; no hosted service.",
+    "source": "https://eclipse.dev/4diac/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-eclipse-4diac",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/eclipse-4diac.json"
  }

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "wago",
   "name": "WAGO",
@@ -41,6 +41,29 @@
    "https://www.wago.com/global/industries/energy/renewable-energy-generation/reliable-telecontrol-technology"
   ],
   "lastVerified": "2026-12-17",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Hansastrasse 27, 32423 Minden, Germany (WAGO GmbH & Co. KG, Amtsgericht Bad Oeynhausen HRA 6218); general partner WAGO Beteiligungs GmbH is based in Brunn am Gebirge, Austria.",
+    "source": "https://www.wago.com/global/company/legal-information/site-notice",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "WAGO has been 100% family-owned since buying back the shares held by Spirent plc in March 2003.",
+    "source": "https://www.wago.com/global/company/history/nuller-years",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "PFC controllers, I/O System 750 and telecontrol stations are hardware operated by the customer.",
+    "source": "https://www.wago.com/global/industries/energy/renewable-energy-generation/reliable-telecontrol-technology",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-wago",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/wago.json"
  }

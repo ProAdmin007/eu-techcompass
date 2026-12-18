@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "clever-cloud",
   "name": "Clever Cloud",
@@ -41,6 +41,29 @@
    "https://www.cbinsights.com/company/clever-cloud"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: 4 rue Voltaire, 44000 Nantes, France (Clever Cloud SAS, RCS Nantes B 524 172 699).",
+    "source": "https://www.clever.cloud/legal-notice/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Privately held French company; listed investors include Kima Ventures and French Tech DeepNum20; no non-European owner identified (shareholdings not published).",
+    "source": "https://www.cbinsights.com/company/clever-cloud",
+    "sourceType": "third-party",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Runs in Paris-area colocation data centres (Telehouse, Greendata, Etix, nLighten) and on European providers (OVHcloud, Scaleway, IONOS London, Cloud Temple SecNumCloud); additional regions in Canada, Singapore and Sydney via OVHcloud.",
+    "source": "https://www.clever.cloud/infrastructure/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-clever-cloud",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/clever-cloud.json"
  }

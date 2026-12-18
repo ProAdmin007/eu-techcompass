@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "canonical",
   "name": "Canonical (Ubuntu)",
@@ -50,6 +50,29 @@
    "https://forums.theregister.com/forum/all/2025/10/30/canonical_ceo_mark_shuttleworth_ipo/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Canonical Group Limited (company 06870835), registered office 5 New Street Square, London EC4A 3TW, United Kingdom.",
+    "source": "https://find-and-update.company-information.service.gov.uk/company/06870835",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Companies House lists founder Mark Shuttleworth (British, resident in the Isle of Man) as the only person with significant control, holding 75% or more of shares and voting rights.",
+    "source": "https://find-and-update.company-information.service.gov.uk/company/06870835/persons-with-significant-control",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Ubuntu and Canonical's infrastructure software (OpenStack, Kubernetes, MAAS) run on the customer's own hardware or chosen cloud. Landscape is also offered as SaaS or managed by Canonical; where that SaaS is hosted is not stated.",
+    "source": "https://ubuntu.com/landscape",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-canonical",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/canonical.json"
  }

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "xwiki-cryptpad",
   "name": "XWiki SAS (XWiki and CryptPad)",
@@ -42,6 +42,29 @@
    "https://web.archive.org/web/20250221083538/https://fosdem.org/2025/events/attachments/fosdem-2025-4601-20-years-of-hacking-the-funding-of-xwiki-and-cryptpad/slides/237318/FOSDEM-25_oKohxQK.pdf"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: 4 rue du Faubourg Poissonnière, 75010 Paris, France (XWiki SAS, RCS Paris 477 865 281).",
+    "source": "https://xwiki.com/en/legal-notice",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "XWiki SAS describes itself as an independent company fully owned by its employees; it is led by founder and CEO Ludovic Dubost.",
+    "source": "https://xwiki.com/en/about",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "XWiki Cloud is hosted in France on OVHcloud infrastructure, and the ISO 27001 scope covers XWiki SAS's cloud hosting for both XWiki and CryptPad. Both products can also be self-hosted.",
+    "source": "https://xwiki.com/en/security-and-compliance-iso",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-xwiki-cryptpad",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/xwiki-cryptpad.json"
  }

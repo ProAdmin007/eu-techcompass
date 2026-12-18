@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "nordic-semiconductor",
   "name": "Nordic Semiconductor",
@@ -37,6 +37,29 @@
    "https://www.nordicsemi.com/Nordic-news/2018/11/the-internet-of-finns"
   ],
   "lastVerified": "2026-12-11",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Nordic Semiconductor ASA (org. no. 966 011 726), registered at Otto Nielsens veg 12, Trondheim, Norway.",
+    "source": "https://virksomhet.brreg.no/nb/oppslag/enheter/966011726",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Listed on Oslo Børs (ticker NOD) with a broad shareholder base; no controlling shareholder is disclosed.",
+    "source": "https://live.euronext.com/en/product/equities/NO0003055501-XOSL",
+    "sourceType": "filing",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Sells wireless chips and cellular modules that customers build into their own devices. The optional nRF Cloud service is reportedly hosted on AWS (us-east-1, per a developer forum); this is not confirmed by Nordic.",
+    "source": "https://devzone.nordicsemi.com/f/nordic-q-a/76513/nrf9160-dk---asset-tracker-application---connect-to-emea-nrf-cloud/327392",
+    "sourceType": "third-party",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nordic-semiconductor",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nordic-semiconductor.json"
  }

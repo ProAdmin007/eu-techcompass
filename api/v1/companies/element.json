@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "element",
   "name": "Element",
@@ -44,6 +44,29 @@
    "https://matrix.org/blog/2021/07/27/element-raises-30m-to-boost-matrix/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Element Creations Limited (company 10873661, named New Vector Limited until 17 Oct 2025), registered office 10 Queen Street Place, London, United Kingdom.",
+    "source": "https://find-and-update.company-information.service.gov.uk/company/10873661",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Companies House records no registrable person with significant control; the company is venture-backed with dispersed investors, mainly European (Notion Capital, Dawn Capital) plus US minority investors.",
+    "source": "https://find-and-update.company-information.service.gov.uk/company/10873661/persons-with-significant-control",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Element's hosted service runs on Amazon Web Services, with the region depending on the customer (Amsterdam, Frankfurt, London or Ohio, US) per its DPA sub-processor list; the Element Server Suite can also be self-hosted.",
+    "source": "https://static.element.io/pdfs/data-processing-agreement.pdf",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-element",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/element.json"
  }

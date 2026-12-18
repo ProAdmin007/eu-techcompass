@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "arteche",
   "name": "Arteche",
@@ -44,6 +44,29 @@
    "https://www.arteche.com/en/iec-61850-substation-control-and-automation-devices"
   ],
   "lastVerified": "2026-12-17",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Derio Bidea 28, 48100 Mungia (Bizkaia), Spain (Arteche Lantegi Elkartea S.A., Registro Mercantil de Vizcaya, H BI 19910, NIF A48898548).",
+    "source": "https://www.arteche.com/en/legal-notice",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Listed in Spain; largest shareholder is the Arteche family via Ziskua Ber S.L. (49.38%), followed by Velora Investa S.L. (19.06%) and the Basque public investor Finkatuz (6.03%); free float about 13%.",
+    "source": "https://www.arteche.com/en/investors",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Substation automation hardware and SCADA/HMI software (saTECH range) installed and run by the utility on its own sites.",
+    "source": "https://www.arteche.com/en/iec-61850-substation-control-and-automation-devices",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-arteche",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/arteche.json"
  }

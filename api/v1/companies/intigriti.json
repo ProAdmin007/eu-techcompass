@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "intigriti",
   "name": "Intigriti",
@@ -42,6 +42,29 @@
    "https://web.archive.org/web/20260316030758/https://www.belganewsagency.eu/flemish-hacking-platform-gets-largest-crowdsourced-funding-in-the-sector-in-europe"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered seat: Klokstraat 16, 2600 Antwerpen, Belgium (Intigriti NV, enterprise number 0660.623.646, active).",
+    "source": "https://kbopub.economie.fgov.be/kbopub/toonondernemingps.html?ondernemingsnummer=0660623646&lang=en",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Privately held and founder-led (Stijn Jans, 2016). It is venture-backed by European investors: the 2022 Series B was led by Octopus Ventures (UK), and ETF Partners (UK) is described as the largest shareholder.",
+    "source": "https://siliconcanals.com/belgian-intigriti-gets-21m/",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Unknown",
+    "basis": "Intigriti's trust centre says the platform is hosted only in EU regions of 'our cloud provider', with backups replicated to other cloud providers in the EU. It does not name the providers.",
+    "source": "https://trust.intigriti.com",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-intigriti",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/intigriti.json"
  }

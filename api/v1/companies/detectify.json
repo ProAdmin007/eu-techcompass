@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "detectify",
   "name": "Detectify",
@@ -42,6 +42,29 @@
    "https://www.businesswire.com/news/home/20260203913772/en"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Detectify AB (Swedish reg. no. 556985-9084), Kornhamnstorg 6, 111 27 Stockholm, Sweden, is the contracting party in the terms and DPA.",
+    "source": "https://detectify.com/data-processing-agreement",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Partly",
+    "basis": "Swedish management, but US investment firm Insight Partners acquired a majority stake in October 2024; Balderton remains a minority shareholder.",
+    "source": "https://www.privateequityinternational.com/insight-partners-picks-up-majority-stake-in-detectify/",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "The DPA lists Amazon Web Services (processing in Ireland) and Google Cloud (processing in the EU and US) as cloud sub-processors.",
+    "source": "https://detectify.com/data-processing-agreement",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-detectify",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/detectify.json"
  }

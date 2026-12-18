@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "cortado",
   "name": "Cortado Mobile Solutions",
@@ -39,6 +39,29 @@
    "https://www.cortado.com/en/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Cortado Mobile Solutions GmbH, Alt-Moabit 91a, 10559 Berlin, Germany (Amtsgericht Berlin-Charlottenburg HRB 163439 B).",
+    "source": "https://www.cortado.com/en/imprint/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Cortado Mobile Solutions GmbH is a wholly owned subsidiary of Berlin-based Cortado Holding AG. The holding's shareholders are not publicly disclosed.",
+    "source": "https://cdn.uc.assets.prezly.com/de416113-321e-45d4-b5a3-4d4367ef199a/-/inline/no/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Since 2022 Cortado MDM has been hosted in Microsoft's Azure data centre in Frankfurt am Main, Germany (previously the Netherlands).",
+    "source": "https://support.cortado.com/en/support/solutions/articles/43000659815-03-03-22-cortado-mdm-with-new-server-location-and-many-new-features",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-cortado",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/cortado.json"
  }

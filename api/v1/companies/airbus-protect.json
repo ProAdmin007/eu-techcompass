@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "airbus-protect",
   "name": "Airbus Protect",
@@ -45,6 +45,29 @@
    "https://www.asdnews.com/news/aerospace/2022/07/01/airbus-protect-new-global-player-cybersecurity-safety-sustainability-services"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: 36 rue Raymond Grimaud, 31700 Blagnac, France (AIRBUS PROTECT, SAS, SIREN 332 252 980) according to the French Sirene/RNE company data.",
+    "source": "https://recherche-entreprises.api.gouv.fr/search?q=332252980",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Airbus Protect is an Airbus subsidiary, set up to combine the group's cybersecurity, safety and sustainability services; Airbus is a European group.",
+    "source": "https://www.protect.airbus.com/about-us/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Unknown",
+    "basis": "Services company (consulting, managed SOC/MDR). Airbus Protect does not publicly say where its SOC tooling or platform runs.",
+    "source": "https://www.protect.airbus.com/cybersecurity/managed-security-services/soc-services/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-airbus-protect",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/airbus-protect.json"
  }

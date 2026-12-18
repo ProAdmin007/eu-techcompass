@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "bachmann-electronic",
   "name": "Bachmann electronic",
@@ -45,6 +45,29 @@
    "https://www.atvise.com/en/imprint"
   ],
   "lastVerified": "2026-12-17",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Kreuzäckerweg 33, 6800 Feldkirch-Tosters, Austria (Bachmann electronic GmbH, FN 75348g).",
+    "source": "https://www.evi.gv.at/f/75348g",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Sole shareholder is Bachmann Holding GmbH (FN 269703y, Feldkirch), whose sole registered shareholder and managing director is Dieter Bachmann.",
+    "source": "https://www.evi.gv.at/f/269703y",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Controllers, protection/measurement hardware and atvise HMI/SCADA software run on the customer's own plant and systems; no vendor-operated cloud service found.",
+    "source": "https://www.bachmann.info/en/company/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-bachmann-electronic",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/bachmann-electronic.json"
  }

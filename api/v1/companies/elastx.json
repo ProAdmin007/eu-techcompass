@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "elastx",
   "name": "Elastx",
@@ -41,6 +41,29 @@
    "https://effso.se/en/blog/2023/11/16/effso-group-brings-in-sobro-as-a-partner-for-continued-growth"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Elastx AB, Kungsgatan 9, 111 43 Stockholm, Sweden (VAT SE556906561701, i.e. org. no. 556906-5617).",
+    "source": "https://elastx.se/en/contact-us",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Swedish investment company Sobro lists Elastx among its portfolio companies (reported majority owner since 2020; size of stake not stated in this source).",
+    "source": "https://www.effso.se/en/blog/2023/11/16/effso-group-brings-in-sobro-as-a-partner-for-continued-growth/",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Elastx runs its OpenStack and Kubernetes services across three of its own data-centre sites about 20 km apart in the Stockholm area, certified ISO 27001/27017/27018.",
+    "source": "https://elastx.se/en/about-elastx",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-elastx",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/elastx.json"
  }

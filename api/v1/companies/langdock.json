@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "langdock",
   "name": "Langdock",
@@ -43,6 +43,29 @@
    "https://siliconangle.com/2024/04/19/langdock-reels-3m-llm-agnostic-enterprise-chatbot/"
   ],
   "lastVerified": "2026-12-11",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Greifswalder Str. 212, 10405 Berlin, Germany (Langdock GmbH, Amtsgericht Charlottenburg HRB 254499).",
+    "source": "https://www.langdock.com/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Founder-managed; its disclosed USD 3 million seed round (April 2024) was led by General Catalyst (US) and La Famiglia (Germany) with Y Combinator (US) participating; stake sizes not disclosed.",
+    "source": "https://siliconangle.com/2024/04/19/langdock-reels-3m-llm-agnostic-enterprise-chatbot/",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "The standard multi-tenant SaaS is hosted on Microsoft Azure in the EU; dedicated single-tenant, bring-your-own-cloud and on-premises (Kubernetes/Helm) deployments are offered to large enterprise customers.",
+    "source": "https://www.langdock.com/security",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-langdock",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/langdock.json"
  }

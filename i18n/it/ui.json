@@ -76,6 +76,31 @@
     "showingAll": "Voci visualizzate: tutte ({total})",
     "englishNote": "Le schede delle aziende sono aggiornate solo in inglese, così restano ovunque ugualmente attuali. Il browser può tradurle se necessario."
   },
+  "checks": {
+    "title": "Tre verifiche",
+    "how": "Come verifichiamo",
+    "seat": "Sede legale",
+    "control": "Controllo",
+    "hosting": "Hosting",
+    "results": {
+      "Yes": "Europa",
+      "Partly": "In parte",
+      "No": "Fuori Europa",
+      "Unknown": "Sconosciuto",
+      "Customer": "A vostra scelta"
+    },
+    "notChecked": "non ancora eseguita per questa voce",
+    "checkedOn": "verificato il {date}",
+    "sourceTypes": {
+      "register": "registro delle imprese",
+      "annual-report": "relazione annuale",
+      "filing": "comunicazione alla borsa",
+      "regulator": "autorità di vigilanza",
+      "company": "dichiarazione dell’azienda stessa",
+      "press": "articolo di stampa",
+      "third-party": "banca dati di terzi"
+    }
+  },
   "filters": {
     "formLabel": "Filtra le alternative tecnologiche europee",
     "search": "Cerca",

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "sprecher-automation",
   "name": "Sprecher Automation",
@@ -46,6 +46,29 @@
    "https://wirtschaft.linz.at/en/current-projects/sprecher-automation/"
   ],
   "lastVerified": "2026-12-17",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Sprecher Automation GmbH, Franckstrasse 51, 4020 Linz, Austria; FN 216578 y, Regional Court of Linz.",
+    "source": "https://www.sprecher-automation.com/en/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "The company was founded in 2002 through a management buy-out from a French group (Alstom) led by Erwin Raffeiner. It remains privately owned; the full shareholder split is not published.",
+    "source": "https://www.ey.com/de_at/entrepreneur-of-the-year-oesterreich/hall-of-fame/2024/erwin-raffeiner",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "SPRECON substation automation, telecontrol/RTU and protection devices and grid control systems, installed and run by utilities and industry on their own sites.",
+    "source": "https://www.sprecher-automation.com/en/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-sprecher-automation",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/sprecher-automation.json"
  }

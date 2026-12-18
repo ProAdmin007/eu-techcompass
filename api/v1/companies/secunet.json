@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "secunet",
   "name": "secunet Security Networks",
@@ -48,6 +48,29 @@
    "https://www.secunet.com/fileadmin/user_upload/02_Downloads/IR/Finanzpublikationen/2026/Gesch%C3%A4ftsbericht_2025/Jahresabschluss_2025_e.pdf"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Kurfürstenstraße 58, 45138 Essen, Germany (secunet Security Networks AG, Amtsgericht Essen HRB 13615).",
+    "source": "https://www.secunet.com/en/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Listed on the SDAX; Giesecke+Devrient GmbH (Munich), described as owner-managed, holds a direct majority stake of 75.12%.",
+    "source": "https://www.secunet.com/fileadmin/user_upload/02_Downloads/IR/Finanzpublikationen/2026/Gesch%C3%A4ftsbericht_2025/Jahresabschluss_2025_e.pdf",
+    "sourceType": "annual-report",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Most products (SINA, border control, identity) are hardware or software that customers run themselves. The hosted secunet Cloud runs on OpenStack in ISO 27001-certified data centres in Germany, reportedly operated by group subsidiary SysEleven.",
+    "source": "https://www.secunet.com/en/solutions/secunet-cloud",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-secunet",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/secunet.json"
  }

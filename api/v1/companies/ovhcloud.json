@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "ovhcloud",
   "name": "OVHcloud",
@@ -48,6 +48,29 @@
    "https://corporate.ovhcloud.com/en/newsroom/news/octave-klaba-chairman-ceo/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: 2 rue Kellermann, 59100 Roubaix, France (OVH Groupe SA, SIREN 537 407 926); the operating and contracting company OVH SAS (SIREN 424 761 419) is registered at the same address.",
+    "source": "https://recherche-entreprises.api.gouv.fr/search?q=537407926",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Listed on Euronext Paris and controlled by the founding Klaba family, which held 74.27% of capital and 74.54% of voting rights at 23 October 2026; free float 23.50%.",
+    "source": "https://corporate.ovhcloud.com/en/investor-relations/shareholders-and-governance/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Runs services from its own data centres, mostly in Europe (France, Germany, Italy, Poland, UK and Local Zones across Europe). It also has Public Cloud regions in Canada, the USA, Singapore, Australia and India; customers choose the region.",
+    "source": "https://www.ovhcloud.com/en/public-cloud/regions-availability/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-ovhcloud",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/ovhcloud.json"
  }

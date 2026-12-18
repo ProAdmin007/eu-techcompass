@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "sagemcom",
   "name": "Sagemcom",
@@ -42,6 +42,27 @@
    "https://sagemcom.com/sites/default/files/Sagemcom_CSR_report_2023.pdf"
   ],
   "lastVerified": "2026-12-11",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Sagemcom Broadband SAS (SIREN 820 978 559) and the group holding companies are registered at 4 allée des Messageries, 92270 Bois-Colombes, France.",
+    "source": "https://annuaire-entreprises.data.gouv.fr/entreprise/820978559",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Charterhouse (UK private equity) remains majority shareholder through a continuation fund led by AlpInvest; management and employees hold about 30% of the capital.",
+    "source": "https://www.charterhouse.co.uk/news/charterhouse-capital-partners-and-sagemcom-extend-their-partnership",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Broadband gateways, set-top boxes and smart meters that operators and their customers run themselves.",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-sagemcom",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/sagemcom.json"
  }

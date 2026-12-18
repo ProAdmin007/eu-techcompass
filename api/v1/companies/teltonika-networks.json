@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "teltonika-networks",
   "name": "Teltonika Networks",
@@ -43,6 +43,29 @@
    "https://teltonika-iot-group.com/who-we-are/faq"
   ],
   "lastVerified": "2026-12-11",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Teltonika Networks is based at K. Baršausko st. 66, LT-51436 Kaunas, Lithuania; the group's managing company is UAB Teltonika IoT Group, Ditvos g. 6, Vilnius.",
+    "source": "https://www.teltonika-networks.com/about-us/contacts",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Teltonika is a family-owned company group with the majority of shares held by founder Arvydas Paukštys.",
+    "source": "https://teltonika-iot-group.com/who-we-are/faq",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Routers and gateways run at the customer; the RMS remote management platform is hosted on AWS with backend servers in Frankfurt, frontend servers worldwide and VPN servers in Germany, the US, Australia and Bahrain.",
+    "source": "https://teltonika-networks.com/newsroom/security-overview-of-our-remote-management-system",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-teltonika-networks",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/teltonika-networks.json"
  }

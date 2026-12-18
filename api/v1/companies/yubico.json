@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "yubico",
   "name": "Yubico",
@@ -45,6 +45,29 @@
    "https://www.placera.se/pressmeddelanden/yubico-jerrod-chong-appointed-ceo-of-yubico-20260504"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Swedish parent company Yubico AB (publ), corporate ID 559278-6668, Gävlegatan 22, Stockholm; co-headquarters in Santa Clara (USA) and Singapore.",
+    "source": "https://investors.yubico.com/en/wp-content/uploads/sites/2/2021/10/report-interim-report-q3-2026-261105.pdf",
+    "sourceType": "filing",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Listed on Nasdaq Stockholm; the four largest shareholders (Bure Equity, Stina Ehrensvärd, Handelsbanken Funds, Fourth Swedish National Pension Fund) together hold 42.96% of votes.",
+    "source": "https://investors.yubico.com/en/wp-content/uploads/sites/2/2021/10/report-interim-report-q3-2026-261105.pdf",
+    "sourceType": "filing",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "YubiKeys and YubiHSM are hardware devices used by the customer; no vendor-hosted service is required.",
+    "source": "https://investors.yubico.com/en/investors/ownership-structure/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-yubico",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/yubico.json"
  }

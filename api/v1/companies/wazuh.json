@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "wazuh",
   "name": "Wazuh",
@@ -45,6 +45,29 @@
    "https://www.noze.it/en/insights/wazuh-open-source/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "No",
+    "basis": "Wazuh Inc., 1021 Lenor Way, San Jose, CA 95128, USA, is the entity named in its PCI DSS report on compliance. It is reportedly a Delaware corporation.",
+    "source": "https://wazuh.com/docs/WAZUH-PCI-DSS-v4-0-1-ROC-AOC-2024.pdf",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Partly",
+    "basis": "Privately held US corporation led by CEO and co-founder Santiago Bassett. Its shareholders are not disclosed, and much of its development reportedly takes place in Spain.",
+    "source": "https://wazuh.com/docs/WAZUH-PCI-DSS-v4-0-1-ROC-AOC-2024.pdf",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Wazuh Cloud is hosted on Amazon Web Services. Europe regions are Frankfurt and London, and other regions are in North America and Asia-Pacific. The open-source platform can also be self-hosted.",
+    "source": "https://documentation.wazuh.com/current/cloud-service/getting-started/starting-faq.html",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-wazuh",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/wazuh.json"
  }

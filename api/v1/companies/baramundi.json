@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "baramundi",
   "name": "baramundi software",
@@ -46,6 +46,29 @@
    "https://www.baramundi.com/en-gb/mobile-device-management/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "baramundi software GmbH, Forschungsallee 3, 86159 Augsburg, Germany (HRB 38692, Amtsgericht Augsburg); a US subsidiary (baramundi software USA, Inc.) handles US sales.",
+    "source": "https://www.baramundi.com/en/facts/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "WITTENSTEIN SE (Igersheim, Germany), a family-owned unlisted mechatronics group, acquired the entire share capital of baramundi in March 2017.",
+    "source": "https://www.wittenstein-group.com/int-en/press/article/investment-in-the-future",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Unknown",
+    "basis": "Mainly on-premises or hybrid software run by the customer; baramundi also offers a hosted 'Management Suite as a Service' operated by baramundi, but the data-centre location and provider are not stated on the pages checked (reportedly hosted in the EU).",
+    "source": "https://www.baramundi.com/en/facts/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-baramundi",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/baramundi.json"
  }

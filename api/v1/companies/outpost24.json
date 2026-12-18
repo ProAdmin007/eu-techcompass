@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "outpost24",
   "name": "Outpost24",
@@ -47,6 +47,27 @@
    "https://www.msspalert.com/news/outpost24-charts-cybersecurity-market-growth-following-acquisition-by-vitruvian-partners"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Outpost24's group headquarters is in Karlskrona, Sweden. The registered entity and contracting party could not be checked because outpost24.com blocks automated access.",
+    "source": "https://careers.outpost24.com/locations/karlskrona",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "London-based private equity firm Vitruvian Partners took majority ownership in July 2022, buying from Monterro. Vitruvian reportedly invested again in December 2025.",
+    "source": "https://www.msspalert.com/news/outpost24-charts-cybersecurity-market-growth-following-acquisition-by-vitruvian-partners",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Unknown",
+    "basis": "The SaaS exposure-management platform's hosting locations and provider could not be verified. Outpost24's DPA and sub-processor pages exist but block automated access, and its privacy policy reportedly says hosting providers may be located globally.",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-outpost24",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/outpost24.json"
  }

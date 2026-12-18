@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "lighton",
   "name": "LightOn",
@@ -44,6 +44,29 @@
    "https://live.euronext.com/en/products/equities/company-news/2026-07-09-lighton-changes-its-governance-appointment-jean-philippe"
   ],
   "lastVerified": "2026-12-11",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "LightOn SA, 75 rue Richelieu, 75002 Paris, France (RCS Paris 821 100 690).",
+    "source": "https://lighton.ai/legal-notice",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Listed on Euronext Growth Paris (ALTAI) since November 2024. Three co-founders sit on the board, and Jean-Philippe Baert is CEO. No controlling shareholder was identified.",
+    "source": "https://lighton.ai/investors",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "The LightOn Suite platform is hosted by Scaleway SAS (Paris, France). The software can also be deployed on premises or air-gapped. Only the marketing website runs on Vercel (US).",
+    "source": "https://lighton.ai/legal-notice",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-lighton",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/lighton.json"
  }

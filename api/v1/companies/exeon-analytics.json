@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "exeon-analytics",
   "name": "Exeon Analytics",
@@ -44,6 +44,29 @@
    "https://www.preqin.com/data/profile/asset/exeon-analytics-ag/446597"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Exeon Analytics AG, Grubenstrasse 12, 8045 Zurich, Switzerland (CHE-196.534.272).",
+    "source": "https://exeon.com/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Privately held ETH Zurich spin-off, backed by venture investors, mainly Swiss according to public profiles. No acquisition or controlling outside owner was found.",
+    "source": "https://www.startupticker.ch/en/company/exeon-analytics",
+    "sourceType": "third-party",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Exeon's NDR/UEBA software is deployed by the customer on premises, in a private or public cloud, or air-gapped, with fully on-premises data processing.",
+    "source": "https://exeon.com/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-exeon-analytics",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/exeon-analytics.json"
  }

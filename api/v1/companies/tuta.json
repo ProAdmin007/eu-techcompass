@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "tuta",
   "name": "Tuta",
@@ -45,6 +45,29 @@
    "https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/tutanota"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Tutao GmbH, Deisterstr. 17a, 30449 Hanover, Germany (Amtsgericht Hannover HRB 208014).",
+    "source": "https://tuta.com/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Tutao GmbH was founded in 2011 by Arne Moehle and Matthias Pfau and, per the company, is wholly owned by them (no outside investors).",
+    "source": "https://tuta.com/blog/tutanota-not-a-honeypot",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "All Tuta servers are owned by Tutao and hosted in ISO 27001 certified data centres in Germany.",
+    "source": "https://tuta.com/sustainability",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-tuta",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/tuta.json"
  }

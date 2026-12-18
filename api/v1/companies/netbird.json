@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "netbird",
   "name": "NetBird",
@@ -43,6 +43,29 @@
    "https://tech.eu/2024/12/03/netbird-raises-4m-for-open-source-cybersecurity-platform/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Rosenthaler Str. 36, 10178 Berlin, Germany (NetBird GmbH, Amtsgericht Charlottenburg HRB 237529 B).",
+    "source": "https://netbird.io/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Founder-led; its USD 10 million Series A (January 2026) was led by Pace Capital (US) with Nauta Capital, InReach Ventures and Antler; stake sizes not disclosed.",
+    "source": "https://tech.eu/2026/01/13/netbird-announces-10m-series-a-to-expand-open-source-vpn-alternative/",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "NetBird Cloud uses Amazon Web Services for application hosting, with data processed in the EU/EEA (authentication via Auth0); the open-source software can also be self-hosted.",
+    "source": "https://netbird.io/privacy",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-netbird",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/netbird.json"
  }

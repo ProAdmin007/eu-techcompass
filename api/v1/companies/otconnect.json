@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "otconnect",
   "name": "OTconnect",
@@ -47,6 +47,29 @@
    "https://www.otconnect.nl/ot-monitoring-as-a-service/"
   ],
   "lastVerified": "2026-12-17",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "OTconnect B.V. (also trading as IT4OT), Produktieweg 1, 6045 JC Roermond, Netherlands (KvK 87876248, head office).",
+    "source": "https://openkvk.nl/kvk/87876248",
+    "sourceType": "third-party",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Privately held Dutch B.V. The public register extract and the company website name no parent company or outside shareholders, but its shareholders are not disclosed.",
+    "source": "https://openkvk.nl/kvk/87876248",
+    "sourceType": "third-party",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "OT monitoring as a service runs on the open-source Malcolm platform, set up and maintained by OTconnect at the customer's site. The platform and network data stay in the customer's own environment.",
+    "source": "https://www.otconnect.nl/ot-monitoring-as-a-service/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-otconnect",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/otconnect.json"
  }

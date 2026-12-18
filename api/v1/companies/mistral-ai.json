@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "mistral-ai",
   "name": "Mistral AI",
@@ -46,6 +46,29 @@
    "https://mistral.ai/products/vibe/"
   ],
   "lastVerified": "2026-12-11",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Mistral AI, a French joint-stock company (SAS) registered in Paris under number 952 418 325, registered office 15 rue des Halles, 75001 Paris, signs the commercial terms, or an affiliate named in an Order Form.",
+    "source": "https://legal.mistral.ai/terms/commercial-terms-of-service/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Privately held. Dutch ASML led the 2025 Series C; Samsung Electronics led the EUR 3 billion Series D in September 2026, co-led by the EQT-managed Scaleup Europe Fund and PSG Equity. Investor and founder stakes are not disclosed.",
+    "source": "https://mistral.ai/news/mistral-makes-sovereign-open-weight-ai-to-frontier/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Customer data is hosted in the EU by default, but customers can choose a US API endpoint, and depending on the feature, data may be temporarily transferred outside the EU to subprocessors. The infrastructure providers are not named on public pages; open-weight models can also be self-hosted.",
+    "source": "https://help.mistral.ai/en/articles/347629-where-do-you-store-my-data-or-my-organization-s-data",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-mistral-ai",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/mistral-ai.json"
  }

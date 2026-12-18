@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "threema",
   "name": "Threema",
@@ -43,6 +43,29 @@
    "https://www.privacyguides.org/news/2026/01/16/another-private-equity-firm-acquires-threema/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Legal notice: Threema AG, Churerstrasse 82, 8808 Pfäffikon SZ, Switzerland, company ID CHE-487.082.806 (Zefix lists the legal seat as Freienbach SZ).",
+    "source": "https://threema.com/en/impressum",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "At the beginning of 2026 ownership passed from Afinum to Frankfurt-based Comitis Capital GmbH; Threema states that management, headquarters and servers remain in Switzerland.",
+    "source": "https://threema.com/en/faq/owners",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Threema AG runs its own servers in two ISO 27001-certified data centres of a colocation partner in the Zurich area, Switzerland; Threema OnPrem is available for self-hosting.",
+    "source": "https://threema.com/en/faq/server-location",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-threema",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/threema.json"
  }

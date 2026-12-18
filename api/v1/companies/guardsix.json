@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "guardsix",
   "name": "guardsix (formerly Logpoint)",
@@ -49,6 +49,29 @@
    "https://www.mondaq.com/pressrelease/206092/kinstellar-advises-guardsix-in-expanding-its-cybersecurity-platform-through-the-acquisition-of-logmanager"
   ],
   "lastVerified": "2026-12-18",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Guardsix A/S, Valkendorfsgade 13A, 1151 Copenhagen, Denmark (company reg. no. DK-26301939).",
+    "source": "https://guardsix.com/legal",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Swedish private equity firm Summa Equity bought a majority stake in Logpoint (now guardsix) in 2023.",
+    "source": "https://www.unquote.com/uk/official-record/3028790/summa-equity-buys-majority-stake-in-cybersecurity-specialist-logpoint",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "guardsix's own SaaS SIEM runs only in the regions 'US (Oregon)' and 'EU (Ireland)', which are AWS region names. An older Logpoint sub-processor list named AWS EMEA. Customers can instead run guardsix on premises or on a European cloud such as STACKIT.",
+    "source": "https://guardsix.com/saas-service-description",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-guardsix",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/guardsix.json"
  }

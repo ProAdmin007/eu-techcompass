@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "nexus-group",
   "name": "Nexus Group",
@@ -45,6 +45,29 @@
    "https://www.prnewswire.com/news-releases/in-groupe-announces-the-acquisition-of-nexus-to-strengthen-its-position-at-the-heart-of-the-identity-value-chain-in-europe-300998572.html"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Technology Nexus Secured Business Solutions AB, Telefonvagen 22 B, 126 26 Hagersten (Stockholm), Sweden (reg. no. 556258-0414).",
+    "source": "https://nexus.ingroupe.com/imprint/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Acquired in 2020 by IN Groupe (formerly Imprimerie Nationale), the French state-owned secure identity group.",
+    "source": "https://www.prnewswire.com/news-releases/in-groupe-announces-the-acquisition-of-nexus-to-strengthen-its-position-at-the-heart-of-the-identity-value-chain-in-europe-300998572.html",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Nexus describes its GO online services, such as GO Workforce, as an EU-sovereign solution hosted in Sweden, without naming the data-centre operator. Smart ID can also be installed on premises.",
+    "source": "https://nexus.ingroupe.com/go-workforce-loa3-digg/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nexus-group",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nexus-group.json"
  }

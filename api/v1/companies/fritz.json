@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "fritz",
   "name": "FRITZ! (formerly AVM)",
@@ -43,6 +43,29 @@
    "https://fritz.com/en-uk/pages/made-in-europe"
   ],
   "lastVerified": "2026-12-11",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: FRITZ! GmbH, Alt-Moabit 95, 10559 Berlin, Germany (Amtsgericht Berlin-Charlottenburg, HRB 57000).",
+    "source": "https://about.fritz.com/en/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Majority acquired in 2024 by Luxembourg-based Imker Capital Partners (van Rappard family office) via Spree 24 Beteiligung GmbH and Rucio Investment S.à r.l.; the founders kept a minority stake.",
+    "source": "https://www.heise.de/en/news/One-of-the-world-s-largest-investors-takes-over-AVM-9796202.html",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Routers, repeaters and DECT phones that customers run on their own premises; developed in Berlin and manufactured in Europe by partners.",
+    "source": "https://fritz.com/en-nl/pages/made-in-europe",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-fritz",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/fritz.json"
  }

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "ssh-communications-security",
   "name": "SSH Communications Security",
@@ -52,6 +52,29 @@
    "https://financialreports.eu/filings/ssh-communications-security/governance-information/2026/32903009/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "SSH Communications Security Oyj (business ID 1035804-9), Karvaamokuja 2, Helsinki, Finland.",
+    "source": "https://tietopalvelu.ytj.fi/yritys/1035804-9",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Listed on Nasdaq Helsinki; Italian defence group Leonardo S.p.A. became the largest shareholder in October 2025 with over 20% (about 24.6%) after a directed share issue.",
+    "source": "https://www.inderes.fi/releases/flagging-notification-under-chapter-9-section-10-of-the-finnish-securities-markets-act-6",
+    "sourceType": "filing",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Most products (PrivX, UKM, Tectia, NQX) are deployed by the customer; the SSH-hosted SalaX Secure Messaging SaaS runs on UpCloud (Finland) with admin and deployment servers in a Finnish data centre.",
+    "source": "https://www.ssh.com/salax-secure-messaging-privacy-and-cookie-policy",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-ssh-communications-security",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/ssh-communications-security.json"
  }

@@ -158,6 +158,9 @@ def collect_links(cdata: dict, sdata: dict) -> dict[str, list[str]]:
         links.setdefault(c["website"], []).append(f"website of {c['id']}")
         for u in c.get("sources", []):
             links.setdefault(u, []).append(f"source of {c['id']}")
+        for k, ck in (c.get("checks") or {}).items():
+            if ck.get("source"):
+                links.setdefault(ck["source"], []).append(f"{k} check of {c['id']}")
     for w in cdata["watchlist"]:
         links.setdefault(w["source"], []).append(f"watchlist: {w['name']}")
     for s in sdata["sources"]:

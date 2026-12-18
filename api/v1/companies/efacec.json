@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "efacec",
   "name": "Efacec",
@@ -45,6 +45,29 @@
    "https://www.efacec.com/business/automation-solutions/"
   ],
   "lastVerified": "2026-12-17",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Lugar da Arroteia, 4465-587 Leça do Balio, Matosinhos (Porto), Portugal (Efacec Power Solutions, SGPS, S.A., VAT 513180966).",
+    "source": "https://www.efacec.com/privacy-policy/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Owned since November 2023 by the Munich-based listed investment group Mutares SE & Co. KGaA, which bought it from the Portuguese State.",
+    "source": "https://mutares.com/en/mutares-has-successfully-completed-the-acquisition-of-efacec-from-the-portuguese-state/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "SCADA/ADMS software, RTUs and protection/automation equipment are installed and run by utilities and operators on their own premises.",
+    "source": "https://www.efacec.com/business/automation-solutions/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-efacec",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/efacec.json"
  }

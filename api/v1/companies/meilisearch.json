@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "meilisearch",
   "name": "Meilisearch",
@@ -44,6 +44,29 @@
    "https://github.com/meilisearch/meilisearch"
   ],
   "lastVerified": "2026-12-18",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: 52 boulevard de Sébastopol, 75003 Paris, France (Meili SAS, RCS Paris 844 156 364).",
+    "source": "https://www.meilisearch.com/privacy-policy",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Founder-led (president Quentin de Quelen), but the 2022 seed and Series A rounds were led by US funds CRV and Felicis. Shareholdings are not disclosed, so the size of the US stakes is unknown. US funds led both priced rounds with undisclosed minority stakes; the company remains founder-led.",
+    "source": "https://www.meilisearch.com/blog/meilisearch-series-a",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "Meilisearch Cloud runs in nine regions, including Frankfurt, Paris and London, plus regions in the US, Asia, Australia and Brazil; the Paris region runs on the AWS European Sovereign Cloud. The MIT-licensed engine can also be self-hosted.",
+    "source": "https://www.meilisearch.com/docs/capabilities/platform/infrastructure/regions.md",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-meilisearch",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/meilisearch.json"
  }

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "proton",
   "name": "Proton",
@@ -49,6 +49,29 @@
    "https://startupticker.ch/en/news/proton-founders-establish-foundation-as-primary-shareholder"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Route de la Galaise 32, 1228 Plan-les-Ouates, Switzerland (Proton AG, UID CHE-354.686.492, Geneva commercial register).",
+    "source": "https://www.zefix.ch/en/search/entity/list/firm/1189263",
+    "sourceType": "register",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "The Swiss non-profit Proton Foundation has been the largest voting shareholder of Proton AG since June 2024, and no change of control can happen without its consent. Its exact stake is not disclosed.",
+    "source": "https://proton.me/blog/proton-non-profit-foundation",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Yes",
+    "basis": "Proton says it runs its own data centres in Switzerland, Germany and Norway (as of December 2024). Proton VPN exit servers are spread worldwide by design.",
+    "source": "https://proton.me/blog/protonmail-reliability-sla",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-proton",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/proton.json"
  }

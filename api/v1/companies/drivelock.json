@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "drivelock",
   "name": "DriveLock",
@@ -48,6 +48,29 @@
    "https://live.deutsche-boerse.com/nachrichten/EQS-HV-DriveLock-SE-Bekanntmachung-der-Einberufung-zur-Hauptversammlung-am-13102026-in-Muenchen-mit-dem-Ziel-der-europaweiten-Verbreitung-gemaess-121-AktG-cda74e05-c269-4a6f-bd9a-e63532274744"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Landsberger Straße 396, 81241 Munich, Germany (DriveLock SE, Amtsgericht München HRB 230288).",
+    "source": "https://www.drivelock.com/en/legal-notice",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "DriveLock SE is a portfolio company of the Munich-based private equity investor Nordwind Growth, reported to be its majority investor.",
+    "source": "https://www.hengeler.com/en/work/hengeler-mueller-advises-nordwind-growth-and-drivelock-on-acquisition-of-idgard",
+    "sourceType": "press",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Partly",
+    "basis": "The DriveLock cloud platform runs on Microsoft Azure: the primary data centre for DACH is the Microsoft Azure Germany West data centre in Frankfurt, and customers pick the country from a list. The idgard data rooms run at noris network in Germany (per the trust centre's subprocessor list), and on-premises DriveLock is also available.",
+    "source": "https://www.drivelock.com/en/2024-data-privacy",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-drivelock",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/drivelock.json"
  }

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "ncp-engineering",
   "name": "NCP engineering",
@@ -46,6 +46,29 @@
    "https://www.keytobavaria.com/company-details/ncp-engineering-gmbh-5311"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "NCP engineering GmbH, Dombuehler Strasse 2, 90449 Nuremberg, Germany (Amtsgericht Nürnberg HRB 7786).",
+    "source": "https://www.ncp-e.com/en/legal-disclosure",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "NCP describes itself as an independent, family-owned company with development exclusively in Germany; individual shareholders are not published.",
+    "source": "https://www.ncp-e.com/en/company/about-ncp",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "VPN clients, gateways and the Secure Enterprise Management server are software the customer runs on its own systems or in a cloud of its choice; no NCP-hosted service is offered.",
+    "source": "https://www.ncp-e.com/en/products/centrally-managed-vpn-solution/management",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-ncp-engineering",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/ncp-engineering.json"
  }

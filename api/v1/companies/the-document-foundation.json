@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "the-document-foundation",
   "name": "The Document Foundation (LibreOffice)",
@@ -38,6 +38,29 @@
    "https://lwn.net/Articles/1066418/"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "The Document Foundation, Winterfeldtstrasse 52, 10781 Berlin, Germany. It is a charitable foundation under German civil law (gemeinnuetzige rechtsfaehige Stiftung des buergerlichen Rechts) supervised by the Berlin Stiftungsaufsicht.",
+    "source": "https://www.documentfoundation.org/imprint",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Governed by a Board of Directors elected by the foundation's members, who are active contributors to its projects. No owner, as it is a foundation.",
+    "source": "https://www.documentfoundation.org/governance/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "LibreOffice is desktop software that users install on Windows, macOS or Linux. The foundation sells no hosted service.",
+    "source": "https://www.libreoffice.org/download/download-libreoffice/",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-the-document-foundation",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/the-document-foundation.json"
  }

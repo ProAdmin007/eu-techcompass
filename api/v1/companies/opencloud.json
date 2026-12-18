@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
+ "lastUpdated": "2026-12-19",
  "company": {
   "id": "opencloud",
   "name": "OpenCloud",
@@ -40,6 +40,29 @@
    "https://heise.de/-10254438"
   ],
   "lastVerified": "2026-12-06",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "Registered office: Schwedter Str. 9a, 10119 Berlin, Germany (OpenCloud GmbH, HRB 267569 B, Amtsgericht Charlottenburg).",
+    "source": "https://opencloud.eu/en/legal-notice",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "control": {
+    "result": "Yes",
+    "basis": "Founded in September 2024 within the German Heinlein Group (CEO Peer Heinlein); operational since January 2025.",
+    "source": "https://opencloud.eu/en/press/heinlein-group-strengthens-open-source-ecosystem-germany-founding-opencloud-gmbh",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "OpenCloud is open-source software (Apache 2.0) run by customers on their own infrastructure or by hosting partners; no OpenCloud-operated SaaS identified.",
+    "source": "https://opencloud.eu/en",
+    "sourceType": "company",
+    "checked": "2026-12-18"
+   }
+  },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-opencloud",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/opencloud.json"
  }
