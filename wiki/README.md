@@ -6,3 +6,4 @@ Notes for people who maintain or contribute to [eu-techcompass.eu](https://eu-te
 
 - [Contributing](Contributing.md): how to report an error, propose a company or send a change.
 - [Translating changes](Translating-changes.md): translate only what changed, in seven languages, at low cost.
+- [TLS configuration](TLS-configuration.md): which TLS versions and cipher suites the site accepts, why, who is affected and how to check.
