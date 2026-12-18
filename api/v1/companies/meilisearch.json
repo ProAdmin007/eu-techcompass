@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "meilisearch",
+  "name": "Meilisearch",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Paris, France",
+  "parentCompany": "None (independent)",
+  "ownership": "Operated by Meili SAS (Paris RCS 844 156 364), privately held and venture-backed: a USD 5 million seed round (2022) led by CRV (US) and a USD 15 million Series A (October 2022) led by Felicis (US), with CRV, LocalGlobe, Seedcamp and Mango Capital among existing investors. Shareholdings are not disclosed; no later round or acquisition found.",
+  "classification": "eu-hq",
+  "classificationNote": "Paris-based, founder-led company; US venture firms led its two disclosed rounds, but no non-European controlling shareholder was identified.",
+  "categories": [
+   "Infrastructure",
+   "Open Source",
+   "Cloud"
+  ],
+  "description": "Develops the Meilisearch search engine (Community Edition under MIT; Enterprise Edition under a commercial licence or BUSL 1.1) for self-hosting, and offers Meilisearch Cloud with regions including Frankfurt and Paris.",
+  "products": [
+   "Meilisearch Community Edition",
+   "Meilisearch Enterprise Edition",
+   "Meilisearch Cloud"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Partly",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.meilisearch.com",
+  "evaluating": [
+   "Hosted search services such as Algolia",
+   "Search engines such as Elasticsearch or OpenSearch for site and app search"
+  ],
+  "sources": [
+   "https://www.meilisearch.com/privacy-policy",
+   "https://www.meilisearch.com/blog/meilisearch-series-a",
+   "https://github.com/meilisearch/meilisearch"
+  ],
+  "lastVerified": "2026-12-18",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-meilisearch",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/meilisearch.json"
+ }
+}

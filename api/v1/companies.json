@@ -4,7 +4,7 @@
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
  "lastUpdated": "2026-12-18",
- "count": 153,
+ "count": 156,
  "companies": [
   {
    "id": "3ds-outscale",
@@ -224,6 +224,50 @@
    "lastVerified": "2026-12-06",
    "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-airlock-ergon",
    "apiUrl": "https://eu-techcompass.eu/api/v1/companies/airlock-ergon.json"
+  },
+  {
+   "id": "aiven",
+   "name": "Aiven",
+   "country": "Finland",
+   "countryCode": "FI",
+   "headquarters": "Helsinki, Finland",
+   "parentCompany": "None (independent)",
+   "ownership": "Aiven Oy is privately held and venture-backed (about USD 420 million raised by 2022). Disclosed investors include US firms IVP (led the 2020 Series B with a board seat and co-led the 2021 Series C extension), BlackRock-managed funds and Salesforce Ventures, World Innovation Lab (co-led the 2021 extension), and European investors Eurazeo (France, led the 2022 Series D), Atomico (UK), Earlybird (Germany) and Lifeline Ventures (Finland); shareholdings are not disclosed. Co-founder Oskari Saarenmaa is CEO.",
+   "classification": "mixed",
+   "classificationNote": "Finnish HQ and founder-led, but US investors that led or co-led major rounds hold stakes of undisclosed size, so European control could not be verified.",
+   "categories": [
+    "Cloud",
+    "Infrastructure",
+    "Open Source"
+   ],
+   "description": "Runs managed open-source data services (such as PostgreSQL, Apache Kafka, OpenSearch, Valkey and ClickHouse) as a cloud platform on AWS, Google Cloud, Microsoft Azure, DigitalOcean and the European providers UpCloud and OVHcloud, with a bring-your-own-cloud option in the customer's AWS, Google Cloud or Azure account.",
+   "products": [
+    "Aiven for PostgreSQL",
+    "Aiven for Apache Kafka",
+    "Aiven for OpenSearch",
+    "Aiven for Valkey",
+    "Aiven for ClickHouse"
+   ],
+   "deployment": [
+    "Public cloud / SaaS"
+   ],
+   "openSource": "Partly",
+   "onPremises": "No",
+   "cloud": "Yes",
+   "website": "https://aiven.io",
+   "evaluating": [
+    "Managed database services from hyperscalers such as Amazon RDS, Azure Database or Google Cloud SQL",
+    "Managed Kafka services such as Confluent Cloud or Amazon MSK"
+   ],
+   "sources": [
+    "https://aiven.io/about",
+    "https://aiven.io/press/aiven-raises-dollar40m-series-b-to-accelerate-open-source-cloud-platform",
+    "https://aiven.io/press/aiven-achieves-usd2b-unicorn-valuation-with-its-series-c-extension",
+    "https://aiven.io/press/Aiven-raises-210M-to-invest-in-sustainable-open-source-cloud"
+   ],
+   "lastVerified": "2026-12-18",
+   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-aiven",
+   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/aiven.json"
   },
   {
    "id": "anydesk",
@@ -1475,7 +1519,7 @@
    "countryCode": "NL",
    "headquarters": "Amsterdam, Netherlands (registered); describes itself as a distributed company with no principal executive office",
    "parentCompany": "None (listed on NYSE)",
-   "ownership": "Elastic N.V. is incorporated in the Netherlands and listed on the New York Stock Exchange (ESTC). Its SEC filings give an Amsterdam business address and a San Francisco mailing address, and state that it has no principal executive office.",
+   "ownership": "Elastic N.V. is incorporated in the Netherlands (Dutch Chamber of Commerce 54655870, registered office Keizersgracht 281, Amsterdam) and listed on the New York Stock Exchange (ESTC). Its FY2026 annual report on Form 10-K (filed 8 June 2026) states that it is a distributed company with no principal executive office; the SEC's EDGAR record lists a San Francisco business and mailing address.",
    "classification": "mixed",
    "classificationNote": "Dutch-incorporated with European roots, but US-listed with substantial US operations and investor base.",
    "categories": [
@@ -1506,10 +1550,12 @@
     "SIEM platforms such as Microsoft Sentinel or Splunk Enterprise Security"
    ],
    "sources": [
-    "https://www.sec.gov/Archives/edgar/data/1707753/000170775325000021/0001707753-25-000021-index.html",
+    "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000018/0001707753-26-000018-index.html",
+    "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000070/0001707753-26-000070-index.html",
+    "https://ir.elastic.co/overview/default.aspx",
     "https://s206.q4cdn.com/471820867/files/doc_events/2026/Oct/15/Elastic-N-V-Annual-Report-2026.pdf"
    ],
-   "lastVerified": "2026-12-06",
+   "lastVerified": "2026-12-18",
    "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-elastic",
    "apiUrl": "https://eu-techcompass.eu/api/v1/companies/elastic.json"
   },
@@ -2170,7 +2216,7 @@
    "countryCode": "DK",
    "headquarters": "Copenhagen, Denmark",
    "parentCompany": "Summa Equity (Sweden)",
-   "ownership": "Majority owned by Swedish private equity firm Summa Equity (Fund III) since 2023; Yttrium (formerly Digital+ Partners) a significant minority holder; rebranded from Logpoint to guardsix in March 2026",
+   "ownership": "Majority owned by Swedish private equity firm Summa Equity (Fund III) since 2023; Yttrium (formerly Digital+ Partners) a significant minority holder; rebranded from Logpoint to guardsix in March 2026. In August 2026 guardsix acquired 100% of Czech log management and SIEM vendor Logmanager (Prague and Brno) from its shareholders; some sellers reinvested in guardsix shares.",
    "classification": "eu-hq",
    "classificationNote": "Danish HQ with a Swedish majority owner.",
    "categories": [
@@ -2178,12 +2224,13 @@
     "SIEM",
     "Network Security"
    ],
-   "description": "Danish security operations software vendor, renamed from Logpoint in 2026. Offers SIEM, SOAR, NDR (from the Muninn acquisition) and related modules for enterprises and MSSPs.",
+   "description": "Danish security operations software vendor, renamed from Logpoint in 2026. Offers SIEM, SOAR, NDR (from the Muninn acquisition) and related modules for enterprises and MSSPs; acquired Czech log management vendor Logmanager in August 2026, which keeps its brand during integration.",
    "products": [
     "guardsix SIEM",
     "guardsix SOAR",
     "guardsix NDR",
-    "guardsix Command Centre"
+    "guardsix Command Centre",
+    "Logmanager"
    ],
    "deployment": [
     "On-premises",
@@ -2202,10 +2249,11 @@
    ],
    "sources": [
     "https://www.mynewsdesk.com/guardsix/pressreleases/logpoint-becomes-guardsix-as-europe-reassesses-sovereign-security-operations-3436974",
-    "https://summaequity.com/investments/guardsix/",
-    "https://www.unquote.com/uk/official-record/3028790/summa-equity-buys-majority-stake-in-cybersecurity-specialist-logpoint"
+    "https://www.unquote.com/uk/official-record/3028790/summa-equity-buys-majority-stake-in-cybersecurity-specialist-logpoint",
+    "https://www.mynewsdesk.com/guardsix/pressreleases/guardsix-acquires-logmanager-to-strengthen-log-management-capabilities-across-central-eastern-europe-3460382",
+    "https://www.mondaq.com/pressrelease/206092/kinstellar-advises-guardsix-in-expanding-its-cybersecurity-platform-through-the-acquisition-of-logmanager"
    ],
-   "lastVerified": "2026-12-06",
+   "lastVerified": "2026-12-18",
    "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-guardsix",
    "apiUrl": "https://eu-techcompass.eu/api/v1/companies/guardsix.json"
   },
@@ -3015,6 +3063,49 @@
    "apiUrl": "https://eu-techcompass.eu/api/v1/companies/mb-connect-line.json"
   },
   {
+   "id": "meilisearch",
+   "name": "Meilisearch",
+   "country": "France",
+   "countryCode": "FR",
+   "headquarters": "Paris, France",
+   "parentCompany": "None (independent)",
+   "ownership": "Operated by Meili SAS (Paris RCS 844 156 364), privately held and venture-backed: a USD 5 million seed round (2022) led by CRV (US) and a USD 15 million Series A (October 2022) led by Felicis (US), with CRV, LocalGlobe, Seedcamp and Mango Capital among existing investors. Shareholdings are not disclosed; no later round or acquisition found.",
+   "classification": "eu-hq",
+   "classificationNote": "Paris-based, founder-led company; US venture firms led its two disclosed rounds, but no non-European controlling shareholder was identified.",
+   "categories": [
+    "Infrastructure",
+    "Open Source",
+    "Cloud"
+   ],
+   "description": "Develops the Meilisearch search engine (Community Edition under MIT; Enterprise Edition under a commercial licence or BUSL 1.1) for self-hosting, and offers Meilisearch Cloud with regions including Frankfurt and Paris.",
+   "products": [
+    "Meilisearch Community Edition",
+    "Meilisearch Enterprise Edition",
+    "Meilisearch Cloud"
+   ],
+   "deployment": [
+    "On-premises",
+    "Private cloud",
+    "Public cloud / SaaS"
+   ],
+   "openSource": "Partly",
+   "onPremises": "Yes",
+   "cloud": "Optional",
+   "website": "https://www.meilisearch.com",
+   "evaluating": [
+    "Hosted search services such as Algolia",
+    "Search engines such as Elasticsearch or OpenSearch for site and app search"
+   ],
+   "sources": [
+    "https://www.meilisearch.com/privacy-policy",
+    "https://www.meilisearch.com/blog/meilisearch-series-a",
+    "https://github.com/meilisearch/meilisearch"
+   ],
+   "lastVerified": "2026-12-18",
+   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-meilisearch",
+   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/meilisearch.json"
+  },
+  {
    "id": "mikrotik",
    "name": "MikroTik",
    "country": "Latvia",
@@ -3109,7 +3200,7 @@
    "countryCode": "FR",
    "headquarters": "Paris, France",
    "parentCompany": "None (independent)",
-   "ownership": "Privately held company founded by Gaël Duval; disclosed seed investors include Normandie Participations. /e/OS is developed with the separate non-profit e Foundation.",
+   "ownership": "Privately held company founded and led by Gaël Duval; in July 2024 it raised funds from its user community. /e/OS is developed with the separate non-profit e Foundation.",
    "classification": "eu-hq",
    "classificationNote": "French company with no non-European owner identified.",
    "categories": [
@@ -3136,7 +3227,7 @@
    "sources": [
     "https://murena.com/legal-notice/",
     "https://ngi.eu/ngi-interviews/2024/11/22/gael-duval-allma-project-ngi-search-beneficiary/",
-    "https://www.caplight.com/company/murena"
+    "https://www.cfnews.net/L-actualite/Capital-innovation/Operations/1er-tour/Murena-recoit-un-appel-de-sa-communaute-492352"
    ],
    "lastVerified": "2026-12-06",
    "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-murena",
@@ -4815,12 +4906,12 @@
   },
   {
    "id": "sekoia-io",
-   "name": "Sekoia.io",
+   "name": "Sekoia",
    "country": "France",
    "countryCode": "FR",
-   "headquarters": "Paris, France",
+   "headquarters": "Paris, France (registered office: Rennes)",
    "parentCompany": "None (independent)",
-   "ownership": "Privately held, venture-backed; EUR 26M Series B (April 2025) led by Revaia with Bright Pixel Capital (Portugal) and existing investors",
+   "ownership": "Sekoia.io SAS (Rennes RCS 913 174 744) is privately held and venture-backed: EUR 26M Series B (April 2025) from Revaia with UNEXO and existing investors Bright Pixel Capital (Portugal), Omnes Capital and Bpifrance, bringing total funding to EUR 60M. No acquisition found.",
    "classification": "eu-hq",
    "classificationNote": "French company financed by European investors; no acquisition found.",
    "categories": [
@@ -4828,16 +4919,22 @@
     "SIEM",
     "Cloud"
    ],
-   "description": "French provider of a cloud-based SOC platform combining SIEM, SOAR and threat intelligence for enterprises and managed security providers.",
+   "description": "French provider of a SOC platform combining SIEM, SOAR, threat intelligence, digital risk protection, asset exposure (CAASM) and AI-assisted investigation for enterprises and managed security providers; delivered as SaaS and, since October 2026, as a self-hosted deployment for restricted or disconnected environments.",
    "products": [
-    "Sekoia SOC Platform (SIEM/XDR)",
-    "Sekoia Intelligence (CTI)"
+    "Sekoia Defend (SIEM/XDR)",
+    "Sekoia Intelligence (CTI)",
+    "Sekoia Digital Risk (DRP)",
+    "Sekoia Reveal (CAASM)",
+    "Sekoia Elevate (AI SOC analyst)",
+    "Sekoia Self-Hosted"
    ],
    "deployment": [
-    "Public cloud / SaaS"
+    "Public cloud / SaaS",
+    "On-premises",
+    "Private cloud"
    ],
    "openSource": "No",
-   "onPremises": "No",
+   "onPremises": "Optional",
    "cloud": "Yes",
    "website": "https://www.sekoia.com",
    "evaluating": [
@@ -4847,10 +4944,12 @@
     "Open XDR"
    ],
    "sources": [
-    "https://www.essential-business.pt/2025/04/09/bright-pixel-in-e26-million-investment-round-for-french-cybersecurity-company-sekoia/",
-    "https://www.gide.com/en/news-insights/gide-conseil-de-sekoia-io-dans-le-cadre-de-sa-levee-de-fonds-de-serie-b-de-26-millions-deuros/"
+    "https://www.sekoia.com/legal-notice",
+    "https://www.sekoia.com/newsroom/sekoia-io-secures-e26-million-in-series-b-to-democratize-cyber-operations-with-ai-and-cyber-intelligence",
+    "https://www.sekoia.com/newsroom/sekoia-launches-self-hosted-deployment-for-security-teams-that-need-control-over-their-soc-environment",
+    "https://www.essential-business.pt/2025/04/09/bright-pixel-in-e26-million-investment-round-for-french-cybersecurity-company-sekoia/"
    ],
-   "lastVerified": "2026-12-06",
+   "lastVerified": "2026-12-18",
    "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-sekoia-io",
    "apiUrl": "https://eu-techcompass.eu/api/v1/companies/sekoia-io.json"
   },
@@ -6012,6 +6111,50 @@
    "lastVerified": "2026-12-06",
    "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-veracrypt",
    "apiUrl": "https://eu-techcompass.eu/api/v1/companies/veracrypt.json"
+  },
+  {
+   "id": "vespa",
+   "name": "Vespa.ai",
+   "country": "Norway",
+   "countryCode": "NO",
+   "headquarters": "Trondheim, Norway",
+   "parentCompany": "None (independent)",
+   "ownership": "Vespa.ai AS (org. no. 931 605 569) was spun out of Yahoo in October 2023 and raised USD 31 million from Blossom Capital (UK) in November 2023. Shareholder data derived from Norwegian registers lists holding companies of the Norwegian founders and board members at about 51.5% combined, Yahoo Ad Tech LLC (US) at 25% (preference shares) and Blossom Capital III LP at 23.5%; Yahoo holds a board seat.",
+   "classification": "eu-hq",
+   "classificationNote": "Norwegian (EEA) HQ with Norwegian founders holding a combined majority; Yahoo (US) holds a disclosed 25% minority stake and a board seat.",
+   "categories": [
+    "Infrastructure",
+    "Open Source",
+    "Cloud"
+   ],
+   "description": "Develops Vespa, an Apache-2.0 open-source engine for search, vector search, recommendation and ranking at scale, available self-hosted or as Vespa Cloud (on AWS and Google Cloud, also as an enclave in the customer's own cloud account).",
+   "products": [
+    "Vespa (open source)",
+    "Vespa Cloud",
+    "Vespa Cloud Enclave"
+   ],
+   "deployment": [
+    "On-premises",
+    "Private cloud",
+    "Public cloud / SaaS"
+   ],
+   "openSource": "Yes",
+   "onPremises": "Yes",
+   "cloud": "Optional",
+   "website": "https://vespa.ai",
+   "evaluating": [
+    "Search and vector databases such as Elasticsearch, OpenSearch or Pinecone",
+    "Retrieval infrastructure for RAG and recommendation systems"
+   ],
+   "sources": [
+    "https://blog.vespa.ai/announcing-our-series-a-funding/",
+    "https://techcrunch.com/2023/11/01/yahoo-spin-out-vespa-lands-31m-investment-from-blossom",
+    "https://virksomhet.brreg.no/en/oppslag/enheter/931605569",
+    "https://21st.ai/en/companies/1086368/no/trondheim/-/org-number-931605569-vespaai-as/summary"
+   ],
+   "lastVerified": "2026-12-18",
+   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-vespa",
+   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/vespa.json"
   },
   {
    "id": "vivavis",

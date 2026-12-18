@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "aiven",
+  "name": "Aiven",
+  "country": "Finland",
+  "countryCode": "FI",
+  "headquarters": "Helsinki, Finland",
+  "parentCompany": "None (independent)",
+  "ownership": "Aiven Oy is privately held and venture-backed (about USD 420 million raised by 2022). Disclosed investors include US firms IVP (led the 2020 Series B with a board seat and co-led the 2021 Series C extension), BlackRock-managed funds and Salesforce Ventures, World Innovation Lab (co-led the 2021 extension), and European investors Eurazeo (France, led the 2022 Series D), Atomico (UK), Earlybird (Germany) and Lifeline Ventures (Finland); shareholdings are not disclosed. Co-founder Oskari Saarenmaa is CEO.",
+  "classification": "mixed",
+  "classificationNote": "Finnish HQ and founder-led, but US investors that led or co-led major rounds hold stakes of undisclosed size, so European control could not be verified.",
+  "categories": [
+   "Cloud",
+   "Infrastructure",
+   "Open Source"
+  ],
+  "description": "Runs managed open-source data services (such as PostgreSQL, Apache Kafka, OpenSearch, Valkey and ClickHouse) as a cloud platform on AWS, Google Cloud, Microsoft Azure, DigitalOcean and the European providers UpCloud and OVHcloud, with a bring-your-own-cloud option in the customer's AWS, Google Cloud or Azure account.",
+  "products": [
+   "Aiven for PostgreSQL",
+   "Aiven for Apache Kafka",
+   "Aiven for OpenSearch",
+   "Aiven for Valkey",
+   "Aiven for ClickHouse"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Partly",
+  "onPremises": "No",
+  "cloud": "Yes",
+  "website": "https://aiven.io",
+  "evaluating": [
+   "Managed database services from hyperscalers such as Amazon RDS, Azure Database or Google Cloud SQL",
+   "Managed Kafka services such as Confluent Cloud or Amazon MSK"
+  ],
+  "sources": [
+   "https://aiven.io/about",
+   "https://aiven.io/press/aiven-raises-dollar40m-series-b-to-accelerate-open-source-cloud-platform",
+   "https://aiven.io/press/aiven-achieves-usd2b-unicorn-valuation-with-its-series-c-extension",
+   "https://aiven.io/press/Aiven-raises-210M-to-invest-in-sustainable-open-source-cloud"
+  ],
+  "lastVerified": "2026-12-18",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-aiven",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/aiven.json"
+ }
+}

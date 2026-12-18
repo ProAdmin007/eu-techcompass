@@ -7,10 +7,10 @@
  "documentation": "https://eu-techcompass.eu/open-data.html",
  "lastUpdated": "2026-12-18",
  "counts": {
-  "companies": 153,
-  "watchlist": 25,
+  "companies": 156,
+  "watchlist": 26,
   "sources": 294,
-  "changes": 14
+  "changes": 20
  },
  "endpoints": {
   "companies": "https://eu-techcompass.eu/api/v1/companies.json",

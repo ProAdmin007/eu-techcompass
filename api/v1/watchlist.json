@@ -4,7 +4,7 @@
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
  "lastUpdated": "2026-12-18",
- "count": 25,
+ "count": 26,
  "watchlist": [
   {
    "name": "Hornetsecurity",
@@ -230,6 +230,15 @@
    "newOwnerCountry": "Japan",
    "source": "https://www.hitachi.com/en/press/articles/2020/07/0701/",
    "lastVerified": "2026-12-17"
+  },
+  {
+   "name": "Quickwit",
+   "origin": "France",
+   "event": "Open-source log search engine built by French founders (Paris-rooted team; corporate base reported in San Francisco), acquired by Datadog (United States), announced 9 January 2025; the team moved to Datadog and the engine was relicensed under Apache 2.0.",
+   "year": 2025,
+   "newOwnerCountry": "United States",
+   "source": "https://quickwit.io/blog/quickwit-joins-datadog",
+   "lastVerified": "2026-12-18"
   }
  ]
 }

@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "vespa",
+  "name": "Vespa.ai",
+  "country": "Norway",
+  "countryCode": "NO",
+  "headquarters": "Trondheim, Norway",
+  "parentCompany": "None (independent)",
+  "ownership": "Vespa.ai AS (org. no. 931 605 569) was spun out of Yahoo in October 2023 and raised USD 31 million from Blossom Capital (UK) in November 2023. Shareholder data derived from Norwegian registers lists holding companies of the Norwegian founders and board members at about 51.5% combined, Yahoo Ad Tech LLC (US) at 25% (preference shares) and Blossom Capital III LP at 23.5%; Yahoo holds a board seat.",
+  "classification": "eu-hq",
+  "classificationNote": "Norwegian (EEA) HQ with Norwegian founders holding a combined majority; Yahoo (US) holds a disclosed 25% minority stake and a board seat.",
+  "categories": [
+   "Infrastructure",
+   "Open Source",
+   "Cloud"
+  ],
+  "description": "Develops Vespa, an Apache-2.0 open-source engine for search, vector search, recommendation and ranking at scale, available self-hosted or as Vespa Cloud (on AWS and Google Cloud, also as an enclave in the customer's own cloud account).",
+  "products": [
+   "Vespa (open source)",
+   "Vespa Cloud",
+   "Vespa Cloud Enclave"
+  ],
+  "deployment": [
+   "On-premises",
+   "Private cloud",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://vespa.ai",
+  "evaluating": [
+   "Search and vector databases such as Elasticsearch, OpenSearch or Pinecone",
+   "Retrieval infrastructure for RAG and recommendation systems"
+  ],
+  "sources": [
+   "https://blog.vespa.ai/announcing-our-series-a-funding/",
+   "https://techcrunch.com/2023/11/01/yahoo-spin-out-vespa-lands-31m-investment-from-blossom",
+   "https://virksomhet.brreg.no/en/oppslag/enheter/931605569",
+   "https://21st.ai/en/companies/1086368/no/trondheim/-/org-number-931605569-vespaai-as/summary"
+  ],
+  "lastVerified": "2026-12-18",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-vespa",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/vespa.json"
+ }
+}

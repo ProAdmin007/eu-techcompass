@@ -4,8 +4,73 @@
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
  "lastUpdated": "2026-12-18",
- "count": 14,
+ "count": 20,
  "changes": [
+  {
+   "date": "2026-12-18",
+   "type": "added",
+   "companies": [
+    "aiven",
+    "meilisearch",
+    "vespa"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "type": "watchlist",
+   "companies": [
+    "Quickwit"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "type": "updated",
+   "fields": [
+    "ownership",
+    "description",
+    "products",
+    "sources"
+   ],
+   "companies": [
+    "guardsix"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "type": "updated",
+   "fields": [
+    "headquarters",
+    "ownership",
+    "products",
+    "deployment",
+    "sources"
+   ],
+   "companies": [
+    "sekoia-io"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "type": "updated",
+   "fields": [
+    "ownership",
+    "sources"
+   ],
+   "companies": [
+    "elastic"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "type": "updated",
+   "fields": [
+    "ownership",
+    "sources"
+   ],
+   "companies": [
+    "murena"
+   ]
+  },
   {
    "date": "2026-12-18",
    "type": "added",

@@ -4,11 +4,11 @@
   "date": "2026-12-17"
  },
  "alternatives.html": {
-  "hash": "27e73faa422d550f",
+  "hash": "d88e9f18306a7c08",
   "date": "2026-12-18"
  },
  "changes.html": {
-  "hash": "b58bfecf0aff4720",
+  "hash": "32f59b97af670905",
   "date": "2026-12-18"
  },
  "cloud-exit-plan.html": {
@@ -28,11 +28,11 @@
   "date": "2026-12-17"
  },
  "de/alternatives.html": {
-  "hash": "f2e33e1869ca36f1",
+  "hash": "992ea92cc40f94bd",
   "date": "2026-12-18"
  },
  "de/changes.html": {
-  "hash": "6456a5fbbec23277",
+  "hash": "4a1ccb7f26f10028",
   "date": "2026-12-18"
  },
  "de/cloud-exit-plan.html": {
@@ -116,7 +116,7 @@
   "date": "2026-12-18"
  },
  "de/guide-siem-soc.html": {
-  "hash": "917d7c43ec1fa8ff",
+  "hash": "572fdf185cfe3248",
   "date": "2026-12-18"
  },
  "de/guide-teams-slack.html": {
@@ -132,7 +132,7 @@
   "date": "2026-12-18"
  },
  "de/index.html": {
-  "hash": "c2d58558efc3a2be",
+  "hash": "7bb193ab3abb4d4a",
   "date": "2026-12-18"
  },
  "de/netherlands-public-sector.html": {
@@ -140,7 +140,7 @@
   "date": "2026-12-14"
  },
  "de/open-data.html": {
-  "hash": "42672654be072e5f",
+  "hash": "9ef348fe772e33ae",
   "date": "2026-12-18"
  },
  "de/procurement.html": {
@@ -152,8 +152,8 @@
   "date": "2026-12-11"
  },
  "de/sources.html": {
-  "hash": "44ca8073fdef38e9",
-  "date": "2026-12-17"
+  "hash": "0524daf1ee6e417d",
+  "date": "2026-12-18"
  },
  "de/sovereignty.html": {
   "hash": "80d983f8b2d87133",
@@ -180,11 +180,11 @@
   "date": "2026-12-17"
  },
  "es/alternatives.html": {
-  "hash": "3ca9742c90ced53c",
+  "hash": "906d1e3fb4391470",
   "date": "2026-12-18"
  },
  "es/changes.html": {
-  "hash": "24773647a3ee93f1",
+  "hash": "6fd1f6d3090abd3b",
   "date": "2026-12-18"
  },
  "es/cloud-exit-plan.html": {
@@ -268,7 +268,7 @@
   "date": "2026-12-18"
  },
  "es/guide-siem-soc.html": {
-  "hash": "be29040548bd3e6b",
+  "hash": "b1268094a8ae238b",
   "date": "2026-12-18"
  },
  "es/guide-teams-slack.html": {
@@ -284,7 +284,7 @@
   "date": "2026-12-18"
  },
  "es/index.html": {
-  "hash": "be55871fb724fdf2",
+  "hash": "5e5a3855cd5f1449",
   "date": "2026-12-18"
  },
  "es/netherlands-public-sector.html": {
@@ -292,7 +292,7 @@
   "date": "2026-12-14"
  },
  "es/open-data.html": {
-  "hash": "3253524747867486",
+  "hash": "ba2b0fe6d7adc3ea",
   "date": "2026-12-18"
  },
  "es/procurement.html": {
@@ -304,8 +304,8 @@
   "date": "2026-12-11"
  },
  "es/sources.html": {
-  "hash": "91a2038e9a4b0e71",
-  "date": "2026-12-17"
+  "hash": "5f58cde5c0e8b962",
+  "date": "2026-12-18"
  },
  "es/sovereignty.html": {
   "hash": "2e38a035ec9a8d07",
@@ -332,11 +332,11 @@
   "date": "2026-12-17"
  },
  "fr/alternatives.html": {
-  "hash": "ef7e99a0852ee62d",
+  "hash": "56f391717a0cdb6c",
   "date": "2026-12-18"
  },
  "fr/changes.html": {
-  "hash": "5d2a77c5a670c65b",
+  "hash": "9df8cca296d85a49",
   "date": "2026-12-18"
  },
  "fr/cloud-exit-plan.html": {
@@ -420,7 +420,7 @@
   "date": "2026-12-18"
  },
  "fr/guide-siem-soc.html": {
-  "hash": "90cc0c12520a0c72",
+  "hash": "43dcb1e147ccf248",
   "date": "2026-12-18"
  },
  "fr/guide-teams-slack.html": {
@@ -436,7 +436,7 @@
   "date": "2026-12-18"
  },
  "fr/index.html": {
-  "hash": "4dbf4e9a8652466b",
+  "hash": "f8acadd15756e259",
   "date": "2026-12-18"
  },
  "fr/netherlands-public-sector.html": {
@@ -444,7 +444,7 @@
   "date": "2026-12-14"
  },
  "fr/open-data.html": {
-  "hash": "f68390f701818d75",
+  "hash": "34bf9be8a8b8c4f5",
   "date": "2026-12-18"
  },
  "fr/procurement.html": {
@@ -456,8 +456,8 @@
   "date": "2026-12-11"
  },
  "fr/sources.html": {
-  "hash": "711007ae7be5d66f",
-  "date": "2026-12-17"
+  "hash": "c0cd662b799dfd5a",
+  "date": "2026-12-18"
  },
  "fr/sovereignty.html": {
   "hash": "ea451b2671947bd6",
@@ -524,8 +524,8 @@
   "date": "2026-12-17"
  },
  "guide-siem-soc.html": {
-  "hash": "abade0fef35b9ae2",
-  "date": "2026-12-17"
+  "hash": "41f780eef2718091",
+  "date": "2026-12-18"
  },
  "guide-teams-slack.html": {
   "hash": "109d195741a57fc1",
@@ -540,7 +540,7 @@
   "date": "2026-12-17"
  },
  "index.html": {
-  "hash": "37569f1923a9086e",
+  "hash": "840df75bb309c20b",
   "date": "2026-12-18"
  },
  "it/about.html": {
@@ -548,11 +548,11 @@
   "date": "2026-12-17"
  },
  "it/alternatives.html": {
-  "hash": "879a359e9a75e93c",
+  "hash": "a66b04f6698472b1",
   "date": "2026-12-18"
  },
  "it/changes.html": {
-  "hash": "6d9623c2a5edc8d3",
+  "hash": "a0821b8f4698ba49",
   "date": "2026-12-18"
  },
  "it/cloud-exit-plan.html": {
@@ -636,7 +636,7 @@
   "date": "2026-12-18"
  },
  "it/guide-siem-soc.html": {
-  "hash": "e5ff3275be00b5d9",
+  "hash": "78fee55cc7f5c4ed",
   "date": "2026-12-18"
  },
  "it/guide-teams-slack.html": {
@@ -652,7 +652,7 @@
   "date": "2026-12-18"
  },
  "it/index.html": {
-  "hash": "92ff022ea9012e9e",
+  "hash": "79fcd169f708a4ec",
   "date": "2026-12-18"
  },
  "it/netherlands-public-sector.html": {
@@ -660,7 +660,7 @@
   "date": "2026-12-14"
  },
  "it/open-data.html": {
-  "hash": "3558821483a8cc33",
+  "hash": "635ca1aaee72f859",
   "date": "2026-12-18"
  },
  "it/procurement.html": {
@@ -672,8 +672,8 @@
   "date": "2026-12-11"
  },
  "it/sources.html": {
-  "hash": "9fabba2f92880544",
-  "date": "2026-12-17"
+  "hash": "a2b76264dd82fddc",
+  "date": "2026-12-18"
  },
  "it/sovereignty.html": {
   "hash": "79de037204073249",
@@ -696,11 +696,11 @@
   "date": "2026-12-17"
  },
  "nl/alternatives.html": {
-  "hash": "0c8c3eee49de9a96",
+  "hash": "13bcba759fe9f97f",
   "date": "2026-12-18"
  },
  "nl/changes.html": {
-  "hash": "3d609781c4adbf7d",
+  "hash": "7d7cd92422d696a3",
   "date": "2026-12-18"
  },
  "nl/cloud-exit-plan.html": {
@@ -784,7 +784,7 @@
   "date": "2026-12-18"
  },
  "nl/guide-siem-soc.html": {
-  "hash": "c7a82308cbf51719",
+  "hash": "89ab5ecc213ac195",
   "date": "2026-12-18"
  },
  "nl/guide-teams-slack.html": {
@@ -800,7 +800,7 @@
   "date": "2026-12-18"
  },
  "nl/index.html": {
-  "hash": "e75c3461e078eb18",
+  "hash": "9a7fd4d319ad53d3",
   "date": "2026-12-18"
  },
  "nl/netherlands-public-sector.html": {
@@ -808,7 +808,7 @@
   "date": "2026-12-14"
  },
  "nl/open-data.html": {
-  "hash": "78394070c62f29e5",
+  "hash": "d01378cb0f3d1e77",
   "date": "2026-12-18"
  },
  "nl/procurement.html": {
@@ -820,8 +820,8 @@
   "date": "2026-12-11"
  },
  "nl/sources.html": {
-  "hash": "03f1839580baea05",
-  "date": "2026-12-17"
+  "hash": "d5f919b0b32a82ad",
+  "date": "2026-12-18"
  },
  "nl/sovereignty.html": {
   "hash": "ca0a776dfd56cccf",
@@ -836,7 +836,7 @@
   "date": "2026-11-18"
  },
  "open-data.html": {
-  "hash": "d8495ae6a305eaef",
+  "hash": "fa234bf8d52c7c5c",
   "date": "2026-12-18"
  },
  "pl/about.html": {
@@ -844,11 +844,11 @@
   "date": "2026-12-17"
  },
  "pl/alternatives.html": {
-  "hash": "c28b847551d69a68",
+  "hash": "dfcc8b90f9b22a47",
   "date": "2026-12-18"
  },
  "pl/changes.html": {
-  "hash": "17a7b43e31bd3241",
+  "hash": "af6007cdae9e7051",
   "date": "2026-12-18"
  },
  "pl/cloud-exit-plan.html": {
@@ -932,7 +932,7 @@
   "date": "2026-12-18"
  },
  "pl/guide-siem-soc.html": {
-  "hash": "fec827ba48f1db36",
+  "hash": "0b0a3a92c26f3ea7",
   "date": "2026-12-18"
  },
  "pl/guide-teams-slack.html": {
@@ -948,7 +948,7 @@
   "date": "2026-12-18"
  },
  "pl/index.html": {
-  "hash": "51ddd9c3926f4aee",
+  "hash": "9a6d89a9e08c7be6",
   "date": "2026-12-18"
  },
  "pl/netherlands-public-sector.html": {
@@ -956,7 +956,7 @@
   "date": "2026-12-14"
  },
  "pl/open-data.html": {
-  "hash": "36b1a30d87d01690",
+  "hash": "e831aba24bdd7b58",
   "date": "2026-12-18"
  },
  "pl/procurement.html": {
@@ -968,8 +968,8 @@
   "date": "2026-12-11"
  },
  "pl/sources.html": {
-  "hash": "47357e2b25684312",
-  "date": "2026-12-17"
+  "hash": "d8c2d21fc28e30d9",
+  "date": "2026-12-18"
  },
  "pl/sovereignty.html": {
   "hash": "05b449dbfc5f33c9",
@@ -992,8 +992,8 @@
   "date": "2026-12-11"
  },
  "sources.html": {
-  "hash": "a29afac14874931c",
-  "date": "2026-12-17"
+  "hash": "6ed4a4f84c3bcdff",
+  "date": "2026-12-18"
  },
  "sovereignty.html": {
   "hash": "022f2ec1a8211a02",

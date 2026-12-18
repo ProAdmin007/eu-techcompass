@@ -11,7 +11,7 @@
   "countryCode": "NL",
   "headquarters": "Amsterdam, Netherlands (registered); describes itself as a distributed company with no principal executive office",
   "parentCompany": "None (listed on NYSE)",
-  "ownership": "Elastic N.V. is incorporated in the Netherlands and listed on the New York Stock Exchange (ESTC). Its SEC filings give an Amsterdam business address and a San Francisco mailing address, and state that it has no principal executive office.",
+  "ownership": "Elastic N.V. is incorporated in the Netherlands (Dutch Chamber of Commerce 54655870, registered office Keizersgracht 281, Amsterdam) and listed on the New York Stock Exchange (ESTC). Its FY2026 annual report on Form 10-K (filed 8 June 2026) states that it is a distributed company with no principal executive office; the SEC's EDGAR record lists a San Francisco business and mailing address.",
   "classification": "mixed",
   "classificationNote": "Dutch-incorporated with European roots, but US-listed with substantial US operations and investor base.",
   "categories": [
@@ -42,10 +42,12 @@
    "SIEM platforms such as Microsoft Sentinel or Splunk Enterprise Security"
   ],
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/1707753/000170775325000021/0001707753-25-000021-index.html",
+   "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000018/0001707753-26-000018-index.html",
+   "https://www.sec.gov/Archives/edgar/data/1707753/000170775326000070/0001707753-26-000070-index.html",
+   "https://ir.elastic.co/overview/default.aspx",
    "https://s206.q4cdn.com/471820867/files/doc_events/2026/Oct/15/Elastic-N-V-Annual-Report-2026.pdf"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-18",
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-elastic",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/elastic.json"
  }

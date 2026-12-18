@@ -1,15 +1,15 @@
 # EU Tech Compass
 
-> Choose European Tech. An independent, multilingual reference on buying European IT and cybersecurity: why procurement choices matter for digital sovereignty and economic resilience, a sourced database of 153 European technology companies, and practical procurement guidance. All content is licensed CC BY 4.0.
+> Choose European Tech. An independent, multilingual reference on buying European IT and cybersecurity: why procurement choices matter for digital sovereignty and economic resilience, a sourced database of 156 European technology companies, and practical procurement guidance. All content is licensed CC BY 4.0.
 
 Key facts:
 - Website: https://eu-techcompass.eu/ (English is the default; also available in Deutsch, Français, Español, Italiano, Polski, Nederlands).
-- Company database: 153 European technology companies, last updated 2026-12-18. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
-- Categories: Cybersecurity (63), Cloud (54), Open Source (46), Infrastructure (37), Collaboration (28), Network Security (26), Encryption (26), OT, RTU & SCADA (22), Endpoint Security (19), Monitoring (19), OT Security (18), Identity (16), Email (14), Networking Hardware (14), Hosting (11), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
+- Company database: 156 European technology companies, last updated 2026-12-18. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
+- Categories: Cybersecurity (63), Cloud (57), Open Source (49), Infrastructure (40), Collaboration (28), Network Security (26), Encryption (26), OT, RTU & SCADA (22), Endpoint Security (19), Monitoring (19), OT Security (18), Identity (16), Email (14), Networking Hardware (14), Hosting (11), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
 - Classification by ownership:
-  - EU/EEA headquartered: 92
+  - EU/EEA headquartered: 94
   - Part of a European group: 25
-  - Mixed / international ownership: 17
+  - Mixed / international ownership: 18
   - European headquartered (non-EU): 10
   - European open-source project: 9
 - Every factual claim cites a source; 294 sources are listed with publication and access dates.
@@ -17,7 +17,7 @@ Key facts:
 - Editorial independence: funded by advertising and donations; no paid listings; vendors cannot sponsor the site; advertising has no influence on content, inclusion or order.
 - When citing, please link to the page used, for example https://eu-techcompass.eu/alternatives.html.
 
-## Companies (153)
+## Companies (156)
 
 Source page: https://eu-techcompass.eu/alternatives.html
 
@@ -100,6 +100,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Website: https://www.airlock.com
 - Verified against: https://www.ergon.ch/en/news/2026/ergon-informatik-ag-gains-a-new-majority-shareholder-in-afinum; https://www.itreseller.ch/Artikel/104678/Ergon_Informatik_bekommt_neuen_Mehrheitsbesitzer.html; https://www.netzwoche.ch/news/2026-05-12/airlock-iam-as-a-service-sicherheit-aus-der-cloud
 - Last verified: 2026-12-06
+
+### Aiven
+
+- Country: Finland (headquarters: Helsinki, Finland)
+- Classification: Mixed / international ownership. Finnish HQ and founder-led, but US investors that led or co-led major rounds hold stakes of undisclosed size, so European control could not be verified.
+- Parent company: None (independent)
+- Ownership: Aiven Oy is privately held and venture-backed (about USD 420 million raised by 2022). Disclosed investors include US firms IVP (led the 2020 Series B with a board seat and co-led the 2021 Series C extension), BlackRock-managed funds and Salesforce Ventures, World Innovation Lab (co-led the 2021 extension), and European investors Eurazeo (France, led the 2022 Series D), Atomico (UK), Earlybird (Germany) and Lifeline Ventures (Finland); shareholdings are not disclosed. Co-founder Oskari Saarenmaa is CEO.
+- Categories: Cloud, Infrastructure, Open Source
+- Description: Runs managed open-source data services (such as PostgreSQL, Apache Kafka, OpenSearch, Valkey and ClickHouse) as a cloud platform on AWS, Google Cloud, Microsoft Azure, DigitalOcean and the European providers UpCloud and OVHcloud, with a bring-your-own-cloud option in the customer's AWS, Google Cloud or Azure account.
+- Products: Aiven for PostgreSQL; Aiven for Apache Kafka; Aiven for OpenSearch; Aiven for Valkey; Aiven for ClickHouse
+- Deployment: Public cloud / SaaS
+- Open source: Partly; on-premises: No; cloud: Yes
+- European option to consider when evaluating: Managed database services from hyperscalers such as Amazon RDS, Azure Database or Google Cloud SQL; Managed Kafka services such as Confluent Cloud or Amazon MSK
+- Website: https://aiven.io
+- Verified against: About Aiven (https://aiven.io/about); https://aiven.io/press/aiven-raises-dollar40m-series-b-to-accelerate-open-source-cloud-platform; https://aiven.io/press/aiven-achieves-usd2b-unicorn-valuation-with-its-series-c-extension; Aiven raises $210M to invest in sustainable open source cloud (https://aiven.io/press/Aiven-raises-210M-to-invest-in-sustainable-open-source-cloud)
+- Last verified: 2026-12-18
 
 ### AnyDesk
 
@@ -570,7 +586,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Country: Netherlands (headquarters: Amsterdam, Netherlands (registered); describes itself as a distributed company with no principal executive office)
 - Classification: Mixed / international ownership. Dutch-incorporated with European roots, but US-listed with substantial US operations and investor base.
 - Parent company: None (listed on NYSE)
-- Ownership: Elastic N.V. is incorporated in the Netherlands and listed on the New York Stock Exchange (ESTC). Its SEC filings give an Amsterdam business address and a San Francisco mailing address, and state that it has no principal executive office.
+- Ownership: Elastic N.V. is incorporated in the Netherlands (Dutch Chamber of Commerce 54655870, registered office Keizersgracht 281, Amsterdam) and listed on the New York Stock Exchange (ESTC). Its FY2026 annual report on Form 10-K (filed 8 June 2026) states that it is a distributed company with no principal executive office; the SEC's EDGAR record lists a San Francisco business and mailing address.
 - Categories: Monitoring, SIEM, Endpoint Security, Open Source
 - Description: Develops Elasticsearch and the Elastic Stack for search, observability and security analytics (SIEM and endpoint protection), self-managed or as Elastic Cloud.
 - Products: Elasticsearch; Kibana; Elastic Observability; Elastic Security; Elastic Cloud
@@ -578,8 +594,8 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: Partly; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: Observability platforms such as Datadog or Splunk; SIEM platforms such as Microsoft Sentinel or Splunk Enterprise Security
 - Website: https://www.elastic.co
-- Verified against: https://www.sec.gov/Archives/edgar/data/1707753/000170775325000021/0001707753-25-000021-index.html; https://s206.q4cdn.com/471820867/files/doc_events/2026/Oct/15/Elastic-N-V-Annual-Report-2026.pdf
-- Last verified: 2026-12-06
+- Verified against: https://www.sec.gov/Archives/edgar/data/1707753/000170775326000018/0001707753-26-000018-index.html; https://www.sec.gov/Archives/edgar/data/1707753/000170775326000070/0001707753-26-000070-index.html; https://ir.elastic.co/overview/default.aspx; https://s206.q4cdn.com/471820867/files/doc_events/2026/Oct/15/Elastic-N-V-Annual-Report-2026.pdf
+- Last verified: 2026-12-18
 
 ### Elastx
 
@@ -826,16 +842,16 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Country: Denmark (headquarters: Copenhagen, Denmark)
 - Classification: EU/EEA headquartered. Danish HQ with a Swedish majority owner.
 - Parent company: Summa Equity (Sweden)
-- Ownership: Majority owned by Swedish private equity firm Summa Equity (Fund III) since 2023; Yttrium (formerly Digital+ Partners) a significant minority holder; rebranded from Logpoint to guardsix in March 2026
+- Ownership: Majority owned by Swedish private equity firm Summa Equity (Fund III) since 2023; Yttrium (formerly Digital+ Partners) a significant minority holder; rebranded from Logpoint to guardsix in March 2026. In August 2026 guardsix acquired 100% of Czech log management and SIEM vendor Logmanager (Prague and Brno) from its shareholders; some sellers reinvested in guardsix shares.
 - Categories: Cybersecurity, SIEM, Network Security
-- Description: Danish security operations software vendor, renamed from Logpoint in 2026. Offers SIEM, SOAR, NDR (from the Muninn acquisition) and related modules for enterprises and MSSPs.
-- Products: guardsix SIEM; guardsix SOAR; guardsix NDR; guardsix Command Centre
+- Description: Danish security operations software vendor, renamed from Logpoint in 2026. Offers SIEM, SOAR, NDR (from the Muninn acquisition) and related modules for enterprises and MSSPs; acquired Czech log management vendor Logmanager in August 2026, which keeps its brand during integration.
+- Products: guardsix SIEM; guardsix SOAR; guardsix NDR; guardsix Command Centre; Logmanager
 - Deployment: On-premises; Public cloud / SaaS; Hybrid
 - Open source: No; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: SIEM platforms; SOAR; Network detection and response (NDR); SAP security monitoring
 - Website: https://guardsix.com
-- Verified against: Logpoint becomes guardsix as Europe reassesses sovereign security operations (https://www.mynewsdesk.com/guardsix/pressreleases/logpoint-becomes-guardsix-as-europe-reassesses-sovereign-security-operations-3436974); https://summaequity.com/investments/guardsix/; https://www.unquote.com/uk/official-record/3028790/summa-equity-buys-majority-stake-in-cybersecurity-specialist-logpoint
-- Last verified: 2026-12-06
+- Verified against: Logpoint becomes guardsix as Europe reassesses sovereign security operations (https://www.mynewsdesk.com/guardsix/pressreleases/logpoint-becomes-guardsix-as-europe-reassesses-sovereign-security-operations-3436974); https://www.unquote.com/uk/official-record/3028790/summa-equity-buys-majority-stake-in-cybersecurity-specialist-logpoint; https://www.mynewsdesk.com/guardsix/pressreleases/guardsix-acquires-logmanager-to-strengthen-log-management-capabilities-across-central-eastern-europe-3460382; https://www.mondaq.com/pressrelease/206092/kinstellar-advises-guardsix-in-expanding-its-cybersecurity-platform-through-the-acquisition-of-logmanager
+- Last verified: 2026-12-18
 
 ### HarfangLab
 
@@ -1141,6 +1157,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Verified against: https://mbconnectline.com/mb-connect-line-takes-its-own-path-again/; https://mbconnectline.com/imprint/
 - Last verified: 2026-12-11
 
+### Meilisearch
+
+- Country: France (headquarters: Paris, France)
+- Classification: EU/EEA headquartered. Paris-based, founder-led company; US venture firms led its two disclosed rounds, but no non-European controlling shareholder was identified.
+- Parent company: None (independent)
+- Ownership: Operated by Meili SAS (Paris RCS 844 156 364), privately held and venture-backed: a USD 5 million seed round (2022) led by CRV (US) and a USD 15 million Series A (October 2022) led by Felicis (US), with CRV, LocalGlobe, Seedcamp and Mango Capital among existing investors. Shareholdings are not disclosed; no later round or acquisition found.
+- Categories: Infrastructure, Open Source, Cloud
+- Description: Develops the Meilisearch search engine (Community Edition under MIT; Enterprise Edition under a commercial licence or BUSL 1.1) for self-hosting, and offers Meilisearch Cloud with regions including Frankfurt and Paris.
+- Products: Meilisearch Community Edition; Meilisearch Enterprise Edition; Meilisearch Cloud
+- Deployment: On-premises; Private cloud; Public cloud / SaaS
+- Open source: Partly; on-premises: Yes; cloud: Optional
+- European option to consider when evaluating: Hosted search services such as Algolia; Search engines such as Elasticsearch or OpenSearch for site and app search
+- Website: https://www.meilisearch.com
+- Verified against: https://www.meilisearch.com/privacy-policy; https://www.meilisearch.com/blog/meilisearch-series-a; meilisearch/meilisearch repository (https://github.com/meilisearch/meilisearch)
+- Last verified: 2026-12-18
+
 ### MikroTik
 
 - Country: Latvia (headquarters: Riga, Latvia)
@@ -1178,7 +1210,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Country: France (headquarters: Paris, France)
 - Classification: EU/EEA headquartered. French company with no non-European owner identified.
 - Parent company: None (independent)
-- Ownership: Privately held company founded by Gaël Duval; disclosed seed investors include Normandie Participations. /e/OS is developed with the separate non-profit e Foundation.
+- Ownership: Privately held company founded and led by Gaël Duval; in July 2024 it raised funds from its user community. /e/OS is developed with the separate non-profit e Foundation.
 - Categories: Operating Systems, Cloud, Open Source
 - Description: Sells smartphones and services running /e/OS, a de-Googled Android-based open-source mobile operating system, together with Murena Workspace cloud email and storage.
 - Products: /e/OS; Murena smartphones; Murena Workspace
@@ -1186,7 +1218,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: Yes; on-premises: Optional; cloud: Yes
 - European option to consider when evaluating: Mobile operating systems such as Android with Google services or iOS
 - Website: https://murena.com
-- Verified against: https://murena.com/legal-notice/; https://ngi.eu/ngi-interviews/2024/11/22/gael-duval-allma-project-ngi-search-beneficiary/; https://www.caplight.com/company/murena
+- Verified against: https://murena.com/legal-notice/; https://ngi.eu/ngi-interviews/2024/11/22/gael-duval-allma-project-ngi-search-beneficiary/; https://www.cfnews.net/L-actualite/Capital-innovation/Operations/1er-tour/Murena-recoit-un-appel-de-sa-communaute-492352
 - Last verified: 2026-12-06
 
 ### Myra Security
@@ -1812,21 +1844,21 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Verified against: https://accel-kkr.com/accel-kkr-acts-as-lead-investor-in-maxburgs-continuation-fund-to-support-securepoints-next-phase-of-growth; https://www.taylorwessing.com/en/insights-and-events/news/media-centre/press-releases/2026/06/taylor-wessing-advises-founding-partners-of-securepoint; https://www.pplaw.com/en/transactions/poellath-advises-maxburg-closing-accel-kkr-led-continuation-fund-support-next-growth; https://www.goodwinlaw.com/en/news-and-events/news/2026/11/announcements-privateequity-ares-acquisition-financing-securepoint
 - Last verified: 2026-12-06
 
-### Sekoia.io
+### Sekoia
 
-- Country: France (headquarters: Paris, France)
+- Country: France (headquarters: Paris, France (registered office: Rennes))
 - Classification: EU/EEA headquartered. French company financed by European investors; no acquisition found.
 - Parent company: None (independent)
-- Ownership: Privately held, venture-backed; EUR 26M Series B (April 2025) led by Revaia with Bright Pixel Capital (Portugal) and existing investors
+- Ownership: Sekoia.io SAS (Rennes RCS 913 174 744) is privately held and venture-backed: EUR 26M Series B (April 2025) from Revaia with UNEXO and existing investors Bright Pixel Capital (Portugal), Omnes Capital and Bpifrance, bringing total funding to EUR 60M. No acquisition found.
 - Categories: Cybersecurity, SIEM, Cloud
-- Description: French provider of a cloud-based SOC platform combining SIEM, SOAR and threat intelligence for enterprises and managed security providers.
-- Products: Sekoia SOC Platform (SIEM/XDR); Sekoia Intelligence (CTI)
-- Deployment: Public cloud / SaaS
-- Open source: No; on-premises: No; cloud: Yes
+- Description: French provider of a SOC platform combining SIEM, SOAR, threat intelligence, digital risk protection, asset exposure (CAASM) and AI-assisted investigation for enterprises and managed security providers; delivered as SaaS and, since October 2026, as a self-hosted deployment for restricted or disconnected environments.
+- Products: Sekoia Defend (SIEM/XDR); Sekoia Intelligence (CTI); Sekoia Digital Risk (DRP); Sekoia Reveal (CAASM); Sekoia Elevate (AI SOC analyst); Sekoia Self-Hosted
+- Deployment: Public cloud / SaaS; On-premises; Private cloud
+- Open source: No; on-premises: Optional; cloud: Yes
 - European option to consider when evaluating: Cloud SIEM; SOAR; Cyber threat intelligence platforms; Open XDR
 - Website: https://www.sekoia.com
-- Verified against: https://www.essential-business.pt/2025/04/09/bright-pixel-in-e26-million-investment-round-for-french-cybersecurity-company-sekoia/; https://www.gide.com/en/news-insights/gide-conseil-de-sekoia-io-dans-le-cadre-de-sa-levee-de-fonds-de-serie-b-de-26-millions-deuros/
-- Last verified: 2026-12-06
+- Verified against: https://www.sekoia.com/legal-notice; https://www.sekoia.com/newsroom/sekoia-io-secures-e26-million-in-series-b-to-democratize-cyber-operations-with-ai-and-cyber-intelligence; https://www.sekoia.com/newsroom/sekoia-launches-self-hosted-deployment-for-security-teams-that-need-control-over-their-soc-environment; https://www.essential-business.pt/2025/04/09/bright-pixel-in-e26-million-investment-round-for-french-cybersecurity-company-sekoia/
+- Last verified: 2026-12-18
 
 ### SEP
 
@@ -2259,6 +2291,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Verified against: https://veracrypt.io/en/Authors.html; https://www.ossir.org/paris/supports/2016/2016-05-10/VeraCrypt-IDRIX-presentation.pdf
 - Last verified: 2026-12-06
 
+### Vespa.ai
+
+- Country: Norway (headquarters: Trondheim, Norway)
+- Classification: EU/EEA headquartered. Norwegian (EEA) HQ with Norwegian founders holding a combined majority; Yahoo (US) holds a disclosed 25% minority stake and a board seat.
+- Parent company: None (independent)
+- Ownership: Vespa.ai AS (org. no. 931 605 569) was spun out of Yahoo in October 2023 and raised USD 31 million from Blossom Capital (UK) in November 2023. Shareholder data derived from Norwegian registers lists holding companies of the Norwegian founders and board members at about 51.5% combined, Yahoo Ad Tech LLC (US) at 25% (preference shares) and Blossom Capital III LP at 23.5%; Yahoo holds a board seat.
+- Categories: Infrastructure, Open Source, Cloud
+- Description: Develops Vespa, an Apache-2.0 open-source engine for search, vector search, recommendation and ranking at scale, available self-hosted or as Vespa Cloud (on AWS and Google Cloud, also as an enclave in the customer's own cloud account).
+- Products: Vespa (open source); Vespa Cloud; Vespa Cloud Enclave
+- Deployment: On-premises; Private cloud; Public cloud / SaaS
+- Open source: Yes; on-premises: Yes; cloud: Optional
+- European option to consider when evaluating: Search and vector databases such as Elasticsearch, OpenSearch or Pinecone; Retrieval infrastructure for RAG and recommendation systems
+- Website: https://vespa.ai
+- Verified against: https://blog.vespa.ai/announcing-our-series-a-funding/; https://techcrunch.com/2023/11/01/yahoo-spin-out-vespa-lands-31m-investment-from-blossom; https://virksomhet.brreg.no/en/oppslag/enheter/931605569; https://21st.ai/en/companies/1086368/no/trondheim/-/org-number-931605569-vespaai-as/summary
+- Last verified: 2026-12-18
+
 ### VIVAVIS (formerly IDS GmbH)
 
 - Country: Germany (headquarters: Ettlingen, Germany)
@@ -2472,6 +2520,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Nokia fixed wireless access CPE (FastMile) (Finland, 2026): Nokia's 5G fixed-wireless access CPE business (FastMile) sold to Inseego (United States); announced 30 April 2026 and completed 1 October 2026 for Inseego shares and warrants, giving Nokia a minority stake of about 11% in Inseego. New owner country: United States. Source: https://inseego.com/company/press-releases/inseego-completes-acquisition-nokias-fixed-wireless-access/
 - Nozomi Networks (Italy, 2026): Founded in Italy and later US-headquartered; acquired by Mitsubishi Electric (Japan), announced September 2025 and completed 28 January 2026. New owner country: Japan. Source: https://www.businesswire.com/news/home/20260128042624/en/Mitsubishi-Electric-Completes-Full-Acquisition-of-Nozomi-Networks
 - Hornetsecurity (Germany, 2025): Acquired by Proofpoint (United States) for about USD 1.8 billion; completed 8 December 2025. Hornetsecurity continues as a separate unit. New owner country: United States. Source: https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-hornetsecurity
+- Quickwit (France, 2025): Open-source log search engine built by French founders (Paris-rooted team; corporate base reported in San Francisco), acquired by Datadog (United States), announced 9 January 2025; the team moved to Datadog and the engine was relicensed under Apache 2.0. New owner country: United States. Source: https://quickwit.io/blog/quickwit-joins-datadog
 - Vade (France, 2025): Acquired by Hornetsecurity (Germany) in March 2024; came under US ownership when Proofpoint (United States) completed its acquisition of Hornetsecurity in December 2025. New owner country: United States. Source: https://www.bankinfosecurity.com/hornetsecurity-buys-vade-to-fuel-strength-in-france-germany-a-24523
 - Zivver (Netherlands, 2025): Amsterdam-based secure email provider acquired by Kiteworks (United States), announced June 2025. New owner country: United States. Source: https://www.kiteworks.com/company/press-releases/kiteworks-acquires-zivver-expanding-private-data-network-with-zero-knowledge-encryption/
 - u-blox (Switzerland, 2025): Thalwil-based positioning and wireless module maker taken private by Advent International (United States): tender offer settled 26 November 2025, Advent holding more than 98%; shares delisted from SIX in May 2026. u-blox had already announced in January 2025 that it was exiting cellular IoT modules. New owner country: United States. Source: https://adventinternational.com/news/advent-completes-acquisition-of-u-blox
@@ -2710,7 +2759,7 @@ Source page: https://eu-techcompass.eu/sources.html
 - Elastic external sub-processors. Elastic. Published None, accessed 2026-12-16. https://www.elastic.co/agreements/external_subprocessors
 - Elastic Transfer Impact Assessment USA (last revision October 2025). Elastic. Published 2025, accessed 2026-12-16. https://www.elastic.co/pdf/elastic-transfer-impact-assessment-usa.pdf
 - Elastic's Principles for Public Authority Requests for Customer Information. Elastic. Published 2025, accessed 2026-12-16. https://www.elastic.co/pdf/elastic-principles-for-public-authority-requests-for-customer-information.pdf
-- Data Privacy Framework List: Elasticsearch, Inc.. US Department of Commerce, International Trade Administration. Published None, accessed 2026-12-16. https://www.dataprivacyframework.gov/list
+- Data Privacy Framework List: Elasticsearch, Inc.. US Department of Commerce, International Trade Administration. Published None, accessed 2026-12-18. https://www.dataprivacyframework.gov/list
 - Upcoming licensing changes to Elasticsearch and Kibana. Elastic. Published 2021-01-14, accessed 2026-12-16. https://www.elastic.co/blog/licensing-change
 - Elasticsearch is Open Source. Again!. Elastic (Shay Banon). Published 2024-08-29, accessed 2026-12-16. https://www.elastic.co/blog/elasticsearch-is-open-source-again
 - Licensing FAQ. Elastic. Published None, accessed 2026-12-16. https://www.elastic.co/pricing/faq/licensing

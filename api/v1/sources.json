@@ -3005,13 +3005,13 @@
    "organisation": "US Department of Commerce, International Trade Administration",
    "url": "https://www.dataprivacyframework.gov/list",
    "published": null,
-   "accessed": "2026-12-16",
+   "accessed": "2026-12-18",
    "type": "Official guidance",
    "topics": [
     "Jurisdiction",
     "Regulation"
    ],
-   "summary": "Official list of DPF participants. On 16 December 2026 it listed Elasticsearch, Inc. (San Francisco) as active under the EU-US DPF, the UK Extension and the Swiss-US DPF, with no covered subsidiaries and re-certification due on 17 December 2026."
+   "summary": "Official list of DPF participants. On 16 December 2026 it listed Elasticsearch, Inc. (San Francisco) as active under the EU-US DPF, the UK Extension and the Swiss-US DPF, with no covered subsidiaries and re-certification due on 17 December 2026. On 18 December 2026 the list still showed it as active, with the re-certification date not yet updated."
   },
   {
    "id": "elastic-licensing-change-2021",

@@ -22,9 +22,9 @@ In this order, biggest gain first:
 | Status | Item |
 |---|---|
 | done | **New category: OT, RTU and SCADA.** Industrial control systems, remote terminal units, SCADA and industrial networking for energy, water and other critical infrastructure, with a guide and the questions to ask suppliers. Builds on the existing OT Security category and the OT section of the cybersecurity page. |
-| next | **New candidates:** Aiven, Meilisearch, Vespa and CrateDB; Quickwit for the ownership changes to watch. |
-| next | **Updates:** guardsix's acquisition of Logmanager, Sekoia's new web address, a current source for Elastic. |
-| next | **"Last checked" date shown on every company entry**, so readers see how fresh each entry is and old entries get checked again. |
+| done | **New candidates:** Aiven, Meilisearch and Vespa added; Quickwit on the ownership changes to watch. CrateDB waits until its new Liechtenstein owner is verifiable. |
+| done | **Updates:** guardsix's acquisition of Logmanager, Sekoia's registered office, self-hosted edition and sources, current SEC filings for Elastic. |
+| done | **"Last checked" date shown on every company entry**, so readers see how fresh each entry is and old entries get checked again. |
 
 ## Trust and data quality
 
@@ -33,7 +33,7 @@ In this order, biggest gain first:
 | next | **Three separate checks per company:** legal seat, control (ownership) and hosting, each Yes / Partly / Unknown with a dated source. Makes the classification explainable step by step. |
 | next | **Source type per fact:** company register, annual report, regulator, or the vendor's own claim. |
 | next | **Procurement fields per company:** certifications (ISO 27001, BSI C5, SecNumCloud, ENS), data processing agreement and standard contractual clauses available, public sub-processor list, data export and exit terms. |
-| next | **Automatic monthly maintenance on the server:** check source links and company websites for dead links and ownership changes, and send an alert to the maintainer. Includes time-bound checks, such as certification renewals mentioned in articles. |
+| done | **Automatic weekly maintenance on the server:** check source links and company websites for dead links and ownership changes, and send an alert to the maintainer (systemd timer on the web server, every Monday). Includes time-bound checks, such as certification renewals mentioned in articles. |
 | done | **Database log** of additions, removals, ownership changes and corrections on its own page (`changes.html`), also as JSON. |
 
 ## Deep dives

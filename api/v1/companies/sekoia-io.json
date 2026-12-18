@@ -6,12 +6,12 @@
  "lastUpdated": "2026-12-18",
  "company": {
   "id": "sekoia-io",
-  "name": "Sekoia.io",
+  "name": "Sekoia",
   "country": "France",
   "countryCode": "FR",
-  "headquarters": "Paris, France",
+  "headquarters": "Paris, France (registered office: Rennes)",
   "parentCompany": "None (independent)",
-  "ownership": "Privately held, venture-backed; EUR 26M Series B (April 2025) led by Revaia with Bright Pixel Capital (Portugal) and existing investors",
+  "ownership": "Sekoia.io SAS (Rennes RCS 913 174 744) is privately held and venture-backed: EUR 26M Series B (April 2025) from Revaia with UNEXO and existing investors Bright Pixel Capital (Portugal), Omnes Capital and Bpifrance, bringing total funding to EUR 60M. No acquisition found.",
   "classification": "eu-hq",
   "classificationNote": "French company financed by European investors; no acquisition found.",
   "categories": [
@@ -19,16 +19,22 @@
    "SIEM",
    "Cloud"
   ],
-  "description": "French provider of a cloud-based SOC platform combining SIEM, SOAR and threat intelligence for enterprises and managed security providers.",
+  "description": "French provider of a SOC platform combining SIEM, SOAR, threat intelligence, digital risk protection, asset exposure (CAASM) and AI-assisted investigation for enterprises and managed security providers; delivered as SaaS and, since October 2026, as a self-hosted deployment for restricted or disconnected environments.",
   "products": [
-   "Sekoia SOC Platform (SIEM/XDR)",
-   "Sekoia Intelligence (CTI)"
+   "Sekoia Defend (SIEM/XDR)",
+   "Sekoia Intelligence (CTI)",
+   "Sekoia Digital Risk (DRP)",
+   "Sekoia Reveal (CAASM)",
+   "Sekoia Elevate (AI SOC analyst)",
+   "Sekoia Self-Hosted"
   ],
   "deployment": [
-   "Public cloud / SaaS"
+   "Public cloud / SaaS",
+   "On-premises",
+   "Private cloud"
   ],
   "openSource": "No",
-  "onPremises": "No",
+  "onPremises": "Optional",
   "cloud": "Yes",
   "website": "https://www.sekoia.com",
   "evaluating": [
@@ -38,10 +44,12 @@
    "Open XDR"
   ],
   "sources": [
-   "https://www.essential-business.pt/2025/04/09/bright-pixel-in-e26-million-investment-round-for-french-cybersecurity-company-sekoia/",
-   "https://www.gide.com/en/news-insights/gide-conseil-de-sekoia-io-dans-le-cadre-de-sa-levee-de-fonds-de-serie-b-de-26-millions-deuros/"
+   "https://www.sekoia.com/legal-notice",
+   "https://www.sekoia.com/newsroom/sekoia-io-secures-e26-million-in-series-b-to-democratize-cyber-operations-with-ai-and-cyber-intelligence",
+   "https://www.sekoia.com/newsroom/sekoia-launches-self-hosted-deployment-for-security-teams-that-need-control-over-their-soc-environment",
+   "https://www.essential-business.pt/2025/04/09/bright-pixel-in-e26-million-investment-round-for-french-cybersecurity-company-sekoia/"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-18",
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-sekoia-io",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/sekoia-io.json"
  }

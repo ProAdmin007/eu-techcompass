@@ -26,9 +26,9 @@ The work list has four parts:
 
 Tip: paste `review.md` into a GitHub issue so the checkboxes become a to-do list.
 
-**Weekly automatic check.** A scheduled task on the maintainer's machine runs
-`python tools/review.py --live https://eu-techcompass.eu/ --json …` every Monday against the published data (the open
-data API) and sends a short summary of new dead links, websites that now redirect, stale entries and due reminders to
+**Weekly automatic check.** A systemd timer on the web server (`eutc-review.timer`, Monday 08:00 Amsterdam time) runs
+the deployed `tools/review.py --live https://eu-techcompass.eu/ --json …` against the published data (the open
+data API), keeps the last twelve work lists on the server and sends a short summary of new dead links, websites that now redirect, stale entries and due reminders to
 the maintainer. **Reminders** for time-bound checks (for example "a certification must be renewed by this date") go
 in `data/reminders.json` with a `due` date; they are reported every week from that date until you remove the entry.
 
