@@ -2,19 +2,19 @@
   "_comment": "Database log for changes.html and api/v1/changes.json, newest first. type: added | removed | updated | classification | watchlist | review | correction | launch. 'companies' are ids from data/companies.json (for watchlist: names as in the watchlist). 'fields' (updated): which facts changed. 'text' (correction, optional elsewhere): note per language code, English used when missing. Add an entry whenever companies.json changes.",
   "changes": [
     {
-      "date": "2026-12-19",
+      "date": "2026-12-18",
       "type": "review",
       "count": 156
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-18",
       "type": "classification",
       "companies": [
         "veracrypt"
       ]
     },
     {
-      "date": "2026-12-19",
+      "date": "2026-12-18",
       "type": "updated",
       "fields": [
         "ownership"

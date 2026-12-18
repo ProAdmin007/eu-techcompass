@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "European technology alternatives database for EU Tech Compass. Inclusion is not an endorsement. Verify current ownership with the supplier.",
-    "lastUpdated": "2026-12-19",
+    "lastUpdated": "2026-12-18",
     "licence": "CC BY 4.0"
   },
   "companies": [
@@ -9063,7 +9063,7 @@
         "https://amcrypto.jp/",
         "https://www.ossir.org/paris/supports/2016/2016-05-10/VeraCrypt-IDRIX-presentation.pdf"
       ],
-      "lastVerified": "2026-12-19",
+      "lastVerified": "2026-12-18",
       "checks": {
         "seat": {
           "result": "No",

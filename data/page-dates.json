@@ -4,11 +4,11 @@
   "date": "2026-12-17"
  },
  "alternatives.html": {
-  "hash": "7961909431ff0f3c",
+  "hash": "531c09cdbe010f69",
   "date": "2026-12-18"
  },
  "changes.html": {
-  "hash": "85a6511c70dcb012",
+  "hash": "338f656a33a6000b",
   "date": "2026-12-18"
  },
  "cloud-exit-plan.html": {
@@ -28,11 +28,11 @@
   "date": "2026-12-17"
  },
  "de/alternatives.html": {
-  "hash": "82e3272a65e22ff8",
+  "hash": "948612d9f8f1f494",
   "date": "2026-12-18"
  },
  "de/changes.html": {
-  "hash": "d36d4645a1f2c662",
+  "hash": "4a645128e01ed76d",
   "date": "2026-12-18"
  },
  "de/cloud-exit-plan.html": {
@@ -160,7 +160,7 @@
   "date": "2026-12-14"
  },
  "de/updates.html": {
-  "hash": "81f3852fea752959",
+  "hash": "ab92b5b1478dba7a",
   "date": "2026-12-18"
  },
  "de/why-europe.html": {
@@ -180,11 +180,11 @@
   "date": "2026-12-17"
  },
  "es/alternatives.html": {
-  "hash": "0ae804a5cd18f390",
+  "hash": "f94c9106e0ff0798",
   "date": "2026-12-18"
  },
  "es/changes.html": {
-  "hash": "0c963660f8843b16",
+  "hash": "e71f34521d244a41",
   "date": "2026-12-18"
  },
  "es/cloud-exit-plan.html": {
@@ -312,7 +312,7 @@
   "date": "2026-12-14"
  },
  "es/updates.html": {
-  "hash": "efb05c6f7b50335d",
+  "hash": "ea44aa4073fbc490",
   "date": "2026-12-18"
  },
  "es/why-europe.html": {
@@ -332,11 +332,11 @@
   "date": "2026-12-17"
  },
  "fr/alternatives.html": {
-  "hash": "86302755595521b4",
+  "hash": "af4bea710bba24b4",
   "date": "2026-12-18"
  },
  "fr/changes.html": {
-  "hash": "bf0bd3b869c2d423",
+  "hash": "d5cabc7f1183c0d5",
   "date": "2026-12-18"
  },
  "fr/cloud-exit-plan.html": {
@@ -464,7 +464,7 @@
   "date": "2026-12-14"
  },
  "fr/updates.html": {
-  "hash": "c9eb647895999b6f",
+  "hash": "97879deb32eaeff5",
   "date": "2026-12-18"
  },
  "fr/why-europe.html": {
@@ -548,11 +548,11 @@
   "date": "2026-12-17"
  },
  "it/alternatives.html": {
-  "hash": "2ed6aa2b828a4e78",
+  "hash": "d7aadc39959dcd66",
   "date": "2026-12-18"
  },
  "it/changes.html": {
-  "hash": "e2e94b5baf81b8c6",
+  "hash": "2ad9d778693114d2",
   "date": "2026-12-18"
  },
  "it/cloud-exit-plan.html": {
@@ -680,7 +680,7 @@
   "date": "2026-12-14"
  },
  "it/updates.html": {
-  "hash": "11ee4a6d88175df7",
+  "hash": "c7d47bd3479f1aab",
   "date": "2026-12-18"
  },
  "it/why-europe.html": {
@@ -696,11 +696,11 @@
   "date": "2026-12-17"
  },
  "nl/alternatives.html": {
-  "hash": "8ef4a38b2da93c26",
+  "hash": "928153621b910a43",
   "date": "2026-12-18"
  },
  "nl/changes.html": {
-  "hash": "bff9d04925b013d2",
+  "hash": "8be93a46411eb513",
   "date": "2026-12-18"
  },
  "nl/cloud-exit-plan.html": {
@@ -828,7 +828,7 @@
   "date": "2026-12-14"
  },
  "nl/updates.html": {
-  "hash": "6b9da1869356845d",
+  "hash": "ecf4a59b818ac4dc",
   "date": "2026-12-18"
  },
  "nl/why-europe.html": {
@@ -844,11 +844,11 @@
   "date": "2026-12-17"
  },
  "pl/alternatives.html": {
-  "hash": "e5bb80af95100aec",
+  "hash": "f9201f5bc50ceda9",
   "date": "2026-12-18"
  },
  "pl/changes.html": {
-  "hash": "3fbc87b57f7c472e",
+  "hash": "b071a5acfcb84f95",
   "date": "2026-12-18"
  },
  "pl/cloud-exit-plan.html": {
@@ -976,7 +976,7 @@
   "date": "2026-12-14"
  },
  "pl/updates.html": {
-  "hash": "5e8795803a8e0d7e",
+  "hash": "a7a0d8244db1ba4b",
   "date": "2026-12-18"
  },
  "pl/why-europe.html": {
@@ -1000,7 +1000,7 @@
   "date": "2026-12-13"
  },
  "updates.html": {
-  "hash": "8cbf25dc3f8b0f89",
+  "hash": "2f779a23791ad06c",
   "date": "2026-12-18"
  },
  "why-europe.html": {
