@@ -162,6 +162,11 @@
     "open-data.html": {
       "title": "Open data API and badge",
       "description": "Free JSON API for the EU Tech Compass database of European tech companies, watchlist, change log and sources (CC BY 4.0), plus a badge for listed companies."
+    },
+    "guide-ot-scada.html": {
+      "title": "European OT, RTU and SCADA suppliers",
+      "description": "European RTU, SCADA and industrial control suppliers for energy and water: who owns them, what to compare and what to ask before you buy.",
+      "summary": "RTUs, SCADA, PLCs and grid automation for energy, water and industry."
     }
   },
   "de": {
@@ -326,6 +331,11 @@
     "open-data.html": {
       "title": "Offene Daten, API und Badge",
       "description": "Kostenlose JSON-API für die EU-Tech-Compass-Datenbank europäischer Tech-Firmen, Beobachtungsliste, Änderungsprotokoll, Quellen (CC BY 4.0) und ein Badge."
+    },
+    "guide-ot-scada.html": {
+      "title": "Europäische OT-, RTU- und SCADA-Anbieter",
+      "description": "Europäische RTU-, SCADA- und Leittechnik-Anbieter für Energie und Wasser: wem sie gehören, worauf Sie achten sollten und was Sie vor dem Kauf fragen.",
+      "summary": "RTUs, SCADA, PLCs und Netzautomatisierung für Energie, Wasser und Industrie."
     }
   },
   "fr": {
@@ -490,6 +500,11 @@
     "open-data.html": {
       "title": "API de données ouvertes et badge",
       "description": "API JSON gratuite : base d’entreprises technologiques européennes d’EU Tech Compass, liste de surveillance, journal et sources (CC BY 4.0), et badge."
+    },
+    "guide-ot-scada.html": {
+      "title": "Fournisseurs européens d’OT, RTU et SCADA",
+      "description": "Fournisseurs européens de RTU, SCADA et de commande industrielle pour l’énergie et l’eau : qui les détient, que comparer et que demander avant d’acheter.",
+      "summary": "RTU, SCADA, PLC et automatisation des réseaux pour l’énergie, l’eau et l’industrie."
     }
   },
   "es": {
@@ -654,6 +669,11 @@
     "open-data.html": {
       "title": "API de datos abiertos e insignia",
       "description": "API JSON gratuita de la base de EU Tech Compass con empresas tecnológicas europeas, lista de vigilancia, cambios y fuentes (CC BY 4.0), más una insignia."
+    },
+    "guide-ot-scada.html": {
+      "title": "Proveedores europeos de OT, RTU y SCADA",
+      "description": "Proveedores europeos de RTU, SCADA y control industrial para energía y agua: quién es su propietario, qué comparar y qué preguntar antes de comprar.",
+      "summary": "RTU, SCADA, PLC y automatización de redes para energía, agua e industria."
     }
   },
   "it": {
@@ -818,6 +838,11 @@
     "open-data.html": {
       "title": "API dati aperti e badge",
       "description": "API JSON gratuita per la banca dati di EU Tech Compass: aziende tecnologiche europee, cambi di proprietà, modifiche e fonti (CC BY 4.0), più un badge."
+    },
+    "guide-ot-scada.html": {
+      "title": "Fornitori europei di OT, RTU e SCADA",
+      "description": "Fornitori europei di RTU, SCADA e controllo industriale per energia e acqua: chi li controlla, cosa confrontare e cosa chiedere prima di acquistare.",
+      "summary": "RTU, SCADA, PLC e automazione di rete per energia, acqua e industria."
     }
   },
   "pl": {
@@ -982,6 +1007,11 @@
     "open-data.html": {
       "title": "Otwarte dane: API i odznaka",
       "description": "Bezpłatne API JSON do bazy europejskich firm technologicznych EU Tech Compass, listy obserwowanych zmian, dziennika i źródeł (CC BY 4.0) oraz odznaka."
+    },
+    "guide-ot-scada.html": {
+      "title": "Europejscy dostawcy OT, RTU i SCADA",
+      "description": "Europejscy dostawcy RTU, SCADA i sterowania przemysłowego dla energetyki i wody: kto jest ich właścicielem, co porównać i o co pytać przed zakupem.",
+      "summary": "RTU, SCADA, sterowniki PLC i automatyka sieciowa dla energetyki, wody i przemysłu."
     }
   },
   "nl": {
@@ -1146,6 +1176,11 @@
     "open-data.html": {
       "title": "Open data-API en badge",
       "description": "Gratis JSON-API voor de EU Tech Compass-database van Europese techbedrijven, watchlist, wijzigingslogboek en bronnen (CC BY 4.0), plus een badge voor bedrijven."
+    },
+    "guide-ot-scada.html": {
+      "title": "Europese leveranciers van OT, RTU en SCADA",
+      "description": "Europese leveranciers van RTU, SCADA en industriële besturing voor energie en water: wie de eigenaar is, wat u vergelijkt en wat u vraagt vóór aankoop.",
+      "summary": "RTU's, SCADA, PLC's en netautomatisering voor energie, water en industrie."
     }
   }
 }

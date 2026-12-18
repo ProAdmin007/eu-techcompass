@@ -1,0 +1,49 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "abb-automation",
+  "name": "ABB (process and industrial automation)",
+  "country": "Switzerland",
+  "countryCode": "CH",
+  "headquarters": "Zurich, Switzerland",
+  "parentCompany": "None (independent)",
+  "ownership": "ABB Ltd is listed on SIX Swiss Exchange and Nasdaq Stockholm and widely held. Its largest shareholder is Investor AB (Sweden), which last notified a stake of more than 10% of voting rights; BlackRock (United States) notified 4.17% in June 2023.",
+  "classification": "european-hq",
+  "classificationNote": "Swiss-headquartered listed group whose largest shareholder is Swedish; Switzerland is outside the EU/EEA.",
+  "categories": [
+   "OT, RTU & SCADA",
+   "Infrastructure"
+  ],
+  "description": "ABB offers distributed control systems for process industries, power generation, water and other infrastructure. Its former grid RTU and network SCADA lines (including RTU500) moved to Hitachi Energy, which has been Japanese-owned since 2020, and are not part of this entry.",
+  "products": [
+   "ABB Ability System 800xA (process, electrical and safety control)",
+   "Freelance compact DCS",
+   "Symphony Plus (power and water automation)"
+  ],
+  "deployment": [
+   "On-premises"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://www.abb.com",
+  "evaluating": [
+   "Distributed control systems for process plants and utilities",
+   "Control systems for power generation and water"
+  ],
+  "sources": [
+   "https://www.abb.com/global/en/company/investors/equity-info/major-shareholders",
+   "https://www.abb.com/global/en/company/provider-information",
+   "https://www.abb.com/global/en/areas/automation/control-systems/campaigns/800xa-7-0-bridging-automation",
+   "https://www.abb.com/global/en/areas/automation/control-systems/freelance",
+   "https://www.hitachienergy.com/products-and-solutions/substation-automation-protection-and-control/products/remote-terminal-units"
+  ],
+  "lastVerified": "2026-12-18",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-abb-automation",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/abb-automation.json"
+ }
+}

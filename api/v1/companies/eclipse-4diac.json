@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "eclipse-4diac",
+  "name": "Eclipse 4diac",
+  "country": "Austria",
+  "countryCode": "AT",
+  "headquarters": "Linz, Austria (project lead at Johannes Kepler University); hosted by the Eclipse Foundation, Brussels, Belgium",
+  "parentCompany": "Eclipse Foundation (Belgium)",
+  "ownership": "Open-source project under the Eclipse Foundation (Eclipse IoT), started in 2007 and licensed under EPL-2.0. Project lead Alois Zoitl and several committers are at the LIT Cyber-Physical Systems Lab of Johannes Kepler University Linz; other committers are from OFFIS (Oldenburg, Germany) and electrify smart energy GmbH; historical contributors include PROFACTOR and AIT (Austria).",
+  "classification": "european-open-source",
+  "classificationNote": "Open-source project developed primarily by European (mainly Austrian) research institutes and companies under the Brussels-based Eclipse Foundation.",
+  "categories": [
+   "OT, RTU & SCADA",
+   "Open Source"
+  ],
+  "description": "Open-source toolchain for IEC 61499 distributed control applications: the 4diac IDE engineering environment, the real-time 4diac FORTE runtime for embedded controllers, and function block libraries.",
+  "products": [
+   "4diac IDE",
+   "4diac FORTE runtime",
+   "4diac LIB function block library"
+  ],
+  "deployment": [
+   "On-premises"
+  ],
+  "openSource": "Yes",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://eclipse.dev/4diac/",
+  "evaluating": [
+   "IEC 61499 engineering and runtime for distributed control",
+   "Vendor-neutral open-source PLC/controller runtime"
+  ],
+  "sources": [
+   "https://eclipse.dev/4diac/",
+   "https://projects.eclipse.org/projects/iot.4diac",
+   "https://eclipse.dev/4diac/team/"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-eclipse-4diac",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/eclipse-4diac.json"
+ }
+}

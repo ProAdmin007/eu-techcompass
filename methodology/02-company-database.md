@@ -7,7 +7,7 @@ The database (`data/companies.json`) lists **European options to consider when e
 A company or project is included when **all** of the following apply:
 
 1. It is European by the rules in [01 — What makes a company European](01-european-company.md), or `mixed` with European roots or operations worth making transparent.
-2. It currently offers a product or service in one of the site's categories (cybersecurity, network and OT security, SIEM, endpoint, identity, PAM, encryption, cloud, hosting, collaboration, email, operating systems, infrastructure, monitoring, backup, open source).
+2. It currently offers a product or service in one of the site's categories (cybersecurity, network and OT security, OT/RTU/SCADA and industrial networking, SIEM, endpoint, identity, PAM, encryption, cloud, hosting, collaboration, email, operating systems, infrastructure, monitoring, backup, open source).
 3. It is an active company or a maintained project. Defunct companies are excluded.
 4. Headquarters and ownership can be verified from at least one official source.
 

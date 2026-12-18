@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "beckhoff-automation",
+  "name": "Beckhoff Automation",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Verl, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Beckhoff Automation GmbH & Co. KG is managed by its owner Hans Beckhoff and belongs to the Beckhoff Family Group, in which the branches of the Beckhoff family hold minority stakes in each other's companies; no outside investors are named.",
+  "classification": "eu-hq",
+  "classificationNote": "German owner-managed family company headquartered and controlled in Germany.",
+  "categories": [
+   "OT, RTU & SCADA"
+  ],
+  "description": "Beckhoff offers PC-based control with TwinCAT software, Embedded PCs and EtherCAT I/O, including TwinCAT functions for IEC 60870-5-10x and IEC 61850/IEC 61400-25 telecontrol in energy applications.",
+  "products": [
+   "TwinCAT 3 automation software",
+   "Embedded PCs and Industrial PCs",
+   "EtherCAT I/O terminals",
+   "TwinCAT TF6500 (IEC 60870-5-10x) and TF6510 (IEC 61850/IEC 61400-25)"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.beckhoff.com",
+  "evaluating": [
+   "PLCs and PC-based controllers",
+   "Telecontrol for wind, hydro and distributed generation"
+  ],
+  "sources": [
+   "https://www.beckhoff.com/en-gb/company/",
+   "https://www.beckhoff.com/en-gb/company/beckhoff-group/",
+   "https://www.beckhoff.com/en-gb/products/product-news/iec-60870-configurator/"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-beckhoff-automation",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/beckhoff-automation.json"
+ }
+}

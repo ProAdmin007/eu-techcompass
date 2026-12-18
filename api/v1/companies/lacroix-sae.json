@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "lacroix-sae",
+  "name": "LACROIX SAE (formerly SAE IT-systems)",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Cologne, Germany",
+  "parentCompany": "LACROIX Group (France)",
+  "ownership": "LACROIX Group acquired 70% of SAE IT-systems in 2019 and the remaining 30% in June 2022, and now indirectly holds all limited partner interests; the company trades as LACROIX SAE GmbH & Co. KG. LACROIX Group is listed on Euronext Paris and reportedly majority-held by the founding Bedouin family.",
+  "classification": "european-subsidiary",
+  "classificationNote": "Cologne-based operating company wholly owned by the French LACROIX Group.",
+  "categories": [
+   "OT, RTU & SCADA"
+  ],
+  "description": "Develops and manufactures telecontrol RTUs, bay and station controllers and configuration software for substations in electricity, gas, district heating, water and infrastructure networks.",
+  "products": [
+   "SAE series5 RTUs (FW-5, FW-5-GATE, FW-50, m5)",
+   "SAE BCU-50 bay control unit",
+   "setIT engineering software",
+   "visIT visualisation software"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://www.lacroix-environment.com/smart-grids/",
+  "evaluating": [
+   "RTUs and telecontrol for substations and distribution grids",
+   "Secondary substation automation",
+   "Telecontrol for gas, heat and water networks"
+  ],
+  "sources": [
+   "https://www.luther-lawfirm.com/en/newsroom/press-releases/detail/smart-grids-luther-advises-once-again-lacroix-group-on-the-acquisition-of-shares-in-sae-it-systems",
+   "https://www.lacroix-environment.com/smart-grids/our-offers/station-control/",
+   "https://www.lacroix-environment.com/contact-us/",
+   "https://www.lacroix-environment.com/smart-grids/"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-lacroix-sae",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/lacroix-sae.json"
+ }
+}

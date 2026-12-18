@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "hima",
+  "name": "HIMA Group",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Brühl, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Family-owned since its founding in 1908; shareholders Ingrid Philipp and Steffen Philipp represent the fourth generation. The group acquired Sella Controls (UK) in 2023 and Origo Solutions (Norway) in 2024; no ownership change found for 2024-2026.",
+  "classification": "eu-hq",
+  "classificationNote": "German family-owned company headquartered in Brühl with no non-European controlling party.",
+  "categories": [
+   "OT, RTU & SCADA",
+   "OT Security"
+  ],
+  "description": "Provides safety-related automation (safety instrumented systems, safety PLCs) for the process industry and rail signalling, including pipeline monitoring and control.",
+  "products": [
+   "HIMA Safety Platform (safety controllers)",
+   "SILworX engineering tool",
+   "SafeHMI",
+   "Rail signalling and rolling stock safety solutions"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://hima.com/",
+  "evaluating": [
+   "Safety instrumented systems (SIL 3/4) for process plants, oil and gas, pipelines",
+   "Safety controllers for rail signalling"
+  ],
+  "sources": [
+   "https://hima.com/about-hima-group",
+   "https://hima.com/"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-hima",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/hima.json"
+ }
+}

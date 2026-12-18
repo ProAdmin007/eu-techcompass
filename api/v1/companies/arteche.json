@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "arteche",
+  "name": "Arteche",
+  "country": "Spain",
+  "countryCode": "ES",
+  "headquarters": "Mungia (Bizkaia), Spain",
+  "parentCompany": "None (independent)",
+  "ownership": "Listed on the Spanish main market since 2 February 2026 (previously BME Growth from 2021). Largest shareholder is the Arteche family via Ziskua Ber S.L. (49.38%), followed by Velora Investa S.L. (19.06%) and the Basque public investor Finkatuz (6.03%); Capital Research holds 3.94%.",
+  "classification": "eu-hq",
+  "classificationNote": "Listed Spanish company controlled by the founding Arteche family; the only non-European holder (Capital Research, 3.94%) is a minority stake.",
+  "categories": [
+   "OT, RTU & SCADA"
+  ],
+  "description": "Supplies equipment for measurement, protection, automation and control of power grids, including the saTECH IEC 61850 substation automation range (controllers, remote I/O, substation SCADA/HMI) and distribution network automation.",
+  "products": [
+   "saTECH SCU substation control unit",
+   "saTECH BCU bay control unit",
+   "saTECH RIO remote I/O",
+   "saTECH HMI substation SCADA/HMI",
+   "Network (distribution) automation"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://www.arteche.com/en",
+  "evaluating": [
+   "IEC 61850 substation automation and gateways",
+   "Substation SCADA/HMI",
+   "Distribution grid automation"
+  ],
+  "sources": [
+   "https://www.arteche.com/en/investors",
+   "https://www.bolsasymercados.es/en/media/press-releases/2026/bme-welcomes-arteche-as-it-moves-from-bme-growth-to-the-stock-market.html",
+   "https://www.arteche.com/en/iec-61850-substation-control-and-automation-devices"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-arteche",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/arteche.json"
+ }
+}

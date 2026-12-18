@@ -3,8 +3,8 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-17",
- "count": 280,
+ "lastUpdated": "2026-12-18",
+ "count": 294,
  "sources": [
   {
    "id": "nis2-directive",
@@ -3900,6 +3900,207 @@
     "Procurement"
    ],
    "summary": "Finnish Customs award of Elastic Enterprise subscriptions and expert services to Tietoevry Finland, value EUR 544,920, contract of 4 March 2026."
+  },
+  {
+   "id": "sektorcert-danish-attack-2023",
+   "title": "The attack against Danish, critical infrastructure",
+   "organisation": "SektorCERT",
+   "url": "https://sektorcert.dk/wp-content/uploads/2023/11/SektorCERT-The-attack-against-Danish-critical-infrastructure-TLP-CLEAR.pdf",
+   "published": "2023-11",
+   "accessed": "2026-12-17",
+   "type": "Report",
+   "topics": [
+    "Critical infrastructure",
+    "Cybersecurity"
+   ],
+   "summary": "In May 2023, 22 companies operating parts of the Danish energy infrastructure were compromised in a coordinated attack, giving attackers access to some industrial control systems and forcing several into island mode. The attackers exploited Zyxel firewalls: CVE-2023-28771 (announced 25 April 2023), used from 11 May against 16 companies, 11 of them compromised, followed by a second wave from 22 May involving CVE-2023-33009/33010."
+  },
+  {
+   "id": "pst-national-threat-assessment-2026",
+   "title": "Nasjonal trusselvurdering 2026",
+   "organisation": "Politiets sikkerhetstjeneste (PST), Norway",
+   "url": "https://www.pst.no/wp-content/uploads/2026/02/Nasjonal-trusselvurdering-2026.pdf",
+   "published": "2026-02-06",
+   "accessed": "2026-12-17",
+   "type": "Report",
+   "topics": [
+    "Critical infrastructure",
+    "Cybersecurity",
+    "Sovereignty"
+   ],
+   "summary": "PST states that in 2025 'a pro-Russian hacktivist group carried out a cyber operation against a Norwegian dam'. It calls the operation unsophisticated with limited damage potential, but says it drew a lot of attention once the actor publicised it on social media. PST cites it as an example of foreign-state operations meant to create unrest."
+  },
+  {
+   "id": "reuters-norway-dam-sabotage-2025",
+   "title": "Norway Spy Chief Blames Russian Hackers for Dam Sabotage in April",
+   "organisation": "Reuters (republished by Insurance Journal)",
+   "url": "https://www.insurancejournal.com/news/international/2025/08/14/835735.htm",
+   "published": "2025-08-14",
+   "accessed": "2026-12-17",
+   "type": "News",
+   "topics": [
+    "Critical infrastructure",
+    "Cybersecurity",
+    "Sovereignty"
+   ],
+   "summary": "Reuters reports that PST chief Beate Gangås said pro-Russian cyber actors briefly took control of a dam in Bremanger, western Norway, on 7 April 2025. The hackers opened a flood gate, releasing 500 litres per second for four hours before the attack was detected and stopped; Gangås said 'we have seen a change in activity from pro-Russian cyber actors'."
+  },
+  {
+   "id": "eu-2024-1366-nccs",
+   "title": "Commission Delegated Regulation (EU) 2024/1366 of 11 March 2024 supplementing Regulation (EU) 2019/943 by establishing a network code on sector-specific rules for cybersecurity aspects of cross-border electricity flows",
+   "organisation": "European Commission (Official Journal of the EU)",
+   "url": "https://eur-lex.europa.eu/eli/reg_del/2024/1366/oj",
+   "published": "2024-05-24",
+   "accessed": "2026-12-17",
+   "type": "Legislation",
+   "topics": [
+    "Critical infrastructure",
+    "Regulation",
+    "Cybersecurity"
+   ],
+   "summary": "It applies to entities identified as high-impact or critical-impact for cross-border electricity flows (electricity undertakings, NEMOs, critical ICT service providers, ENTSO-E, the EU DSO entity, RCCs, MSSPs and others; Art. 2). Each such entity must carry out an entity-level cybersecurity risk assessment covering supply chain threats and legacy-system vulnerabilities (Art. 26). Art. 33 adds minimum and advanced supply-chain controls covering the whole lifecycle of ICT products, services and processes, including procurement recommendations and, for critical-impact entities, verification during procurement. Adopted 11 March 2024, published 24 May 2024, in force 13 June 2024."
+  },
+  {
+   "id": "lrt-lithuania-remote-access-ban-2024",
+   "title": "Lithuania passes law to block Chinese access to solar and wind farm systems",
+   "organisation": "LRT (Lithuanian National Radio and Television)",
+   "url": "https://www.lrt.lt/en/news-in-english/19/2411602/lithuania-passes-law-to-block-chinese-access-to-solar-and-wind-farm-systems",
+   "published": "2024-11-12",
+   "accessed": "2026-12-17",
+   "type": "News",
+   "topics": [
+    "Critical infrastructure",
+    "Cybersecurity"
+   ],
+   "summary": "On 12 November 2024 the Seimas adopted Energy Ministry amendments to the Law on Electricity (79 for, 1 against, 6 abstentions). They bar companies from China and other states that the National Security Strategy names as threats from remote access to the control systems of solar and wind farms and batteries above 100 kW. Chinese equipment itself is not banned and installed equipment need not be removed; the changes take effect on 1 May 2025."
+  },
+  {
+   "id": "utilitydive-rogue-devices-inverters-2025",
+   "title": "Rogue communication devices found on Chinese-made solar power inverters",
+   "organisation": "Utility Dive (relaying Reuters, 14 May 2025)",
+   "url": "https://www.utilitydive.com/news/rogue-communication-devices-found-on-chinese-made-solar-power-inverters/748242/",
+   "published": "2025-05-15",
+   "accessed": "2026-12-17",
+   "type": "News",
+   "topics": [
+    "Critical infrastructure",
+    "Cybersecurity"
+   ],
+   "summary": "Relays the Reuters report of 14 May 2025: US officials found undocumented communication devices in some Chinese-made inverters. Undocumented communication devices, including cellular radios, were also found in batteries from multiple Chinese suppliers. Reuters' sources said the devices 'provide additional, undocumented communication channels' that 'could allow firewalls to be circumvented remotely'."
+  },
+  {
+   "id": "nukib-warning-china-data-remote-admin-2025",
+   "title": "Varování před hrozbou v oblasti kybernetické bezpečnosti (předávání dat do ČLR a vzdálená správa technických aktiv z ČLR), č.j. 6159/2025-NÚKIB-E/350",
+   "organisation": "Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB), Czech Republic",
+   "url": "https://nukib.gov.cz/download/uredni_deska/2025-09-03_Varovani_predavani-dat-podepsano.pdf",
+   "published": "2025-09-03",
+   "accessed": "2026-12-17",
+   "type": "Official guidance",
+   "topics": [
+    "Critical infrastructure",
+    "Cybersecurity",
+    "Regulation"
+   ],
+   "summary": "A formal warning under the Czech Cybersecurity Act about the transfer of system and user data to China and the remote administration of technical assets from China. Entities bound by the Act must rate the threat 'High' (likely to very likely) in their risk management, and NÚKIB names solar inverters and smart meters among further risky products."
+  },
+  {
+   "id": "nukib-analysis-chinese-inverters-2025",
+   "title": "Analýza hrozby: Čínské střídače v malých fotovoltaických elektrárnách představují potenciální bezpečnostní hrozbu, od vzdálené manipulace a ohrožení elektroenergetické sítě po zneužití dat",
+   "organisation": "Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB), Czech Republic",
+   "url": "https://portal.nukib.gov.cz/storage/uploads/2025/09/03/cinske-stridace-v-malych-fve_tlp-clear_uid_68b80dd303f64.pdf",
+   "published": "2025-08-25",
+   "accessed": "2026-12-17",
+   "type": "Report",
+   "topics": [
+    "Critical infrastructure",
+    "Cybersecurity"
+   ],
+   "summary": "NÚKIB notes that inverters are internet-connected and remotely managed by manufacturers, including remote start, shutdown and live firmware updates, and that most inverters for small PV plants in Czechia are Chinese. It warns that coordinated remote disconnection could harm the distribution grid, cites Deye's 2024 remote disabling of inverters, and recommends diversifying suppliers."
+  },
+  {
+   "id": "iec-62443-background",
+   "title": "IEC 62443 Background",
+   "organisation": "International Electrotechnical Commission (IEC), Systems Committee Smart Energy",
+   "url": "https://syc-se.iec.ch/deliveries/cybersecurity-guidelines/security-standards-and-best-practices/iec-62443/",
+   "published": "2019",
+   "accessed": "2026-12-17",
+   "type": "Other",
+   "topics": [
+    "Critical infrastructure",
+    "Cybersecurity"
+   ],
+   "summary": "The IEC 62443 series addresses the need to 'design cybersecurity robustness and resilience into industrial automation and control systems (IACS)', covering organisational and technical aspects 'over the life cycle of systems'. Parts set requirements for asset owners (62443-2-1), IACS service providers doing integration and maintenance (62443-2-4), system security (62443-3-3) and secure product development (62443-4-1)."
+  },
+  {
+   "id": "isa-iec-62443-series",
+   "title": "ISA/IEC 62443 Series of Standards",
+   "organisation": "International Society of Automation (ISA)",
+   "url": "https://www.isa.org/standards/isa-62443-series-of-standards",
+   "published": "2021",
+   "accessed": "2026-12-17",
+   "type": "Other",
+   "topics": [
+    "Critical infrastructure",
+    "Cybersecurity"
+   ],
+   "summary": "ISA describes the series as defining requirements for 'electronically secure industrial automation and control systems (IACS)' for asset owners, automation product suppliers and integrators, and states that 'In 2021, IEC recognized the series as a horizontal standard'."
+  },
+  {
+   "id": "gov-pl-ics-attacks-statement-2025",
+   "title": "Komunikat Pełnomocnika Rządu do spraw Cyberbezpieczeństwa ws. ataków na przemysłowe systemy sterowania",
+   "organisation": "Ministry of Digital Affairs / Government Plenipotentiary for Cybersecurity (Krzysztof Gawkowski), Poland",
+   "url": "https://www.gov.pl/web/cyfryzacja/komunikat-pelnomocnika-rzadu-do-spraw-cyberbezpieczenstwa-ws-atakow-na-przemyslowe-systemy-sterowania3",
+   "published": "2025-02-25",
+   "accessed": "2026-12-17",
+   "type": "Official policy",
+   "topics": [
+    "Critical infrastructure",
+    "Cybersecurity"
+   ],
+   "summary": "The Polish government warns of a rising number of attacks on internet-accessible industrial control systems (ICS/OT), some of which affected real operations and were felt by service recipients. It recommends replacing default credentials, avoiding directly exposed VNC/RDP/web panels, using VPN with MFA, and reviewing and limiting remote access, 'especially cellular modems and subcontractor access'."
+  },
+  {
+   "id": "gov-pl-cyberbezpieczne-wodociagi-2025",
+   "title": "Cyberbezpieczne Wodociągi - blisko 900 wniosków o dofinansowanie",
+   "organisation": "Ministry of Digital Affairs, Poland",
+   "url": "https://www.gov.pl/web/cyfryzacja/cyberbezpieczne-wodociagi--blisko-900-wnioskow-o-dofinansowanie",
+   "published": "2025-10-09",
+   "accessed": "2026-12-17",
+   "type": "Official policy",
+   "topics": [
+    "Critical infrastructure",
+    "Economy"
+   ],
+   "summary": "The ministry says cyberattacks on water supply systems and wastewater treatment plants have intensified in recent months, including attempts to manipulate the settings of technological equipment. It launched a PLN 313 million KPO-funded 'Cyberbezpieczne Wodociągi' programme for OT security at water utilities, which drew nearly 900 applications."
+  },
+  {
+   "id": "bsi-ics-top10-2022",
+   "title": "Industrial Control System Security: Top 10 threats and countermeasures 2022 (BSI-CS 005E, version 1.50)",
+   "organisation": "Bundesamt für Sicherheit in der Informationstechnik (BSI), Germany",
+   "url": "https://www.allianz-fuer-cybersicherheit.de/SharedDocs/Downloads/Webs/ACS/DE/BSI-CS/BSI-CS_005E.pdf?__blob=publicationFile",
+   "published": "2022-05-03",
+   "accessed": "2026-12-17",
+   "type": "Official guidance",
+   "topics": [
+    "Critical infrastructure",
+    "Cybersecurity"
+   ],
+   "summary": "BSI's top 10 ICS threats include 'Intrusion via remote maintenance access', 'Compromise of extranet and cloud components' and 'Soft- and hardware vulnerabilities in the supply chain'. It notes that manufacturers and external service providers often maintain components through remote access with default or hard-coded passwords, and recommends countermeasures such as removing vendor default accounts and placing remote-maintenance access points in a DMZ."
+  },
+  {
+   "id": "secure-by-demand-ot-2025",
+   "title": "Secure by Demand: Priority Considerations for Operational Technology Owners and Operators when Selecting Digital Products",
+   "organisation": "CISA with partners incl. European Commission (DG CONNECT), BSI (Germany) and NCSC-NL (Netherlands)",
+   "url": "https://www.ic3.gov/CSA/2025/250113.pdf",
+   "published": "2025-01-13",
+   "accessed": "2026-12-17",
+   "type": "Official guidance",
+   "topics": [
+    "Critical infrastructure",
+    "Procurement",
+    "Cybersecurity"
+   ],
+   "summary": "This joint guidance, co-authored by DG CONNECT, BSI and NCSC-NL, helps OT buyers pick secure industrial automation and control products. Among its 12 elements: 'Ownership' (full operator autonomy with minimal vendor dependency, support contracts with local engineering firms), 'Protection of Data' (including data in transit to and from vendors) and 'Secure by Default' (no default passwords)."
   }
  ]
 }

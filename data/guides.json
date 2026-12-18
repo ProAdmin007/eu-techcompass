@@ -293,6 +293,28 @@
           "genucrypt VPN"
         ]
       }
+    },
+    {
+      "file": "guide-ot-scada.html",
+      "companies": [
+        "sprecher-automation",
+        "arteche",
+        "efacec",
+        "lacroix-sae",
+        "vivavis",
+        "siemens-automation-grid",
+        "schneider-electric-automation",
+        "abb-automation",
+        "copa-data",
+        "phoenix-contact",
+        "wago",
+        "beckhoff-automation",
+        "bachmann-electronic",
+        "hima",
+        "eclipse-4diac",
+        "aveva",
+        "psi-software"
+      ]
     }
   ]
 }

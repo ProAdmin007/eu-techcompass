@@ -7,6 +7,13 @@
   <description>Une ressource d’information indépendante sur les achats informatiques et de cybersécurité européens et sur la souveraineté numérique, financée par la publicité et les dons.</description>
   <language>fr</language>
   <item>
+    <title>Nouvelle catégorie et nouveau guide : OT, RTU et SCADA</title>
+    <link>https://eu-techcompass.eu/fr/updates.html#u-2026-12-18</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#fr-u-2026-12-18</guid>
+    <pubDate>Fri, 18 Dec 2026 09:00:00 +0000</pubDate>
+    <description>La base de données compte une nouvelle catégorie consacrée à la commande industrielle : RTU, logiciels SCADA, PLC et automatisation des réseaux pour l’énergie, l’eau et l’industrie. Dix-sept fournisseurs ont été ajoutés, dont Sprecher Automation, Arteche, Efacec, COPA-DATA, Phoenix Contact, WAGO, Beckhoff, Siemens, Schneider Electric et ABB, et Hitachi Energy et Ovarro ont été ajoutées aux changements de propriété à surveiller. Un nouveau &lt;a href=&quot;https://eu-techcompass.eu/fr/guide-ot-scada.html&quot;&gt;guide des fournisseurs européens d’OT, de RTU et de SCADA&lt;/a&gt; explique pourquoi le fournisseur compte pour les infrastructures critiques, ce qu’il faut comparer et comment migrer pas à pas.</description>
+  </item>
+  <item>
     <title>API de données ouvertes, badge pour les entreprises référencées et journal de la base de données</title>
     <link>https://eu-techcompass.eu/fr/updates.html#u-2026-12-16</link>
     <guid isPermaLink="false">https://eu-techcompass.eu/#fr-u-2026-12-16</guid>

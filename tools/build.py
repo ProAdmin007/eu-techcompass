@@ -129,7 +129,7 @@ LANGUAGES = [
 DEFAULT_LANG = "en"
 
 CATEGORIES = [
-    "Cybersecurity", "Network Security", "Networking Hardware", "OT Security", "SIEM", "Endpoint Security", "Identity", "PAM",
+    "Cybersecurity", "Network Security", "Networking Hardware", "OT Security", "OT, RTU & SCADA", "SIEM", "Endpoint Security", "Identity", "PAM",
     "Encryption", "Cloud", "Hosting", "Collaboration", "Email", "Operating Systems", "Infrastructure",
     "Monitoring", "Backup", "Open Source",
 ]

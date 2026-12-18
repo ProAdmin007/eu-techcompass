@@ -1,0 +1,54 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "siemens-automation-grid",
+  "name": "Siemens (industrial and grid automation)",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Munich, Germany",
+  "parentCompany": "None (Siemens AG is the group parent)",
+  "ownership": "Siemens AG is listed on the Frankfurt Stock Exchange and widely held; it has issued 782 million registered shares held by around 830,000 registered shareholders (shareholder structure as of August 2026).",
+  "classification": "eu-hq",
+  "classificationNote": "German listed industrial group with dispersed shareholders; the entry covers its automation and grid automation lines only (OT security products are listed separately).",
+  "categories": [
+   "OT, RTU & SCADA",
+   "Monitoring",
+   "Infrastructure"
+  ],
+  "description": "Siemens offers telecontrol and substation RTUs (SICAM A8000), grid control-center software (Spectrum Power, including SCADA and ADMS functions) and SCADA/HMI software for industrial plants (SIMATIC WinCC).",
+  "products": [
+   "SICAM A8000 RTUs (CP-8010/12, CP-8031, CP-8050)",
+   "Spectrum Power grid control software (SCADA, ADMS)",
+   "SIMATIC WinCC / WinCC Unified SCADA and HMI",
+   "SIMATIC controllers"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.siemens.com",
+  "evaluating": [
+   "RTUs for substations and distribution grids",
+   "Grid control centers (SCADA/EMS/ADMS)",
+   "SCADA/HMI for industrial plants",
+   "PLCs and controllers"
+  ],
+  "sources": [
+   "https://www.siemens.com/en-us/company/investor-relations/share-bonds-rating/shareholder-structure-voting-rights-announcements/",
+   "https://www.siemens.com/en-us/products/sicam/a8000/",
+   "https://www.siemens.com/en-us/products/spectrum-power/",
+   "https://www.siemens.com/en-us/products/simatic-hmi/"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-siemens-automation-grid",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/siemens-automation-grid.json"
+ }
+}

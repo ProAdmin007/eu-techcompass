@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "bachmann-electronic",
+  "name": "Bachmann electronic",
+  "country": "Austria",
+  "countryCode": "AT",
+  "headquarters": "Feldkirch, Austria",
+  "parentCompany": "Bachmann Holding GmbH (Austria)",
+  "ownership": "Founded in 1970 by Gerhard Bachmann. According to the Austrian commercial register, Bachmann electronic GmbH (FN 75348g) is wholly held by Bachmann Holding GmbH (FN 269703y), Feldkirch, whose sole registered shareholder is Dieter Bachmann.",
+  "classification": "eu-hq",
+  "classificationNote": "Austrian company controlled through an Austrian holding by a private individual of the Bachmann family; the holding is not an operating group, so the company itself is treated as the HQ.",
+  "categories": [
+   "OT, RTU & SCADA",
+   "Monitoring"
+  ],
+  "description": "Supplies modular controllers and automation systems, grid measurement, protection and control, condition monitoring and visualization, with a focus on wind turbines, renewable generation and grid connection. The atvise web-based HMI/SCADA software (OPC UA based) is developed by its subsidiary Bachmann Visutec GmbH in Eisenstadt.",
+  "products": [
+   "Automation system (controllers and I/O)",
+   "Grid measurement and grid protection modules",
+   "Condition monitoring system (CMS)",
+   "atvise scada / atvise HMI"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.bachmann.info",
+  "evaluating": [
+   "Controllers for wind turbines and renewable plants",
+   "Grid connection measurement and protection",
+   "Web-based HMI/SCADA (OPC UA)"
+  ],
+  "sources": [
+   "https://www.bachmann.info/en/company/",
+   "https://www.evi.gv.at/f/75348g",
+   "https://www.evi.gv.at/f/269703y",
+   "https://www.atvise.com/en/imprint"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-bachmann-electronic",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/bachmann-electronic.json"
+ }
+}

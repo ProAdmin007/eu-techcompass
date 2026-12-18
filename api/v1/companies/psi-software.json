@@ -1,0 +1,46 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "psi-software",
+  "name": "PSI Software",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Berlin, Germany",
+  "parentCompany": "Warburg Pincus (USA), via Zest Bidco GmbH",
+  "ownership": "Funds managed by US private equity firm Warburg Pincus took control through a takeover offer announced in October 2025 and settled in July 2026; PSI reports Warburg Pincus/Zest Bidco at 83.03% (WpHG notifications, 16 Nov 2026), and a November 2026 adviser release reports 95.49% after a delisting offer and the purchase of Briarwood Chase's 9.49%. E.ON (17.8% at announcement) agreed not to tender and acts jointly with the bidder.",
+  "classification": "mixed",
+  "classificationNote": "Headquarters and development remain in Berlin, but a non-European private equity investor holds the controlling majority.",
+  "categories": [
+   "OT, RTU & SCADA",
+   "Monitoring"
+  ],
+  "description": "Develops grid control systems (SCADA/EMS/DMS) for electricity, gas, oil and water network operators, plus energy trading and industrial production software.",
+  "products": [
+   "PSIcontrol grid control system",
+   "Gas grid and pipeline management systems",
+   "Energy trading software"
+  ],
+  "deployment": [
+   "On-premises"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://www.psi.de/en/",
+  "evaluating": [
+   "Grid control systems (SCADA/EMS/DMS) for transmission and distribution operators",
+   "Gas and pipeline network control"
+  ],
+  "sources": [
+   "https://www.psi.de/en/company/investor-relations/share",
+   "https://www.kirkland.com/news/press-release/2026/11/kirkland-advises-warburg-pincus-on-psi-software-delisting-offer-and-briarwood-reinvestment"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-psi-software",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/psi-software.json"
+ }
+}

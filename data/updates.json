@@ -2,6 +2,27 @@
   "_comment": "The 'What's new' page (updates.html). Newest entries are shown first. Each entry: date (YYYY-MM-DD), title and text per language code; English is used where a language is missing. Text may contain links relative to the site root, e.g. <a href=\"alternatives.html\">.",
   "updates": [
     {
+      "date": "2026-12-18",
+      "title": {
+        "en": "New category and guide: OT, RTU and SCADA",
+        "de": "Neue Kategorie und neuer Leitfaden: OT, RTU und SCADA",
+        "fr": "Nouvelle catégorie et nouveau guide : OT, RTU et SCADA",
+        "es": "Nueva categoría y guía: OT, RTU y SCADA",
+        "it": "Nuova categoria e guida: OT, RTU e SCADA",
+        "pl": "Nowa kategoria i poradnik: OT, RTU i SCADA",
+        "nl": "Nieuwe categorie en gids: OT, RTU en SCADA"
+      },
+      "text": {
+        "en": "The database has a new category for industrial control: RTUs, SCADA software, PLCs and grid automation for energy, water and industry. Seventeen suppliers were added, including Sprecher Automation, Arteche, Efacec, COPA-DATA, Phoenix Contact, WAGO, Beckhoff, Siemens, Schneider Electric and ABB, and Hitachi Energy and Ovarro were added to the ownership changes to watch. A new <a href=\"guide-ot-scada.html\">guide to European OT, RTU and SCADA suppliers</a> explains why the supplier matters for critical infrastructure, what to compare and how to switch step by step.",
+        "de": "Die Datenbank hat eine neue Kategorie für industrielle Steuerung: RTUs, SCADA-Software, PLCs und Netzautomatisierung für Energie, Wasser und Industrie. Siebzehn Anbieter wurden hinzugefügt, darunter Sprecher Automation, Arteche, Efacec, COPA-DATA, Phoenix Contact, WAGO, Beckhoff, Siemens, Schneider Electric und ABB; Hitachi Energy und Ovarro wurden zu den zu beobachtenden Eigentümerwechseln aufgenommen. Ein neuer <a href=\"guide-ot-scada.html\">Leitfaden zu europäischen OT-, RTU- und SCADA-Anbietern</a> erklärt, warum der Anbieter für kritische Infrastruktur wichtig ist, worauf Sie achten sollten und wie Sie Schritt für Schritt wechseln.",
+        "fr": "La base de données compte une nouvelle catégorie consacrée à la commande industrielle : RTU, logiciels SCADA, PLC et automatisation des réseaux pour l’énergie, l’eau et l’industrie. Dix-sept fournisseurs ont été ajoutés, dont Sprecher Automation, Arteche, Efacec, COPA-DATA, Phoenix Contact, WAGO, Beckhoff, Siemens, Schneider Electric et ABB, et Hitachi Energy et Ovarro ont été ajoutées aux changements de propriété à surveiller. Un nouveau <a href=\"guide-ot-scada.html\">guide des fournisseurs européens d’OT, de RTU et de SCADA</a> explique pourquoi le fournisseur compte pour les infrastructures critiques, ce qu’il faut comparer et comment migrer pas à pas.",
+        "es": "La base de datos tiene una nueva categoría para el control industrial: RTU, software SCADA, PLC y automatización de redes para energía, agua e industria. Se han añadido diecisiete proveedores, entre ellos Sprecher Automation, Arteche, Efacec, COPA-DATA, Phoenix Contact, WAGO, Beckhoff, Siemens, Schneider Electric y ABB, y Hitachi Energy y Ovarro se han incorporado a los cambios de propiedad que conviene vigilar. Una nueva <a href=\"guide-ot-scada.html\">guía de proveedores europeos de OT, RTU y SCADA</a> explica por qué importa el proveedor en las infraestructuras críticas, qué comparar y cómo realizar el cambio paso a paso.",
+        "it": "La banca dati ha una nuova categoria dedicata al controllo industriale: RTU, software SCADA, PLC e automazione di rete per energia, acqua e industria. Sono stati aggiunti diciassette fornitori, tra cui Sprecher Automation, Arteche, Efacec, COPA-DATA, Phoenix Contact, WAGO, Beckhoff, Siemens, Schneider Electric e ABB, mentre Hitachi Energy e Ovarro sono state inserite tra i cambi di proprietà da monitorare. Una nuova <a href=\"guide-ot-scada.html\">guida ai fornitori europei di OT, RTU e SCADA</a> spiega perché il fornitore è importante per le infrastrutture critiche, che cosa confrontare e come effettuare il passaggio passo dopo passo.",
+        "pl": "W bazie pojawiła się nowa kategoria dla sterowania przemysłowego: RTU, oprogramowanie SCADA, sterowniki PLC i automatyka sieciowa dla energetyki, wody i przemysłu. Dodano siedemnastu dostawców, w tym Sprecher Automation, Arteche, Efacec, COPA-DATA, Phoenix Contact, WAGO, Beckhoff, Siemens, Schneider Electric i ABB, a Hitachi Energy i Ovarro trafiły do zmian własnościowych, które warto obserwować. Nowy <a href=\"guide-ot-scada.html\">poradnik o europejskich dostawcach OT, RTU i SCADA</a> wyjaśnia, dlaczego dostawca ma znaczenie dla infrastruktury krytycznej, co porównać i jak przeprowadzić zmianę krok po kroku.",
+        "nl": "De database heeft een nieuwe categorie voor industriële besturing: RTU's, SCADA-software, PLC's en netautomatisering voor energie, water en industrie. Er zijn zeventien leveranciers toegevoegd, waaronder Sprecher Automation, Arteche, Efacec, COPA-DATA, Phoenix Contact, WAGO, Beckhoff, Siemens, Schneider Electric en ABB, en Hitachi Energy en Ovarro zijn toegevoegd aan de eigendomswijzigingen om in de gaten te houden. Een nieuwe <a href=\"guide-ot-scada.html\">gids voor Europese leveranciers van OT, RTU en SCADA</a> legt uit waarom de leverancier ertoe doet voor kritieke infrastructuur, wat u kunt vergelijken en hoe u stap voor stap overstapt."
+      }
+    },
+    {
       "date": "2026-12-16",
       "title": {
         "en": "Open data API, a badge for listed companies and a database log",

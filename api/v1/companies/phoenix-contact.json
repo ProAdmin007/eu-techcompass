@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "phoenix-contact",
+  "name": "Phoenix Contact",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Blomberg, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "Phoenix Contact describes itself as family-owned since 1923; the Eisert family has held the shares since the 1950s, and since 2015 the group has been run by an appointed executive board. The exact split among family shareholders is not disclosed.",
+  "classification": "eu-hq",
+  "classificationNote": "German family-owned group headquartered and controlled in Germany.",
+  "categories": [
+   "OT, RTU & SCADA",
+   "OT Security",
+   "Networking Hardware"
+  ],
+  "description": "Phoenix Contact offers PLCnext Control controllers, including variants for substations and distribution grids with IEC 60870-5-101/104 support and IEC 61850 via an app, as well as I/O systems and industrial networking components.",
+  "products": [
+   "PLCnext Control (incl. AXC F 2000 EA for energy grids)",
+   "PLCnext Technology / PLCnext Engineer",
+   "Axioline and Inline I/O systems",
+   "mGuard industrial security routers"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.phoenixcontact.com",
+  "evaluating": [
+   "PLCs and controllers",
+   "Telecontrol for secondary substations and distribution grids",
+   "Industrial I/O and networking"
+  ],
+  "sources": [
+   "https://www.phoenixcontact.com/en-us/company/phoenix-contact-group",
+   "https://www.phoenixcontact.com/en-us/company/history",
+   "https://www.phoenixcontact.com/en-us/industries/automation-solution-energy-industry"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-phoenix-contact",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/phoenix-contact.json"
+ }
+}

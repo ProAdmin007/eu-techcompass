@@ -3,9 +3,54 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-17",
- "count": 11,
+ "lastUpdated": "2026-12-18",
+ "count": 14,
  "changes": [
+  {
+   "date": "2026-12-18",
+   "type": "added",
+   "companies": [
+    "abb-automation",
+    "arteche",
+    "aveva",
+    "bachmann-electronic",
+    "beckhoff-automation",
+    "copa-data",
+    "eclipse-4diac",
+    "efacec",
+    "hima",
+    "lacroix-sae",
+    "phoenix-contact",
+    "psi-software",
+    "schneider-electric-automation",
+    "siemens-automation-grid",
+    "sprecher-automation",
+    "vivavis",
+    "wago"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "type": "watchlist",
+   "companies": [
+    "Hitachi Energy (formerly ABB Power Grids)",
+    "Ovarro (formerly Servelec Technologies)"
+   ]
+  },
+  {
+   "date": "2026-12-18",
+   "type": "updated",
+   "fields": [
+    "categories"
+   ],
+   "companies": [
+    "insys-icom",
+    "mb-connect-line",
+    "teltonika-networks",
+    "welotec",
+    "westermo"
+   ]
+  },
   {
    "date": "2026-12-17",
    "type": "added",

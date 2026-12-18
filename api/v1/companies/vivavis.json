@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "vivavis",
+  "name": "VIVAVIS (formerly IDS GmbH)",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Ettlingen, Germany",
+  "parentCompany": "Kajo Neukirchen GmbH (Germany)",
+  "ownership": "IDS GmbH was merged with GÖRLITZ AG and Erwin Peters Systemtechnik into VIVAVIS AG in 2020. VIVAVIS AG is 100% owned by Kajo Neukirchen GmbH, Eschborn, according to its 2023 and 2024 annual financial statements.",
+  "classification": "european-subsidiary",
+  "classificationNote": "Ettlingen-based operating company wholly owned by the German holding Kajo Neukirchen GmbH.",
+  "categories": [
+   "OT, RTU & SCADA",
+   "OT Security"
+  ],
+  "description": "Develops the HIGH-LEIT grid control/SCADA system and the ACOS telecontrol and automation series for electricity, gas, water and district heating utilities, plus smart-metering gateway administration and a low-voltage grid platform.",
+  "products": [
+   "HIGH-LEIT grid control system / SCADA",
+   "ACOS telecontrol and RTU series",
+   "Smart Grid Operation Platform (SGOP)",
+   "IDSpecto meter data / gateway administration"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://www.vivavis.com/en/",
+  "evaluating": [
+   "Utility SCADA / grid control for distribution operators and municipal utilities",
+   "RTUs and telecontrol for substations and water networks"
+  ],
+  "sources": [
+   "https://www.vivavis.com/en/about/vivavis-at-a-glance/",
+   "https://www.vivavis.com/en/service/imprint/",
+   "https://www.lobbyregister.bundestag.de/media/11/17/662481/VIVAVIS-AG_0000691962_10_1_FinB_QES2.pdf",
+   "https://www.lobbyregister.bundestag.de/media/02/f8/399073/Jahresabschluss-VIVAVIS-2023.pdf"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-vivavis",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/vivavis.json"
+ }
+}

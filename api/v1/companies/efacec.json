@@ -1,0 +1,51 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "efacec",
+  "name": "Efacec",
+  "country": "Portugal",
+  "countryCode": "PT",
+  "headquarters": "Porto, Portugal",
+  "parentCompany": "Mutares SE & Co. KGaA (Germany)",
+  "ownership": "Acquired by the Munich-based listed investment group Mutares from the Portuguese State (Parpública) in a re-privatisation completed on 1 November 2023. Mutares said in November 2026 that it is evaluating exit options (sale or IPO) for Efacec, at the latest in 2027.",
+  "classification": "european-subsidiary",
+  "classificationNote": "Portuguese operating company owned by the German Mutares group.",
+  "categories": [
+   "OT, RTU & SCADA"
+  ],
+  "description": "Provides SCADA/ADMS software and protection, automation and control products for transmission and distribution substations, power plants and rail, including the CLP 500 automation platform and RTU.",
+  "products": [
+   "ScateX# SCADA / ADMS",
+   "CLP 500 digital substation automation system",
+   "CLP 500 remote terminal unit",
+   "CLP 500 power plant automation",
+   "Automation Studio engineering tool",
+   "Protection and control relays"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://www.efacec.com/business/automation-solutions/",
+  "evaluating": [
+   "Grid SCADA / ADMS for utilities",
+   "RTUs and substation automation",
+   "Protection and control relays"
+  ],
+  "sources": [
+   "https://www.efacec.com/efacec/who-we-are/",
+   "https://mutares.com/en/mutares-has-successfully-completed-the-acquisition-of-efacec-from-the-portuguese-state/",
+   "https://www.efacec.com/business/automation-solutions/"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-efacec",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/efacec.json"
+ }
+}

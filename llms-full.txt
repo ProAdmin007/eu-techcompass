@@ -1,23 +1,23 @@
 # EU Tech Compass
 
-> Choose European Tech. An independent, multilingual reference on buying European IT and cybersecurity: why procurement choices matter for digital sovereignty and economic resilience, a sourced database of 136 European technology companies, and practical procurement guidance. All content is licensed CC BY 4.0.
+> Choose European Tech. An independent, multilingual reference on buying European IT and cybersecurity: why procurement choices matter for digital sovereignty and economic resilience, a sourced database of 153 European technology companies, and practical procurement guidance. All content is licensed CC BY 4.0.
 
 Key facts:
 - Website: https://eu-techcompass.eu/ (English is the default; also available in Deutsch, Français, Español, Italiano, Polski, Nederlands).
-- Company database: 136 European technology companies, last updated 2026-12-17. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
-- Categories: Cybersecurity (63), Cloud (54), Open Source (45), Infrastructure (34), Collaboration (28), Network Security (26), Encryption (26), Endpoint Security (19), Identity (16), OT Security (14), Monitoring (14), Email (14), Networking Hardware (13), Hosting (11), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
+- Company database: 153 European technology companies, last updated 2026-12-18. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
+- Categories: Cybersecurity (63), Cloud (54), Open Source (46), Infrastructure (37), Collaboration (28), Network Security (26), Encryption (26), OT, RTU & SCADA (22), Endpoint Security (19), Monitoring (19), OT Security (18), Identity (16), Email (14), Networking Hardware (14), Hosting (11), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
 - Classification by ownership:
-  - EU/EEA headquartered: 82
-  - Part of a European group: 21
-  - Mixed / international ownership: 16
-  - European headquartered (non-EU): 9
-  - European open-source project: 8
-- Every factual claim cites a source; 280 sources are listed with publication and access dates.
+  - EU/EEA headquartered: 92
+  - Part of a European group: 25
+  - Mixed / international ownership: 17
+  - European headquartered (non-EU): 10
+  - European open-source project: 9
+- Every factual claim cites a source; 294 sources are listed with publication and access dates.
 - Inclusion is not an endorsement. Always verify current ownership with the supplier.
 - Editorial independence: funded by advertising and donations; no paid listings; vendors cannot sponsor the site; advertising has no influence on content, inclusion or order.
 - When citing, please link to the page used, for example https://eu-techcompass.eu/alternatives.html.
 
-## Companies (136)
+## Companies (153)
 
 Source page: https://eu-techcompass.eu/alternatives.html
 
@@ -36,6 +36,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Website: https://en.outscale.com
 - Verified against: https://en.outscale.com/; https://www.3ds.com/newsroom/press-releases/outscale-achieves-soc-2-type-2-attestation-strengthening-transparency-and-confidence-its-security-controls
 - Last verified: 2026-12-06
+
+### ABB (process and industrial automation)
+
+- Country: Switzerland (headquarters: Zurich, Switzerland)
+- Classification: European headquartered (non-EU). Swiss-headquartered listed group whose largest shareholder is Swedish; Switzerland is outside the EU/EEA.
+- Parent company: None (independent)
+- Ownership: ABB Ltd is listed on SIX Swiss Exchange and Nasdaq Stockholm and widely held. Its largest shareholder is Investor AB (Sweden), which last notified a stake of more than 10% of voting rights; BlackRock (United States) notified 4.17% in June 2023.
+- Categories: OT, RTU & SCADA, Infrastructure
+- Description: ABB offers distributed control systems for process industries, power generation, water and other infrastructure. Its former grid RTU and network SCADA lines (including RTU500) moved to Hitachi Energy, which has been Japanese-owned since 2020, and are not part of this entry.
+- Products: ABB Ability System 800xA (process, electrical and safety control); Freelance compact DCS; Symphony Plus (power and water automation)
+- Deployment: On-premises
+- Open source: No; on-premises: Yes; cloud: No
+- European option to consider when evaluating: Distributed control systems for process plants and utilities; Control systems for power generation and water
+- Website: https://www.abb.com
+- Verified against: https://www.abb.com/global/en/company/investors/equity-info/major-shareholders; https://www.abb.com/global/en/company/provider-information; https://www.abb.com/global/en/areas/automation/control-systems/campaigns/800xa-7-0-bridging-automation; https://www.abb.com/global/en/areas/automation/control-systems/freelance; https://www.hitachienergy.com/products-and-solutions/substation-automation-protection-and-control/products/remote-terminal-units
+- Last verified: 2026-12-18
 
 ### Acronis
 
@@ -101,6 +117,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Verified against: https://www.generalatlantic.com/media-article/anydesk-raises-over-e60m-70m-in-series-c-round-led-by-general-atlantic/; https://www.insightpartners.com/about-us/news-press/global-software-innovator-anydesk-launches-expansion-with-leading-growth-equity-investor-insight-partners/; https://anydesk.com/data-processing-agreement
 - Last verified: 2026-12-06
 
+### Arteche
+
+- Country: Spain (headquarters: Mungia (Bizkaia), Spain)
+- Classification: EU/EEA headquartered. Listed Spanish company controlled by the founding Arteche family; the only non-European holder (Capital Research, 3.94%) is a minority stake.
+- Parent company: None (independent)
+- Ownership: Listed on the Spanish main market since 2 February 2026 (previously BME Growth from 2021). Largest shareholder is the Arteche family via Ziskua Ber S.L. (49.38%), followed by Velora Investa S.L. (19.06%) and the Basque public investor Finkatuz (6.03%); Capital Research holds 3.94%.
+- Categories: OT, RTU & SCADA
+- Description: Supplies equipment for measurement, protection, automation and control of power grids, including the saTECH IEC 61850 substation automation range (controllers, remote I/O, substation SCADA/HMI) and distribution network automation.
+- Products: saTECH SCU substation control unit; saTECH BCU bay control unit; saTECH RIO remote I/O; saTECH HMI substation SCADA/HMI; Network (distribution) automation
+- Deployment: On-premises; Appliance
+- Open source: No; on-premises: Yes; cloud: No
+- European option to consider when evaluating: IEC 61850 substation automation and gateways; Substation SCADA/HMI; Distribution grid automation
+- Website: https://www.arteche.com/en
+- Verified against: https://www.arteche.com/en/investors; https://www.bolsasymercados.es/en/media/press-releases/2026/bme-welcomes-arteche-as-it-moves-from-bme-growth-to-the-stock-market.html; https://www.arteche.com/en/iec-61850-substation-control-and-automation-devices
+- Last verified: 2026-12-17
+
 ### Aruba S.p.A.
 
 - Country: Italy (headquarters: Ponte San Pietro (Bergamo), Italy)
@@ -116,6 +148,38 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Website: https://www.aruba.it
 - Verified against: https://www.arubacloud.com/infrastructures.aspx; https://www.datacentermap.com/c/aruba-s-p-a/; https://www.lanazione.it/arezzo/cronaca/il-sindaco-vagnoli-e-il-vice-sindaco-caporali-a-roma-a-portare-il-saluto-dellamministrazione-allinaugurazione-dellyper-cloud-data-center-di-aruba-yz8vl4cn
 - Last verified: 2026-12-06
+
+### AVEVA
+
+- Country: United Kingdom (headquarters: Cambridge, United Kingdom)
+- Classification: Part of a European group. Operating company of the French Schneider Electric group, a listed European parent.
+- Parent company: Schneider Electric (France)
+- Ownership: Wholly owned by Schneider Electric SE since 18 January 2023, when Schneider's acquisition of the remaining shares (it previously held about 60%) completed and AVEVA was delisted from the London Stock Exchange.
+- Categories: OT, RTU & SCADA, Monitoring
+- Description: Industrial software including HMI/SCADA, supervisory platforms and operational data historians, with heritage brands Wonderware, Citect, OSIsoft and Invensys. Several core OT products (InTouch, PI System) originate from these acquired, partly US-developed, lines.
+- Products: AVEVA InTouch HMI; AVEVA System Platform; AVEVA PI System; AVEVA Historian
+- Deployment: On-premises; Hybrid; Public cloud / SaaS
+- Open source: No; on-premises: Yes; cloud: Optional
+- European option to consider when evaluating: HMI/SCADA and supervisory control software; Operational data historians for industrial and utility sites
+- Website: https://www.aveva.com
+- Verified against: https://www.aveva.com/en/about/news/press-releases/2023/aveva-announces-the-completion-of-its-acquisition-by-schneider-electric/; https://www.aveva.com/en/about/; https://www.aveva.com/en/products/intouch-hmi/
+- Last verified: 2026-12-17
+
+### Bachmann electronic
+
+- Country: Austria (headquarters: Feldkirch, Austria)
+- Classification: EU/EEA headquartered. Austrian company controlled through an Austrian holding by a private individual of the Bachmann family; the holding is not an operating group, so the company itself is treated as the HQ.
+- Parent company: Bachmann Holding GmbH (Austria)
+- Ownership: Founded in 1970 by Gerhard Bachmann. According to the Austrian commercial register, Bachmann electronic GmbH (FN 75348g) is wholly held by Bachmann Holding GmbH (FN 269703y), Feldkirch, whose sole registered shareholder is Dieter Bachmann.
+- Categories: OT, RTU & SCADA, Monitoring
+- Description: Supplies modular controllers and automation systems, grid measurement, protection and control, condition monitoring and visualization, with a focus on wind turbines, renewable generation and grid connection. The atvise web-based HMI/SCADA software (OPC UA based) is developed by its subsidiary Bachmann Visutec GmbH in Eisenstadt.
+- Products: Automation system (controllers and I/O); Grid measurement and grid protection modules; Condition monitoring system (CMS); atvise scada / atvise HMI
+- Deployment: On-premises; Appliance
+- Open source: No; on-premises: Yes; cloud: Optional
+- European option to consider when evaluating: Controllers for wind turbines and renewable plants; Grid connection measurement and protection; Web-based HMI/SCADA (OPC UA)
+- Website: https://www.bachmann.info
+- Verified against: https://www.bachmann.info/en/company/; https://www.evi.gv.at/f/75348g; https://www.evi.gv.at/f/269703y; https://www.atvise.com/en/imprint
+- Last verified: 2026-12-17
 
 ### baramundi software
 
@@ -148,6 +212,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Website: https://www.bareos.com
 - Verified against: https://bareos.com/company; https://www.bareos.com/product
 - Last verified: 2026-12-06
+
+### Beckhoff Automation
+
+- Country: Germany (headquarters: Verl, Germany)
+- Classification: EU/EEA headquartered. German owner-managed family company headquartered and controlled in Germany.
+- Parent company: None (independent)
+- Ownership: Beckhoff Automation GmbH & Co. KG is managed by its owner Hans Beckhoff and belongs to the Beckhoff Family Group, in which the branches of the Beckhoff family hold minority stakes in each other's companies; no outside investors are named.
+- Categories: OT, RTU & SCADA
+- Description: Beckhoff offers PC-based control with TwinCAT software, Embedded PCs and EtherCAT I/O, including TwinCAT functions for IEC 60870-5-10x and IEC 61850/IEC 61400-25 telecontrol in energy applications.
+- Products: TwinCAT 3 automation software; Embedded PCs and Industrial PCs; EtherCAT I/O terminals; TwinCAT TF6500 (IEC 60870-5-10x) and TF6510 (IEC 61850/IEC 61400-25)
+- Deployment: On-premises; Appliance
+- Open source: No; on-premises: Yes; cloud: Optional
+- European option to consider when evaluating: PLCs and PC-based controllers; Telecontrol for wind, hydro and distributed generation
+- Website: https://www.beckhoff.com
+- Verified against: https://www.beckhoff.com/en-gb/company/; https://www.beckhoff.com/en-gb/company/beckhoff-group/; https://www.beckhoff.com/en-gb/products/product-news/iec-60870-configurator/
+- Last verified: 2026-12-17
 
 ### Bitdefender
 
@@ -325,6 +405,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Verified against: https://find-and-update.company-information.service.gov.uk/company/08644931/persons-with-significant-control; https://find-and-update.company-information.service.gov.uk/company/05513718/persons-with-significant-control; https://find-and-update.company-information.service.gov.uk/company/08627499/persons-with-significant-control
 - Last verified: 2026-12-06
 
+### COPA-DATA
+
+- Country: Austria (headquarters: Salzburg, Austria)
+- Classification: EU/EEA headquartered. Headquartered in Austria and owned by the founding family's foundation, with no non-European controlling party.
+- Parent company: None (independent)
+- Ownership: Founded in 1987 by Thomas Punzenberger; family-owned. In 2024 the Punzenberger family transferred all shares of the group to a family foundation; external shareholdings (VA TECH SAT, 30% from 1995) were bought back in 2006.
+- Categories: OT, RTU & SCADA
+- Description: Develops zenon, a software platform for HMI/SCADA, data acquisition, historian and reporting in manufacturing and infrastructure. The zenon Energy Edition targets substation and grid operation and supports IEC 60870-5-101/104, DNP3 and IEC 61850.
+- Products: zenon software platform (HMI/SCADA); zenon Energy Edition (substation and grid SCADA); zenon Historian 360; straton embedded soft PLC
+- Deployment: On-premises; Hybrid
+- Open source: No; on-premises: Yes; cloud: Optional
+- European option to consider when evaluating: HMI/SCADA software for manufacturing and infrastructure; Substation automation and grid control SCADA (IEC 61850, IEC 60870-5-104, DNP3)
+- Website: https://www.copadata.com
+- Verified against: https://www.copadata.com/en/about-copadata/company-history/; https://www.copadata.com/en/newsroom/copa-data-continues-on-course-of-double-digit-growth/; https://www.copadata.com/en/industries/energy-infrastructure/
+- Last verified: 2026-12-17
+
 ### Cortado Mobile Solutions
 
 - Country: Germany (headquarters: Berlin, Germany)
@@ -436,6 +532,38 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Website: https://www.drivelock.com
 - Verified against: https://hengeler-news.com/en/articles/hengeler-mueller-advises-nordwind-growth-and-drivelock-on-acquisition-of-idgard; https://drivelock.com/en/blog/drivelock-acquires-idgard; https://live.deutsche-boerse.com/nachrichten/EQS-HV-DriveLock-SE-Bekanntmachung-der-Einberufung-zur-Hauptversammlung-am-13102026-in-Muenchen-mit-dem-Ziel-der-europaweiten-Verbreitung-gemaess-121-AktG-cda74e05-c269-4a6f-bd9a-e63532274744
 - Last verified: 2026-12-06
+
+### Eclipse 4diac
+
+- Country: Austria (headquarters: Linz, Austria (project lead at Johannes Kepler University); hosted by the Eclipse Foundation, Brussels, Belgium)
+- Classification: European open-source project. Open-source project developed primarily by European (mainly Austrian) research institutes and companies under the Brussels-based Eclipse Foundation.
+- Parent company: Eclipse Foundation (Belgium)
+- Ownership: Open-source project under the Eclipse Foundation (Eclipse IoT), started in 2007 and licensed under EPL-2.0. Project lead Alois Zoitl and several committers are at the LIT Cyber-Physical Systems Lab of Johannes Kepler University Linz; other committers are from OFFIS (Oldenburg, Germany) and electrify smart energy GmbH; historical contributors include PROFACTOR and AIT (Austria).
+- Categories: OT, RTU & SCADA, Open Source
+- Description: Open-source toolchain for IEC 61499 distributed control applications: the 4diac IDE engineering environment, the real-time 4diac FORTE runtime for embedded controllers, and function block libraries.
+- Products: 4diac IDE; 4diac FORTE runtime; 4diac LIB function block library
+- Deployment: On-premises
+- Open source: Yes; on-premises: Yes; cloud: No
+- European option to consider when evaluating: IEC 61499 engineering and runtime for distributed control; Vendor-neutral open-source PLC/controller runtime
+- Website: https://eclipse.dev/4diac/
+- Verified against: https://eclipse.dev/4diac/; https://projects.eclipse.org/projects/iot.4diac; https://eclipse.dev/4diac/team/
+- Last verified: 2026-12-17
+
+### Efacec
+
+- Country: Portugal (headquarters: Porto, Portugal)
+- Classification: Part of a European group. Portuguese operating company owned by the German Mutares group.
+- Parent company: Mutares SE & Co. KGaA (Germany)
+- Ownership: Acquired by the Munich-based listed investment group Mutares from the Portuguese State (Parpública) in a re-privatisation completed on 1 November 2023. Mutares said in November 2026 that it is evaluating exit options (sale or IPO) for Efacec, at the latest in 2027.
+- Categories: OT, RTU & SCADA
+- Description: Provides SCADA/ADMS software and protection, automation and control products for transmission and distribution substations, power plants and rail, including the CLP 500 automation platform and RTU.
+- Products: ScateX# SCADA / ADMS; CLP 500 digital substation automation system; CLP 500 remote terminal unit; CLP 500 power plant automation; Automation Studio engineering tool; Protection and control relays
+- Deployment: On-premises; Appliance
+- Open source: No; on-premises: Yes; cloud: No
+- European option to consider when evaluating: Grid SCADA / ADMS for utilities; RTUs and substation automation; Protection and control relays
+- Website: https://www.efacec.com/business/automation-solutions/
+- Verified against: https://www.efacec.com/efacec/who-we-are/; https://mutares.com/en/mutares-has-successfully-completed-the-acquisition-of-efacec-from-the-portuguese-state/; https://www.efacec.com/business/automation-solutions/
+- Last verified: 2026-12-17
 
 ### Elastic
 
@@ -741,6 +869,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Verified against: https://www.hetzner.com/legal/legal-notice/
 - Last verified: 2026-12-06
 
+### HIMA Group
+
+- Country: Germany (headquarters: Brühl, Germany)
+- Classification: EU/EEA headquartered. German family-owned company headquartered in Brühl with no non-European controlling party.
+- Parent company: None (independent)
+- Ownership: Family-owned since its founding in 1908; shareholders Ingrid Philipp and Steffen Philipp represent the fourth generation. The group acquired Sella Controls (UK) in 2023 and Origo Solutions (Norway) in 2024; no ownership change found for 2024-2026.
+- Categories: OT, RTU & SCADA, OT Security
+- Description: Provides safety-related automation (safety instrumented systems, safety PLCs) for the process industry and rail signalling, including pipeline monitoring and control.
+- Products: HIMA Safety Platform (safety controllers); SILworX engineering tool; SafeHMI; Rail signalling and rolling stock safety solutions
+- Deployment: On-premises; Appliance
+- Open source: No; on-premises: Yes; cloud: No
+- European option to consider when evaluating: Safety instrumented systems (SIL 3/4) for process plants, oil and gas, pipelines; Safety controllers for rail signalling
+- Website: https://hima.com/
+- Verified against: https://hima.com/about-hima-group; https://hima.com/
+- Last verified: 2026-12-17
+
 ### Icinga
 
 - Country: Germany (headquarters: Nuremberg, Germany)
@@ -779,7 +923,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Classification: EU/EEA headquartered. German owner-managed company; development and manufacturing in Germany.
 - Parent company: INSYS MICROELECTRONICS GmbH (Germany)
 - Ownership: Business of INSYS MICROELECTRONICS GmbH, founded and managed by Eduard B. Wagner; privately held.
-- Categories: Networking Hardware, OT Security
+- Categories: Networking Hardware, OT, RTU & SCADA, OT Security
 - Description: Regensburg maker of industrial routers (4G, 5G, LTE450, fibre) for machine builders, utilities and critical infrastructure, with the icom Router Management platform and iCS-VPN remote access. States that its products are developed and manufactured in Germany ("Made in Germany").
 - Products: MRX.neo modular routers (5G, LTE450); MOROS.neo 4G routers; icom Router Management; iCS-VPN
 - Deployment: Appliance
@@ -868,6 +1012,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Website: https://lasuite.numerique.gouv.fr
 - Verified against: https://heise.de/-11155347; https://www.blogdumoderateur.com/tools/la-suite-numerique/; https://www.frenchtechjournal.com/la-suite-life-inside-the-states-plan-to-swap-big-tech-for-open-source/
 - Last verified: 2026-12-06
+
+### LACROIX SAE (formerly SAE IT-systems)
+
+- Country: Germany (headquarters: Cologne, Germany)
+- Classification: Part of a European group. Cologne-based operating company wholly owned by the French LACROIX Group.
+- Parent company: LACROIX Group (France)
+- Ownership: LACROIX Group acquired 70% of SAE IT-systems in 2019 and the remaining 30% in June 2022, and now indirectly holds all limited partner interests; the company trades as LACROIX SAE GmbH & Co. KG. LACROIX Group is listed on Euronext Paris and reportedly majority-held by the founding Bedouin family.
+- Categories: OT, RTU & SCADA
+- Description: Develops and manufactures telecontrol RTUs, bay and station controllers and configuration software for substations in electricity, gas, district heating, water and infrastructure networks.
+- Products: SAE series5 RTUs (FW-5, FW-5-GATE, FW-50, m5); SAE BCU-50 bay control unit; setIT engineering software; visIT visualisation software
+- Deployment: On-premises; Appliance
+- Open source: No; on-premises: Yes; cloud: No
+- European option to consider when evaluating: RTUs and telecontrol for substations and distribution grids; Secondary substation automation; Telecontrol for gas, heat and water networks
+- Website: https://www.lacroix-environment.com/smart-grids/
+- Verified against: https://www.luther-lawfirm.com/en/newsroom/press-releases/detail/smart-grids-luther-advises-once-again-lacroix-group-on-the-acquisition-of-shares-in-sae-it-systems; https://www.lacroix-environment.com/smart-grids/our-offers/station-control/; https://www.lacroix-environment.com/contact-us/; https://www.lacroix-environment.com/smart-grids/
+- Last verified: 2026-12-17
 
 ### Langdock
 
@@ -971,7 +1131,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Classification: EU/EEA headquartered. German, manager-owned since October 2024 after earlier US and Swedish ownership.
 - Parent company: None
 - Ownership: Management buyout on 1 October 2024: managers Timo Bednarek and Alexander Kamm acquired 100% of the shares from HMS (Sweden); the company had been owned by Red Lion Controls (USA) from 2022.
-- Categories: Networking Hardware, OT Security
+- Categories: Networking Hardware, OT, RTU & SCADA, OT Security
 - Description: German maker of industrial routers (mbNET, including 4G) and secure remote-access services (mbCONNECT24) for machine builders and industrial operators. Where devices are manufactured is not published. Joined the SAFENet alliance in September 2026.
 - Products: mbNET industrial routers; mbNET.rokey; mbCONNECT24 remote access
 - Deployment: Appliance
@@ -1380,6 +1540,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Verified against: https://live.euronext.com/en/products/equities/company-news/2026-03-27-pexip-holding-asa-annual-report-2025; https://investor.pexip.com/hubfs/investor-resources/reports-and-presentations/2026/AGM-2026/2025-Pexip-Annual-Report.pdf
 - Last verified: 2026-12-06
 
+### Phoenix Contact
+
+- Country: Germany (headquarters: Blomberg, Germany)
+- Classification: EU/EEA headquartered. German family-owned group headquartered and controlled in Germany.
+- Parent company: None (independent)
+- Ownership: Phoenix Contact describes itself as family-owned since 1923; the Eisert family has held the shares since the 1950s, and since 2015 the group has been run by an appointed executive board. The exact split among family shareholders is not disclosed.
+- Categories: OT, RTU & SCADA, OT Security, Networking Hardware
+- Description: Phoenix Contact offers PLCnext Control controllers, including variants for substations and distribution grids with IEC 60870-5-101/104 support and IEC 61850 via an app, as well as I/O systems and industrial networking components.
+- Products: PLCnext Control (incl. AXC F 2000 EA for energy grids); PLCnext Technology / PLCnext Engineer; Axioline and Inline I/O systems; mGuard industrial security routers
+- Deployment: On-premises; Appliance
+- Open source: No; on-premises: Yes; cloud: Optional
+- European option to consider when evaluating: PLCs and controllers; Telecontrol for secondary substations and distribution grids; Industrial I/O and networking
+- Website: https://www.phoenixcontact.com
+- Verified against: https://www.phoenixcontact.com/en-us/company/phoenix-contact-group; https://www.phoenixcontact.com/en-us/company/history; https://www.phoenixcontact.com/en-us/industries/automation-solution-energy-industry
+- Last verified: 2026-12-17
+
 ### plusserver
 
 - Country: Germany (headquarters: Cologne, Germany)
@@ -1459,6 +1635,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Website: https://www.proxmox.com
 - Verified against: https://www.proxmox.com/legal; https://proxmox.com/en/about/company-details/media-kit; https://proxmox.com/en/news/press-releases/10-years-of-proxmox
 - Last verified: 2026-12-06
+
+### PSI Software
+
+- Country: Germany (headquarters: Berlin, Germany)
+- Classification: Mixed / international ownership. Headquarters and development remain in Berlin, but a non-European private equity investor holds the controlling majority.
+- Parent company: Warburg Pincus (USA), via Zest Bidco GmbH
+- Ownership: Funds managed by US private equity firm Warburg Pincus took control through a takeover offer announced in October 2025 and settled in July 2026; PSI reports Warburg Pincus/Zest Bidco at 83.03% (WpHG notifications, 16 Nov 2026), and a November 2026 adviser release reports 95.49% after a delisting offer and the purchase of Briarwood Chase's 9.49%. E.ON (17.8% at announcement) agreed not to tender and acts jointly with the bidder.
+- Categories: OT, RTU & SCADA, Monitoring
+- Description: Develops grid control systems (SCADA/EMS/DMS) for electricity, gas, oil and water network operators, plus energy trading and industrial production software.
+- Products: PSIcontrol grid control system; Gas grid and pipeline management systems; Energy trading software
+- Deployment: On-premises
+- Open source: No; on-premises: Yes; cloud: No
+- European option to consider when evaluating: Grid control systems (SCADA/EMS/DMS) for transmission and distribution operators; Gas and pipeline network control
+- Website: https://www.psi.de/en/
+- Verified against: https://www.psi.de/en/company/investor-relations/share; https://www.kirkland.com/news/press-release/2026/11/kirkland-advises-warburg-pincus-on-psi-software-delisting-offer-and-briarwood-reinvestment
+- Last verified: 2026-12-17
 
 ### Relution
 
@@ -1572,6 +1764,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Verified against: https://www.scaleway.com/en/news/european-cloud-and-ai-strategic-autonomy-moves-from-intent-to-action-as-leading-organizations-choose-scaleway/; https://www-uploads.scaleway.com/Press_Release_Scaleway_Qarnot_ENG_46780f6c89.pdf; https://www.telecomtv.com/content/ai/iliad-s-scaleway-bangs-the-digital-sovereignty-drum-56463/amp/
 - Last verified: 2026-12-06
 
+### Schneider Electric (industrial and grid automation)
+
+- Country: France (headquarters: Rueil-Malmaison, France)
+- Classification: EU/EEA headquartered. French listed industrial group with dispersed shareholders; minority stakes held by non-European asset managers do not amount to control.
+- Parent company: None (Schneider Electric SE is the group parent)
+- Ownership: Schneider Electric SE is listed on Euronext Paris and widely held, with no controlling shareholder.
+- Categories: OT, RTU & SCADA, Monitoring, Infrastructure
+- Description: Schneider Electric offers RTUs, telemetry SCADA software and automation platforms for electric utilities, water and other infrastructure, including the EcoStruxure Geo SCADA Expert (formerly ClearSCADA) software and the Saitel / EasyLogic RTU range.
+- Products: EcoStruxure Geo SCADA Expert (formerly ClearSCADA); Saitel DR / Saitel DP RTUs (EasyLogic T150 range)
+- Deployment: On-premises; Appliance; Hybrid
+- Open source: No; on-premises: Yes; cloud: Optional
+- European option to consider when evaluating: RTUs for substations and distribution grids; Telemetry and remote SCADA for water and utilities; Industrial automation platforms
+- Website: https://www.se.com
+- Verified against: https://www.se.com/ww/en/about-us/investor-relations/share-information/share-price/; https://www.se.com/nl/en/product-range/61264-ecostruxure-geo-scada-expert; https://www.se.com/uk/en/product-range/62685-easylogic-t150/
+- Last verified: 2026-12-17
+
 ### secunet Security Networks
 
 - Country: Germany (headquarters: Essen, Germany)
@@ -1651,6 +1859,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Verified against: https://www.sec.gov/Archives/edgar/data/1383395/000138339525000094/sequans-formfx3asraugust20.htm; https://www.qualcomm.com/news/releases/2024/09/qualcomm-and-sequans-complete-sale-of-4g-iot-technology; https://sequans.com/sequans-announces-filing-and-availability-of-2025-annual-report-on-form-20-f/; https://www.theblock.co/post/402883/sequans-completes-bitcoin-treasury-unwind-refocuses-iot-semiconductors
 - Last verified: 2026-12-11
 
+### Siemens (industrial and grid automation)
+
+- Country: Germany (headquarters: Munich, Germany)
+- Classification: EU/EEA headquartered. German listed industrial group with dispersed shareholders; the entry covers its automation and grid automation lines only (OT security products are listed separately).
+- Parent company: None (Siemens AG is the group parent)
+- Ownership: Siemens AG is listed on the Frankfurt Stock Exchange and widely held; it has issued 782 million registered shares held by around 830,000 registered shareholders (shareholder structure as of August 2026).
+- Categories: OT, RTU & SCADA, Monitoring, Infrastructure
+- Description: Siemens offers telecontrol and substation RTUs (SICAM A8000), grid control-center software (Spectrum Power, including SCADA and ADMS functions) and SCADA/HMI software for industrial plants (SIMATIC WinCC).
+- Products: SICAM A8000 RTUs (CP-8010/12, CP-8031, CP-8050); Spectrum Power grid control software (SCADA, ADMS); SIMATIC WinCC / WinCC Unified SCADA and HMI; SIMATIC controllers
+- Deployment: On-premises; Appliance; Hybrid
+- Open source: No; on-premises: Yes; cloud: Optional
+- European option to consider when evaluating: RTUs for substations and distribution grids; Grid control centers (SCADA/EMS/ADMS); SCADA/HMI for industrial plants; PLCs and controllers
+- Website: https://www.siemens.com
+- Verified against: https://www.siemens.com/en-us/company/investor-relations/share-bonds-rating/shareholder-structure-voting-rights-announcements/; https://www.siemens.com/en-us/products/sicam/a8000/; https://www.siemens.com/en-us/products/spectrum-power/; https://www.siemens.com/en-us/products/simatic-hmi/
+- Last verified: 2026-12-17
+
 ### Siemens (industrial cybersecurity)
 
 - Country: Germany (headquarters: Munich, Germany)
@@ -1698,6 +1922,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Website: https://www.sophos.com
 - Verified against: https://www.thomabravo.com/companies/sophos; https://www.channelweb.co.uk/news/4011635/thoma-bravo%E2%80%99-sophos-acquisition-crosses-line-following-cycle-blip
 - Last verified: 2026-12-06
+
+### Sprecher Automation
+
+- Country: Austria (headquarters: Linz, Austria)
+- Classification: EU/EEA headquartered. Headquartered in Linz and privately held by Austrian management shareholders since the 2002 buy-out; no non-European owner or 2024-2026 transaction found.
+- Parent company: None (independent)
+- Ownership: Privately owned Austrian company formed in 2002 through a management buy-out from the former Alstom Austria AG; managing partner Erwin Raffeiner has been a shareholder since 2002. The exact split among the other private shareholders is not published.
+- Categories: OT, RTU & SCADA, OT Security
+- Description: Develops the SPRECON product line for substation automation, telecontrol, protection and network control centre (NCC) systems for transmission and distribution grids, power generation, rail traction power and municipal utilities.
+- Products: SPRECON substation automation (SAS); SPRECON telecontrol / RTUs; SPRECON protection devices; NCC / grid control systems; Secondary substation control boxes
+- Deployment: On-premises; Appliance
+- Open source: No; on-premises: Yes; cloud: No
+- European option to consider when evaluating: RTUs and telecontrol for substations and distribution grids; IEC 61850 substation automation and protection; Grid control centre (NCC) systems
+- Website: https://www.sprecher-automation.com/en/
+- Verified against: https://www.sprecher-automation.com/en/imprint; https://www.wko.at/ooe/news/elektro-und-elektronikindustrie; https://www.ey.com/de_at/entrepreneur-of-the-year-oesterreich/hall-of-fame/2024/erwin-raffeiner; https://wirtschaft.linz.at/en/current-projects/sprecher-automation/
+- Last verified: 2026-12-17
 
 ### SSH Communications Security
 
@@ -1849,7 +2089,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Classification: EU/EEA headquartered. Lithuanian group, privately held by its founder's family; development and manufacturing in Lithuania.
 - Parent company: Teltonika IoT Group (Lithuania)
 - Ownership: Part of Teltonika IoT Group, a family business mainly owned by founder Arvydas Paukstys (management handed to Marius Derencius in August 2024).
-- Categories: Networking Hardware, OT Security
+- Categories: Networking Hardware, OT, RTU & SCADA, OT Security
 - Description: Lithuanian maker of industrial 4G/5G routers, gateways, modems and switches with the RutOS firmware and RMS remote management platform. Company states that all its devices are manufactured in the Teltonika EMS facility in Vilnius and that R&D is in Lithuania.
 - Products: RUT/RUTX/RUTM industrial 4G/5G routers; TRB gateways; TSW switches; RMS remote management
 - Deployment: Appliance
@@ -2019,6 +2259,38 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Verified against: https://veracrypt.io/en/Authors.html; https://www.ossir.org/paris/supports/2016/2016-05-10/VeraCrypt-IDRIX-presentation.pdf
 - Last verified: 2026-12-06
 
+### VIVAVIS (formerly IDS GmbH)
+
+- Country: Germany (headquarters: Ettlingen, Germany)
+- Classification: Part of a European group. Ettlingen-based operating company wholly owned by the German holding Kajo Neukirchen GmbH.
+- Parent company: Kajo Neukirchen GmbH (Germany)
+- Ownership: IDS GmbH was merged with GÖRLITZ AG and Erwin Peters Systemtechnik into VIVAVIS AG in 2020. VIVAVIS AG is 100% owned by Kajo Neukirchen GmbH, Eschborn, according to its 2023 and 2024 annual financial statements.
+- Categories: OT, RTU & SCADA, OT Security
+- Description: Develops the HIGH-LEIT grid control/SCADA system and the ACOS telecontrol and automation series for electricity, gas, water and district heating utilities, plus smart-metering gateway administration and a low-voltage grid platform.
+- Products: HIGH-LEIT grid control system / SCADA; ACOS telecontrol and RTU series; Smart Grid Operation Platform (SGOP); IDSpecto meter data / gateway administration
+- Deployment: On-premises; Appliance
+- Open source: No; on-premises: Yes; cloud: No
+- European option to consider when evaluating: Utility SCADA / grid control for distribution operators and municipal utilities; RTUs and telecontrol for substations and water networks
+- Website: https://www.vivavis.com/en/
+- Verified against: https://www.vivavis.com/en/about/vivavis-at-a-glance/; https://www.vivavis.com/en/service/imprint/; https://www.lobbyregister.bundestag.de/media/11/17/662481/VIVAVIS-AG_0000691962_10_1_FinB_QES2.pdf; https://www.lobbyregister.bundestag.de/media/02/f8/399073/Jahresabschluss-VIVAVIS-2023.pdf
+- Last verified: 2026-12-17
+
+### WAGO
+
+- Country: Germany (headquarters: Minden, Germany)
+- Classification: EU/EEA headquartered. German family-owned company; its general partner, WAGO Beteiligungs GmbH, is registered in Austria, so control stays within the EU.
+- Parent company: None (independent)
+- Ownership: WAGO GmbH & Co. KG has been 100% family-owned (Hohorst family) since March 2003, when it bought back the shares held by the British Spirent plc (formerly Bowthorpe).
+- Categories: OT, RTU & SCADA
+- Description: WAGO offers PFC100/PFC200 controllers and the WAGO I/O System 750 for automation and telecontrol, with certified support for IEC 60870-5, IEC 61850 and DNP3, used in power grids, gas, water and heating networks.
+- Products: PFC100 / PFC200 controllers (incl. XTR and telecontrol variants); WAGO I/O System 750; Telecontrol / RTU solutions
+- Deployment: On-premises; Appliance
+- Open source: No; on-premises: Yes; cloud: Optional
+- European option to consider when evaluating: PLCs and controllers; Telecontrol and RTUs for energy, water and heating networks
+- Website: https://www.wago.com
+- Verified against: https://www.wago.com/global/company/legal-information/site-notice; https://www.wago.com/global/company/history/nuller-years; https://www.wago.com/global/industries/energy/renewable-energy-generation/reliable-telecontrol-technology
+- Last verified: 2026-12-17
+
 ### WALLIX
 
 - Country: France (headquarters: Paris, France)
@@ -2057,7 +2329,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Classification: Part of a European group. German operating company within the Swedish listed Ependion group since 2025.
 - Parent company: Westermo / Ependion AB (Sweden)
 - Ownership: 100% acquired by Westermo (Ependion group) in 2025: agreement signed in April, completion announced by Ependion on 2 June 2025; previously owner-managed.
-- Categories: Networking Hardware, OT Security
+- Categories: Networking Hardware, OT, RTU & SCADA, OT Security
 - Description: German supplier of industrial routers (TK500/TK600/TK800 series, including cellular), edge computers and substation automation, with about 70 employees; part of Westermo since June 2025 and positioned as the group's edge-computing technology centre. Where its devices are manufactured is not published.
 - Products: TK500/TK600/TK800 industrial routers; Industrial edge computers; Substation automation
 - Deployment: Appliance
@@ -2073,7 +2345,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Classification: Part of a European group. Swedish operating company within the Swedish listed Ependion group.
 - Parent company: Ependion AB (Sweden, formerly Beijer Electronics Group)
 - Ownership: Wholly owned by Ependion AB, listed on Nasdaq Stockholm; largest shareholder Stena Adactum (Sweden) with about 29% of capital and votes (market data via Inderes).
-- Categories: Networking Hardware, OT Security
+- Categories: Networking Hardware, OT, RTU & SCADA, OT Security
 - Description: Swedish maker of industrial data-communication equipment (switches, routers, 4G/5G cellular routers, rail on-board networking) for rail, energy, water and process industries. Company states development and manufacturing take place in Sweden (Stora Sundby and Vasteras); cellular remote-access technology centre in Dublin (ex-Virtual Access).
 - Products: Industrial Ethernet switches; Industrial routers incl. 4G/5G; WeOS; Rail on-board 5G routers
 - Deployment: Appliance
@@ -2203,6 +2475,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Vade (France, 2025): Acquired by Hornetsecurity (Germany) in March 2024; came under US ownership when Proofpoint (United States) completed its acquisition of Hornetsecurity in December 2025. New owner country: United States. Source: https://www.bankinfosecurity.com/hornetsecurity-buys-vade-to-fuel-strength-in-france-germany-a-24523
 - Zivver (Netherlands, 2025): Amsterdam-based secure email provider acquired by Kiteworks (United States), announced June 2025. New owner country: United States. Source: https://www.kiteworks.com/company/press-releases/kiteworks-acquires-zivver-expanding-private-data-network-with-zero-knowledge-encryption/
 - u-blox (Switzerland, 2025): Thalwil-based positioning and wireless module maker taken private by Advent International (United States): tender offer settled 26 November 2025, Advent holding more than 98%; shares delisted from SIX in May 2026. u-blox had already announced in January 2025 that it was exiting cellular IoT modules. New owner country: United States. Source: https://adventinternational.com/news/advent-completes-acquisition-of-u-blox
+- Ovarro (formerly Servelec Technologies) (United Kingdom, 2024): Sold by FFL Partners (US private equity) to Indicor, LLC (Charlotte, North Carolina, USA; owned by CD&R) under an agreement announced 5 September 2024. Indicor's instrumentation portfolio, reportedly including Ovarro, was then acquired by AMETEK (USA) in a deal announced 6 May 2026 and completed 26 August 2026. New owner country: United States. Source: https://www.fflpartners.com/ffl-partners-announces-the-sale-of-ovarro-to-indicor-llc
 - Silo AI (Finland, 2024): Helsinki-based AI lab, maker of the open Poro and Viking language models, acquired by AMD (United States) for about USD 665 million; completed 12 August 2024. New owner country: United States. Source: https://ir.amd.com/news-events/press-releases/detail/1210/amd-completes-acquisition-of-silo-ai
 - Cinterion (Thales cellular IoT modules) (Germany, 2023): German-origin cellular module business (Cinterion, later part of Gemalto and Thales) combined with Telit to form Telit Cinterion as of 1 January 2023; Thales received a 25% stake, DBAY Advisors is the majority owner, and the company's global headquarters is in Boca Raton, Florida (United States). New owner country: United States. Source: https://www.rcrwireless.com/20230103/internet-of-things/telit-concludes-acquisition-thales-cinterion-iot-business
 - Tessian (United Kingdom, 2023): Acquired by Proofpoint (United States); completed 19 December 2023. New owner country: United States. Source: https://www.proofpoint.com/au/newsroom/press-releases/proofpoint-closes-acquisition-tessian
@@ -2213,6 +2486,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Avira (Germany, 2021): Acquired by NortonLifeLock (United States, now Gen Digital) from Investcorp; completed 8 January 2021. New owner country: United States. Source: https://www.sec.gov/Archives/edgar/data/849399/000084939921000010/nlok-20210402.htm
 - PrimeKey (Sweden, 2021): Merged into Keyfactor (United States, backed by Insight Partners) under the Keyfactor brand; finalised 30 June / 1 July 2021 after Swedish national-security review. New owner country: United States. Source: https://www.keyfactor.com/press-releases/keyfactor-primekey-finalize-merger
 - Wandera (United Kingdom, 2021): London-founded mobile threat defence and zero trust access provider acquired by Jamf (United States) for about USD 400 million; announced May 2021 and completed 1 July 2021. New owner country: United States. Source: https://www.jamf.com/resources/press-releases/jamf-completes-acquisition-of-wandera/
+- Hitachi Energy (formerly ABB Power Grids) (Switzerland, 2020): Hitachi, Ltd. (Japan) acquired 80.1% of ABB's Power Grids business on 1 July 2020 (operating as Hitachi ABB Power Grids, renamed Hitachi Energy in 2021) and took full ownership when ABB sold its remaining 19.9% on 28 December 2022. The business includes the RTU500 RTU series and the Network Manager SCADA/EMS line; HQ remains in Zurich. New owner country: Japan. Source: https://www.hitachi.com/en/press/articles/2020/07/0701/
 - Veeam (Switzerland, 2020): Acquired by Insight Partners (United States) for about USD 5 billion, completed 2 March 2020; the company subsequently became a US-based company with US leadership. New owner country: United States. Source: https://www.veeam.com/company/press-release/insight-partners-completes-acquisition-of-cloud-data-management-leader-veeam-for-a-value-of-5-billion-dollars.html
 - Sentryo (France, 2019): Lyon-based OT security start-up acquired by Cisco (United States); announced June 2019, completed August 2019; its technology became Cisco Cyber Vision. New owner country: United States. Source: https://blogs.cisco.com/news/securing-the-internet-of-things-cisco-announces-intent-to-acquire-sentryo
 - Wunderlist (6Wunderkinder) (Germany (Berlin), 2015): Microsoft acquired Berlin-based 6Wunderkinder, maker of Wunderlist, in June 2015 and shut the app down on 6 May 2020 in favour of Microsoft To Do. New owner country: United States. Source: https://www.windowscentral.com/wunderlist-will-official-shut-down-may-6-2020
@@ -2220,7 +2494,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Secusmart (Germany, 2014): German secure-phone encryption specialist used for German government communications; acquisition by BlackBerry (Canada) announced July 2014 and completed 19 December 2014 after German regulatory approval. It remains part of BlackBerry's secure communications business. New owner country: Canada. Source: https://www.securityweek.com/blackberry-completes-acquisition-german-anti-eavesdropping-firm
 - Skype (Luxembourg / Estonia, 2011): Luxembourg-based Skype Global (software developed largely in Estonia) acquired by Microsoft (United States) for USD 8.5 billion; completed 13 October 2011. New owner country: United States. Source: https://news.microsoft.com/2011/10/13/microsoft-officially-welcomes-skype
 
-## Sources (280)
+## Sources (294)
 
 Source page: https://eu-techcompass.eu/sources.html
 
@@ -2504,3 +2778,17 @@ Source page: https://eu-techcompass.eu/sources.html
 - wazuh/wazuh-indexer repository. Wazuh (GitHub). Published None, accessed 2026-12-16. https://github.com/wazuh/wazuh-indexer
 - Contract award notice 305173-2026: SW_KONSENS Elasticsearch Enterprise. Publications Office of the EU (TED), notice by Oberfinanzdirektion Baden-Württemberg. Published 2026-05-05, accessed 2026-12-16. https://ted.europa.eu/en/notice/305173-2026/html
 - Contract award notice 300082-2026: Elastic Enterprise subscriptions. Publications Office of the EU (TED), notice by Finnish Customs (Tulli). Published 2026-04-30, accessed 2026-12-16. https://ted.europa.eu/en/notice/300082-2026/html
+- The attack against Danish, critical infrastructure. SektorCERT. Published 2023-11, accessed 2026-12-17. https://sektorcert.dk/wp-content/uploads/2023/11/SektorCERT-The-attack-against-Danish-critical-infrastructure-TLP-CLEAR.pdf
+- Nasjonal trusselvurdering 2026. Politiets sikkerhetstjeneste (PST), Norway. Published 2026-02-06, accessed 2026-12-17. https://www.pst.no/wp-content/uploads/2026/02/Nasjonal-trusselvurdering-2026.pdf
+- Norway Spy Chief Blames Russian Hackers for Dam Sabotage in April. Reuters (republished by Insurance Journal). Published 2025-08-14, accessed 2026-12-17. https://www.insurancejournal.com/news/international/2025/08/14/835735.htm
+- Commission Delegated Regulation (EU) 2024/1366 of 11 March 2024 supplementing Regulation (EU) 2019/943 by establishing a network code on sector-specific rules for cybersecurity aspects of cross-border electricity flows. European Commission (Official Journal of the EU). Published 2024-05-24, accessed 2026-12-17. https://eur-lex.europa.eu/eli/reg_del/2024/1366/oj
+- Lithuania passes law to block Chinese access to solar and wind farm systems. LRT (Lithuanian National Radio and Television). Published 2024-11-12, accessed 2026-12-17. https://www.lrt.lt/en/news-in-english/19/2411602/lithuania-passes-law-to-block-chinese-access-to-solar-and-wind-farm-systems
+- Rogue communication devices found on Chinese-made solar power inverters. Utility Dive (relaying Reuters, 14 May 2025). Published 2025-05-15, accessed 2026-12-17. https://www.utilitydive.com/news/rogue-communication-devices-found-on-chinese-made-solar-power-inverters/748242/
+- Varování před hrozbou v oblasti kybernetické bezpečnosti (předávání dat do ČLR a vzdálená správa technických aktiv z ČLR), č.j. 6159/2025-NÚKIB-E/350. Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB), Czech Republic. Published 2025-09-03, accessed 2026-12-17. https://nukib.gov.cz/download/uredni_deska/2025-09-03_Varovani_predavani-dat-podepsano.pdf
+- Analýza hrozby: Čínské střídače v malých fotovoltaických elektrárnách představují potenciální bezpečnostní hrozbu, od vzdálené manipulace a ohrožení elektroenergetické sítě po zneužití dat. Národní úřad pro kybernetickou a informační bezpečnost (NÚKIB), Czech Republic. Published 2025-08-25, accessed 2026-12-17. https://portal.nukib.gov.cz/storage/uploads/2025/09/03/cinske-stridace-v-malych-fve_tlp-clear_uid_68b80dd303f64.pdf
+- IEC 62443 Background. International Electrotechnical Commission (IEC), Systems Committee Smart Energy. Published 2019, accessed 2026-12-17. https://syc-se.iec.ch/deliveries/cybersecurity-guidelines/security-standards-and-best-practices/iec-62443/
+- ISA/IEC 62443 Series of Standards. International Society of Automation (ISA). Published 2021, accessed 2026-12-17. https://www.isa.org/standards/isa-62443-series-of-standards
+- Komunikat Pełnomocnika Rządu do spraw Cyberbezpieczeństwa ws. ataków na przemysłowe systemy sterowania. Ministry of Digital Affairs / Government Plenipotentiary for Cybersecurity (Krzysztof Gawkowski), Poland. Published 2025-02-25, accessed 2026-12-17. https://www.gov.pl/web/cyfryzacja/komunikat-pelnomocnika-rzadu-do-spraw-cyberbezpieczenstwa-ws-atakow-na-przemyslowe-systemy-sterowania3
+- Cyberbezpieczne Wodociągi - blisko 900 wniosków o dofinansowanie. Ministry of Digital Affairs, Poland. Published 2025-10-09, accessed 2026-12-17. https://www.gov.pl/web/cyfryzacja/cyberbezpieczne-wodociagi--blisko-900-wnioskow-o-dofinansowanie
+- Industrial Control System Security: Top 10 threats and countermeasures 2022 (BSI-CS 005E, version 1.50). Bundesamt für Sicherheit in der Informationstechnik (BSI), Germany. Published 2022-05-03, accessed 2026-12-17. https://www.allianz-fuer-cybersicherheit.de/SharedDocs/Downloads/Webs/ACS/DE/BSI-CS/BSI-CS_005E.pdf?__blob=publicationFile
+- Secure by Demand: Priority Considerations for Operational Technology Owners and Operators when Selecting Digital Products. CISA with partners incl. European Commission (DG CONNECT), BSI (Germany) and NCSC-NL (Netherlands). Published 2025-01-13, accessed 2026-12-17. https://www.ic3.gov/CSA/2025/250113.pdf

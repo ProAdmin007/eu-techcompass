@@ -1,0 +1,47 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "wago",
+  "name": "WAGO",
+  "country": "Germany",
+  "countryCode": "DE",
+  "headquarters": "Minden, Germany",
+  "parentCompany": "None (independent)",
+  "ownership": "WAGO GmbH & Co. KG has been 100% family-owned (Hohorst family) since March 2003, when it bought back the shares held by the British Spirent plc (formerly Bowthorpe).",
+  "classification": "eu-hq",
+  "classificationNote": "German family-owned company; its general partner, WAGO Beteiligungs GmbH, is registered in Austria, so control stays within the EU.",
+  "categories": [
+   "OT, RTU & SCADA"
+  ],
+  "description": "WAGO offers PFC100/PFC200 controllers and the WAGO I/O System 750 for automation and telecontrol, with certified support for IEC 60870-5, IEC 61850 and DNP3, used in power grids, gas, water and heating networks.",
+  "products": [
+   "PFC100 / PFC200 controllers (incl. XTR and telecontrol variants)",
+   "WAGO I/O System 750",
+   "Telecontrol / RTU solutions"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.wago.com",
+  "evaluating": [
+   "PLCs and controllers",
+   "Telecontrol and RTUs for energy, water and heating networks"
+  ],
+  "sources": [
+   "https://www.wago.com/global/company/legal-information/site-notice",
+   "https://www.wago.com/global/company/history/nuller-years",
+   "https://www.wago.com/global/industries/energy/renewable-energy-generation/reliable-telecontrol-technology"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-wago",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/wago.json"
+ }
+}

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-17",
+ "lastUpdated": "2026-12-18",
  "company": {
   "id": "westermo",
   "name": "Westermo",
@@ -16,6 +16,7 @@
   "classificationNote": "Swedish operating company within the Swedish listed Ependion group.",
   "categories": [
    "Networking Hardware",
+   "OT, RTU & SCADA",
    "OT Security"
   ],
   "description": "Swedish maker of industrial data-communication equipment (switches, routers, 4G/5G cellular routers, rail on-board networking) for rail, energy, water and process industries. Company states development and manufacturing take place in Sweden (Stora Sundby and Vasteras); cellular remote-access technology centre in Dublin (ex-Virtual Access).",

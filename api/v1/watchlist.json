@@ -3,8 +3,8 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-17",
- "count": 23,
+ "lastUpdated": "2026-12-18",
+ "count": 25,
  "watchlist": [
   {
    "name": "Hornetsecurity",
@@ -212,6 +212,24 @@
    "newOwnerCountry": "United States",
    "source": "https://inseego.com/company/press-releases/inseego-completes-acquisition-nokias-fixed-wireless-access/",
    "lastVerified": "2026-12-11"
+  },
+  {
+   "name": "Ovarro (formerly Servelec Technologies)",
+   "origin": "United Kingdom",
+   "event": "Sold by FFL Partners (US private equity) to Indicor, LLC (Charlotte, North Carolina, USA; owned by CD&R) under an agreement announced 5 September 2024. Indicor's instrumentation portfolio, reportedly including Ovarro, was then acquired by AMETEK (USA) in a deal announced 6 May 2026 and completed 26 August 2026.",
+   "year": 2024,
+   "newOwnerCountry": "United States",
+   "source": "https://www.fflpartners.com/ffl-partners-announces-the-sale-of-ovarro-to-indicor-llc",
+   "lastVerified": "2026-12-17"
+  },
+  {
+   "name": "Hitachi Energy (formerly ABB Power Grids)",
+   "origin": "Switzerland",
+   "event": "Hitachi, Ltd. (Japan) acquired 80.1% of ABB's Power Grids business on 1 July 2020 (operating as Hitachi ABB Power Grids, renamed Hitachi Energy in 2021) and took full ownership when ABB sold its remaining 19.9% on 28 December 2022. The business includes the RTU500 RTU series and the Network Manager SCADA/EMS line; HQ remains in Zurich.",
+   "year": 2020,
+   "newOwnerCountry": "Japan",
+   "source": "https://www.hitachi.com/en/press/articles/2020/07/0701/",
+   "lastVerified": "2026-12-17"
   }
  ]
 }

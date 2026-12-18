@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "aveva",
+  "name": "AVEVA",
+  "country": "United Kingdom",
+  "countryCode": "GB",
+  "headquarters": "Cambridge, United Kingdom",
+  "parentCompany": "Schneider Electric (France)",
+  "ownership": "Wholly owned by Schneider Electric SE since 18 January 2023, when Schneider's acquisition of the remaining shares (it previously held about 60%) completed and AVEVA was delisted from the London Stock Exchange.",
+  "classification": "european-subsidiary",
+  "classificationNote": "Operating company of the French Schneider Electric group, a listed European parent.",
+  "categories": [
+   "OT, RTU & SCADA",
+   "Monitoring"
+  ],
+  "description": "Industrial software including HMI/SCADA, supervisory platforms and operational data historians, with heritage brands Wonderware, Citect, OSIsoft and Invensys. Several core OT products (InTouch, PI System) originate from these acquired, partly US-developed, lines.",
+  "products": [
+   "AVEVA InTouch HMI",
+   "AVEVA System Platform",
+   "AVEVA PI System",
+   "AVEVA Historian"
+  ],
+  "deployment": [
+   "On-premises",
+   "Hybrid",
+   "Public cloud / SaaS"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.aveva.com",
+  "evaluating": [
+   "HMI/SCADA and supervisory control software",
+   "Operational data historians for industrial and utility sites"
+  ],
+  "sources": [
+   "https://www.aveva.com/en/about/news/press-releases/2023/aveva-announces-the-completion-of-its-acquisition-by-schneider-electric/",
+   "https://www.aveva.com/en/about/",
+   "https://www.aveva.com/en/products/intouch-hmi/"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-aveva",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/aveva.json"
+ }
+}

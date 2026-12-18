@@ -21,7 +21,7 @@ In this order, biggest gain first:
 
 | Status | Item |
 |---|---|
-| next | **New category: OT, RTU and SCADA.** Industrial control systems, remote terminal units, SCADA and industrial networking for energy, water and other critical infrastructure, with a guide and the questions to ask suppliers. Builds on the existing OT Security category and the OT section of the cybersecurity page. |
+| done | **New category: OT, RTU and SCADA.** Industrial control systems, remote terminal units, SCADA and industrial networking for energy, water and other critical infrastructure, with a guide and the questions to ask suppliers. Builds on the existing OT Security category and the OT section of the cybersecurity page. |
 | next | **New candidates:** Aiven, Meilisearch, Vespa and CrateDB; Quickwit for the ownership changes to watch. |
 | next | **Updates:** guardsix's acquisition of Logmanager, Sekoia's new web address, a current source for Elastic. |
 | next | **"Last checked" date shown on every company entry**, so readers see how fresh each entry is and old entries get checked again. |

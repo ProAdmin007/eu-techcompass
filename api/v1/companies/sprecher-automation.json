@@ -1,0 +1,52 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "sprecher-automation",
+  "name": "Sprecher Automation",
+  "country": "Austria",
+  "countryCode": "AT",
+  "headquarters": "Linz, Austria",
+  "parentCompany": "None (independent)",
+  "ownership": "Privately owned Austrian company formed in 2002 through a management buy-out from the former Alstom Austria AG; managing partner Erwin Raffeiner has been a shareholder since 2002. The exact split among the other private shareholders is not published.",
+  "classification": "eu-hq",
+  "classificationNote": "Headquartered in Linz and privately held by Austrian management shareholders since the 2002 buy-out; no non-European owner or 2024-2026 transaction found.",
+  "categories": [
+   "OT, RTU & SCADA",
+   "OT Security"
+  ],
+  "description": "Develops the SPRECON product line for substation automation, telecontrol, protection and network control centre (NCC) systems for transmission and distribution grids, power generation, rail traction power and municipal utilities.",
+  "products": [
+   "SPRECON substation automation (SAS)",
+   "SPRECON telecontrol / RTUs",
+   "SPRECON protection devices",
+   "NCC / grid control systems",
+   "Secondary substation control boxes"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "No",
+  "website": "https://www.sprecher-automation.com/en/",
+  "evaluating": [
+   "RTUs and telecontrol for substations and distribution grids",
+   "IEC 61850 substation automation and protection",
+   "Grid control centre (NCC) systems"
+  ],
+  "sources": [
+   "https://www.sprecher-automation.com/en/imprint",
+   "https://www.wko.at/ooe/news/elektro-und-elektronikindustrie",
+   "https://www.ey.com/de_at/entrepreneur-of-the-year-oesterreich/hall-of-fame/2024/erwin-raffeiner",
+   "https://wirtschaft.linz.at/en/current-projects/sprecher-automation/"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-sprecher-automation",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/sprecher-automation.json"
+ }
+}

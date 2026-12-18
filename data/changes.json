@@ -2,6 +2,51 @@
   "_comment": "Database log for changes.html and api/v1/changes.json, newest first. type: added | removed | updated | classification | watchlist | review | correction | launch. 'companies' are ids from data/companies.json (for watchlist: names as in the watchlist). 'fields' (updated): which facts changed. 'text' (correction, optional elsewhere): note per language code, English used when missing. Add an entry whenever companies.json changes.",
   "changes": [
     {
+      "date": "2026-12-18",
+      "type": "added",
+      "companies": [
+        "abb-automation",
+        "arteche",
+        "aveva",
+        "bachmann-electronic",
+        "beckhoff-automation",
+        "copa-data",
+        "eclipse-4diac",
+        "efacec",
+        "hima",
+        "lacroix-sae",
+        "phoenix-contact",
+        "psi-software",
+        "schneider-electric-automation",
+        "siemens-automation-grid",
+        "sprecher-automation",
+        "vivavis",
+        "wago"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "type": "watchlist",
+      "companies": [
+        "Hitachi Energy (formerly ABB Power Grids)",
+        "Ovarro (formerly Servelec Technologies)"
+      ]
+    },
+    {
+      "date": "2026-12-18",
+      "type": "updated",
+      "fields": [
+        "categories"
+      ],
+      "companies": [
+        "insys-icom",
+        "mb-connect-line",
+        "teltonika-networks",
+        "welotec",
+        "westermo"
+      ]
+    },
+    {
       "date": "2026-12-17",
       "type": "added",
       "companies": [

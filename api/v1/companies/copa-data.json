@@ -1,0 +1,48 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "copa-data",
+  "name": "COPA-DATA",
+  "country": "Austria",
+  "countryCode": "AT",
+  "headquarters": "Salzburg, Austria",
+  "parentCompany": "None (independent)",
+  "ownership": "Founded in 1987 by Thomas Punzenberger; family-owned. In 2024 the Punzenberger family transferred all shares of the group to a family foundation; external shareholdings (VA TECH SAT, 30% from 1995) were bought back in 2006.",
+  "classification": "eu-hq",
+  "classificationNote": "Headquartered in Austria and owned by the founding family's foundation, with no non-European controlling party.",
+  "categories": [
+   "OT, RTU & SCADA"
+  ],
+  "description": "Develops zenon, a software platform for HMI/SCADA, data acquisition, historian and reporting in manufacturing and infrastructure. The zenon Energy Edition targets substation and grid operation and supports IEC 60870-5-101/104, DNP3 and IEC 61850.",
+  "products": [
+   "zenon software platform (HMI/SCADA)",
+   "zenon Energy Edition (substation and grid SCADA)",
+   "zenon Historian 360",
+   "straton embedded soft PLC"
+  ],
+  "deployment": [
+   "On-premises",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.copadata.com",
+  "evaluating": [
+   "HMI/SCADA software for manufacturing and infrastructure",
+   "Substation automation and grid control SCADA (IEC 61850, IEC 60870-5-104, DNP3)"
+  ],
+  "sources": [
+   "https://www.copadata.com/en/about-copadata/company-history/",
+   "https://www.copadata.com/en/newsroom/copa-data-continues-on-course-of-double-digit-growth/",
+   "https://www.copadata.com/en/industries/energy-infrastructure/"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-copa-data",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/copa-data.json"
+ }
+}

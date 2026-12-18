@@ -1,0 +1,50 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-18",
+ "company": {
+  "id": "schneider-electric-automation",
+  "name": "Schneider Electric (industrial and grid automation)",
+  "country": "France",
+  "countryCode": "FR",
+  "headquarters": "Rueil-Malmaison, France",
+  "parentCompany": "None (Schneider Electric SE is the group parent)",
+  "ownership": "Schneider Electric SE is listed on Euronext Paris and widely held, with no controlling shareholder.",
+  "classification": "eu-hq",
+  "classificationNote": "French listed industrial group with dispersed shareholders; minority stakes held by non-European asset managers do not amount to control.",
+  "categories": [
+   "OT, RTU & SCADA",
+   "Monitoring",
+   "Infrastructure"
+  ],
+  "description": "Schneider Electric offers RTUs, telemetry SCADA software and automation platforms for electric utilities, water and other infrastructure, including the EcoStruxure Geo SCADA Expert (formerly ClearSCADA) software and the Saitel / EasyLogic RTU range.",
+  "products": [
+   "EcoStruxure Geo SCADA Expert (formerly ClearSCADA)",
+   "Saitel DR / Saitel DP RTUs (EasyLogic T150 range)"
+  ],
+  "deployment": [
+   "On-premises",
+   "Appliance",
+   "Hybrid"
+  ],
+  "openSource": "No",
+  "onPremises": "Yes",
+  "cloud": "Optional",
+  "website": "https://www.se.com",
+  "evaluating": [
+   "RTUs for substations and distribution grids",
+   "Telemetry and remote SCADA for water and utilities",
+   "Industrial automation platforms"
+  ],
+  "sources": [
+   "https://www.se.com/ww/en/about-us/investor-relations/share-information/share-price/",
+   "https://www.se.com/nl/en/product-range/61264-ecostruxure-geo-scada-expert",
+   "https://www.se.com/uk/en/product-range/62685-easylogic-t150/"
+  ],
+  "lastVerified": "2026-12-17",
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-schneider-electric-automation",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/schneider-electric-automation.json"
+ }
+}

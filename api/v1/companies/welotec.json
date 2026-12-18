@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-17",
+ "lastUpdated": "2026-12-18",
  "company": {
   "id": "welotec",
   "name": "Welotec",
@@ -16,6 +16,7 @@
   "classificationNote": "German operating company within the Swedish listed Ependion group since 2025.",
   "categories": [
    "Networking Hardware",
+   "OT, RTU & SCADA",
    "OT Security"
   ],
   "description": "German supplier of industrial routers (TK500/TK600/TK800 series, including cellular), edge computers and substation automation, with about 70 employees; part of Westermo since June 2025 and positioned as the group's edge-computing technology centre. Where its devices are manufactured is not published.",
