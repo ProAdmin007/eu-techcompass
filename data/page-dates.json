@@ -1,15 +1,15 @@
 {
  "about.html": {
-  "hash": "3bca28bde628cabe",
-  "date": "2026-12-17"
+  "hash": "af178728ef936e65",
+  "date": "2026-12-21"
  },
  "alternatives.html": {
-  "hash": "531c09cdbe010f69",
-  "date": "2026-12-18"
+  "hash": "4d14e406e8a1c751",
+  "date": "2026-12-22"
  },
  "changes.html": {
-  "hash": "338f656a33a6000b",
-  "date": "2026-12-18"
+  "hash": "e12f6c2383a154b7",
+  "date": "2026-12-22"
  },
  "cloud-exit-plan.html": {
   "hash": "ae1f83bed7322477",
@@ -24,16 +24,16 @@
   "date": "2026-11-12"
  },
  "de/about.html": {
-  "hash": "cca1bf568fc781ce",
-  "date": "2026-12-17"
+  "hash": "350ca9a7b5765d4e",
+  "date": "2026-12-21"
  },
  "de/alternatives.html": {
-  "hash": "948612d9f8f1f494",
-  "date": "2026-12-18"
+  "hash": "6582e2e690641c82",
+  "date": "2026-12-22"
  },
  "de/changes.html": {
-  "hash": "4a645128e01ed76d",
-  "date": "2026-12-18"
+  "hash": "89cd4c2276ad13ac",
+  "date": "2026-12-22"
  },
  "de/cloud-exit-plan.html": {
   "hash": "afcd6c4d9b24e128",
@@ -64,84 +64,84 @@
   "date": "2026-11-13"
  },
  "de/guide-ai-assistants.html": {
-  "hash": "a43523f0913a8b7e",
-  "date": "2026-12-18"
+  "hash": "aa56b1ee5a7ffd4c",
+  "date": "2026-12-22"
  },
  "de/guide-backup.html": {
   "hash": "f788131cccab588f",
   "date": "2026-12-18"
  },
  "de/guide-cdn-waf-ddos.html": {
-  "hash": "0d939c6a4bcca0d1",
-  "date": "2026-12-18"
+  "hash": "39a884658ff4517a",
+  "date": "2026-12-22"
  },
  "de/guide-cloud-aws-azure.html": {
-  "hash": "5a5a358411bc135a",
-  "date": "2026-12-11"
+  "hash": "d696b9e622baac6d",
+  "date": "2026-12-22"
  },
  "de/guide-email.html": {
-  "hash": "f6ffabf488439d63",
-  "date": "2026-12-18"
+  "hash": "dfb76daf9c2dd62a",
+  "date": "2026-12-22"
  },
  "de/guide-endpoint-security.html": {
-  "hash": "4217faff7fe2d253",
-  "date": "2026-12-11"
+  "hash": "371baf0dd2dfcd7c",
+  "date": "2026-12-22"
  },
  "de/guide-file-sharing.html": {
   "hash": "166108c364a4ae8c",
   "date": "2026-12-18"
  },
  "de/guide-firewalls.html": {
-  "hash": "abc3a2fc8049f624",
-  "date": "2026-12-18"
+  "hash": "4c69170bd0f03566",
+  "date": "2026-12-22"
  },
  "de/guide-identity-pam.html": {
-  "hash": "4ff21e44b254c185",
-  "date": "2026-12-18"
+  "hash": "a28de16b2b194fa6",
+  "date": "2026-12-22"
  },
  "de/guide-microsoft-365.html": {
-  "hash": "e349fe2d736a73eb",
-  "date": "2026-12-06"
+  "hash": "bdd3fdd44d62f328",
+  "date": "2026-12-22"
  },
  "de/guide-mobile-device-management.html": {
-  "hash": "54b42564d12957ef",
-  "date": "2026-12-18"
+  "hash": "4754f62ce7cc27d5",
+  "date": "2026-12-22"
  },
  "de/guide-ot-scada.html": {
-  "hash": "a796922f46209c8f",
-  "date": "2026-12-18"
+  "hash": "3f7fc32424956475",
+  "date": "2026-12-22"
  },
  "de/guide-routers-modems.html": {
-  "hash": "7c5ee2856bcaeca8",
-  "date": "2026-12-18"
+  "hash": "ce2b5eba04402852",
+  "date": "2026-12-22"
  },
  "de/guide-siem-soc.html": {
-  "hash": "572fdf185cfe3248",
-  "date": "2026-12-18"
+  "hash": "2f570fd983e46440",
+  "date": "2026-12-22"
  },
  "de/guide-teams-slack.html": {
-  "hash": "8773cdf8662c7395",
-  "date": "2026-12-06"
+  "hash": "66048820d390b504",
+  "date": "2026-12-22"
  },
  "de/guide-vmware.html": {
   "hash": "d7280d6837f08317",
   "date": "2026-12-18"
  },
  "de/guide-vpn-remote-access.html": {
-  "hash": "0e0d588a6e790fb1",
-  "date": "2026-12-18"
+  "hash": "4747ea0c19036097",
+  "date": "2026-12-22"
  },
  "de/index.html": {
-  "hash": "7bb193ab3abb4d4a",
-  "date": "2026-12-18"
+  "hash": "4fd662823e770b39",
+  "date": "2026-12-22"
  },
  "de/netherlands-public-sector.html": {
   "hash": "050ee018f526e1f5",
   "date": "2026-12-14"
  },
  "de/open-data.html": {
-  "hash": "9ef348fe772e33ae",
-  "date": "2026-12-18"
+  "hash": "1b6df1581f027f1b",
+  "date": "2026-12-22"
  },
  "de/procurement.html": {
   "hash": "c8ba6f2ed4a355d9",
@@ -152,20 +152,20 @@
   "date": "2026-12-11"
  },
  "de/sources.html": {
-  "hash": "0524daf1ee6e417d",
-  "date": "2026-12-18"
+  "hash": "ae669312fdc2d7d4",
+  "date": "2026-12-22"
  },
  "de/sovereignty.html": {
   "hash": "80d983f8b2d87133",
   "date": "2026-12-14"
  },
  "de/updates.html": {
-  "hash": "ab92b5b1478dba7a",
-  "date": "2026-12-18"
+  "hash": "a28e313933c72a60",
+  "date": "2026-12-22"
  },
  "de/why-europe.html": {
-  "hash": "dcf93b22e00da8f1",
-  "date": "2026-11-12"
+  "hash": "7e16b0fd07cae5bd",
+  "date": "2026-12-22"
  },
  "deep-dives.html": {
   "hash": "f61d9488ba3f16e9",
@@ -176,16 +176,16 @@
   "date": "2026-12-16"
  },
  "es/about.html": {
-  "hash": "708382712aaa701a",
-  "date": "2026-12-17"
+  "hash": "16b4176b61999064",
+  "date": "2026-12-21"
  },
  "es/alternatives.html": {
-  "hash": "f94c9106e0ff0798",
-  "date": "2026-12-18"
+  "hash": "59f2cf9fd0ad8cc7",
+  "date": "2026-12-22"
  },
  "es/changes.html": {
-  "hash": "e71f34521d244a41",
-  "date": "2026-12-18"
+  "hash": "dcae1680d2bc2ec4",
+  "date": "2026-12-22"
  },
  "es/cloud-exit-plan.html": {
   "hash": "f213a72fdb6d42bc",
@@ -232,8 +232,8 @@
   "date": "2026-12-11"
  },
  "es/guide-email.html": {
-  "hash": "b06013f0e1d5e61a",
-  "date": "2026-12-18"
+  "hash": "f75ded501ba681a0",
+  "date": "2026-12-22"
  },
  "es/guide-endpoint-security.html": {
   "hash": "bf0d2cc222bc6e2e",
@@ -256,8 +256,8 @@
   "date": "2026-12-06"
  },
  "es/guide-mobile-device-management.html": {
-  "hash": "e7e3f4974c2251de",
-  "date": "2026-12-18"
+  "hash": "a7fd6258bf763158",
+  "date": "2026-12-22"
  },
  "es/guide-ot-scada.html": {
   "hash": "6dcc27b0de65c52d",
@@ -280,20 +280,20 @@
   "date": "2026-12-18"
  },
  "es/guide-vpn-remote-access.html": {
-  "hash": "a5a84fa492c51ef1",
-  "date": "2026-12-18"
+  "hash": "324dae08d3402956",
+  "date": "2026-12-22"
  },
  "es/index.html": {
-  "hash": "5e5a3855cd5f1449",
-  "date": "2026-12-18"
+  "hash": "bd642894e879f25a",
+  "date": "2026-12-22"
  },
  "es/netherlands-public-sector.html": {
   "hash": "a02e80dd2cae9ee2",
   "date": "2026-12-14"
  },
  "es/open-data.html": {
-  "hash": "ba2b0fe6d7adc3ea",
-  "date": "2026-12-18"
+  "hash": "10da3619a19d2c3a",
+  "date": "2026-12-22"
  },
  "es/procurement.html": {
   "hash": "abef871164316349",
@@ -304,20 +304,20 @@
   "date": "2026-12-11"
  },
  "es/sources.html": {
-  "hash": "5f58cde5c0e8b962",
-  "date": "2026-12-18"
+  "hash": "f25c35da229ba321",
+  "date": "2026-12-22"
  },
  "es/sovereignty.html": {
   "hash": "2e38a035ec9a8d07",
   "date": "2026-12-14"
  },
  "es/updates.html": {
-  "hash": "ea44aa4073fbc490",
-  "date": "2026-12-18"
+  "hash": "4843d04847961998",
+  "date": "2026-12-22"
  },
  "es/why-europe.html": {
-  "hash": "20de927838c7d216",
-  "date": "2026-11-12"
+  "hash": "965648500f72354b",
+  "date": "2026-12-22"
  },
  "european-electronics-manufacturing.html": {
   "hash": "5dc1018af6cacc65",
@@ -328,16 +328,16 @@
   "date": "2026-11-13"
  },
  "fr/about.html": {
-  "hash": "29d2b3102e0b04b5",
-  "date": "2026-12-17"
+  "hash": "a21a5165ddc71ed7",
+  "date": "2026-12-21"
  },
  "fr/alternatives.html": {
-  "hash": "af4bea710bba24b4",
-  "date": "2026-12-18"
+  "hash": "cafb0842638c2956",
+  "date": "2026-12-22"
  },
  "fr/changes.html": {
-  "hash": "d5cabc7f1183c0d5",
-  "date": "2026-12-18"
+  "hash": "b2678b2a9cb85f37",
+  "date": "2026-12-22"
  },
  "fr/cloud-exit-plan.html": {
   "hash": "a6530bb90c40c5d9",
@@ -384,8 +384,8 @@
   "date": "2026-12-11"
  },
  "fr/guide-email.html": {
-  "hash": "53b251529f4d3d1f",
-  "date": "2026-12-18"
+  "hash": "ae3ab87c818c50c7",
+  "date": "2026-12-22"
  },
  "fr/guide-endpoint-security.html": {
   "hash": "fe479abfdd5128dd",
@@ -408,8 +408,8 @@
   "date": "2026-12-06"
  },
  "fr/guide-mobile-device-management.html": {
-  "hash": "887ebfbd84e45801",
-  "date": "2026-12-18"
+  "hash": "c31347bdde7d420e",
+  "date": "2026-12-22"
  },
  "fr/guide-ot-scada.html": {
   "hash": "6e7a0e82f376b43f",
@@ -432,20 +432,20 @@
   "date": "2026-12-18"
  },
  "fr/guide-vpn-remote-access.html": {
-  "hash": "ee02fab6f5e4a00c",
-  "date": "2026-12-18"
+  "hash": "a95dc67f12ac797c",
+  "date": "2026-12-22"
  },
  "fr/index.html": {
-  "hash": "f8acadd15756e259",
-  "date": "2026-12-18"
+  "hash": "e1349718eb8d3603",
+  "date": "2026-12-22"
  },
  "fr/netherlands-public-sector.html": {
   "hash": "2b46abb408fab795",
   "date": "2026-12-14"
  },
  "fr/open-data.html": {
-  "hash": "34bf9be8a8b8c4f5",
-  "date": "2026-12-18"
+  "hash": "ea0416c2fb130e67",
+  "date": "2026-12-22"
  },
  "fr/procurement.html": {
   "hash": "dfac63c2d0a3a515",
@@ -456,20 +456,20 @@
   "date": "2026-12-11"
  },
  "fr/sources.html": {
-  "hash": "c0cd662b799dfd5a",
-  "date": "2026-12-18"
+  "hash": "1fafa9763a4ab4a7",
+  "date": "2026-12-22"
  },
  "fr/sovereignty.html": {
   "hash": "ea451b2671947bd6",
   "date": "2026-12-14"
  },
  "fr/updates.html": {
-  "hash": "97879deb32eaeff5",
-  "date": "2026-12-18"
+  "hash": "9f6789fc5ad991b7",
+  "date": "2026-12-22"
  },
  "fr/why-europe.html": {
-  "hash": "3913c7f9d117fab7",
-  "date": "2026-11-19"
+  "hash": "c497f29d3c340e45",
+  "date": "2026-12-22"
  },
  "guide-ai-assistants.html": {
   "hash": "8e7a13e32f0fa7a8",
@@ -488,8 +488,8 @@
   "date": "2026-12-11"
  },
  "guide-email.html": {
-  "hash": "26c60fc48c886d5f",
-  "date": "2026-12-17"
+  "hash": "9d91755a006ff998",
+  "date": "2026-12-22"
  },
  "guide-endpoint-security.html": {
   "hash": "86b810335d59d1ce",
@@ -512,8 +512,8 @@
   "date": "2026-12-06"
  },
  "guide-mobile-device-management.html": {
-  "hash": "d0aa88f9cbacdbfe",
-  "date": "2026-12-17"
+  "hash": "154d898bb0ff2dfe",
+  "date": "2026-12-21"
  },
  "guide-ot-scada.html": {
   "hash": "cddaccb97adeb2a6",
@@ -536,24 +536,24 @@
   "date": "2026-12-17"
  },
  "guide-vpn-remote-access.html": {
-  "hash": "ffd3a332e4c0ff0d",
-  "date": "2026-12-17"
+  "hash": "0b3aabd177a73055",
+  "date": "2026-12-21"
  },
  "index.html": {
-  "hash": "840df75bb309c20b",
-  "date": "2026-12-18"
+  "hash": "a35c5ef232a9f3f6",
+  "date": "2026-12-22"
  },
  "it/about.html": {
-  "hash": "024e43f100e93137",
-  "date": "2026-12-17"
+  "hash": "e28c208e7e8dd08b",
+  "date": "2026-12-21"
  },
  "it/alternatives.html": {
-  "hash": "d7aadc39959dcd66",
-  "date": "2026-12-18"
+  "hash": "e8a21273444dea29",
+  "date": "2026-12-22"
  },
  "it/changes.html": {
-  "hash": "2ad9d778693114d2",
-  "date": "2026-12-18"
+  "hash": "ce6c13d6e66c78b1",
+  "date": "2026-12-22"
  },
  "it/cloud-exit-plan.html": {
   "hash": "2cd32c4c18e1979f",
@@ -600,8 +600,8 @@
   "date": "2026-12-11"
  },
  "it/guide-email.html": {
-  "hash": "70b888aeb14898dc",
-  "date": "2026-12-18"
+  "hash": "e0bbcc9de1295b1e",
+  "date": "2026-12-22"
  },
  "it/guide-endpoint-security.html": {
   "hash": "e97c3bd321494d09",
@@ -624,8 +624,8 @@
   "date": "2026-12-06"
  },
  "it/guide-mobile-device-management.html": {
-  "hash": "3f3a7f0b16bf4985",
-  "date": "2026-12-18"
+  "hash": "ed8b6dc525b9b0fb",
+  "date": "2026-12-22"
  },
  "it/guide-ot-scada.html": {
   "hash": "0459d474c4ae7fc7",
@@ -648,20 +648,20 @@
   "date": "2026-12-18"
  },
  "it/guide-vpn-remote-access.html": {
-  "hash": "e084e2d4ff9be311",
-  "date": "2026-12-18"
+  "hash": "7f719d2245d9d76e",
+  "date": "2026-12-22"
  },
  "it/index.html": {
-  "hash": "79fcd169f708a4ec",
-  "date": "2026-12-18"
+  "hash": "1c603f9bcedbb9e4",
+  "date": "2026-12-22"
  },
  "it/netherlands-public-sector.html": {
   "hash": "c4b7fa16485c65b8",
   "date": "2026-12-14"
  },
  "it/open-data.html": {
-  "hash": "635ca1aaee72f859",
-  "date": "2026-12-18"
+  "hash": "e3181267bf179864",
+  "date": "2026-12-22"
  },
  "it/procurement.html": {
   "hash": "6cf27fd3f7906483",
@@ -672,36 +672,36 @@
   "date": "2026-12-11"
  },
  "it/sources.html": {
-  "hash": "a2b76264dd82fddc",
-  "date": "2026-12-18"
+  "hash": "5d0300e26f51f029",
+  "date": "2026-12-22"
  },
  "it/sovereignty.html": {
   "hash": "79de037204073249",
   "date": "2026-12-14"
  },
  "it/updates.html": {
-  "hash": "c7d47bd3479f1aab",
-  "date": "2026-12-18"
+  "hash": "972c2a193e08ad6c",
+  "date": "2026-12-22"
  },
  "it/why-europe.html": {
-  "hash": "0dcd9e43757c3eb9",
-  "date": "2026-11-12"
+  "hash": "eb7dce89f7e7ca6d",
+  "date": "2026-12-22"
  },
  "netherlands-public-sector.html": {
   "hash": "b0d989400c594d32",
   "date": "2026-12-13"
  },
  "nl/about.html": {
-  "hash": "0a5922eb50115f65",
-  "date": "2026-12-17"
+  "hash": "8bb8ab84b71060e8",
+  "date": "2026-12-21"
  },
  "nl/alternatives.html": {
-  "hash": "928153621b910a43",
-  "date": "2026-12-18"
+  "hash": "7492761b4082422a",
+  "date": "2026-12-22"
  },
  "nl/changes.html": {
-  "hash": "8be93a46411eb513",
-  "date": "2026-12-18"
+  "hash": "9e9f9cafddab2bb1",
+  "date": "2026-12-22"
  },
  "nl/cloud-exit-plan.html": {
   "hash": "07ad47a5da8f1865",
@@ -748,8 +748,8 @@
   "date": "2026-12-11"
  },
  "nl/guide-email.html": {
-  "hash": "5929187dc864b4a3",
-  "date": "2026-12-18"
+  "hash": "9fe6b28ea89bd6cd",
+  "date": "2026-12-22"
  },
  "nl/guide-endpoint-security.html": {
   "hash": "f4f243dad5d796ae",
@@ -772,8 +772,8 @@
   "date": "2026-12-06"
  },
  "nl/guide-mobile-device-management.html": {
-  "hash": "be1e307443576257",
-  "date": "2026-12-18"
+  "hash": "8e77261311c3522e",
+  "date": "2026-12-22"
  },
  "nl/guide-ot-scada.html": {
   "hash": "8596f1519ed21184",
@@ -796,20 +796,20 @@
   "date": "2026-12-18"
  },
  "nl/guide-vpn-remote-access.html": {
-  "hash": "8052fafa845ea1dc",
-  "date": "2026-12-18"
+  "hash": "a5471a95e4edec71",
+  "date": "2026-12-22"
  },
  "nl/index.html": {
-  "hash": "9a7fd4d319ad53d3",
-  "date": "2026-12-18"
+  "hash": "74d4c5d6e4b2b85b",
+  "date": "2026-12-22"
  },
  "nl/netherlands-public-sector.html": {
   "hash": "2c644ff1bf8e50e0",
   "date": "2026-12-14"
  },
  "nl/open-data.html": {
-  "hash": "d01378cb0f3d1e77",
-  "date": "2026-12-18"
+  "hash": "f877282bca25d3aa",
+  "date": "2026-12-22"
  },
  "nl/procurement.html": {
   "hash": "11fc53035c679a74",
@@ -820,36 +820,36 @@
   "date": "2026-12-11"
  },
  "nl/sources.html": {
-  "hash": "d5f919b0b32a82ad",
-  "date": "2026-12-18"
+  "hash": "5469d8443179f492",
+  "date": "2026-12-22"
  },
  "nl/sovereignty.html": {
   "hash": "ca0a776dfd56cccf",
   "date": "2026-12-14"
  },
  "nl/updates.html": {
-  "hash": "ecf4a59b818ac4dc",
-  "date": "2026-12-18"
+  "hash": "b3d64088a1cea703",
+  "date": "2026-12-22"
  },
  "nl/why-europe.html": {
-  "hash": "b4671aa3ff1e060e",
-  "date": "2026-11-18"
+  "hash": "4ae7b0cd06738c6c",
+  "date": "2026-12-22"
  },
  "open-data.html": {
-  "hash": "fa234bf8d52c7c5c",
-  "date": "2026-12-18"
+  "hash": "d5f09c43a535e0ba",
+  "date": "2026-12-22"
  },
  "pl/about.html": {
-  "hash": "3a056e3b44b10bb1",
-  "date": "2026-12-17"
+  "hash": "fdca9c5e02e16952",
+  "date": "2026-12-21"
  },
  "pl/alternatives.html": {
-  "hash": "f9201f5bc50ceda9",
-  "date": "2026-12-18"
+  "hash": "f6188cc3cddb802b",
+  "date": "2026-12-22"
  },
  "pl/changes.html": {
-  "hash": "b071a5acfcb84f95",
-  "date": "2026-12-18"
+  "hash": "f0995b281ca42c72",
+  "date": "2026-12-22"
  },
  "pl/cloud-exit-plan.html": {
   "hash": "2d17a45a586d5b3a",
@@ -896,8 +896,8 @@
   "date": "2026-12-11"
  },
  "pl/guide-email.html": {
-  "hash": "4a3322408b503329",
-  "date": "2026-12-18"
+  "hash": "99748db435c0e8ee",
+  "date": "2026-12-22"
  },
  "pl/guide-endpoint-security.html": {
   "hash": "afebf74898c7205d",
@@ -920,8 +920,8 @@
   "date": "2026-12-06"
  },
  "pl/guide-mobile-device-management.html": {
-  "hash": "8c6fd8b01ef0d1aa",
-  "date": "2026-12-18"
+  "hash": "b904ec34172e7e43",
+  "date": "2026-12-22"
  },
  "pl/guide-ot-scada.html": {
   "hash": "be33ab9d8f0cc056",
@@ -944,20 +944,20 @@
   "date": "2026-12-18"
  },
  "pl/guide-vpn-remote-access.html": {
-  "hash": "6e6677d52adfecb9",
-  "date": "2026-12-18"
+  "hash": "b379697c7f74e0d0",
+  "date": "2026-12-22"
  },
  "pl/index.html": {
-  "hash": "9a6d89a9e08c7be6",
-  "date": "2026-12-18"
+  "hash": "ef0a472c04d86b49",
+  "date": "2026-12-22"
  },
  "pl/netherlands-public-sector.html": {
   "hash": "aad86f9ce6a8da72",
   "date": "2026-12-14"
  },
  "pl/open-data.html": {
-  "hash": "e831aba24bdd7b58",
-  "date": "2026-12-18"
+  "hash": "d2ebbd0c80f06780",
+  "date": "2026-12-22"
  },
  "pl/procurement.html": {
   "hash": "e9115440f5cf651c",
@@ -968,20 +968,20 @@
   "date": "2026-12-11"
  },
  "pl/sources.html": {
-  "hash": "d8c2d21fc28e30d9",
-  "date": "2026-12-18"
+  "hash": "cffac6eec11cbf85",
+  "date": "2026-12-22"
  },
  "pl/sovereignty.html": {
   "hash": "05b449dbfc5f33c9",
   "date": "2026-12-14"
  },
  "pl/updates.html": {
-  "hash": "a7a0d8244db1ba4b",
-  "date": "2026-12-18"
+  "hash": "bbc9584dfb3566cf",
+  "date": "2026-12-22"
  },
  "pl/why-europe.html": {
-  "hash": "456689c0726de5ee",
-  "date": "2026-11-12"
+  "hash": "2e3defeb26cee746",
+  "date": "2026-12-22"
  },
  "procurement.html": {
   "hash": "ff642d38d112e948",
@@ -992,19 +992,19 @@
   "date": "2026-12-11"
  },
  "sources.html": {
-  "hash": "6ed4a4f84c3bcdff",
-  "date": "2026-12-18"
+  "hash": "256b2379493472cf",
+  "date": "2026-12-22"
  },
  "sovereignty.html": {
   "hash": "022f2ec1a8211a02",
   "date": "2026-12-13"
  },
  "updates.html": {
-  "hash": "2f779a23791ad06c",
-  "date": "2026-12-18"
+  "hash": "990f9540d1b5b18f",
+  "date": "2026-12-22"
  },
  "why-europe.html": {
-  "hash": "900b7fcfc4fb22dd",
-  "date": "2026-11-12"
+  "hash": "bcc67acdf810b4e0",
+  "date": "2026-12-21"
  }
 }

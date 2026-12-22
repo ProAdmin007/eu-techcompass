@@ -7,7 +7,7 @@
     },
     "why-europe.html": {
       "title": "Digital Sovereignty: Why Buy European IT",
-      "description": "Why EU hosting is not sovereignty, how jurisdiction and the CLOUD Act matter, and what Europe gains from buying European technology — with sources."
+      "description": "What digital sovereignty means, why EU hosting alone is not enough, how the CLOUD Act matters and what Europe gains from buying European technology."
     },
     "cybersecurity.html": {
       "title": "Cybersecurity Supplier Risk and Sovereignty",
@@ -74,12 +74,12 @@
     },
     "guide-vpn-remote-access.html": {
       "title": "European VPN, ZTNA and Remote Access Tools",
-      "description": "European alternatives for remote-access VPN, zero trust network access and remote support: what to compare and how NCP, NetBird, TeamViewer and others differ.",
+      "description": "European remote-access VPN, zero trust access and remote support, plus secure remote maintenance of machines and OT: what to compare and how vendors differ.",
       "summary": "Remote-access VPN, zero trust access, OT remote maintenance and remote support tools."
     },
     "guide-email.html": {
       "title": "European Alternatives to Outlook and Gmail",
-      "description": "European email alternatives to Exchange Online, Outlook and Gmail, plus email security gateways: encryption trade-offs, Outlook compatibility and migration tips.",
+      "description": "European alternatives to Outlook and Gmail, and to email security from Hornetsecurity, Vade and Zivver, now US-owned: encryption, compatibility, migration.",
       "summary": "Hosted business email, encrypted mail, Exchange-compatible servers and email security."
     },
     "guide-vmware.html": {
@@ -108,7 +108,7 @@
     },
     "guide-mobile-device-management.html": {
       "title": "European Alternatives to Intune and Jamf",
-      "description": "European mobile device management and mobile threat defence for mid-sized organisations: why the MDM server matters, what to compare and how to switch.",
+      "description": "European alternatives to Intune, Jamf, Hexnode and Scalefusion, plus mobile threat defence: what to compare, which vendors are European and how to switch.",
       "summary": "Mobile device management and mobile threat defence: UEM suites, mobile-first MDM and security add-ons."
     },
     "search.html": {
@@ -176,7 +176,7 @@
     },
     "why-europe.html": {
       "title": "Digitale Souveränität: Warum europäisch?",
-      "description": "Warum EU-Hosting keine Souveränität ist, welche Rolle Rechtsordnung und CLOUD Act spielen und was Europa von europäischer Technologie hat – mit Quellen."
+      "description": "Was digitale Souveränität bedeutet, warum EU-Hosting allein nicht reicht, welche Rolle der CLOUD Act spielt und was Europa von europäischer Technologie hat."
     },
     "cybersecurity.html": {
       "title": "Cybersicherheit: Lieferantenrisiko",
@@ -242,13 +242,13 @@
       "summary": "Verzeichnisdienste, Kundenidentität, Privileged Access Management und Hardware-Sicherheitsschlüssel."
     },
     "guide-vpn-remote-access.html": {
-      "title": "Europäische Tools für VPN, ZTNA und Fernzugriff",
-      "description": "Europäische Alternativen für VPN, Zero Trust Network Access und Fernwartung: worauf es ankommt und wie sich NCP, NetBird, TeamViewer & Co. unterscheiden.",
+      "title": "VPN, ZTNA und Fernwartung: europäische Tools",
+      "description": "Europäische Lösungen für VPN, Zero Trust und Fernzugriff sowie sichere Fernwartung von Maschinen und OT: worauf es ankommt und wie sich Anbieter unterscheiden.",
       "summary": "Fernzugriffs-VPN, Zero-Trust-Zugriff, OT-Fernwartung und Werkzeuge für die Fernwartung."
     },
     "guide-email.html": {
       "title": "Europäische Alternativen zu Outlook und Gmail",
-      "description": "Europäische E-Mail-Alternativen zu Exchange Online, Outlook und Gmail plus Security-Gateways: Verschlüsselung, Outlook-Kompatibilität, Migration.",
+      "description": "Europäische Alternativen zu Outlook und Gmail sowie zu Hornetsecurity, Vade und Zivver, die heute US-Konzernen gehören: Verschlüsselung, Kompatibilität, Migration.",
       "summary": "Geschäftliche E-Mail, verschlüsselte E-Mail, Exchange-kompatible Server und E-Mail-Sicherheit."
     },
     "guide-vmware.html": {
@@ -277,7 +277,7 @@
     },
     "guide-mobile-device-management.html": {
       "title": "Europäische Alternativen zu Intune und Jamf",
-      "description": "Europäisches Mobile Device Management und Mobile Threat Defense für den Mittelstand: warum der MDM-Server zählt, Vergleichskriterien und sicherer Wechsel.",
+      "description": "Europäische Alternativen zu Intune, Jamf, Hexnode und Scalefusion plus Mobile Threat Defense: Vergleichskriterien, europäische Anbieter und sicherer Wechsel.",
       "summary": "Mobile Device Management und Mobile Threat Defense: UEM-Suiten, mobil ausgerichtetes MDM und Sicherheits-Add-ons."
     },
     "cloud-exit-plan.html": {
@@ -345,7 +345,7 @@
     },
     "why-europe.html": {
       "title": "Souveraineté numérique : pourquoi l’Europe",
-      "description": "Pourquoi l’hébergement dans l’UE ne suffit pas, le rôle de la juridiction et du CLOUD Act, et ce que l’Europe gagne à acheter européen — avec sources."
+      "description": "Ce que signifie la souveraineté numérique, pourquoi l’hébergement dans l’UE ne suffit pas, le rôle du CLOUD Act et ce que l’Europe gagne à acheter européen."
     },
     "cybersecurity.html": {
       "title": "Cybersécurité : risque fournisseur",
@@ -412,12 +412,12 @@
     },
     "guide-vpn-remote-access.html": {
       "title": "VPN, ZTNA et accès à distance européens",
-      "description": "Alternatives européennes pour le VPN d’accès distant, le ZTNA et l’assistance à distance : quoi comparer et ce qui distingue NCP, NetBird, TeamViewer et autres.",
+      "description": "VPN, accès zero trust et assistance à distance européens, et télémaintenance sécurisée des machines et de l’OT : quoi comparer et ce qui distingue les fournisseurs.",
       "summary": "VPN d’accès distant, accès zero trust, télémaintenance OT et outils d’assistance à distance."
     },
     "guide-email.html": {
       "title": "Alternatives européennes à Outlook et Gmail",
-      "description": "Messageries européennes face à Exchange Online, Outlook et Gmail, et sécurité e-mail : compromis du chiffrement, compatibilité Outlook, conseils de migration.",
+      "description": "Alternatives européennes à Outlook et Gmail, et à Hornetsecurity, Vade et Zivver, désormais américains : chiffrement, compatibilité, migration.",
       "summary": "Messagerie professionnelle hébergée, e-mail chiffré, serveurs compatibles Exchange et sécurité de la messagerie."
     },
     "guide-vmware.html": {
@@ -446,7 +446,7 @@
     },
     "guide-mobile-device-management.html": {
       "title": "Alternatives européennes à Intune et Jamf",
-      "description": "Gestion des appareils mobiles et défense contre les menaces mobiles européennes pour les ETI : rôle du serveur MDM, quoi comparer et comment migrer.",
+      "description": "Alternatives européennes à Intune, Jamf, Hexnode et Scalefusion, et défense contre les menaces mobiles : quoi comparer, quels fournisseurs européens, comment migrer.",
       "summary": "Gestion des appareils mobiles et défense contre les menaces mobiles : suites UEM, MDM centrés sur le mobile et modules de sécurité."
     },
     "cloud-exit-plan.html": {
@@ -514,7 +514,7 @@
     },
     "why-europe.html": {
       "title": "Soberanía digital: por qué comprar europeo",
-      "description": "Por qué alojar datos en la UE no es soberanía, el papel de la jurisdicción y la CLOUD Act, y lo que gana Europa al comprar tecnología europea, con fuentes."
+      "description": "Qué significa la soberanía digital, por qué alojar en la UE no basta, el papel de la CLOUD Act y lo que gana Europa al comprar tecnología europea."
     },
     "cybersecurity.html": {
       "title": "Ciberseguridad: riesgo de proveedor",
@@ -581,12 +581,12 @@
     },
     "guide-vpn-remote-access.html": {
       "title": "VPN, ZTNA y acceso remoto europeos",
-      "description": "Alternativas europeas de VPN, acceso a la red zero trust y soporte remoto: qué comparar y en qué se diferencian NCP, NetBird, TeamViewer y otros.",
+      "description": "VPN, acceso zero trust y soporte remoto europeos, y mantenimiento remoto seguro de máquinas y OT: qué comparar y en qué se diferencian los proveedores.",
       "summary": "VPN de acceso remoto, acceso zero trust, mantenimiento remoto de OT y herramientas de soporte remoto."
     },
     "guide-email.html": {
       "title": "Alternativas europeas a Outlook y Gmail",
-      "description": "Alternativas europeas de correo a Exchange Online, Outlook y Gmail, y pasarelas de seguridad: cifrado, compatibilidad con Outlook y consejos de migración.",
+      "description": "Alternativas europeas a Outlook y Gmail, y a Hornetsecurity, Vade y Zivver, ahora estadounidenses: cifrado, compatibilidad y migración.",
       "summary": "Correo empresarial alojado, correo cifrado, servidores compatibles con Exchange y seguridad del correo."
     },
     "guide-vmware.html": {
@@ -615,7 +615,7 @@
     },
     "guide-mobile-device-management.html": {
       "title": "Alternativas europeas a Intune y Jamf",
-      "description": "Gestión de dispositivos móviles y defensa frente a amenazas móviles europeas para medianas empresas: por qué importa el servidor MDM y qué comparar.",
+      "description": "Alternativas europeas a Intune, Jamf, Hexnode y Scalefusion, y defensa frente a amenazas móviles: qué comparar, qué proveedores son europeos y cómo cambiar.",
       "summary": "Gestión de dispositivos móviles y defensa frente a amenazas móviles: suites UEM, MDM móvil y complementos de seguridad."
     },
     "cloud-exit-plan.html": {
@@ -683,7 +683,7 @@
     },
     "why-europe.html": {
       "title": "Sovranità digitale: perché scegliere europeo",
-      "description": "Perché l’hosting nell’UE non basta, il ruolo della giurisdizione e del CLOUD Act e cosa guadagna l’Europa acquistando tecnologia europea, con fonti."
+      "description": "Che cosa significa sovranità digitale, perché l’hosting nell’UE non basta, il ruolo del CLOUD Act e cosa guadagna l’Europa acquistando tecnologia europea."
     },
     "cybersecurity.html": {
       "title": "Cybersicurezza: rischio fornitore",
@@ -750,12 +750,12 @@
     },
     "guide-vpn-remote-access.html": {
       "title": "VPN, ZTNA e accesso remoto: soluzioni europee",
-      "description": "Alternative europee per VPN, zero trust network access e assistenza remota: che cosa confrontare e come differiscono NCP, NetBird, TeamViewer e altri.",
+      "description": "VPN, accesso zero trust e assistenza remota europei, e teleassistenza sicura di macchine e OT: cosa confrontare e come differiscono i fornitori.",
       "summary": "VPN di accesso remoto, accesso zero trust, manutenzione remota OT e strumenti di assistenza remota."
     },
     "guide-email.html": {
       "title": "Alternative europee a Outlook e Gmail",
-      "description": "Alternative europee a Exchange Online, Outlook e Gmail e gateway di sicurezza email: compromessi della cifratura, compatibilità con Outlook e migrazione.",
+      "description": "Alternative europee a Outlook e Gmail e a Hornetsecurity, Vade e Zivver, ora statunitensi: cifratura, compatibilità e migrazione.",
       "summary": "Email aziendale in hosting, posta cifrata, server compatibili con Exchange e sicurezza dell’email."
     },
     "guide-vmware.html": {
@@ -784,7 +784,7 @@
     },
     "guide-mobile-device-management.html": {
       "title": "Alternative europee a Intune e Jamf",
-      "description": "Mobile device management e mobile threat defence europei per organizzazioni medie: perché il server MDM è importante, cosa confrontare e come cambiare.",
+      "description": "Alternative europee a Intune, Jamf, Hexnode e Scalefusion e mobile threat defence: cosa confrontare, quali fornitori sono europei e come cambiare.",
       "summary": "Mobile device management e mobile threat defence: suite UEM, MDM orientati al mobile e componenti di sicurezza."
     },
     "cloud-exit-plan.html": {
@@ -852,7 +852,7 @@
     },
     "why-europe.html": {
       "title": "Suwerenność cyfrowa: dlaczego Europa",
-      "description": "Dlaczego hosting w UE to nie suwerenność, jaką rolę odgrywa jurysdykcja i CLOUD Act oraz co zyskuje Europa, kupując europejskie technologie – ze źródłami."
+      "description": "Czym jest suwerenność cyfrowa, dlaczego hosting w UE nie wystarcza, jaką rolę odgrywa CLOUD Act i co Europa zyskuje, kupując europejską technologię."
     },
     "cybersecurity.html": {
       "title": "Cyberbezpieczeństwo: ryzyko dostawcy",
@@ -919,12 +919,12 @@
     },
     "guide-vpn-remote-access.html": {
       "title": "Europejskie VPN i dostęp zdalny",
-      "description": "Europejskie alternatywy w zakresie VPN, dostępu zero trust i zdalnej pomocy: co porównać i czym różnią się NCP, NetBird, TeamViewer i inne.",
+      "description": "Europejskie VPN, dostęp zero trust i zdalne wsparcie oraz bezpieczny zdalny serwis maszyn i OT: co porównać i czym różnią się dostawcy.",
       "summary": "VPN do dostępu zdalnego, dostęp zero trust, zdalne serwisowanie OT i narzędzia zdalnej pomocy."
     },
     "guide-email.html": {
       "title": "Europejskie alternatywy dla Outlooka i Gmaila",
-      "description": "Europejskie alternatywy dla Exchange Online, Outlooka i Gmaila oraz bramy bezpieczeństwa poczty: szyfrowanie, zgodność z Outlookiem i wskazówki migracyjne.",
+      "description": "Europejskie alternatywy dla Outlooka i Gmaila oraz dla Hornetsecurity, Vade i Zivver, dziś amerykańskich: szyfrowanie, zgodność, migracja.",
       "summary": "Hostowana poczta firmowa, poczta szyfrowana, serwery zgodne z Exchange i bezpieczeństwo poczty."
     },
     "guide-vmware.html": {
@@ -953,7 +953,7 @@
     },
     "guide-mobile-device-management.html": {
       "title": "Europejskie alternatywy dla Intune i Jamf",
-      "description": "Europejskie zarządzanie urządzeniami mobilnymi i ochrona przed zagrożeniami dla średnich firm: znaczenie serwera MDM, co porównać i jak przejść.",
+      "description": "Europejskie alternatywy dla Intune, Jamf, Hexnode i Scalefusion oraz ochrona przed zagrożeniami mobilnymi: co porównać, którzy dostawcy są europejscy, jak zmienić.",
       "summary": "Zarządzanie urządzeniami mobilnymi i ochrona przed zagrożeniami: pakiety UEM, MDM dla urządzeń mobilnych i dodatki bezpieczeństwa."
     },
     "cloud-exit-plan.html": {
@@ -1020,8 +1020,8 @@
       "description": "Elke euro uitgegeven aan IT & tech is een strategische keuze. Onderbouwde informatie over Europese IT, cybersecurity en digitale soevereiniteit."
     },
     "why-europe.html": {
-      "title": "Digitale soevereiniteit: waarom Europees?",
-      "description": "Waarom hosting in de EU geen soevereiniteit is, welke rol jurisdictie en de CLOUD Act spelen en wat Europa wint met Europese technologie – met bronnen."
+      "title": "Wat is digitale soevereiniteit? Waarom Europees",
+      "description": "Wat digitale soevereiniteit betekent, waarom hosting in de EU niet genoeg is, welke rol de CLOUD Act speelt en wat Europa wint met Europese technologie."
     },
     "cybersecurity.html": {
       "title": "Cybersecurity en leveranciersrisico",
@@ -1088,12 +1088,12 @@
     },
     "guide-vpn-remote-access.html": {
       "title": "Europese VPN-, ZTNA- en remote-accesstools",
-      "description": "Europese opties voor remote-access-VPN, zero-trusttoegang en ondersteuning op afstand: wat u vergelijkt en hoe NCP, NetBird, TeamViewer en andere verschillen.",
+      "description": "Europese VPN, zero-trusttoegang en ondersteuning op afstand, plus veilig onderhoud op afstand van machines en OT: wat u vergelijkt en hoe leveranciers verschillen.",
       "summary": "Remote-access-VPN, zero-trusttoegang, onderhoud op afstand van OT en tools voor ondersteuning op afstand."
     },
     "guide-email.html": {
       "title": "Europese alternatieven voor Outlook en Gmail",
-      "description": "Europese alternatieven voor Exchange Online, Outlook en Gmail, plus e-mailbeveiliging: versleuteling, Outlook-compatibiliteit en tips voor de migratie.",
+      "description": "Europese alternatieven voor Outlook en Gmail, en voor Hornetsecurity, Vade en Zivver, nu Amerikaans: versleuteling, compatibiliteit en migratie.",
       "summary": "Gehoste zakelijke e-mail, versleutelde mail, Exchange-compatibele servers en e-mailbeveiliging."
     },
     "guide-vmware.html": {
@@ -1122,7 +1122,7 @@
     },
     "guide-mobile-device-management.html": {
       "title": "Europese alternatieven voor Intune en Jamf",
-      "description": "Europees mobile device management en mobile threat defence voor middelgrote organisaties: waarom de MDM-server telt, wat u vergelijkt en hoe u overstapt.",
+      "description": "Europese alternatieven voor Intune, Jamf, Hexnode en Scalefusion, plus mobile threat defence: wat u vergelijkt, welke leveranciers Europees zijn en hoe u overstapt.",
       "summary": "Mobile device management en mobile threat defence: UEM-suites, mobile-first MDM en beveiligingsuitbreidingen."
     },
     "cloud-exit-plan.html": {

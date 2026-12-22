@@ -7,6 +7,13 @@
   <description>Eine unabhängige Informationsquelle zur Beschaffung europäischer IT und Cybersicherheit und zur digitalen Souveränität, finanziert durch Werbung und Spenden.</description>
   <language>de</language>
   <item>
+    <title>Leitfäden erweitert: Mobile Threat Defense, Fernwartung und E-Mail-Sicherheit</title>
+    <link>https://eu-techcompass.eu/de/updates.html#u-2026-12-22</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#de-u-2026-12-22</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Der &lt;a href=&quot;https://eu-techcompass.eu/de/guide-mobile-device-management.html#global-alternatives&quot;&gt;Leitfaden zu Mobilgeräten&lt;/a&gt; behandelt jetzt Alternativen zu Hexnode, Scalefusion, Kandji und Jamf und beantwortet häufige Fragen zu Mobile Threat Defense. Der &lt;a href=&quot;https://eu-techcompass.eu/de/guide-vpn-remote-access.html#remote-maintenance&quot;&gt;Leitfaden zum Fernzugriff&lt;/a&gt; hat einen neuen Abschnitt zur sicheren Fernwartung von Maschinen und Anlagen. Der &lt;a href=&quot;https://eu-techcompass.eu/de/guide-email.html#security-alternatives&quot;&gt;E-Mail-Leitfaden&lt;/a&gt; erklärt, welche E-Mail-Sicherheitsmarken inzwischen in US-Besitz sind und was sie ersetzen kann; SecuMailer wurde in die Datenbank aufgenommen. &lt;a href=&quot;https://eu-techcompass.eu/de/why-europe.html#definition&quot;&gt;Warum Europa&lt;/a&gt; beginnt jetzt mit einer kurzen Definition digitaler Souveränität.</description>
+  </item>
+  <item>
     <title>Drei Prüfungen für jedes Unternehmen: Rechtssitz, Kontrolle und Hosting</title>
     <link>https://eu-techcompass.eu/de/updates.html#u-2026-12-18</link>
     <guid isPermaLink="false">https://eu-techcompass.eu/#de-u-2026-12-18</guid>

@@ -3,9 +3,16 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-18",
- "count": 23,
+ "lastUpdated": "2026-12-22",
+ "count": 24,
  "changes": [
+  {
+   "date": "2026-12-22",
+   "type": "added",
+   "companies": [
+    "secumailer"
+   ]
+  },
   {
    "date": "2026-12-18",
    "type": "review",

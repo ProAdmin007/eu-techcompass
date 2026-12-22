@@ -1,23 +1,23 @@
 # EU Tech Compass
 
-> Choose European Tech. An independent, multilingual reference on buying European IT and cybersecurity: why procurement choices matter for digital sovereignty and economic resilience, a sourced database of 156 European technology companies, and practical procurement guidance. All content is licensed CC BY 4.0.
+> Choose European Tech. An independent, multilingual reference on buying European IT and cybersecurity: why procurement choices matter for digital sovereignty and economic resilience, a sourced database of 157 European technology companies, and practical procurement guidance. All content is licensed CC BY 4.0.
 
 Key facts:
 - Website: https://eu-techcompass.eu/ (English is the default; also available in Deutsch, Français, Español, Italiano, Polski, Nederlands).
-- Company database: 156 European technology companies, last updated 2026-12-18. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
-- Categories: Cybersecurity (63), Cloud (57), Open Source (49), Infrastructure (40), Collaboration (28), Network Security (26), Encryption (26), OT, RTU & SCADA (22), Endpoint Security (19), Monitoring (19), OT Security (18), Identity (16), Email (14), Networking Hardware (14), Hosting (11), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
+- Company database: 157 European technology companies, last updated 2026-12-22. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
+- Categories: Cybersecurity (64), Cloud (57), Open Source (49), Infrastructure (40), Collaboration (28), Encryption (27), Network Security (26), OT, RTU & SCADA (22), Endpoint Security (19), Monitoring (19), OT Security (18), Identity (16), Email (15), Networking Hardware (14), Hosting (11), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
 - Classification by ownership:
-  - EU/EEA headquartered: 94
+  - EU/EEA headquartered: 95
   - Part of a European group: 25
   - Mixed / international ownership: 19
   - European headquartered (non-EU): 10
   - European open-source project: 8
-- Every factual claim cites a source; 294 sources are listed with publication and access dates.
+- Every factual claim cites a source; 305 sources are listed with publication and access dates.
 - Inclusion is not an endorsement. Always verify current ownership with the supplier.
 - Editorial independence: funded by advertising and donations; no paid listings; vendors cannot sponsor the site; advertising has no influence on content, inclusion or order.
 - When citing, please link to the page used, for example https://eu-techcompass.eu/alternatives.html.
 
-## Companies (156)
+## Companies (157)
 
 Source page: https://eu-techcompass.eu/alternatives.html
 
@@ -1812,6 +1812,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Verified against: https://www.se.com/ww/en/about-us/investor-relations/share-information/share-price/; https://www.se.com/nl/en/product-range/61264-ecostruxure-geo-scada-expert; https://www.se.com/uk/en/product-range/62685-easylogic-t150/
 - Last verified: 2026-12-17
 
+### SecuMailer (Secumail)
+
+- Country: Netherlands (headquarters: Lelystad, Netherlands)
+- Classification: EU/EEA headquartered. Dutch founder-owned company; the shared platform currently runs at a US cloud provider in European data centres (see hosting check).
+- Parent company: None (independent)
+- Ownership: Secumail B.V., founded in 2017; states that it is owned by its founders and has no external investors. Shareholders not published.
+- Categories: Cybersecurity, Email, Encryption
+- Description: Dutch secure email service that encrypts and verifies outgoing email from Outlook, Microsoft 365 or any mail server through a relay, with recipient authentication (SMS code, DigiD, itsme, iDIN), eIDAS-qualified registered email and large file transfer. Used by Dutch government and healthcare organisations.
+- Products: SecuMailer Secure Email; SecuFiler (large files); eIDAS Registered Mail (QREMS); Data Loss Prevention; Dutch Private Cloud (from Q1 2027)
+- Deployment: Public cloud / SaaS
+- Open source: No; on-premises: No; cloud: Yes
+- European option to consider when evaluating: Secure email to external recipients; Email encryption for healthcare and government; Registered email (eIDAS)
+- Website: https://www.secumailer.com
+- Verified against: https://www.secumailer.com/company/; FAQ: Dutch Private Cloud (https://www.secumailer.com/faq-private-dutch-cloud/); https://www.secumailer.com/trust-center/
+- Last verified: 2026-12-22
+
 ### secunet Security Networks
 
 - Country: Germany (headquarters: Essen, Germany)
@@ -2543,7 +2559,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Secusmart (Germany, 2014): German secure-phone encryption specialist used for German government communications; acquisition by BlackBerry (Canada) announced July 2014 and completed 19 December 2014 after German regulatory approval. It remains part of BlackBerry's secure communications business. New owner country: Canada. Source: https://www.securityweek.com/blackberry-completes-acquisition-german-anti-eavesdropping-firm
 - Skype (Luxembourg / Estonia, 2011): Luxembourg-based Skype Global (software developed largely in Estonia) acquired by Microsoft (United States) for USD 8.5 billion; completed 13 October 2011. New owner country: United States. Source: https://news.microsoft.com/2011/10/13/microsoft-officially-welcomes-skype
 
-## Sources (294)
+## Sources (305)
 
 Source page: https://eu-techcompass.eu/sources.html
 
@@ -2841,3 +2857,14 @@ Source page: https://eu-techcompass.eu/sources.html
 - Cyberbezpieczne Wodociągi - blisko 900 wniosków o dofinansowanie. Ministry of Digital Affairs, Poland. Published 2025-10-09, accessed 2026-12-17. https://www.gov.pl/web/cyfryzacja/cyberbezpieczne-wodociagi--blisko-900-wnioskow-o-dofinansowanie
 - Industrial Control System Security: Top 10 threats and countermeasures 2022 (BSI-CS 005E, version 1.50). Bundesamt für Sicherheit in der Informationstechnik (BSI), Germany. Published 2022-05-03, accessed 2026-12-17. https://www.allianz-fuer-cybersicherheit.de/SharedDocs/Downloads/Webs/ACS/DE/BSI-CS/BSI-CS_005E.pdf?__blob=publicationFile
 - Secure by Demand: Priority Considerations for Operational Technology Owners and Operators when Selecting Digital Products. CISA with partners incl. European Commission (DG CONNECT), BSI (Germany) and NCSC-NL (Netherlands). Published 2025-01-13, accessed 2026-12-17. https://www.ic3.gov/CSA/2025/250113.pdf
+- Proofpoint Completes Acquisition of Hornetsecurity. Proofpoint (press release). Published 2025-12-08, accessed 2026-12-21. https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-hornetsecurity
+- Hornetsecurity Buys Vade to Fuel Strength in France, Germany. BankInfoSecurity (Information Security Media Group). Published 2024-03-05, accessed 2026-12-21. https://www.bankinfosecurity.com/hornetsecurity-buys-vade-to-fuel-strength-in-france-germany-a-24523
+- Hornetsecurity Group to acquire Altospam, a leading French email security provider. Hornetsecurity (press release via PR Newswire). Published 2025-04-03, accessed 2026-12-21. https://www.prnewswire.com/news-releases/hornetsecurity-group-to-acquire-altospam-a-leading-french-email-security-provider-302418715.html
+- Proofpoint Closes Acquisition of Tessian. Proofpoint (press release). Published 2023-12-19, accessed 2026-12-21. https://www.proofpoint.com/au/newsroom/press-releases/proofpoint-closes-acquisition-tessian
+- Kiteworks Expands Market Reach While Reconfirming Commitment to Data Privacy With Zivver Acquisition. Kiteworks (press release). Published 2025-06-17, accessed 2026-12-21. https://www.kiteworks.com/company/press-releases/kiteworks-acquires-zivver-expanding-private-data-network-with-zero-knowledge-encryption/
+- NoSpamProxy Encryption: S/MIME, PGP, TLS and PDF Mail. Net at Work (NoSpamProxy product page). Published None, accessed 2026-12-21. https://www.nospamproxy.de/en/product/nospamproxy-encryption/
+- FAQ: Dutch Private Cloud. Secumail B.V. (SecuMailer). Published None, accessed 2026-12-22. https://www.secumailer.com/faq-private-dutch-cloud/
+- Mitsogo: creators of Hexnode. Mitsogo Inc.. Published None, accessed 2026-12-21. https://mitsogo.com/
+- About Scalefusion. ProMobi Technologies (Scalefusion). Published None, accessed 2026-12-21. https://scalefusion.com/about-us
+- Kandji is now Iru. Iru, Inc. (newsroom). Published 2025-10-22, accessed 2026-12-21. https://www.iru.com/newsroom/kandji-now-iru
+- Jamf: completion of acquisition by Francisco Partners (Form 8-K, exhibit 99.1). Jamf Holding Corp. (US SEC filing). Published 2026-01-30, accessed 2026-12-21. https://www.sec.gov/Archives/edgar/data/1721947/000110465926009193/tm264539d2_ex99-1.htm

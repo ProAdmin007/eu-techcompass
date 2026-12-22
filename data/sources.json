@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "Sources used on EU Tech Compass. Each entry was accessed and checked on the stated date.",
-    "lastUpdated": "2026-12-17",
+    "lastUpdated": "2026-12-21",
     "licence": "CC BY 4.0"
   },
   "sources": [
@@ -4100,6 +4100,159 @@
         "Cybersecurity"
       ],
       "summary": "This joint guidance, co-authored by DG CONNECT, BSI and NCSC-NL, helps OT buyers pick secure industrial automation and control products. Among its 12 elements: 'Ownership' (full operator autonomy with minimal vendor dependency, support contracts with local engineering firms), 'Protection of Data' (including data in transit to and from vendors) and 'Secure by Default' (no default passwords)."
+    },
+    {
+      "id": "proofpoint-hornetsecurity-2025",
+      "title": "Proofpoint Completes Acquisition of Hornetsecurity",
+      "organisation": "Proofpoint (press release)",
+      "url": "https://www.proofpoint.com/us/newsroom/press-releases/proofpoint-completes-acquisition-hornetsecurity",
+      "published": "2025-12-08",
+      "accessed": "2026-12-21",
+      "type": "Company",
+      "topics": [
+        "Cybersecurity",
+        "Sovereignty"
+      ],
+      "summary": "Proofpoint (United States) completed its acquisition of Hornetsecurity Group (Hanover, Germany) for a total consideration of USD 1.8 billion; Hornetsecurity continues as a business unit led by founder Daniel Hofmann."
+    },
+    {
+      "id": "hornetsecurity-vade-2024",
+      "title": "Hornetsecurity Buys Vade to Fuel Strength in France, Germany",
+      "organisation": "BankInfoSecurity (Information Security Media Group)",
+      "url": "https://www.bankinfosecurity.com/hornetsecurity-buys-vade-to-fuel-strength-in-france-germany-a-24523",
+      "published": "2024-03-05",
+      "accessed": "2026-12-21",
+      "type": "News",
+      "topics": [
+        "Cybersecurity",
+        "Sovereignty"
+      ],
+      "summary": "Hornetsecurity acquired the French email security vendor Vade; terms were not disclosed."
+    },
+    {
+      "id": "hornetsecurity-altospam-2025",
+      "title": "Hornetsecurity Group to acquire Altospam, a leading French email security provider",
+      "organisation": "Hornetsecurity (press release via PR Newswire)",
+      "url": "https://www.prnewswire.com/news-releases/hornetsecurity-group-to-acquire-altospam-a-leading-french-email-security-provider-302418715.html",
+      "published": "2025-04-03",
+      "accessed": "2026-12-21",
+      "type": "Company",
+      "topics": [
+        "Cybersecurity",
+        "Sovereignty"
+      ],
+      "summary": "Hornetsecurity signed a definitive agreement to acquire the French email security company Altospam, subject to approval by the French Ministry for the Economy under foreign direct investment rules."
+    },
+    {
+      "id": "proofpoint-tessian-2023",
+      "title": "Proofpoint Closes Acquisition of Tessian",
+      "organisation": "Proofpoint (press release)",
+      "url": "https://www.proofpoint.com/au/newsroom/press-releases/proofpoint-closes-acquisition-tessian",
+      "published": "2023-12-19",
+      "accessed": "2026-12-21",
+      "type": "Company",
+      "topics": [
+        "Cybersecurity",
+        "Sovereignty"
+      ],
+      "summary": "Proofpoint completed its acquisition of Tessian, a UK-founded AI-based email security and data loss prevention company."
+    },
+    {
+      "id": "kiteworks-zivver-2025",
+      "title": "Kiteworks Expands Market Reach While Reconfirming Commitment to Data Privacy With Zivver Acquisition",
+      "organisation": "Kiteworks (press release)",
+      "url": "https://www.kiteworks.com/company/press-releases/kiteworks-acquires-zivver-expanding-private-data-network-with-zero-knowledge-encryption/",
+      "published": "2025-06-17",
+      "accessed": "2026-12-21",
+      "type": "Company",
+      "topics": [
+        "Cybersecurity",
+        "Sovereignty"
+      ],
+      "summary": "Kiteworks (San Mateo, United States) announced the acquisition of Zivver, an Amsterdam-headquartered secure email platform."
+    },
+    {
+      "id": "nospamproxy-encryption",
+      "title": "NoSpamProxy Encryption: S/MIME, PGP, TLS and PDF Mail",
+      "organisation": "Net at Work (NoSpamProxy product page)",
+      "url": "https://www.nospamproxy.de/en/product/nospamproxy-encryption/",
+      "published": null,
+      "accessed": "2026-12-21",
+      "type": "Company",
+      "topics": [
+        "Cybersecurity"
+      ],
+      "summary": "PDF Mail converts an email with its attachments into a password-protected PDF, so recipients without their own certificate or key can receive encrypted email; the password is sent by SMS or set by the recipient in a web portal."
+    },
+    {
+      "id": "secumailer-dutch-cloud-faq",
+      "title": "FAQ: Dutch Private Cloud",
+      "organisation": "Secumail B.V. (SecuMailer)",
+      "url": "https://www.secumailer.com/faq-private-dutch-cloud/",
+      "published": null,
+      "accessed": "2026-12-22",
+      "type": "Company",
+      "topics": [
+        "Cloud",
+        "Sovereignty"
+      ],
+      "summary": "SecuMailer states that it processes data only within the EU but that its platform runs at an American cloud provider in European data centres; a Dutch Private Cloud at the Dutch host Uniserver is offered as a paid option from Q1 2027."
+    },
+    {
+      "id": "mitsogo-about",
+      "title": "Mitsogo: creators of Hexnode",
+      "organisation": "Mitsogo Inc.",
+      "url": "https://mitsogo.com/",
+      "published": null,
+      "accessed": "2026-12-21",
+      "type": "Company",
+      "topics": [
+        "Sovereignty",
+        "Cybersecurity"
+      ],
+      "summary": "Mitsogo Inc., maker of the Hexnode unified endpoint management platform, gives San Francisco as its headquarters, with offices in the United States, United Kingdom, Germany, South Africa, Singapore, the UAE and India (Bangalore, Chennai, Kochi)."
+    },
+    {
+      "id": "scalefusion-about",
+      "title": "About Scalefusion",
+      "organisation": "ProMobi Technologies (Scalefusion)",
+      "url": "https://scalefusion.com/about-us",
+      "published": null,
+      "accessed": "2026-12-21",
+      "type": "Company",
+      "topics": [
+        "Sovereignty",
+        "Cybersecurity"
+      ],
+      "summary": "Scalefusion is a product of ProMobi Technologies Pvt Ltd, headquartered in Pune, India."
+    },
+    {
+      "id": "iru-kandji-rename-2025",
+      "title": "Kandji is now Iru",
+      "organisation": "Iru, Inc. (newsroom)",
+      "url": "https://www.iru.com/newsroom/kandji-now-iru",
+      "published": "2025-10-22",
+      "accessed": "2026-12-21",
+      "type": "Company",
+      "topics": [
+        "Sovereignty",
+        "Cybersecurity"
+      ],
+      "summary": "The US Apple device management company Kandji renamed itself Iru; the announcement describes a rebrand, not a change of ownership."
+    },
+    {
+      "id": "jamf-francisco-partners-2026",
+      "title": "Jamf: completion of acquisition by Francisco Partners (Form 8-K, exhibit 99.1)",
+      "organisation": "Jamf Holding Corp. (US SEC filing)",
+      "url": "https://www.sec.gov/Archives/edgar/data/1721947/000110465926009193/tm264539d2_ex99-1.htm",
+      "published": "2026-01-30",
+      "accessed": "2026-12-21",
+      "type": "Company",
+      "topics": [
+        "Sovereignty",
+        "Cybersecurity"
+      ],
+      "summary": "Jamf (Minneapolis, United States) completed its acquisition by funds of Francisco Partners at USD 13.05 per share and was delisted from Nasdaq."
     }
   ]
 }

@@ -7,6 +7,13 @@
   <description>Niezależny serwis informacyjny o zakupach europejskich rozwiązań IT i cyberbezpieczeństwa oraz o suwerenności cyfrowej, finansowany z reklam i darowizn.</description>
   <language>pl</language>
   <item>
+    <title>Rozszerzone przewodniki: ochrona przed zagrożeniami mobilnymi, zdalny serwis i bezpieczeństwo poczty</title>
+    <link>https://eu-techcompass.eu/pl/updates.html#u-2026-12-22</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#pl-u-2026-12-22</guid>
+    <pubDate>Tue, 22 Dec 2026 09:00:00 +0000</pubDate>
+    <description>&lt;a href=&quot;https://eu-techcompass.eu/pl/guide-mobile-device-management.html#global-alternatives&quot;&gt;Przewodnik po urządzeniach mobilnych&lt;/a&gt; omawia teraz alternatywy dla Hexnode, Scalefusion, Kandji i Jamf oraz odpowiada na częste pytania o ochronę przed zagrożeniami mobilnymi. &lt;a href=&quot;https://eu-techcompass.eu/pl/guide-vpn-remote-access.html#remote-maintenance&quot;&gt;Przewodnik po dostępie zdalnym&lt;/a&gt; ma nową sekcję o bezpiecznym zdalnym serwisie maszyn i instalacji. &lt;a href=&quot;https://eu-techcompass.eu/pl/guide-email.html#security-alternatives&quot;&gt;Przewodnik po poczcie e-mail&lt;/a&gt; wyjaśnia, które marki bezpieczeństwa poczty należą teraz do firm amerykańskich i co może je zastąpić; do bazy danych dodano SecuMailer. Strona &lt;a href=&quot;https://eu-techcompass.eu/pl/why-europe.html#definition&quot;&gt;Dlaczego Europa&lt;/a&gt; zaczyna się teraz od krótkiej definicji suwerenności cyfrowej.</description>
+  </item>
+  <item>
     <title>Trzy kontrole każdej firmy: siedziba prawna, kontrola i hosting</title>
     <link>https://eu-techcompass.eu/pl/updates.html#u-2026-12-18</link>
     <guid isPermaLink="false">https://eu-techcompass.eu/#pl-u-2026-12-18</guid>

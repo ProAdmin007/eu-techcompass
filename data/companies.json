@@ -1,7 +1,7 @@
 {
   "meta": {
     "description": "European technology alternatives database for EU Tech Compass. Inclusion is not an endorsement. Verify current ownership with the supplier.",
-    "lastUpdated": "2026-12-18",
+    "lastUpdated": "2026-12-22",
     "licence": "CC BY 4.0"
   },
   "companies": [
@@ -7148,6 +7148,71 @@
           "source": "https://www.se.com/nl/en/product-range/61264-ecostruxure-geo-scada-expert",
           "sourceType": "company",
           "checked": "2026-12-18"
+        }
+      }
+    },
+    {
+      "id": "secumailer",
+      "name": "SecuMailer (Secumail)",
+      "country": "Netherlands",
+      "countryCode": "NL",
+      "headquarters": "Lelystad, Netherlands",
+      "parentCompany": "None (independent)",
+      "ownership": "Secumail B.V., founded in 2017; states that it is owned by its founders and has no external investors. Shareholders not published.",
+      "classification": "eu-hq",
+      "classificationNote": "Dutch founder-owned company; the shared platform currently runs at a US cloud provider in European data centres (see hosting check).",
+      "categories": [
+        "Cybersecurity",
+        "Email",
+        "Encryption"
+      ],
+      "description": "Dutch secure email service that encrypts and verifies outgoing email from Outlook, Microsoft 365 or any mail server through a relay, with recipient authentication (SMS code, DigiD, itsme, iDIN), eIDAS-qualified registered email and large file transfer. Used by Dutch government and healthcare organisations.",
+      "products": [
+        "SecuMailer Secure Email",
+        "SecuFiler (large files)",
+        "eIDAS Registered Mail (QREMS)",
+        "Data Loss Prevention",
+        "Dutch Private Cloud (from Q1 2027)"
+      ],
+      "deployment": [
+        "Public cloud / SaaS"
+      ],
+      "openSource": "No",
+      "onPremises": "No",
+      "cloud": "Yes",
+      "website": "https://www.secumailer.com",
+      "evaluating": [
+        "Secure email to external recipients",
+        "Email encryption for healthcare and government",
+        "Registered email (eIDAS)"
+      ],
+      "sources": [
+        "https://www.secumailer.com/company/",
+        "https://www.secumailer.com/faq-private-dutch-cloud/",
+        "https://www.secumailer.com/trust-center/"
+      ],
+      "lastVerified": "2026-12-22",
+      "checks": {
+        "seat": {
+          "result": "Yes",
+          "basis": "Secumail B.V. (trade name SecuMailer), Zilverparkkade 72, 8232 WK Lelystad, Netherlands; Chamber of Commerce (KvK) 69887594. The LEI record (72450013NUJXLEMGB190) confirms name, number and address.",
+          "source": "https://lei.bloomberg.com/leis/view/72450013NUJXLEMGB190",
+          "sourceType": "register",
+          "checked": "2026-12-22"
+        },
+        "control": {
+          "result": "Yes",
+          "basis": "Describes itself as a Dutch company owned by its founders, with no external investors; co-founder Yvonne Hoogendoorn is CEO. The LEI record reports no parent. Shareholders not published.",
+          "source": "https://www.secumailer.com/company/",
+          "sourceType": "company",
+          "checked": "2026-12-22"
+        },
+        "hosting": {
+          "result": "Partly",
+          "basis": "SecuMailer states that data is processed only in the EU, but that the platform runs at an American cloud provider in European data centres. A Dutch Private Cloud at the Dutch host Uniserver is offered as a paid option from Q1 2027. No on-premises version.",
+          "source": "https://www.secumailer.com/faq-private-dutch-cloud/",
+          "sourceType": "company",
+          "checked": "2026-12-22"
         }
       }
     },

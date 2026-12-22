@@ -121,7 +121,9 @@
         "opnsense-deciso",
         "wallix",
         "teamviewer",
-        "anydesk"
+        "anydesk",
+        "insys-icom",
+        "phoenix-contact"
       ]
     },
     {
@@ -135,7 +137,8 @@
         "open-xchange",
         "grommunio",
         "nospamproxy",
-        "retarus"
+        "retarus",
+        "secumailer"
       ]
     },
     {
