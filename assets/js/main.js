@@ -446,8 +446,7 @@ var LANG_KEY = 'every-it-euro-lang';
 
   /* ---------- "On this page": table of contents beside the content ----------
    * Built from the page's own .toc list (curated, translated labels) or, without one, from the h2 headings.
-   * On wide screens (1200px and up) it is an always-open column to the right of the content, which makes
-   * room for it, and it follows while scrolling. On smaller screens it is a button at the bottom right that
+   * On wide screens (1440px and up) it is an always-open column in the free space to the right of the content, and it follows while scrolling. On smaller screens it is a button at the bottom right that
    * opens the list. The current section is highlighted. Pages with fewer than three sections get none. */
   function initPageToc() {
     var T = S.toc || {};
@@ -492,7 +491,7 @@ var LANG_KEY = 'every-it-euro-lang';
     var current = box.querySelector('.page-toc-current');
     var links = list.querySelectorAll('a[data-i]');
     var heroBand = document.querySelector('main .hero, main .page-hero');
-    var wideQuery = window.matchMedia('(min-width: 1200px)');
+    var wideQuery = window.matchMedia('(min-width: 1440px)');
     var hero = heroToc || document.querySelector('main .hero, main .page-hero');
 
     function isWide() { return wideQuery.matches; }
