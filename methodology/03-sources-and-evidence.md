@@ -21,7 +21,7 @@ Not accepted as the only source: blogs, vendor comparison sites, marketing mater
 - **No fabricated statistics.** Every number comes from a cited source, or is clearly marked as an assumption or illustration.
 - **Report figures as published.** State the period (e.g. "financial year 2025") and the currency. Do not convert currencies unless the conversion and its rate are stated.
 - **Derived figures** (percentages, ratios) must be reproducible from the cited figures.
-- **Where reliable figures do not exist**, use a conceptual explanation and say that it is conceptual (as in the €100 explorer).
+- **Where reliable figures do not exist**, use a conceptual explanation and say that it is conceptual (as in the €100,000 explorer).
 
 ## Quotes
 

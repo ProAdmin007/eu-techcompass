@@ -29,11 +29,12 @@
   ],
   "deployment": [
    "On-premises",
-   "Appliance"
+   "Appliance",
+   "Public cloud / SaaS"
   ],
   "openSource": "No",
   "onPremises": "Yes",
-  "cloud": "No",
+  "cloud": "Optional",
   "website": "https://www.yubico.com",
   "evaluating": [
    "Phishing-resistant MFA / FIDO2 hardware keys",
@@ -44,7 +45,7 @@
    "https://investors.yubico.com/sv/yubico-establishes-singapore-as-third-global-headquarters-accelerating-asia-pacific-growth/",
    "https://www.placera.se/pressmeddelanden/yubico-jerrod-chong-appointed-ceo-of-yubico-20260504"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -62,28 +63,29 @@
    },
    "hosting": {
     "result": "Customer",
-    "basis": "YubiKeys and YubiHSM are hardware devices used by the customer; no vendor-hosted service is required.",
+    "basis": "YubiKeys and YubiHSM are hardware devices used by the customer; no vendor-hosted service is required. Yubico also operates the optional YubiEnterprise services (YubiKey as a Service subscription, Delivery and console). They run on Google Cloud, with AWS for backups and email; regions are not stated, and the service holds only customer and shipping contact data.",
     "source": "https://investors.yubico.com/en/investors/ownership-structure/",
     "sourceType": "company",
-    "checked": "2026-12-18"
+    "checked": "2026-12-30"
    }
   },
   "procurement": {
    "certifications": [
     {
      "name": "SOC 2 Type II",
-     "scope": "Yubico (2026 SOC 2 Type 2 report listed in Trust Center; audit period not shown)",
-     "source": "https://trust.yubico.com/",
+     "scope": "YubiEnterprise Services (YubiEnterprise Delivery and YubiEnterprise Subscription), examined by Schellman & Company. The Trust Center lists a '2026 SOC 2 Type 2 - Report' but also a notice that an updated report was expected in October 2026; audit period not shown.",
+     "source": "https://www.yubico.com/trust/data-security-and-privacy/",
      "sourceType": "company"
     }
    ],
    "dpa": {
     "result": "Yes",
+    "note": "Trust Center: Yubico 'will enter into a DPA'.",
     "source": "https://trust.yubico.com/"
    },
    "sccs": {
     "result": "Unknown",
-    "note": "Most listed sub-processors are US entities. No SCC reference found in the enterprise agreement."
+    "note": "Most listed sub-processors are US entities; no SCC reference found in the Trust Center or the YubiEnterprise terms."
    },
    "subprocessors": {
     "result": "Yes",
@@ -91,7 +93,7 @@
    },
    "exit": {
     "result": "N/A",
-    "basis": "Hardware security keys and HSMs; secrets stay on the customer's devices. The YubiKey-as-a-Service portal holds only order and shipping data."
+    "basis": "Hardware security keys and HSMs; secrets stay on the customer's devices. The YubiKey-as-a-Service (YubiEnterprise) portal holds only customer and shipping contact data (name, address, phone, email)."
    },
    "checked": "2026-12-30"
   },

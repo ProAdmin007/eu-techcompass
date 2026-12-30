@@ -36,7 +36,7 @@ The site is available in **English, German, French, Spanish, Italian, Polish and
 
 | Page | What it contains |
 |---|---|
-| `index.html` | Hero, the "Where does your IT euro go?" flow, the interactive €100 explorer, editorial position |
+| `index.html` | Hero, the "Where does your IT euro go?" flow, the interactive €100,000 explorer, editorial position |
 | `why-europe.html` | Four types of sovereignty, why EU hosting ≠ sovereignty, the European technology stack, jurisdiction, myths |
 | `cybersecurity.html` | Why security tooling is special, layers of dependency, 19 technology areas, **OT & critical infrastructure** |
 | `alternatives.html` | Filterable database of European companies, classification criteria, ownership changes to watch |

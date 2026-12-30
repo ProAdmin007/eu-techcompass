@@ -3,6 +3,36 @@
   "changes": [
     {
       "date": "2026-12-30",
+      "type": "removed",
+      "companies": [
+        "F-Secure"
+      ],
+      "text": {
+        "en": "Since the 2022 demerger F-Secure sells only consumer security products, mainly through telecom operators. Its former business unit, WithSecure, stays in the database.",
+        "de": "Seit der Abspaltung 2022 verkauft F-Secure nur noch Sicherheitsprodukte für Verbraucher, vor allem über Telekommunikationsanbieter. Der frühere Geschäftskundenbereich, WithSecure, bleibt in der Datenbank.",
+        "fr": "Depuis la scission de 2022, F-Secure ne vend plus que des produits de sécurité pour les particuliers, principalement via des opérateurs télécoms. Son ancienne activité entreprises, WithSecure, reste dans la base.",
+        "es": "Desde la escisión de 2022, F-Secure solo vende productos de seguridad para consumidores, sobre todo a través de operadores de telecomunicaciones. Su antigua división de empresas, WithSecure, sigue en la base de datos.",
+        "it": "Dalla scissione del 2022 F-Secure vende solo prodotti di sicurezza per consumatori, soprattutto tramite operatori di telecomunicazioni. La sua ex divisione aziendale, WithSecure, resta nel database.",
+        "pl": "Od podziału w 2022 r. F-Secure sprzedaje wyłącznie produkty bezpieczeństwa dla konsumentów, głównie przez operatorów telekomunikacyjnych. Jej dawny dział biznesowy, WithSecure, pozostaje w bazie.",
+        "nl": "Sinds de splitsing in 2022 verkoopt F-Secure alleen nog beveiligingsproducten voor consumenten, vooral via telecomaanbieders. Het voormalige zakelijke onderdeel, WithSecure, blijft in de database."
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "type": "updated",
+      "fields": [
+        "cloud",
+        "checks"
+      ],
+      "companies": [
+        "nitrokey",
+        "nordic-semiconductor",
+        "vivavis",
+        "yubico"
+      ]
+    },
+    {
+      "date": "2026-12-30",
       "type": "procurement",
       "count": 157
     },

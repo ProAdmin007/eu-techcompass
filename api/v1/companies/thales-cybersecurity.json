@@ -51,7 +51,7 @@
    "https://ibsintelligence.com/?p=549279",
    "https://www.thalesgroup.com/en/news-centre/press-releases/thales-launches-imperva-aws-help-organizations-protect-applications-and"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -76,7 +76,34 @@
    }
   },
   "procurement": {
-   "certifications": [],
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, Thales DIS CPL Canada, Inc.: ISMS for development, maintenance and provisioning of SafeNet Trusted Access (STA), Data Protection on Demand platform services (Luna Cloud HSM, CipherTrust Data Security Platform as a Service, payShield Cloud HSM) and IdCloud operations; aligned with ISO/IEC 27017 and 27018. Schellman Compliance, cert. 1541862-12, issued 20 Nov 2025. In-scope data centres include Equinix FR4 Frankfurt and Amsterdam as well as Sunnyvale and Ashburn (US).",
+     "validUntil": "2027-03-08",
+     "source": "https://thalesdocs.com/dpod/extern/white_paper/Thales - ISO 27001 Certificate - 2025.pdf",
+     "sourceType": "company"
+    },
+    {
+     "name": "CSA STAR Level 2",
+     "scope": "Imperva Application Security Platform (listed under Thales DIS CPL Canada Inc.): CSA STAR Level 2 Certification v4.0 (ISO/IEC 27001-based plus CSA Cloud Controls Matrix), created or renewed 9 Sep 2026. Certifying body not named on the registry page.",
+     "source": "https://cloudsecurityalliance.org/star/registry/services/application-security-platform",
+     "sourceType": "register"
+    },
+    {
+     "name": "Common Criteria",
+     "scope": "Luna K7 cryptographic module (Luna HSM 7), firmware 7.8.5: Common Criteria certification and eIDAS QSCD certification by TrustCB (Dutch NSCIB scheme), 5 Sep 2025 to 5 Sep 2030. These supersede the 2022 certificates for firmware 7.7.0 to 7.7.2 (A-SIT QSCD; also listed as a remote QSCD on the eIDAS Dashboard).",
+     "validUntil": "2030-09-05",
+     "source": "https://thalesdocs.com/gphsm/luna/7/docs/network/Content/compliance/cc-eidas.htm",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "SafeNet Trusted Access, OneWelcome and IdCloud: SOC 2 Type II audit covering security, availability and confidentiality (audit period not stated).",
+     "source": "https://cpl.thalesgroup.com/access-management/certifications-standards",
+     "sourceType": "company"
+    }
+   ],
    "dpa": {
     "result": "Yes",
     "source": "https://www.imperva.com/trust-center/gdpr/"

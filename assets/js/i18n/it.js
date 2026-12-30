@@ -6,7 +6,7 @@ window.EveryItEuroStrings = {
   copied: 'Copiato negli appunti.',
   copyFailed: 'Copia non riuscita. Selezionare e copiare il testo manualmente.',
 
-  /* €100 explorer (index.html) */
+  /* €100,000 explorer (index.html) */
   explorer: {
     levels: {
       'eu': 'Prevalentemente in Europa',

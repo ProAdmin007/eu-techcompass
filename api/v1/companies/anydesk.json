@@ -39,7 +39,7 @@
    "https://www.insightpartners.com/about-us/news-press/global-software-innovator-anydesk-launches-expansion-with-leading-growth-equity-investor-insight-partners/",
    "https://anydesk.com/data-processing-agreement"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -64,22 +64,32 @@
    }
   },
   "procurement": {
-   "certifications": [],
+   "certifications": [
+    {
+     "name": "SOC 2 Type I",
+     "scope": "AnyDesk Trust Center lists a SOC 2 Type I report and a 'SOC 2 Type 2 Bridge Letter Audit Confirmation'; audited entity, scope and period not shown. No ISO/IEC 27001 certificate of AnyDesk itself found (ISO 27001 is claimed for its data-centre partners).",
+     "source": "https://trust.anydesk.com/",
+     "sourceType": "company"
+    }
+   ],
    "dpa": {
     "result": "Yes",
-    "source": "https://anydesk.com/data-processing-agreement"
+    "note": "DPA last updated 10 Oct 2025; applies to new customers from that date and to existing paying customers from their renewal date.",
+    "source": "https://anydesk.com.cn/en/data-processing-agreement"
    },
    "sccs": {
-    "result": "Unknown",
-    "note": "DPA page behind Cloudflare challenge; could not read the transfer clause."
+    "result": "Not needed",
+    "note": "DPA s. 2.9: processing generally takes place in the EU/EEA; any processing outside must meet Art. 44 ff. GDPR. SCCs are not named. Listed hosting sub-processors are AWS (Luxembourg), OVHcloud (Cologne) and Hetzner (Gunzenhausen).",
+    "source": "https://anydesk.com.cn/en/data-processing-agreement"
    },
    "subprocessors": {
-    "result": "Unknown"
+    "result": "Yes",
+    "source": "https://trust.anydesk.com/subprocessors"
    },
    "exit": {
-    "result": "Unknown",
-    "basis": "DORA supplementary terms say access, recovery and return of customer data are governed by the GTC and DPA; terms not readable.",
-    "source": "https://anydesk.com/fr/dora"
+    "result": "Partly",
+    "basis": "DPA s. 9.2: at the end of the contract the processor returns all documents, processing results and data records to the controller, or destroys them if not instructed otherwise; a deletion log is provided on request. No export format or time limit stated.",
+    "source": "https://anydesk.com.cn/en/data-processing-agreement"
    },
    "checked": "2026-12-30"
   },

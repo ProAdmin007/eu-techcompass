@@ -133,7 +133,7 @@ var LANG_KEY = 'every-it-euro-lang';
     });
   }
 
-  /* ---------- "What happens when you spend €100?" explorer ---------- */
+  /* ---------- "What happens when you spend €100,000?" explorer ---------- */
   /* Level of each dimension per profile. The explanatory notes are in assets/js/i18n/<lang>.js. */
   var PROFILES = {
     'eu-full': { sales: 'eu', rd: 'eu', ip: 'eu', infra: 'eu', profit: 'mixed', tax: 'eu', law: 'eu', eco: 'eu' },

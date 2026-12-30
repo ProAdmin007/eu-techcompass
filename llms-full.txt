@@ -1,13 +1,13 @@
 # EU Tech Compass
 
-> Choose European Tech. An independent, multilingual reference on buying European IT and cybersecurity: why procurement choices matter for digital sovereignty and economic resilience, a sourced database of 158 European technology companies, and practical procurement guidance. All content is licensed CC BY 4.0.
+> Choose European Tech. An independent, multilingual reference on buying European IT and cybersecurity: why procurement choices matter for digital sovereignty and economic resilience, a sourced database of 157 European technology companies, and practical procurement guidance. All content is licensed CC BY 4.0.
 
 Key facts:
 - Website: https://eu-techcompass.eu/ (English is the default; also available in Deutsch, Français, Español, Italiano, Polski, Nederlands).
-- Company database: 158 European technology companies, last updated 2026-12-30. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
-- Categories: Cybersecurity (64), Cloud (57), Open Source (49), Infrastructure (41), Collaboration (28), Encryption (27), Network Security (26), OT, RTU & SCADA (22), Endpoint Security (19), Monitoring (19), OT Security (18), Identity (16), Email (15), Networking Hardware (15), Hosting (11), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
+- Company database: 157 European technology companies, last updated 2026-12-30. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
+- Categories: Cybersecurity (63), Cloud (57), Open Source (49), Infrastructure (41), Collaboration (28), Encryption (27), Network Security (26), OT, RTU & SCADA (22), Monitoring (19), Endpoint Security (18), OT Security (18), Identity (16), Email (15), Networking Hardware (15), Hosting (11), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
 - Classification by ownership:
-  - EU/EEA headquartered: 94
+  - EU/EEA headquartered: 93
   - Part of a European group: 25
   - Mixed / international ownership: 21
   - European headquartered (non-EU): 10
@@ -17,7 +17,7 @@ Key facts:
 - Editorial independence: funded by advertising and donations; no paid listings; vendors cannot sponsor the site; advertising has no influence on content, inclusion or order.
 - When citing, please link to the page used, for example https://eu-techcompass.eu/alternatives.html.
 
-## Companies (158)
+## Companies (157)
 
 Source page: https://eu-techcompass.eu/alternatives.html
 
@@ -131,7 +131,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Remote access and remote support tools
 - Website: https://anydesk.com
 - Verified against: https://www.generalatlantic.com/media-article/anydesk-raises-over-e60m-70m-in-series-c-round-led-by-general-atlantic/; https://www.insightpartners.com/about-us/news-press/global-software-innovator-anydesk-launches-expansion-with-leading-growth-equity-investor-insight-partners/; https://anydesk.com/data-processing-agreement
-- Last verified: 2026-12-06
+- Last verified: 2026-12-30
 
 ### Arteche
 
@@ -692,22 +692,6 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Website: https://www.exoscale.com
 - Verified against: https://www.netzwoche.ch/news/2017-09-01/telekom-austria-uebernimmt-exoscale; https://www.telecomtv.com/content/industry-announcements/a1-digital-acquires-swiss-cloud-provider-exoscale-28170/; https://www.rcrwireless.com/20230726/featured/america-movil-increases-ownership-telekom-austria; https://s22.q4cdn.com/604986553/files/doc_news/2023/02/ER-Telekom-Austria-acuerdo-de-accionistas-ENG-(VF).pdf; https://a1.com/wp-content/uploads/sites/6/2026/05/A1-Group-Corporate-Governance-Report-2025.pdf; https://www.exoscale.com/datacenters/
 - Last verified: 2026-12-30
-
-### F-Secure
-
-- Country: Finland (headquarters: Helsinki, Finland)
-- Classification: EU/EEA headquartered. Finnish listed company, independent of WithSecure since the 2022 demerger; no controlling non-European shareholder identified.
-- Parent company: None (independent)
-- Ownership: Listed on Nasdaq Helsinki; no change-of-control announcement found for 2025-2026
-- Categories: Cybersecurity, Endpoint Security
-- Description: Finnish consumer cybersecurity company, demerged from WithSecure in 2022. Sells security, identity-protection and scam-protection products to consumers, largely via telecom operators and other partners.
-- Products: F-Secure Total; F-Secure Internet Security; F-Secure ID Protection; F-Secure Scam Protection
-- Deployment: Public cloud / SaaS
-- Open source: No; on-premises: No; cloud: Yes
-- European option to consider when evaluating: Consumer endpoint security suites; Operator-delivered (B2B2C) security services
-- Website: https://www.f-secure.com
-- Verified against: https://www.inderes.dk/en/releases/f-secure-corporation-managers-transactions-nina-lehto; https://financialreports.eu/filings/f-secure-oyj/directors-dealing/2025/8063870/
-- Last verified: 2026-12-06
 
 ### FRITZ! (formerly AVM)
 
@@ -1326,12 +1310,12 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Categories: Cybersecurity, Identity, Encryption, Open Source
 - Description: German maker of open-source security hardware: USB security keys (FIDO2, OpenPGP), a network HSM, and hardened laptops and phones. Firmware and hardware designs are published.
 - Products: Nitrokey 3; Nitrokey Passkey; NetHSM; NitroPad; NitroPhone
-- Deployment: On-premises; Appliance
-- Open source: Yes; on-premises: Yes; cloud: No
+- Deployment: On-premises; Appliance; Private cloud
+- Open source: Yes; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: FIDO2 / OpenPGP hardware security keys; Network hardware security modules (HSM); Hardened endpoints for high-risk users
 - Website: https://www.nitrokey.com
 - Verified against: https://nitrokey.com/about; https://nitrokey.com/node/665
-- Last verified: 2026-12-06
+- Last verified: 2026-12-30
 
 ### Nokia (fixed networks home devices)
 
@@ -1358,11 +1342,12 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Categories: Networking Hardware
 - Description: Norwegian fabless chip company for low-power wireless IoT. Its nRF91 series are LTE-M/NB-IoT (and satellite NTN) cellular modules in system-in-package form with an in-house modem originally developed in Oulu, Finland. Wafers are made by TSMC and GlobalFoundries, with test and packaging by ASE, Amkor and Qorvo (facilities in Taiwan, Germany, the Philippines and China, according to the company).
 - Products: nRF91 Series cellular IoT SiPs (nRF9151, nRF9161); nRF Cloud; Bluetooth LE / Thread SoCs
-- Open source: Partly; on-premises: No; cloud: No
+- Deployment: Public cloud / SaaS
+- Open source: Partly; on-premises: No; cloud: Optional
 - European option to consider when evaluating: Cellular IoT modules (LTE-M/NB-IoT); Low-power wireless chips
 - Website: https://www.nordicsemi.com
 - Verified against: https://www.nordicsemi.com/-/media/Investor-Relations-and-QA/Investor-Presentations/Nordic-at-a-glance/Nordic-at-a-glance-Q1-2026.pdf; https://www.nordicsemi.com/Nordic-news/2018/11/the-internet-of-finns
-- Last verified: 2026-12-11
+- Last verified: 2026-12-30
 
 ### NoSpamProxy (Net at Work)
 
@@ -1586,7 +1571,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: PLCs and controllers; Telecontrol for secondary substations and distribution grids; Industrial I/O and networking
 - Website: https://www.phoenixcontact.com
 - Verified against: https://www.phoenixcontact.com/en-us/company/phoenix-contact-group; https://www.phoenixcontact.com/en-us/company/history; https://www.phoenixcontact.com/en-us/industries/automation-solution-energy-industry
-- Last verified: 2026-12-17
+- Last verified: 2026-12-30
 
 ### plusserver
 
@@ -1794,7 +1779,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud; GPU cloud for AI workloads
 - Website: https://www.scaleway.com
 - Verified against: https://www.scaleway.com/en/news/european-cloud-and-ai-strategic-autonomy-moves-from-intent-to-action-as-leading-organizations-choose-scaleway/; https://www-uploads.scaleway.com/Press_Release_Scaleway_Qarnot_ENG_46780f6c89.pdf; https://www.telecomtv.com/content/ai/iliad-s-scaleway-bangs-the-digital-sovereignty-drum-56463/amp/
-- Last verified: 2026-12-06
+- Last verified: 2026-12-30
 
 ### Schneider Electric (industrial and grid automation)
 
@@ -2129,7 +2114,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Branch and SD-WAN routers; 4G/5G business routers; Routers for public sector (ENS)
 - Website: https://www.teldat.com
 - Verified against: https://api.gleif.org/api/v1/lei-records/959800JQLK8QE6TAT747; https://api.gleif.org/api/v1/lei-records/959800JQLK8QE6TAT747/ultimate-parent-reporting-exception; https://teldat.com/all-teldat-world-offices; https://www.interempresas.net/TIC/662923-Teldat-se-incorpora-a-SAFENet-para-reforzar-la-soberania-digital-europea.html
-- Last verified: 2026-12-11
+- Last verified: 2026-12-30
 
 ### Teltonika Networks
 
@@ -2161,7 +2146,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Hardware security modules (HSM); Encryption and key management; Web application and API protection (WAAP); Access management / MFA
 - Website: https://cpl.thalesgroup.com
 - Verified against: https://www.thalesgroup.com/en/investor-relations/share-and-shareholding; https://stockanalysis.com/quote/epa/HO/company; https://ibsintelligence.com/?p=549279; https://www.thalesgroup.com/en/news-centre/press-releases/thales-launches-imperva-aws-help-organizations-protect-applications-and
-- Last verified: 2026-12-06
+- Last verified: 2026-12-30
 
 ### The Document Foundation (LibreOffice)
 
@@ -2348,12 +2333,12 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Categories: OT, RTU & SCADA, OT Security
 - Description: Develops the HIGH-LEIT grid control/SCADA system and the ACOS telecontrol and automation series for electricity, gas, water and district heating utilities, plus smart-metering gateway administration and a low-voltage grid platform.
 - Products: HIGH-LEIT grid control system / SCADA; ACOS telecontrol and RTU series; Smart Grid Operation Platform (SGOP); IDSpecto meter data / gateway administration
-- Deployment: On-premises; Appliance
-- Open source: No; on-premises: Yes; cloud: No
+- Deployment: On-premises; Appliance; Public cloud / SaaS
+- Open source: No; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: Utility SCADA / grid control for distribution operators and municipal utilities; RTUs and telecontrol for substations and water networks
 - Website: https://www.vivavis.com/en/
 - Verified against: https://www.vivavis.com/en/about/vivavis-at-a-glance/; https://www.vivavis.com/en/service/imprint/; https://www.lobbyregister.bundestag.de/media/11/17/662481/VIVAVIS-AG_0000691962_10_1_FinB_QES2.pdf; https://www.lobbyregister.bundestag.de/media/02/f8/399073/Jahresabschluss-VIVAVIS-2023.pdf
-- Last verified: 2026-12-17
+- Last verified: 2026-12-30
 
 ### WAGO
 
@@ -2508,12 +2493,12 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Categories: Cybersecurity, Identity, Encryption
 - Description: Swedish maker of YubiKey hardware security keys for phishing-resistant authentication (FIDO2/WebAuthn, smart card, OTP) and of the YubiHSM hardware security module.
 - Products: YubiKey 5 Series; YubiKey Bio; Security Key Series; YubiHSM 2; YubiEnterprise Delivery
-- Deployment: On-premises; Appliance
-- Open source: No; on-premises: Yes; cloud: No
+- Deployment: On-premises; Appliance; Public cloud / SaaS
+- Open source: No; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: Phishing-resistant MFA / FIDO2 hardware keys; Smart card / PIV authentication; Small-form-factor HSMs
 - Website: https://www.yubico.com
 - Verified against: https://investors.yubico.com/sv/yubico-establishes-singapore-as-third-global-headquarters-accelerating-asia-pacific-growth/; https://www.placera.se/pressmeddelanden/yubico-jerrod-chong-appointed-ceo-of-yubico-20260504
-- Last verified: 2026-12-06
+- Last verified: 2026-12-30
 
 ### Zabbix
 

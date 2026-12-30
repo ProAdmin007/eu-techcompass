@@ -8,7 +8,7 @@ window.EveryItEuroStringsEn = {
   copied: 'Copied to clipboard.',
   copyFailed: 'Copying failed. Please select and copy the text manually.',
 
-  /* €100 explorer (index.html) */
+  /* €100,000 explorer (index.html) */
   explorer: {
     levels: {
       'eu': 'Largely in Europe',

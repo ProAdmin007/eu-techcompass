@@ -43,7 +43,7 @@
    "https://teldat.com/all-teldat-world-offices",
    "https://www.interempresas.net/TIC/662923-Teldat-se-incorpora-a-SAFENet-para-reforzar-la-soberania-digital-europea.html"
   ],
-  "lastVerified": "2026-12-11",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -68,7 +68,20 @@
    }
   },
   "procurement": {
-   "certifications": [],
+   "certifications": [
+    {
+     "name": "CCN product certification (LINCE)",
+     "scope": "Product certification by Spain's Centro Criptológico Nacional of 'Teldat Router M2 v11.02.02.85.03' at LINCE level (evaluation lab jtsec), Resolution 1A0/38568/2024 of 16 Dec 2024, BOE 23 Jan 2025. No end date stated.",
+     "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-1188",
+     "sourceType": "regulator"
+    },
+    {
+     "name": "CCN product certification (LINCE)",
+     "scope": "Product certification by CCN of 'Teldat-M1 Series, Software 11.01.09.90.01' at LINCE + MEC level (lab Applus Laboratories, report INF-3986), Resolution 1A0/38172/2023 of 12 Apr 2023, BOE 24 Apr 2023. No end date stated.",
+     "source": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-9905",
+     "sourceType": "regulator"
+    }
+   ],
    "dpa": {
     "result": "Unknown"
    },

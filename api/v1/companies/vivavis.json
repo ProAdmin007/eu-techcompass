@@ -27,11 +27,12 @@
   ],
   "deployment": [
    "On-premises",
-   "Appliance"
+   "Appliance",
+   "Public cloud / SaaS"
   ],
   "openSource": "No",
   "onPremises": "Yes",
-  "cloud": "No",
+  "cloud": "Optional",
   "website": "https://www.vivavis.com/en/",
   "evaluating": [
    "Utility SCADA / grid control for distribution operators and municipal utilities",
@@ -43,7 +44,7 @@
    "https://www.lobbyregister.bundestag.de/media/11/17/662481/VIVAVIS-AG_0000691962_10_1_FinB_QES2.pdf",
    "https://www.lobbyregister.bundestag.de/media/02/f8/399073/Jahresabschluss-VIVAVIS-2023.pdf"
   ],
-  "lastVerified": "2026-12-17",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -61,10 +62,10 @@
    },
    "hosting": {
     "result": "Yes",
-    "basis": "The V-Stack OT operating platform runs in data centres and an OpenStack sovereign cloud of TelemaxX (Karlsruhe, owned by regional municipal utilities), with VIVAVIS operating the platform; SCADA and telecontrol products are also installed on customer premises.",
+    "basis": "The V-Stack OT operating platform runs in data centres and an OpenStack sovereign cloud of TelemaxX (Karlsruhe, owned by regional municipal utilities), with VIVAVIS operating the platform; SCADA and telecontrol products are also installed on customer premises. VIVAVIS also runs smart-meter gateway administration as an outsourced service from its own data centre, with operators in Koblenz.",
     "source": "https://www.vivavis.com/en/digital-sovereignty-for-the-energy-sector-vivavis-and-telemaxx-join-forces-to-ensure-the-secure-operation-of-critical-ot-applications/",
     "sourceType": "company",
-    "checked": "2026-12-18"
+    "checked": "2026-12-30"
    }
   },
   "procurement": {
@@ -78,17 +79,20 @@
     }
    ],
    "dpa": {
-    "result": "Unknown"
+    "result": "Unknown",
+    "note": "VIVAVIS runs hosted services (GWA BPO gateway administration 'im Rechenzentrum der VIVAVIS AG'; V-Stack managed platform in German data centres). The service level is set in the framework contract; no DPA found."
    },
    "sccs": {
-    "result": "Unknown"
+    "result": "Unknown",
+    "note": "Hosted services are run in Germany per VIVAVIS; no transfer terms found."
    },
    "subprocessors": {
     "result": "Unknown"
    },
    "exit": {
-    "result": "N/A",
-    "basis": "Core products (HIGH-LEIT SCADA, ACOS RTUs) are installed and run by the customer; data stays with the customer."
+    "result": "Unknown",
+    "basis": "Core products (HIGH-LEIT SCADA, ACOS RTUs) are installed and run by the customer. For the hosted V-Stack and GWA BPO services no exit or data-return terms were found.",
+    "source": "https://www.vivavis.com/en/v-stack-platform/"
    },
    "checked": "2026-12-30"
   },

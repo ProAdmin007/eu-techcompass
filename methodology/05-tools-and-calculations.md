@@ -1,6 +1,6 @@
 # 05 — Tools and calculations
 
-## The €100 explorer (home page)
+## The €100,000 explorer (home page)
 
 - **Qualitative by design.** It shows where value *tends* to accumulate for five supplier profiles across eight dimensions (sales and services, R&D, IP, infrastructure, profits, tax base, jurisdiction, ecosystem), with four levels: largely in Europe, mixed, largely outside Europe, depends on the set-up.
 - **No percentages and no calculations**, because reliable, general figures do not exist. The page says so.

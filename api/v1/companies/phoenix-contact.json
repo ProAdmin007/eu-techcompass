@@ -44,7 +44,7 @@
    "https://www.phoenixcontact.com/en-us/company/history",
    "https://www.phoenixcontact.com/en-us/industries/automation-solution-energy-industry"
   ],
-  "lastVerified": "2026-12-17",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -69,7 +69,14 @@
    }
   },
   "procurement": {
-   "certifications": [],
+   "certifications": [
+    {
+     "name": "IEC 62443-4-1",
+     "scope": "Secure product development process, recertified by TÜV Rheinland in 2025 in the regular three-year cycle, up to and including Maturity Level 3, for seven business units (first TÜV certification 2018). Certificate number and expiry not published in the sources checked.",
+     "source": "https://fhi.nl/en/news/phoenix-contact-breidt-cybersecurity-certificering-uit/",
+     "sourceType": "press"
+    }
+   ],
    "dpa": {
     "result": "Unknown",
     "note": "Optional cloud is Proficloud.io; its terms and privacy page mention no DPA."

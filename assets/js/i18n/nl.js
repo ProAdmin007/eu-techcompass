@@ -6,7 +6,7 @@ window.EveryItEuroStrings = {
   copied: 'Gekopieerd naar het klembord.',
   copyFailed: 'Kopiëren is mislukt. Selecteer en kopieer de tekst handmatig.',
 
-  /* €100 explorer (index.html) */
+  /* €100,000 explorer (index.html) */
   explorer: {
     levels: {
       'eu': 'Grotendeels in Europa',

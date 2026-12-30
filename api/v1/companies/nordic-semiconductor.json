@@ -23,10 +23,12 @@
    "nRF Cloud",
    "Bluetooth LE / Thread SoCs"
   ],
-  "deployment": [],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
   "openSource": "Partly",
   "onPremises": "No",
-  "cloud": "No",
+  "cloud": "Optional",
   "website": "https://www.nordicsemi.com",
   "evaluating": [
    "Cellular IoT modules (LTE-M/NB-IoT)",
@@ -36,7 +38,7 @@
    "https://www.nordicsemi.com/-/media/Investor-Relations-and-QA/Investor-Presentations/Nordic-at-a-glance/Nordic-at-a-glance-Q1-2026.pdf",
    "https://www.nordicsemi.com/Nordic-news/2018/11/the-internet-of-finns"
   ],
-  "lastVerified": "2026-12-11",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -54,10 +56,10 @@
    },
    "hosting": {
     "result": "Customer",
-    "basis": "Sells wireless chips and cellular modules that customers build into their own devices. The optional nRF Cloud service is reportedly hosted on AWS (us-east-1, per a developer forum); this is not confirmed by Nordic.",
+    "basis": "Sells wireless chips and modules that customers build into their own devices. Nordic also operates the optional nRF Cloud device-management service (now 'powered by Memfault') on Amazon Web Services; its sub-processor list names AWS hosting and nine other sub-processors, all in the USA.",
     "source": "https://devzone.nordicsemi.com/f/nordic-q-a/76513/nrf9160-dk---asset-tracker-application---connect-to-emea-nrf-cloud/327392",
     "sourceType": "third-party",
-    "checked": "2026-12-18"
+    "checked": "2026-12-30"
    }
   },
   "procurement": {
@@ -71,20 +73,20 @@
    ],
    "dpa": {
     "result": "Unknown",
-    "note": "nRF Cloud is hosted by Nordic on AWS; privacy policy names Nordic as controller for covered services; no customer DPA found."
+    "note": "nRF Cloud terms contain no data processing agreement; the sub-processor page says Nordic has written agreements with its sub-processors, but no customer DPA was found."
    },
    "sccs": {
     "result": "Unknown",
-    "note": "Privacy policy says SCCs are used for transfers outside the EEA in general; not specific to nRF Cloud.",
+    "note": "All nRF Cloud sub-processors are listed in the USA (AWS for hosting); no transfer clause for nRF Cloud found. The general privacy policy mentions SCCs for transfers outside the EEA.",
     "source": "https://www.nordicsemi.com/Privacy/Privacy-Policy"
    },
    "subprocessors": {
-    "result": "Unknown",
-    "note": "Only AWS named as recipient in the privacy policy; no sub-processor list."
+    "result": "Yes",
+    "source": "https://nrfcloud.nordicsemi.com/memfault/?p=536"
    },
    "exit": {
     "result": "Unknown",
-    "basis": "nRF Cloud terms prohibit exporting data for account migration/service duplication; no deletion period after termination (accounts may be deleted after 90 days of inactivity).",
+    "basis": "nRF Cloud terms prohibit exporting data 'for the purpose of account migration, service duplication, and/or reverse-engineering' and state no deletion period after termination; inactive accounts may be deleted after 90 days.",
     "source": "https://terms.nrfcloud.com/"
    },
    "checked": "2026-12-30"

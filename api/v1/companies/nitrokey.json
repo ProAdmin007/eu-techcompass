@@ -30,11 +30,12 @@
   ],
   "deployment": [
    "On-premises",
-   "Appliance"
+   "Appliance",
+   "Private cloud"
   ],
   "openSource": "Yes",
   "onPremises": "Yes",
-  "cloud": "No",
+  "cloud": "Optional",
   "website": "https://www.nitrokey.com",
   "evaluating": [
    "FIDO2 / OpenPGP hardware security keys",
@@ -45,7 +46,7 @@
    "https://nitrokey.com/about",
    "https://nitrokey.com/node/665"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -63,29 +64,30 @@
    },
    "hosting": {
     "result": "Customer",
-    "basis": "Security hardware made in Germany: USB keys, NetHSM, NitroPad and NitroPhone. Customers run these devices themselves; Nitrokey offers no hosted service.",
+    "basis": "Security hardware made in Germany: USB keys, NetHSM, NitroPad and NitroPhone, which customers run themselves. Nitrokey also offers an optional NetHSM-as-a-Service: dedicated NetHSM hardware that Nitrokey operates in a Berlin data centre certified to ISO/IEC 27001:2022, while the customer administers keys, users and backups.",
     "source": "https://www.nitrokey.com/about",
     "sourceType": "company",
-    "checked": "2026-12-18"
+    "checked": "2026-12-30"
    }
   },
   "procurement": {
    "certifications": [],
    "dpa": {
     "result": "Unknown",
-    "note": "NetHSM-as-a-Service (dedicated hardware hosted by Nitrokey in a Berlin data centre certified ISO/IEC 27001:2022, which is the data centre's certificate, not Nitrokey's); no DPA found."
+    "note": "NetHSM-as-a-Service runs on dedicated hardware hosted by Nitrokey in a Berlin data centre certified to ISO/IEC 27001:2022 (the data centre's certificate, not Nitrokey's; operator not named). No DPA found on the product or shop page."
    },
    "sccs": {
     "result": "Unknown",
-    "note": "Hosting stated as Berlin; no transfer terms found."
+    "note": "Hosting is in Berlin; no transfer terms found."
    },
    "subprocessors": {
-    "result": "Unknown"
+    "result": "Unknown",
+    "note": "The Berlin data-centre operator is not named."
    },
    "exit": {
     "result": "Unknown",
-    "basis": "Devices (Nitrokey 3, NetHSM appliance) are customer-operated; for NetHSM-as-a-Service no export/termination terms found.",
-    "source": "https://www.nitrokey.com/node/716"
+    "basis": "Devices (Nitrokey 3, NetHSM appliance) are customer-operated. For the dedicated NetHSM-as-a-Service (3-month minimum term) the customer administers keys, users and backups, but no termination or hardware-wipe terms were found.",
+    "source": "https://shop.nitrokey.com/shop/nnhds1-nethsm-as-a-service-dedicated-monthly-1000"
    },
    "checked": "2026-12-30"
   },

@@ -8,7 +8,7 @@ This folder is the reference for **how EU Tech Compass works**: what we call Eur
 | [02 — The company database](02-company-database.md) | When a company is included, removed or moved to the watchlist; required fields; verification |
 | [03 — Sources and evidence](03-sources-and-evidence.md) | Which sources count, how claims are cited, quotes, figures and dates |
 | [04 — Editorial principles](04-editorial-principles.md) | The position of the site, tone and wording rules |
-| [05 — Tools and calculations](05-tools-and-calculations.md) | The €100 explorer, the sovereignty assessment, worked examples with numbers |
+| [05 — Tools and calculations](05-tools-and-calculations.md) | The €100,000 explorer, the sovereignty assessment, worked examples with numbers |
 | [06 — Languages](06-languages.md) | Which content is translated, what stays English, which version prevails |
 
 ## How to use these documents

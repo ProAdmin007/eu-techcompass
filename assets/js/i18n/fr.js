@@ -6,7 +6,7 @@ window.EveryItEuroStrings = {
   copied: 'Copié dans le presse-papiers.',
   copyFailed: 'La copie a échoué. Veuillez sélectionner et copier le texte manuellement.',
 
-  /* €100 explorer (index.html) */
+  /* €100,000 explorer (index.html) */
   explorer: {
     levels: {
       'eu': 'Surtout en Europe',
