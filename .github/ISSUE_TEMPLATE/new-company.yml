@@ -3,6 +3,10 @@ description: Propose a European IT or cybersecurity company for the alternatives
 title: "[Company] "
 labels: ["new company"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        We list companies with a track record that a buyer can check: as a rule, about a year of operation or verifiable customers or references, and public ownership. See the [inclusion criteria](https://eu-techcompass.eu/about.html#inclusion-criteria).
   - type: input
     id: name
     attributes:

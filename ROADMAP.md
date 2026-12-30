@@ -61,7 +61,7 @@ In this order, biggest gain first:
 
 | Status | Item |
 |---|---|
-| next | **Search engine consoles:** register the site with Bing Webmaster Tools (which feeds ChatGPT search, Copilot and DuckDuckGo) and Google Search Console. |
+| next | **Search engine consoles:** Bing Webmaster Tools (which feeds ChatGPT search, Copilot and DuckDuckGo) is registered; Google Search Console still to do. |
 | later | **Listings and communities:** european-alternatives.eu, r/BuyFromEU, Mastodon and Dutch public-sector networks (PIANOo, VNG), and curated lists of European technology, following each one's rules (first candidate: the "Related Reading" section of awesome-eu-infra, contributions via Codeberg). |
 | later | **Learn from usage:** review Search Console and Simple Analytics to see which pages attract visitors and where they leave. |
 | later | **Newsletter** built from the RSS feed of "What's new" (hosted European service or self-hosted). |

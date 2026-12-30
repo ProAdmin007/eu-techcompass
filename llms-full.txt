@@ -2775,7 +2775,7 @@ Source page: https://eu-techcompass.eu/sources.html
 - Elastic external sub-processors. Elastic. Published None, accessed 2026-12-16. https://www.elastic.co/agreements/external_subprocessors
 - Elastic Transfer Impact Assessment USA (last revision October 2025). Elastic. Published 2025, accessed 2026-12-16. https://www.elastic.co/pdf/elastic-transfer-impact-assessment-usa.pdf
 - Elastic's Principles for Public Authority Requests for Customer Information. Elastic. Published 2025, accessed 2026-12-16. https://www.elastic.co/pdf/elastic-principles-for-public-authority-requests-for-customer-information.pdf
-- Data Privacy Framework List: Elasticsearch, Inc.. US Department of Commerce, International Trade Administration. Published None, accessed 2026-12-18. https://www.dataprivacyframework.gov/list
+- Data Privacy Framework List: Elasticsearch, Inc.. US Department of Commerce, International Trade Administration. Published None, accessed 2026-12-30. https://www.dataprivacyframework.gov/list
 - Upcoming licensing changes to Elasticsearch and Kibana. Elastic. Published 2021-01-14, accessed 2026-12-16. https://www.elastic.co/blog/licensing-change
 - Elasticsearch is Open Source. Again!. Elastic (Shay Banon). Published 2024-08-29, accessed 2026-12-16. https://www.elastic.co/blog/elasticsearch-is-open-source-again
 - Licensing FAQ. Elastic. Published None, accessed 2026-12-16. https://www.elastic.co/pricing/faq/licensing

@@ -1,7 +1,7 @@
 {
  "about.html": {
-  "hash": "af178728ef936e65",
-  "date": "2026-12-21"
+  "hash": "91997b741fca863f",
+  "date": "2026-12-30"
  },
  "alternatives.html": {
   "hash": "4d14e406e8a1c751",
@@ -24,8 +24,8 @@
   "date": "2026-11-12"
  },
  "de/about.html": {
-  "hash": "350ca9a7b5765d4e",
-  "date": "2026-12-21"
+  "hash": "feee96dc86f0d030",
+  "date": "2026-12-30"
  },
  "de/alternatives.html": {
   "hash": "6582e2e690641c82",
@@ -52,8 +52,8 @@
   "date": "2026-12-16"
  },
  "de/elastic-sovereignty.html": {
-  "hash": "e3a1b24d8d0c6a4a",
-  "date": "2026-12-16"
+  "hash": "fee9b5f3399bb55c",
+  "date": "2026-12-30"
  },
  "de/european-electronics-manufacturing.html": {
   "hash": "fce8e67fa5e69c7d",
@@ -152,8 +152,8 @@
   "date": "2026-12-11"
  },
  "de/sources.html": {
-  "hash": "ae669312fdc2d7d4",
-  "date": "2026-12-22"
+  "hash": "f80f91c3757216c6",
+  "date": "2026-12-30"
  },
  "de/sovereignty.html": {
   "hash": "80d983f8b2d87133",
@@ -172,12 +172,12 @@
   "date": "2026-12-16"
  },
  "elastic-sovereignty.html": {
-  "hash": "9fe60af739be22a3",
-  "date": "2026-12-16"
+  "hash": "27450fdae05836d5",
+  "date": "2026-12-30"
  },
  "es/about.html": {
-  "hash": "16b4176b61999064",
-  "date": "2026-12-21"
+  "hash": "60b675a4db35f055",
+  "date": "2026-12-30"
  },
  "es/alternatives.html": {
   "hash": "59f2cf9fd0ad8cc7",
@@ -204,8 +204,8 @@
   "date": "2026-12-16"
  },
  "es/elastic-sovereignty.html": {
-  "hash": "f9f8291bf2829b3d",
-  "date": "2026-12-16"
+  "hash": "965dbe017ab9cc89",
+  "date": "2026-12-30"
  },
  "es/european-electronics-manufacturing.html": {
   "hash": "3ffb1d6335d9964a",
@@ -304,8 +304,8 @@
   "date": "2026-12-11"
  },
  "es/sources.html": {
-  "hash": "f25c35da229ba321",
-  "date": "2026-12-22"
+  "hash": "6c7be5c9f6cda8d6",
+  "date": "2026-12-30"
  },
  "es/sovereignty.html": {
   "hash": "2e38a035ec9a8d07",
@@ -328,8 +328,8 @@
   "date": "2026-11-13"
  },
  "fr/about.html": {
-  "hash": "a21a5165ddc71ed7",
-  "date": "2026-12-21"
+  "hash": "f947fa3f5ddc869c",
+  "date": "2026-12-30"
  },
  "fr/alternatives.html": {
   "hash": "cafb0842638c2956",
@@ -356,8 +356,8 @@
   "date": "2026-12-16"
  },
  "fr/elastic-sovereignty.html": {
-  "hash": "aaa08c5fa2efaae6",
-  "date": "2026-12-16"
+  "hash": "db5830f95b6de7dd",
+  "date": "2026-12-30"
  },
  "fr/european-electronics-manufacturing.html": {
   "hash": "40d8d62491d4e3ab",
@@ -456,8 +456,8 @@
   "date": "2026-12-11"
  },
  "fr/sources.html": {
-  "hash": "1fafa9763a4ab4a7",
-  "date": "2026-12-22"
+  "hash": "6f492dc2256e4258",
+  "date": "2026-12-30"
  },
  "fr/sovereignty.html": {
   "hash": "ea451b2671947bd6",
@@ -544,8 +544,8 @@
   "date": "2026-12-22"
  },
  "it/about.html": {
-  "hash": "e28c208e7e8dd08b",
-  "date": "2026-12-21"
+  "hash": "38a93aa6503b0a28",
+  "date": "2026-12-30"
  },
  "it/alternatives.html": {
   "hash": "e8a21273444dea29",
@@ -572,8 +572,8 @@
   "date": "2026-12-16"
  },
  "it/elastic-sovereignty.html": {
-  "hash": "82c84e48cfc2d972",
-  "date": "2026-12-16"
+  "hash": "d6a62cfce0c4be0a",
+  "date": "2026-12-30"
  },
  "it/european-electronics-manufacturing.html": {
   "hash": "4d86ec28320dbc9d",
@@ -672,8 +672,8 @@
   "date": "2026-12-11"
  },
  "it/sources.html": {
-  "hash": "5d0300e26f51f029",
-  "date": "2026-12-22"
+  "hash": "353d0b8fd356528d",
+  "date": "2026-12-30"
  },
  "it/sovereignty.html": {
   "hash": "79de037204073249",
@@ -692,8 +692,8 @@
   "date": "2026-12-13"
  },
  "nl/about.html": {
-  "hash": "8bb8ab84b71060e8",
-  "date": "2026-12-21"
+  "hash": "f9109bbd1aa6b7ab",
+  "date": "2026-12-30"
  },
  "nl/alternatives.html": {
   "hash": "7492761b4082422a",
@@ -720,8 +720,8 @@
   "date": "2026-12-16"
  },
  "nl/elastic-sovereignty.html": {
-  "hash": "2108e5a95750c9f8",
-  "date": "2026-12-16"
+  "hash": "3f803cc035395f8d",
+  "date": "2026-12-30"
  },
  "nl/european-electronics-manufacturing.html": {
   "hash": "2f3c91eb4fd165ee",
@@ -820,8 +820,8 @@
   "date": "2026-12-11"
  },
  "nl/sources.html": {
-  "hash": "5469d8443179f492",
-  "date": "2026-12-22"
+  "hash": "bf09caa905693cea",
+  "date": "2026-12-30"
  },
  "nl/sovereignty.html": {
   "hash": "ca0a776dfd56cccf",
@@ -840,8 +840,8 @@
   "date": "2026-12-22"
  },
  "pl/about.html": {
-  "hash": "fdca9c5e02e16952",
-  "date": "2026-12-21"
+  "hash": "a46567fa59e76b48",
+  "date": "2026-12-30"
  },
  "pl/alternatives.html": {
   "hash": "f6188cc3cddb802b",
@@ -868,8 +868,8 @@
   "date": "2026-12-16"
  },
  "pl/elastic-sovereignty.html": {
-  "hash": "2446087f895dfc1e",
-  "date": "2026-12-16"
+  "hash": "60de36ac1222a4af",
+  "date": "2026-12-30"
  },
  "pl/european-electronics-manufacturing.html": {
   "hash": "89a54ab10990868a",
@@ -968,8 +968,8 @@
   "date": "2026-12-11"
  },
  "pl/sources.html": {
-  "hash": "cffac6eec11cbf85",
-  "date": "2026-12-22"
+  "hash": "e7738d8a1621e787",
+  "date": "2026-12-30"
  },
  "pl/sovereignty.html": {
   "hash": "05b449dbfc5f33c9",
@@ -992,8 +992,8 @@
   "date": "2026-12-11"
  },
  "sources.html": {
-  "hash": "256b2379493472cf",
-  "date": "2026-12-22"
+  "hash": "eb7fa4e4d352875c",
+  "date": "2026-12-30"
  },
  "sovereignty.html": {
   "hash": "022f2ec1a8211a02",
