@@ -482,13 +482,14 @@ var LANG_KEY = 'every-it-euro-lang';
         entries.push({ label: h.textContent.trim(), target: anchor, id: anchor.id });
       });
     }
-    if (entries.length < 3) return;
+    // The build marks the pages that get contents (<body data-toc>, same rules as above).
+    if (entries.length < 3 || !document.body.hasAttribute('data-toc')) return;
 
     var box = document.createElement('nav');
     box.className = 'page-toc';
     box.setAttribute('aria-label', title);
     var listId = 'page-toc-list';
-    box.innerHTML =
+    box.innerHTML = '<div class="page-toc-inner">' +
       '<p class="page-toc-heading" aria-hidden="true">' + escapeHtml(title) + '</p>' +
       '<button type="button" class="page-toc-toggle" aria-expanded="false" aria-controls="' + listId + '">' +
       '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>' +
@@ -498,7 +499,7 @@ var LANG_KEY = 'every-it-euro-lang';
       entries.map(function (e, i) {
         return '<li><a href="#' + escapeHtml(e.id) + '" data-i="' + i + '">' + escapeHtml(e.label) + '</a></li>';
       }).join('') +
-      '<li class="page-toc-top"><a href="#top">' + escapeHtml(T.top || 'Back to top') + ' ↑</a></li></ol>';
+      '<li class="page-toc-top"><a href="#top">' + escapeHtml(T.top || 'Back to top') + ' ↑</a></li></ol></div>';
     var main = document.querySelector('main') || document.body;
     main.insertBefore(box, main.firstChild);
 
@@ -510,15 +511,28 @@ var LANG_KEY = 'every-it-euro-lang';
     var wideQuery = window.matchMedia('(min-width: 1440px)');
     var hero = heroToc || document.querySelector('main .hero, main .page-hero');
 
-    function isWide() { return wideQuery.matches; }
+    // The build marks pages with three or more sections (<body data-toc>), so the CSS can reserve the column
+    // before the first paint; only those pages get the column on wide screens.
+    var marked = document.body.hasAttribute('data-toc');
+    function isWide() { return marked && wideQuery.matches; }
     function setOpen(open) {
       toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
       list.hidden = !open;
       box.classList.toggle('is-open', open);
     }
     function applyMode() {
-      document.body.classList.toggle('has-side-toc', isWide());
-      if (isWide()) { list.hidden = false; box.classList.remove('is-open'); } else { setOpen(false); }
+      if (isWide()) {
+        list.hidden = false;
+        box.classList.remove('is-open');
+        // The column starts below the coloured hero; its inner box is sticky (CSS), so the browser keeps it
+        // in view while scrolling and stops it at the end of the content.
+        var mainTop = main.getBoundingClientRect().top;
+        var start = heroBand ? heroBand.getBoundingClientRect().bottom - mainTop + 32 : 32;
+        box.style.top = Math.round(start) + 'px';
+      } else {
+        box.style.top = '';
+        setOpen(false);
+      }
       onScroll();
     }
 
@@ -540,16 +554,7 @@ var LANG_KEY = 'every-it-euro-lang';
     function updatePosition() {
       if (isWide()) {
         box.hidden = false;
-        // Start below the page's coloured hero, then stay just below the sticky header while scrolling.
-        var top = 84;
-        if (heroBand) top = Math.max(top, heroBand.getBoundingClientRect().bottom + 32);
-        box.style.top = top + 'px';
-        box.style.maxHeight = Math.max(160, window.innerHeight - top - 20) + 'px';
-        // At the end of the page, move up with the content instead of covering the footer.
-        var overlap = top + box.offsetHeight - (main.getBoundingClientRect().bottom - 24);
-        box.style.transform = overlap > 0 ? 'translateY(' + (-overlap) + 'px)' : '';
       } else {
-        box.style.top = box.style.maxHeight = box.style.transform = '';
         var show = (hero ? hero.getBoundingClientRect().bottom : 200) < 70;
         if (box.hidden === show) box.hidden = !show;
         if (!show) setOpen(false);
@@ -576,7 +581,8 @@ var LANG_KEY = 'every-it-euro-lang';
       window.requestAnimationFrame(function () { updatePosition(); updateActive(); ticking = false; });
     }
     window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll);
+    window.addEventListener('resize', applyMode);
+    window.addEventListener('load', applyMode);
     if (wideQuery.addEventListener) wideQuery.addEventListener('change', applyMode); else wideQuery.addListener(applyMode);
     applyMode();
   }

@@ -1487,6 +1487,28 @@ def check_structure(lang: str, file: str, text: str, english: str) -> None:
 
 
 # --------------------------------------------------------------------------- main
+def mark_toc(text: str) -> str:
+    """Mark pages that get the "on this page" contents column (main.js builds it from the same rules: the
+    page's ul.toc, or else the h2 headings in sections with an id; three or more entries). The attribute lets the
+    CSS reserve the column from the first paint, so the page does not shift sideways once the script runs."""
+    ids = set(re.findall(r'\sid="([^"]+)"', text))
+    m = re.search(r'<ul class="toc"[^>]*>(.*?)</ul>', text, re.S)
+    if m:
+        n = sum(1 for i in re.findall(r'href="#([^"]+)"', m.group(1)) if i in ids)
+    else:
+        main = text[text.find("<main"):text.find("</main>")] if "<main" in text else ""
+        n = 0
+        for h in re.finditer(r'<h2\b([^>]*)>', main):
+            if re.search(r'\sid="', h.group(1)):
+                n += 1
+                continue
+            sec = list(re.finditer(r'<section\b([^>]*)>', main[:h.start()]))
+            if sec and re.search(r'\sid="', sec[-1].group(1)):
+                n += 1
+    text = re.sub(r'<body(?: data-toc)?>', '<body data-toc>' if n >= 3 else '<body>', text, count=1)
+    return text
+
+
 def main() -> int:
     check_only = "--check" in sys.argv
     config = load_json("site.config.json") or {}
@@ -1617,6 +1639,7 @@ def main() -> int:
                 for other, _ in PAGES:
                     if not exists(lang, other):
                         text = re.sub(rf'(\shref="){re.escape(other)}(?=["#?])', rf"\g<1>{prefix}{other}", text)
+            text = mark_toc(text)
             outputs[rel] = add_versions(text)
             for cid in re.findall(r'sources\.html#src-([a-z0-9-]+)', text):
                 if cid not in source_ids:
