@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "matrix42",
   "name": "Matrix42",
@@ -11,7 +11,7 @@
   "countryCode": "DE",
   "headquarters": "Frankfurt am Main, Germany",
   "parentCompany": "Corten Capital (London, United Kingdom)",
-  "ownership": "Majority owned since July 2021 by London-based private equity firm Corten Capital, which bought the stake from EMERAM; acquired Finnish service-management vendor Efecte in 2024",
+  "ownership": "Majority owned since July 2021 by London-based private equity firm Corten Capital, which bought the stake from EMERAM; acquired Finnish service-management vendor Efecte in 2024; CEO Niilo Fredrikson",
   "classification": "eu-hq",
   "classificationNote": "German HQ and management; the majority owner is a UK (European, non-EU) private equity firm. Its documentation states that cloud environments are hosted on Microsoft Azure.",
   "categories": [
@@ -47,7 +47,7 @@
    "https://www.cortencapital.com/",
    "https://docs.matrix42.com/en_US/3655519_matrix42-companion-privacy-policy"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -70,6 +70,28 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.matrix42.com/hubfs/Matrix42%20Supplementary%20Terms%20re%20Personal%20Data%202026-07-01%5B97%5D.pdf?hsLang=en"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "Supplementary Terms (July 2026) only authorise Matrix42 to conclude transfer agreements with 'adequate protection measures' for processing outside the EEA; SCCs not named.",
+    "source": "https://www.matrix42.com/hubfs/Matrix42%20Supplementary%20Terms%20re%20Personal%20Data%202026-07-01%5B97%5D.pdf?hsLang=en"
+   },
+   "subprocessors": {
+    "result": "On request",
+    "source": "https://www.matrix42.com/hubfs/Matrix42%20Supplementary%20Terms%20re%20Personal%20Data%202026-07-01%5B97%5D.pdf?hsLang=en"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "Customer may export its data from the services in a standard format during the term (A.2.4); post-termination handling deferred to the GTCs, no deletion period stated in the data terms.",
+    "source": "https://www.matrix42.com/hubfs/Matrix42%20Supplementary%20Terms%20re%20Personal%20Data%202026-07-01%5B97%5D.pdf?hsLang=en"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-matrix42",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/matrix42.json"

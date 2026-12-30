@@ -263,7 +263,31 @@
       "products": "producten",
       "sources": "bronnen",
       "website": "website",
-      "headquarters": "hoofdkantoor"
+      "headquarters": "hoofdkantoor",
+      "checks": "drie controles",
+      "description": "beschrijving",
+      "cloud": "cloud",
+      "procurement": "inkoopgegevens"
+    },
+    "procurement": "Inkoopgegevens toegevoegd voor alle {n} bedrijven: certificeringen, verwerkersovereenkomst, standaardcontractbepalingen, lijst van subverwerkers en exitvoorwaarden."
+  },
+  "procurement": {
+    "title": "Inkoop",
+    "how": "wat dit betekent",
+    "certifications": "Certificeringen",
+    "noCerts": "geen gevonden in openbare bronnen",
+    "dpa": "Verwerkersovereenkomst",
+    "sccs": "Standaardcontractbepalingen",
+    "subprocessors": "Openbare lijst van subverwerkers",
+    "exit": "Exit en data-export",
+    "results": {
+      "Yes": "Ja",
+      "Partly": "Deels",
+      "No": "Nee",
+      "Unknown": "Onbekend",
+      "N/A": "Niet van toepassing",
+      "Not needed": "Niet nodig",
+      "On request": "Op aanvraag"
     }
   }
 }

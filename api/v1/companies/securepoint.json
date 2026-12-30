@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "securepoint",
   "name": "Securepoint",
@@ -74,6 +74,26 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "Securepoint states all services run in data centres in Germany.",
+    "source": "https://www.securepoint.de/"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "AGB contain no export/deletion terms; separate Cloud-AGB not checked. Appliances/on-prem keep data with the customer.",
+    "source": "https://www.securepoint.de/agb"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-securepoint",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/securepoint.json"

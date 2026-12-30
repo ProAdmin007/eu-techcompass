@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "tuta",
   "name": "Tuta",
@@ -67,6 +67,27 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://tuta.com/business"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "All data stored on own servers in Germany (privacy policy); payments via PayPal (Europe). No explicit SCC statement found.",
+    "source": "https://tuta.com/privacy-policy"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "Privacy policy: personal data deleted no later than 30 days after contract termination; export documentation not checked.",
+    "source": "https://tuta.com/privacy-policy"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-tuta",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/tuta.json"

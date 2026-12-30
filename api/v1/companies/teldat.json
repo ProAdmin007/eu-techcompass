@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "teldat",
   "name": "Teldat",
@@ -66,6 +66,24 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "Hardware runs on customer premises; no terms found for the optional cloud management service (Teldat Service T&C 2026 do not cover data protection).",
+    "source": "https://www.teldat.com/wp-content/uploads/2026/11/Teldat-Terms-and-Conditions-of-Service-Teldat-SAU.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-teldat",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/teldat.json"

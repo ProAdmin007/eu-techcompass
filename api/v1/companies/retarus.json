@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "retarus",
   "name": "Retarus",
@@ -65,6 +65,43 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ENS",
+     "scope": "Categoria ALTA, Retarus (Iberica) S.L.U.: cloud communication services (fax, SMS, email, email security, WebConnect), data centres Frankfurt and Aschheim; certificate ENS-0064/26 by Applus+, valid 15 May 2026 to 15 May 2028",
+     "validUntil": "2028-05-15",
+     "source": "https://www.retarus.com/wp-content/uploads/2026/05/CERTIFICADO-ENS-RETARUS-IBERICA-S.L.U.-ALTA_signed.pdf",
+     "sourceType": "register"
+    },
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Retarus ISMS (development and operation of services, Munich), certified by KPMG Cert since July 2023; certificate on request",
+     "source": "https://www.retarus.com/company/compliance-regulations/",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "ISAE 3000 SOC 2 Type II report; on request",
+     "source": "https://www.retarus.com/company/compliance-regulations/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "No documented export or termination terms found."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-retarus",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/retarus.json"

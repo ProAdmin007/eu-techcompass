@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "meilisearch",
   "name": "Meilisearch",
@@ -66,6 +66,35 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "SOC 2 Type II",
+     "scope": "Meilisearch Cloud (report 2025-2026 available under NDA)",
+     "source": "https://trust.meilisearch.com/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.meilisearch.com/eu"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "Customer data stays in the selected region (Paris/Frankfurt in the EU, London under UK adequacy), but sub-processors include US tools (e.g. Sentry, Notion, LogRocket); SCCs not seen in public terms.",
+    "source": "https://www.meilisearch.com/eu"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://trust.meilisearch.com/"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "General T&Cs (Art. 8) mention 'reversibility operations' after termination but give no export format or deletion period.",
+    "source": "https://www.meilisearch.com/legal"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-meilisearch",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/meilisearch.json"

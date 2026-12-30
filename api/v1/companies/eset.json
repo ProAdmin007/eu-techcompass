@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "eset",
   "name": "ESET",
@@ -70,6 +70,53 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, products and services in scope (audited by SGS; SoA extended with 27017/27018 controls)",
+     "source": "https://trust.eset.com/",
+     "sourceType": "company"
+    },
+    {
+     "name": "ENS",
+     "scope": "Listed in ESET Trust Center (category not shown; not checked against the CCN list)",
+     "source": "https://trust.eset.com/",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "Report available in the trust centre",
+     "source": "https://trust.eset.com/",
+     "sourceType": "company"
+    },
+    {
+     "name": "ISO/IEC 27017 / 27018",
+     "scope": "Cloud security and cloud privacy",
+     "source": "https://trust.eset.com/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://legal.eset.com/terms/business/dpa/?lang=en-US"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA clause 5: processing takes place in the EEA or in adequate countries, and SCCs apply (on the controller's request) to processing outside the EEA. The SCCs are published separately.",
+    "source": "https://legal.eset.com/terms/business/sccs/?lang=en-US"
+   },
+   "subprocessors": {
+    "result": "Unknown",
+    "source": "https://legal.eset.com/privacy-policy/business/?lang=en-US"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "After the processing period the controller chooses deletion or return and must say which within 10 days (DPA clause 3(vi)); no completion period or export format is stated. On-premises ESET PROTECT keeps data with the customer.",
+    "source": "https://legal.eset.com/terms/business/dpa/?lang=en-US"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-eset",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/eset.json"

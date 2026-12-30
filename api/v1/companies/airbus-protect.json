@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "airbus-protect",
   "name": "Airbus Protect",
@@ -11,7 +11,7 @@
   "countryCode": "FR",
   "headquarters": "France (Airbus group; offices in France, Germany, Spain and the UK)",
   "parentCompany": "Airbus (Netherlands/France)",
-  "ownership": "Wholly owned Airbus subsidiary launched in 2022",
+  "ownership": "Wholly owned Airbus subsidiary launched in 2022; the legal entity is the former APSYS (founded 1985), renamed Airbus Protect, which brought together Airbus's cybersecurity, safety and sustainability services.",
   "classification": "european-subsidiary",
   "classificationNote": "Services subsidiary of the European Airbus group.",
   "categories": [
@@ -44,7 +44,7 @@
    "https://www.protect.airbus.com/soc-services-cologne-bonn-airport/",
    "https://www.asdnews.com/news/aerospace/2022/07/01/airbus-protect-new-global-player-cybersecurity-safety-sustainability-services"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -67,6 +67,48 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Main European sites in France, Germany and the UK (safety, cybersecurity and sustainability services)",
+     "source": "https://www.protect.airbus.com/about-us/our-certifications/",
+     "sourceType": "company"
+    },
+    {
+     "name": "PDIS (ANSSI qualified security incident detection provider)",
+     "scope": "SOC services meeting OIV requirements (France)",
+     "source": "https://www.protect.airbus.com/about-us/our-certifications/",
+     "sourceType": "company"
+    },
+    {
+     "name": "PASSI RGS & LPM (ANSSI qualified audit provider)",
+     "scope": "Information system security audits and penetration testing (France)",
+     "source": "https://www.protect.airbus.com/about-us/our-certifications/",
+     "sourceType": "company"
+    },
+    {
+     "name": "BSI qualified APT response service provider",
+     "scope": "Incident response (Germany)",
+     "source": "https://protect.airbus.com/blog/bsi-lists-airbus-protect-as-qualified-apt-response-service-provider",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "Managed SOC and consulting services; contract terms are not public."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-airbus-protect",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/airbus-protect.json"

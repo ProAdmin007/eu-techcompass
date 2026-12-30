@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "signicat",
   "name": "Signicat",
@@ -66,6 +66,47 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022 (DNV certificate C849517, scope not stated on the page); former Inverid (ReadID) separately ISO 27001 + ISO 27701 certified by TÜV",
+     "source": "https://www.signicat.com/security-trust?hsLang=en",
+     "sourceType": "company"
+    },
+    {
+     "name": "ENS",
+     "scope": "Category alta (High), Signicat SLU (Spain), RD 311/2022",
+     "source": "https://www.signicat.com/security-trust?hsLang=en",
+     "sourceType": "company"
+    },
+    {
+     "name": "eIDAS qualified trust service provider",
+     "scope": "Signicat AS (qualified time-stamps), Signicat Spain (qualified certificates for e-signatures), Dokobit UAB (qualified validation); on EU Trusted List",
+     "source": "https://www.signicat.com/security-trust?hsLang=en",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://developer.signicat.com/terms/agreements/appendix-6-data-processing-agreement.html"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA s.2.1: relevant SCC module (Module 2) entered into for transfers to countries without adequacy decision.",
+    "source": "https://developer.signicat.com/terms/agreements/appendix-6-data-processing-agreement.html"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://developer.signicat.com/terms/agreements/appendix-9-sub-processors.html"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "DPA s.11: on termination personal data returned in an agreed format and securely deleted incl. backups, written confirmation on request; no period stated.",
+    "source": "https://developer.signicat.com/terms/agreements/appendix-6-data-processing-agreement.html"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-signicat",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/signicat.json"

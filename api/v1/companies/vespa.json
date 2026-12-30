@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "vespa",
   "name": "Vespa.ai",
@@ -44,7 +44,7 @@
    "https://virksomhet.brreg.no/en/oppslag/enheter/931605569",
    "https://21st.ai/en/companies/1086368/no/trondheim/-/org-number-931605569-vespaai-as/summary"
   ],
-  "lastVerified": "2026-12-18",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -55,18 +55,47 @@
    },
    "control": {
     "result": "Yes",
-    "basis": "Holding companies of the Norwegian founders and board members reportedly hold about 51.5%, but Yahoo (US) holds about 25% and a board seat, and Blossom Capital (UK) about 23.5%. The Norwegian founders' holding companies reportedly hold about 51.5%; Yahoo's reported 25% (with a board seat) is a minority stake.",
+    "basis": "Holding companies of the Norwegian founders and board members reportedly hold about 51.5%; Yahoo (US) holds about 25% (preference shares) and a board seat, and Blossom Capital (UK) about 23.5%.",
     "source": "https://21st.ai/en/companies/1086368/no/trondheim/computer-programming-consultancy-and-related-activities/org-number-931605569-vespaai-as/summary",
     "sourceType": "third-party",
-    "checked": "2026-12-18"
+    "checked": "2026-12-30"
    },
    "hosting": {
     "result": "Partly",
-    "basis": "Vespa Cloud runs on AWS, Google Cloud and Azure zones (European zones include AWS Ireland, London, Paris and Frankfurt and GCP europe-west3); the Apache-2.0 engine can also be self-hosted.",
+    "basis": "Vespa Cloud runs production zones on AWS and Google Cloud (European zones include AWS Ireland, London, Paris, Frankfurt and Stockholm, and Google Cloud Finland, Frankfurt and the Netherlands); Azure is listed only as a single US development zone. The Apache-2.0 engine can also be self-hosted.",
     "source": "https://docs.vespa.ai/en/operations/zones.html",
     "sourceType": "company",
-    "checked": "2026-12-18"
+    "checked": "2026-12-30"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "SOC 2 Type II",
+     "scope": "Vespa Cloud; report dated 2026-04-02 (SOC 3 also available)",
+     "source": "https://trust.vespa.ai/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://vespa.ai/data-processing-agreement/"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "DPA 6.5: Vespa Cloud personal data is not transferred outside the EU/EEA, but some data from the Vespa Cloud Administration System is transferred to the USA. 6.4 mentions SCCs only generically (Art. 46(2) GDPR) and does not cite 2021/914. Customers choose the deployment zone, which can be in the US.",
+    "source": "https://vespa.ai/data-processing-agreement/"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://vespa.ai/service-providers/"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "On termination Vespa deletes or returns personal data at the customer's choice and certifies deletion (DPA 8.1); no export format or fixed period stated.",
+    "source": "https://vespa.ai/data-processing-agreement/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-vespa",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/vespa.json"

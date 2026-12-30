@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "stackit",
   "name": "STACKIT",
@@ -61,6 +61,47 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "BSI C5",
+     "scope": "Type 2; covers listed products incl. Compute Engine, Object Storage, Kubernetes Engine, PostgreSQL Flex",
+     "source": "https://stackit.com/en/why-stackit/benefits/certificates",
+     "sourceType": "company"
+    },
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO 27001 on the basis of IT-Grundschutz (BSI-IGZ-0691-2025): Compute Engine, Network & Security, Block and Object Storage, Schwarz Digits Cloud GmbH & Co. KG; separate ISO/IEC 27001:2022 certificate also published",
+     "source": "https://stackit.com/en/asset/download/41727/file/BSI-IGZ-0691-2025-STACKIT-05-2025.pdf?version=2",
+     "sourceType": "company"
+    },
+    {
+     "name": "TISAX",
+     "scope": "Level 3, assessment ID ATA163-1, scope ID SH938N (ENX portal)",
+     "source": "https://stackit.com/en/why-stackit/benefits/certificates",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://stackit.com/de/asset/download/34534/file/STACKIT_Auftragsverarbeitungsvertrag.pdf"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "AVV v2.5 s.2: processing within EU/EEA; outside EEA only if expressly agreed; for third-country sub-processors SCCs per Decision 2021/914 apply (s.7.5).",
+    "source": "https://stackit.com/de/asset/download/34534/file/STACKIT_Auftragsverarbeitungsvertrag.pdf"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://stackit.com/de/asset/download/34534/file/STACKIT_Auftragsverarbeitungsvertrag.pdf"
+   },
+   "exit": {
+    "result": "Yes",
+    "basis": "AVV v2.5 s.10: data returned on request at termination, otherwise deleted with deletion log; at least 30-day transition retention to enable portability under the EU Data Act.",
+    "source": "https://stackit.com/de/asset/download/34534/file/STACKIT_Auftragsverarbeitungsvertrag.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-stackit",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/stackit.json"

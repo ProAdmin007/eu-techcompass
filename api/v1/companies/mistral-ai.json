@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "mistral-ai",
   "name": "Mistral AI",
@@ -68,6 +68,41 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Mistral AI (together with ISO/IEC 27701); scope in trust center, not public",
+     "source": "https://help.mistral.ai/en/articles/323772-do-you-have-soc2-or-iso27001-certification",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "Mistral AI services; report on request via trust center",
+     "source": "https://help.mistral.ai/en/articles/323772-do-you-have-soc2-or-iso27001-certification",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://legal.mistral.ai/terms/data-processing-addendum"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA section 8: transfers via adequacy or SCCs (Decision 2021/914); Module 4 for customers in restricted countries.",
+    "source": "https://legal.mistral.ai/terms/data-processing-addendum"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://trust.mistral.ai/subprocessors"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "Personal data deleted or returned per deletion policies and inaccessible 30 days after termination (DPA 10.1); no export format specified.",
+    "source": "https://legal.mistral.ai/terms/data-processing-addendum"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-mistral-ai",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/mistral-ai.json"

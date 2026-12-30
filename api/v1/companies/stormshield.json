@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "stormshield",
   "name": "Stormshield",
@@ -72,6 +72,39 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "Common Criteria",
+     "scope": "EAL4+ for Stormshield Network Security (SNS) range (December 2023, per Stormshield)",
+     "source": "https://stormshield.com/news/stormshield-awarded-standard-qualification-for-its-stormshield-network-security-offering",
+     "sourceType": "company"
+    },
+    {
+     "name": "ANSSI qualification",
+     "scope": "Standard Qualification for SNS firewall range, announced 25 March 2024",
+     "source": "https://stormshield.com/news/stormshield-awarded-standard-qualification-for-its-stormshield-network-security-offering",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "Terms of use of the hosted Stormshield Encryption Service refer to a separate 'Subcontracting Agreement' (Art. 14), not published.",
+    "source": "https://www.stormshield.com/general-terms-of-use-stormshield-encryption-service/"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "Encryption Service terms: customer must recover its data before non-renewal; export/decryption for Google Workspace documented; no deletion period stated.",
+    "source": "https://www.stormshield.com/general-terms-of-use-stormshield-encryption-service/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-stormshield",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/stormshield.json"

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "outpost24",
   "name": "Outpost24",
@@ -67,6 +67,23 @@
     "basis": "The SaaS exposure-management platform's hosting locations and provider could not be verified. Outpost24's DPA and sub-processor pages exist but block automated access, and its privacy policy reportedly says hosting providers may be located globally.",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "Not checked: outpost24.com and specopssoft.com return HTTP 403 to automated fetches."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-outpost24",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/outpost24.json"

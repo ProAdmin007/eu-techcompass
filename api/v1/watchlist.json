@@ -3,8 +3,8 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
- "count": 26,
+ "lastUpdated": "2026-12-30",
+ "count": 25,
  "watchlist": [
   {
    "name": "Hornetsecurity",
@@ -184,15 +184,6 @@
    "year": 2026,
    "newOwnerCountry": "Canada",
    "source": "https://thenextweb.com/news/cohere-aleph-alpha-definitive-agreement-transatlantic-sovereign-ai",
-   "lastVerified": "2026-12-11"
-  },
-  {
-   "name": "u-blox",
-   "origin": "Switzerland",
-   "event": "Thalwil-based positioning and wireless module maker taken private by Advent International (United States): tender offer settled 26 November 2025, Advent holding more than 98%; shares delisted from SIX in May 2026. u-blox had already announced in January 2025 that it was exiting cellular IoT modules.",
-   "year": 2025,
-   "newOwnerCountry": "United States",
-   "source": "https://adventinternational.com/news/advent-completes-acquisition-of-u-blox",
    "lastVerified": "2026-12-11"
   },
   {

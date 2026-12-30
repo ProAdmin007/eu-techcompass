@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "grommunio",
   "name": "grommunio",
@@ -62,6 +62,27 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://grommunio.com/gtc/"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "GTC Annex 3 §3: processing takes place in the EU/EEA; any third-country transfer needs the client's prior consent. grommunio's processor role covers only access to data during support and maintenance.",
+    "source": "https://grommunio.com/gtc/"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "Self-hosted: grommunio runs on the customer's own infrastructure, so data stays with the customer. GTC Annex 3 §9 requires grommunio to return or destroy support data when the work ends.",
+    "source": "https://grommunio.com/gtc/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-grommunio",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/grommunio.json"

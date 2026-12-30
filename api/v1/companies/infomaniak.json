@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "infomaniak",
   "name": "Infomaniak",
@@ -69,6 +69,36 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Infomaniak Group SA: development and provision of cloud infrastructures, web services, apps, customer support, operational maintenance of data centres; no Annex A exclusions. SGS certificate CH21/0527.00, valid 30 Mar 2024 to 29 Mar 2027",
+     "validUntil": "2027-03-29",
+     "source": "https://www.infomaniak.com/documents/iso/27001_1EN.pdf",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.infomaniak.com/documents/privacy/DPA/Data_Processing_Agreement_(DPA).pdf"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA art. 13: no transfer outside the EU/EEA without prior written consent; if a transfer happens, the parties rely on the EU standard contractual clauses. Data is stored in Infomaniak's own data centres in Switzerland (adequacy decision).",
+    "source": "https://www.infomaniak.com/documents/privacy/DPA/Data_Processing_Agreement_(DPA).pdf"
+   },
+   "subprocessors": {
+    "result": "Unknown",
+    "source": "https://www.infomaniak.com/en/legal/confidentiality-policy"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "The DPA (art. 6.3 and 7) requires deletion of all customer personal data within ten working days after the service ends, with written certification on request. We found no documented export format or exit assistance in the DPA.",
+    "source": "https://www.infomaniak.com/documents/privacy/DPA/Data_Processing_Agreement_(DPA).pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-infomaniak",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/infomaniak.json"

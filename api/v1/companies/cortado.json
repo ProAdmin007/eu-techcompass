@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "cortado",
   "name": "Cortado Mobile Solutions",
@@ -61,6 +61,35 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Development and operation of security software for endpoint devices; audited by GUTcert (announced 14 Oct 2026)",
+     "source": "https://www.cortado.com/en/news/cortado-iso-27001-certification/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.cortado.com/media/DPA-Cortado-MDM.pdf"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA v6.8 (2025-04-25): US sub-processors (Microsoft, Cloudflare, Freshworks) are covered by SCC 2021/914 plus the DPF. Hosting is on Azure Germany West Central (Frankfurt).",
+    "source": "https://www.cortado.com/media/DPA-Cortado-MDM.pdf"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://www.cortado.com/media/DPA-Cortado-MDM.pdf"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "On termination Cortado returns or deletes all data and provides a deletion log on request (DPA); no export format or deletion period is stated.",
+    "source": "https://www.cortado.com/media/DPA-Cortado-MDM.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-cortado",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/cortado.json"

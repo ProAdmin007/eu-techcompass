@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "nextcloud",
   "name": "Nextcloud",
@@ -69,6 +69,32 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "CSPN",
+     "scope": "ANSSI CSPN for Nextcloud Files (product); date/version not stated, check the ANSSI list for validity",
+     "source": "https://nextcloud.com/compliance/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "N/A",
+    "source": "https://nextcloud.com/compliance/"
+   },
+   "sccs": {
+    "result": "N/A"
+   },
+   "subprocessors": {
+    "result": "N/A"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "Self-hosted (or hosted by partners); Nextcloud GmbH states it has no access to customer data, so data stays with the customer or its host.",
+    "source": "https://nextcloud.com/compliance/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nextcloud",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nextcloud.json"

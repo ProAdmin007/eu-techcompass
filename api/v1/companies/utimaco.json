@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "utimaco",
   "name": "Utimaco",
@@ -70,6 +70,34 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Management, operation and maintenance of Payment HSM as a Service and General Purpose HSM as a Service, incl. supporting third-party data centres (certifier and dates not stated)",
+     "source": "https://utimaco.com/ja/news/blog-posts/achieving-iso-27001-certification-setting-high-standards-security",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://utimaco.com/sites/default/files/2025-02/Utimaco_IS_GmbH_Subscription_Service_Agreement_12.2024.pdf"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "The Subscription Service Agreement incorporates Utimaco's DPA and 'any standard contractual clauses, as and to the extent required' by reference. The SCC text itself was not seen.",
+    "source": "https://utimaco.com/sites/default/files/2025-02/Utimaco_IS_GmbH_Subscription_Service_Agreement_12.2024.pdf"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "On termination Utimaco may, on request and if commercially reasonable, offer paid Exit Assistance Services; no export format or deletion period stated, and the customer is responsible for backups.",
+    "source": "https://utimaco.com/sites/default/files/2025-02/Utimaco_IS_GmbH_Subscription_Service_Agreement_12.2024.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-utimaco",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/utimaco.json"

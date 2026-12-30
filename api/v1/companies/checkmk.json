@@ -3,14 +3,14 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "checkmk",
   "name": "Checkmk",
   "country": "Germany",
   "countryCode": "DE",
   "headquarters": "Munich, Germany",
-  "parentCompany": "PSG Equity (United States), majority shareholder",
+  "parentCompany": "PSG Equity (Boston, United States), majority shareholder",
   "ownership": "Checkmk GmbH (formerly tribe29 GmbH) received an investment from US-based private equity firm PSG Equity in early 2025, reported as a majority stake.",
   "classification": "mixed",
   "classificationNote": "German HQ and development, but majority ownership is reported to sit with a US private equity firm.",
@@ -41,7 +41,7 @@
    "https://hengeler-news.com/en/articles/hengeler-mueller-advises-psg-equity-on-investment-in-checkmk",
    "https://checkmk.com/blog/meet-new-checkmk-lineup"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -52,10 +52,10 @@
    },
    "control": {
     "result": "Partly",
-    "basis": "German management, but US private equity firm PSG Equity made a strategic investment in February 2025, reportedly a majority stake; the exact size is not disclosed in the deal announcements.",
-    "source": "https://www.hengeler.com/en/work/hengeler-mueller-advises-psg-equity-on-investment-in-checkmk",
+    "basis": "Managed from Munich, but in February 2025 founders, managers and business angels sold a majority of the shares to PSG Equity, a growth equity firm headquartered in Boston (US) that invests in Europe from London. The exact stake is not disclosed.",
+    "source": "https://www.boersen-zeitung.de/unternehmen-branchen/us-software-finanzinvestor-psg-equity-expandiert-in-deutschland",
     "sourceType": "press",
-    "checked": "2026-12-18"
+    "checked": "2026-12-30"
    },
    "hosting": {
     "result": "Partly",
@@ -64,6 +64,35 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO 27001:2022 certificate in trust center; scope not stated (SoA dated 2024-06-13)",
+     "source": "https://trust.checkmk.com/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://checkmk.com/application/files/2417/7494/3674/Data_Processing_Agreement_DPA_2026_03_17_EN_final.pdf"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "DPA s.9 only says transfers outside the EU/EEA follow GDPR chapter V; SCCs not named. Checkmk Cloud runs on AWS Frankfurt or N. Virginia (customer chooses region); sub-processors include US entities.",
+    "source": "https://checkmk.com/application/files/2417/7494/3674/Data_Processing_Agreement_DPA_2026_03_17_EN_final.pdf"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://checkmk.com/legal/sub-processors"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "DPA s.6: on termination the customer chooses deletion or return via technical export; no fixed deletion period (deleted 'after a reasonable period' if no instruction). Self-hosted editions keep data with the customer.",
+    "source": "https://checkmk.com/application/files/2417/7494/3674/Data_Processing_Agreement_DPA_2026_03_17_EN_final.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-checkmk",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/checkmk.json"

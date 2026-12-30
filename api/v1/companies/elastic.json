@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "elastic",
   "name": "Elastic",
@@ -70,6 +70,53 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Elastic (scope details on assurance.elastic.co)",
+     "source": "https://www.elastic.co/trust",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2",
+     "scope": "Report available on request (type not stated on the trust page); SOC 3 also listed",
+     "source": "https://www.elastic.co/trust",
+     "sourceType": "company"
+    },
+    {
+     "name": "ISO/IEC 27017 / 27018",
+     "scope": "Cloud security and cloud privacy",
+     "source": "https://www.elastic.co/trust",
+     "sourceType": "company"
+    },
+    {
+     "name": "TISAX",
+     "scope": "Listed on the trust page",
+     "source": "https://www.elastic.co/trust",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.elastic.co/pdf/v100623-0-elastic-customer-dpa.pdf"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "The DPA incorporates the SCCs (Decision 2021/914); transfer impact assessments are published.",
+    "source": "https://www.elastic.co/pdf/v100623-0-elastic-customer-dpa.pdf"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://www.elastic.co/agreements/external_subprocessors"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "Elastic deletes all customer personal data on termination (DPA s.5.1), and the customer can delete data at any time; no deletion period is stated. Self-managed deployments keep data with the customer.",
+    "source": "https://www.elastic.co/pdf/v100623-0-elastic-customer-dpa.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-elastic",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/elastic.json"

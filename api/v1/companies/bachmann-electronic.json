@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "bachmann-electronic",
   "name": "Bachmann electronic",
@@ -31,7 +31,7 @@
   ],
   "openSource": "No",
   "onPremises": "Yes",
-  "cloud": "Optional",
+  "cloud": "No",
   "website": "https://www.bachmann.info",
   "evaluating": [
    "Controllers for wind turbines and renewable plants",
@@ -44,7 +44,7 @@
    "https://www.evi.gv.at/f/269703y",
    "https://www.atvise.com/en/imprint"
   ],
-  "lastVerified": "2026-12-17",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -67,6 +67,30 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "IEC 62443-4-1",
+     "scope": "Secure development process, certified since 2024; M200 automation components also IEC 62443-4-2 certified",
+     "source": "https://www.bachmann.info/en/campus/knowledge/cyber-resilience-act",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "Controllers, I/O and SCADA run by the customer; data stays with the customer. Any optional hosted/remote service not checked."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-bachmann-electronic",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/bachmann-electronic.json"

@@ -263,7 +263,31 @@
       "products": "products",
       "sources": "sources",
       "website": "website",
-      "headquarters": "headquarters"
+      "headquarters": "headquarters",
+      "checks": "three checks",
+      "description": "description",
+      "cloud": "cloud",
+      "procurement": "procurement fields"
+    },
+    "procurement": "Procurement fields added for all {n} companies: certifications, data processing agreement, standard contractual clauses, sub-processor list and exit terms."
+  },
+  "procurement": {
+    "title": "Procurement",
+    "how": "what this means",
+    "certifications": "Certifications",
+    "noCerts": "none found in public sources",
+    "dpa": "Data processing agreement",
+    "sccs": "Standard contractual clauses",
+    "subprocessors": "Public sub-processor list",
+    "exit": "Exit and data export",
+    "results": {
+      "Yes": "Yes",
+      "Partly": "Partly",
+      "No": "No",
+      "Unknown": "Unknown",
+      "N/A": "Not applicable",
+      "Not needed": "Not needed",
+      "On request": "On request"
     }
   }
 }

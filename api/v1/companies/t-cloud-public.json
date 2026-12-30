@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "t-cloud-public",
   "name": "T Cloud Public (formerly Open Telekom Cloud)",
@@ -63,6 +63,47 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISMS certificate listed (download on page); scope not stated on page",
+     "source": "https://www.t-cloud-public.com/en/products-services/core-services/certifications",
+     "sourceType": "company"
+    },
+    {
+     "name": "BSI C5",
+     "scope": "Type 2 (ISAE 3000), report on request",
+     "source": "https://www.t-cloud-public.com/en/products-services/core-services/certifications",
+     "sourceType": "company"
+    },
+    {
+     "name": "ENS",
+     "scope": "Category alta (High); certificate on page",
+     "source": "https://www.t-cloud-public.com/en/products-services/core-services/certifications",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.t-cloud-public.com/_Resources/Persistent/1/c/7/6/1c76ed6e5906132d287d8b99aa67fa70ae08e540/open-telekom-cloud-ergaenzende-bedingungen-auftragsverarbeitung.pdf"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "ErgB-AV (April 2026) s.3.4: no transfer to third countries without EU adequacy decision.",
+    "source": "https://www.t-cloud-public.com/_Resources/Persistent/1/c/7/6/1c76ed6e5906132d287d8b99aa67fa70ae08e540/open-telekom-cloud-ergaenzende-bedingungen-auftragsverarbeitung.pdf"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://www.t-cloud-public.com/_Resources/Persistent/1/c/7/6/1c76ed6e5906132d287d8b99aa67fa70ae08e540/open-telekom-cloud-ergaenzende-bedingungen-auftragsverarbeitung.pdf"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "ErgB-AV (based on EU SCCs 2021/915): data deleted or returned after end of service at customer's choice where the service allows both; no export format or period stated.",
+    "source": "https://www.t-cloud-public.com/_Resources/Persistent/1/c/7/6/1c76ed6e5906132d287d8b99aa67fa70ae08e540/open-telekom-cloud-ergaenzende-bedingungen-auftragsverarbeitung.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-t-cloud-public",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/t-cloud-public.json"

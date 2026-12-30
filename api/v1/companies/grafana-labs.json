@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "grafana-labs",
   "name": "Grafana Labs",
@@ -66,6 +66,41 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Grafana Labs (audited by A-LIGN); reports in the Trust Center (trust.grafana.com)",
+     "source": "https://grafana.com/security/",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "Grafana Cloud / Grafana Labs, independent audit",
+     "source": "https://grafana.com/security/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://grafana.com/legal/data-processing-agreement"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA (ver. 2026.11.09) incorporates the EU SCCs (Decision 2021/914) and the UK IDTA addendum; Grafana Labs is a US company and default hosting is in the US, EU region selectable.",
+    "source": "https://a-us.storyblok.com/f/1022730/ce0829407b/grafana-labs-data-processing-agreement-pre-signed-ver-20261109.pdf"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://grafana.com/legal/list-of-subprocessors/"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "MSA §10.2 obliges return or destruction of Confidential Information on termination, but neither MSA nor DPA states an export window or deletion period for Customer Data.",
+    "source": "https://grafana.com/legal/msa/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-grafana-labs",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/grafana-labs.json"

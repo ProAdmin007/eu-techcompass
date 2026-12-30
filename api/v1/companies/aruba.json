@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "aruba",
   "name": "Aruba S.p.A.",
@@ -46,7 +46,7 @@
    "https://www.datacentermap.com/c/aruba-s-p-a/",
    "https://www.lanazione.it/arezzo/cronaca/il-sindaco-vagnoli-e-il-vice-sindaco-caporali-a-roma-a-portare-il-saluto-dellamministrazione-allinaugurazione-dellyper-cloud-data-center-di-aruba-yz8vl4cn"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -64,11 +64,51 @@
    },
    "hosting": {
     "result": "Yes",
-    "basis": "Aruba Cloud runs on Aruba's own network of data centres: IT1/IT2 Arezzo, IT3 Bergamo (Ponte San Pietro), IT4 Rome and CZ1 Prague, with FR1 Paris also listed.",
+    "basis": "Aruba Cloud runs mainly in Aruba's own data centres in Italy (Arezzo, Bergamo, Rome) and the Czech Republic (Prague); further regions are listed in Paris, Frankfurt, London and Warsaw, whose operator is not stated.",
     "source": "https://www.arubacloud.com/why-choose-aruba/datacenter",
     "sourceType": "company",
-    "checked": "2026-12-18"
+    "checked": "2026-12-30"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Aruba S.p.A. ISMS, extended to ISO 27017/27018/27035 guidelines; cloud IaaS/SaaS/PaaS (ISO 27001:2022, Bureau Veritas, per certificate page in search results)",
+     "source": "https://www.aruba.it/en/certification.aspx",
+     "sourceType": "company"
+    },
+    {
+     "name": "ACN qualification (Italy)",
+     "scope": "Data centre infrastructure qualified level AI3; Virtual Private Cloud and Hosted Private Cloud qualified QC3 in the ACN cloud catalogue",
+     "source": "https://www.aruba.it/en/accreditations.aspx",
+     "sourceType": "company"
+    },
+    {
+     "name": "ISO/IEC 27017 / 27018",
+     "scope": "Cloud services",
+     "source": "https://www.aruba.it/en/certification.aspx",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.arubacloud.com/documents/tc-files/en/1_termsandconditionsprovisionarubacloud.pdf"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "Supply conditions reference SCCs (Decision 2021/914) and standard data protection clauses for sub-processor Virtuozzo (remote maintenance from third countries, PaaS service).",
+    "source": "https://www.arubacloud.com/documents/tc-files/en/1_termsandconditionsprovisionarubacloud.pdf"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "Processor appointment obliges Aruba to delete or return personal data at the customer's choice after the service ends, but no period or export procedure is stated, and data may no longer be retrievable after termination.",
+    "source": "https://www.arubacloud.com/documents/tc-files/en/1_termsandconditionsprovisionarubacloud.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-aruba",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/aruba.json"

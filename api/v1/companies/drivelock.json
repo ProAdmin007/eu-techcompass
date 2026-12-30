@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "drivelock",
   "name": "DriveLock",
@@ -70,6 +70,46 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022 (TÜV SÜD; scope not stated)",
+     "source": "https://www.drivelock.com/en/certifications",
+     "sourceType": "company"
+    },
+    {
+     "name": "BSI-zertifiziert (Common Criteria EAL3+)",
+     "scope": "DriveLock Agent 2019.2 (Device Control and Application Control), 2021; recertification of the current version started March 2026, expected Q1 2027",
+     "source": "https://trust.drivelock.com/en",
+     "sourceType": "company"
+    },
+    {
+     "name": "TISAX",
+     "scope": "Results on the ENX portal only (level not public)",
+     "source": "https://www.drivelock.com/en/certifications",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.drivelock.com/en/2024-data-privacy"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "SCCs are added to the DPA for transfers to third countries (s.4.7); sub-processors include Twilio and Datadog.",
+    "source": "https://www.drivelock.com/en/2024-data-privacy"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://www.drivelock.com/en/2024-data-privacy"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "No termination or export terms found on public pages (the DPA is behind a download form). On-premises deployments keep data with the customer."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-drivelock",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/drivelock.json"

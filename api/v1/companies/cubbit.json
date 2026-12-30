@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "cubbit",
   "name": "Cubbit",
@@ -64,6 +64,40 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, Cubbit cloud services (certificate PDF linked from certifications page)",
+     "source": "https://s3.cubbit.eu/cubbit-public/certifications/certificato_cubbit_iso_27001_2022.pdf",
+     "sourceType": "company"
+    },
+    {
+     "name": "ISO/IEC 27017 / 27018",
+     "scope": "Cloud security and cloud privacy (no certificate linked)",
+     "source": "https://www.cubbit.io/legal/certifications",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://s3.cubbit.eu/cubbit-public/Legal/Cubbit%20DS3%20Cloud_Terms%20of%20Service%20v3.0%20_ENG_.pdf"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "The DPA is not published, so its transfer terms could not be checked."
+   },
+   "subprocessors": {
+    "result": "On request",
+    "source": "https://www.cubbit.io/legal/certifications"
+   },
+   "exit": {
+    "result": "Yes",
+    "basis": "Export via S3 API or web console at any time; 30-day recovery period after termination (60-day migration period in some cases) before deletion (ToS v3.0 s.2.5, 7.2).",
+    "source": "https://s3.cubbit.eu/cubbit-public/Legal/Cubbit%20DS3%20Cloud_Terms%20of%20Service%20v3.0%20_ENG_.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-cubbit",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/cubbit.json"

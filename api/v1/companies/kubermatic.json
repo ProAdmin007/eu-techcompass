@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "kubermatic",
   "name": "Kubermatic",
@@ -64,6 +64,36 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, Kubermatic GmbH: software development and related services incl. training and managed services; British Assessment Bureau cert. 250664, valid to 4 Dec 2027",
+     "validUntil": "2027-12-04",
+     "source": "https://de.kubermatic.com/static/ISO-27001_British-Assessment-Bureau-Certificate.pdf?y=2024",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.kubermatic.com/static/terms/Kubermatic_DPA_V202401.pdf"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "DPA (Jan 2024) does not mention SCCs, although Annex 3 lists US sub-processors (AWS Inc., Freshworks Inc., Loodse Inc.).",
+    "source": "https://www.kubermatic.com/static/terms/Kubermatic_DPA_V202401.pdf"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://www.kubermatic.com/static/terms/Kubermatic_DPA_V202401.pdf"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "For managed services: on termination data is deleted or returned on the customer's instruction, backups kept up to 30 days (DPA §8); no export format documented. Self-hosted KKP/KubeOne: data stays with the customer.",
+    "source": "https://www.kubermatic.com/static/terms/Kubermatic_DPA_V202401.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-kubermatic",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/kubermatic.json"

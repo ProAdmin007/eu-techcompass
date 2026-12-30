@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "cleura",
   "name": "Cleura",
@@ -65,6 +65,36 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, 'Information Security supporting the provision of Cleura Public & Compliant Cloud and associated infrastructure services'; CERTIVATION GmbH, certificate 27001-75200151, valid 20 May 2024 to 19 May 2027",
+     "validUntil": "2027-05-19",
+     "source": "https://cleura.com/certificate-27001_cleura_en_2024",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://cleura.com/media/2025/12/Cleura_Data_Processing_Agreement_for_Public_Cloud-V25.05.27.pdf"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "The DPA (V25.05.27) contains no SCCs (s.7.5: the DPA is not a transfer tool). Transfers to third countries only happen on customer instruction (s.7.3). All listed sub-processors are in the EU/EEA (Sweden, Germany).",
+    "source": "https://cleura.com/resources/get-started/regions-services-sub-processors"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://cleura.com/resources/get-started/regions-services-sub-processors"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "The customer must download or delete its data before access ends; on termination Cleura deletes or returns personal data as instructed (DPA s.11). No export format or deletion period is stated.",
+    "source": "https://cleura.com/media/2025/12/Cleura_Data_Processing_Agreement_for_Public_Cloud-V25.05.27.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-cleura",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/cleura.json"

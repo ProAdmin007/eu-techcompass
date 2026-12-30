@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "openproject",
   "name": "OpenProject",
@@ -61,6 +61,28 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.openproject.org/legal/data-processing-agreement-overview/cloud/"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "EU shard (openproject.eu): all sub-processors in the EU (Scaleway FR, rapidmail DE, mailbox.org DE). Global shard uses AWS (Luxembourg) and Postmark (US) under the EU-US Data Privacy Framework adequacy decision, not SCCs.",
+    "source": "https://www.openproject.org/legal/data-processing-agreement-overview/cloud/sub-processors/"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://www.openproject.org/legal/data-processing-agreement-overview/cloud/sub-processors/"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "DPA clause 10(d): delete or return data at controller's choice; absent instructions, account and data are permanently deleted after a 21-day deadline (Annex II). Export format not specified in the DPA.",
+    "source": "https://www.openproject.org/legal/data-processing-agreement-overview/cloud/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-openproject",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/openproject.json"

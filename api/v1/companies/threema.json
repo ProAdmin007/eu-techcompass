@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "threema",
   "name": "Threema",
@@ -65,6 +65,28 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://threema.com/en/dpa"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "DPA cl.2.5: essential functions processed exclusively on Threema servers in Switzerland (adequacy). Exception: Twilio (USA) for phone verification of users outside CH/EU/EEA; DPA does not mention SCCs.",
+    "source": "https://threema.com/en/dpa"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://threema.com/en/dpa/annex-3"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "DPA cl.12.3: data not already deleted under Annex 1 storage periods is returned or deleted at controller's discretion; no export format/period stated.",
+    "source": "https://threema.com/en/dpa"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-threema",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/threema.json"

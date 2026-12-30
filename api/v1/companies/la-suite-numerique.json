@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "la-suite-numerique",
   "name": "La Suite numérique (DINUM)",
@@ -66,6 +66,25 @@
     "sourceType": "press",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "Site states data is stored and processed in France; Docs and Visio hosted on SecNumCloud infrastructure.",
+    "source": "https://lasuite.numerique.gouv.fr/"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "No export/termination terms found; open-source code allows self-hosting an own instance."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-la-suite-numerique",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/la-suite-numerique.json"

@@ -32,6 +32,20 @@ data API), keeps the last twelve work lists on the server and sends a short summ
 the maintainer. **Reminders** for time-bound checks (for example "a certification must be renewed by this date") go
 in `data/reminders.json` with a `due` date; they are reported every week from that date until you remove the entry.
 
+**What the weekly check also watches (no manual work until something fires).**
+- **Watches** (`data/watches.json`): facts checked on a web page or API every week. `contains` fires when a text is missing
+  (for example a parent company in a court register), `absent` fires when a text appears (for example a company on its
+  buyer's group page), `json` fires when a value changes (for example a DPF certification status or renewal date).
+  Each watch carries the task to do when it fires. Add a watch whenever you record a fact that can change: a pending
+  acquisition, a certification with a public register entry, a parent company in a register. Use only URLs that answer
+  plain automated requests (check with `python tools/review.py`).
+- **Certifications** with a `validUntil` date are reported from 60 days before they expire.
+- **Contract documents**: the data processing agreements and sub-processor lists linked in the procurement fields are
+  fingerprinted every week (`/var/lib/eutc-review/state.json` on the server). A changed document is reported, so you
+  can check for new sub-processors or changed transfer and deletion terms. A page counts as changed only when two
+  fetches in a row agree.
+- **Procurement fields** not checked for 12 months are listed, like stale entries.
+
 ## Adding a company
 
 ```bash

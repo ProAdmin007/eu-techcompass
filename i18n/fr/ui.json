@@ -263,7 +263,31 @@
       "products": "produits",
       "sources": "sources",
       "website": "site web",
-      "headquarters": "siège"
+      "headquarters": "siège",
+      "checks": "trois vérifications",
+      "description": "description",
+      "cloud": "cloud",
+      "procurement": "informations d’achat"
+    },
+    "procurement": "Informations d’achat ajoutées pour les {n} entreprises : certifications, accord de sous-traitance des données, clauses contractuelles types, liste des sous-traitants ultérieurs et conditions de réversibilité."
+  },
+  "procurement": {
+    "title": "Achats",
+    "how": "ce que cela signifie",
+    "certifications": "Certifications",
+    "noCerts": "aucune trouvée dans les sources publiques",
+    "dpa": "Accord de sous-traitance des données",
+    "sccs": "Clauses contractuelles types",
+    "subprocessors": "Liste publique des sous-traitants ultérieurs",
+    "exit": "Réversibilité et export des données",
+    "results": {
+      "Yes": "Oui",
+      "Partly": "En partie",
+      "No": "Non",
+      "Unknown": "Inconnu",
+      "N/A": "Sans objet",
+      "Not needed": "Pas nécessaire",
+      "On request": "Sur demande"
     }
   }
 }

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "rohde-schwarz-networks-cybersecurity",
   "name": "Rohde & Schwarz Networks and Cybersecurity (incl. LANCOM)",
@@ -11,7 +11,7 @@
   "countryCode": "DE",
   "headquarters": "Wurselen (near Aachen), Germany",
   "parentCompany": "Rohde & Schwarz GmbH & Co. KG (Germany)",
-  "ownership": "Wholly owned subsidiary of the privately held, family-owned Rohde & Schwarz group (Munich); formed in July 2026 by merging LANCOM Systems and Rohde & Schwarz Cybersecurity",
+  "ownership": "Wholly owned subsidiary of the privately held, family-owned Rohde & Schwarz group (Munich). Rohde & Schwarz Cybersecurity GmbH was merged into LANCOM Systems GmbH, which was renamed Rohde & Schwarz Networks and Cybersecurity GmbH (announced 25 June 2026, operating from 1 July 2026, merger registered in September 2026).",
   "classification": "european-subsidiary",
   "classificationNote": "German operating company within the family-owned German Rohde & Schwarz group.",
   "categories": [
@@ -54,7 +54,7 @@
    "https://rs-nc.rohde-schwarz.com/en/company/profile",
    "https://rs-nc.rohde-schwarz.com/en/europe-unites"
   ],
-  "lastVerified": "2026-12-11",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -77,6 +77,34 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "R&S LANCOM Management Cloud and Service & Support processes; certified by TUV Rheinland (July 2024)",
+     "source": "https://rs-nc.rohde-schwarz.com/en/newsroom/press/press-release/information-security-officially-confirmed-lancom-systems-receives-iso-iec-27001-certification",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://rs-nc.rohde-schwarz.com/fileadmin/pdf/LCS/Rohde-Schwarz-Networks-and-Cybersecurity-GmbH-Auftragsdatenverarbeitungsvertrag-Anlage-B-Unterauftragsverarbeiter.pdf"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "Public LMC hosted geo-redundantly in German ISO 27001 data centres (SysEleven, Berlin); listed LMC subprocessors are EU entities (incl. Google Ireland for maps). Not an explicit no-transfer statement.",
+    "source": "https://rs-nc.rohde-schwarz.com/en/solutions/network-management/cloud-security"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://rs-nc.rohde-schwarz.com/fileadmin/pdf/LCS/Rohde-Schwarz-Networks-and-Cybersecurity-GmbH-Auftragsdatenverarbeitungsvertrag-Anlage-B-Unterauftragsverarbeiter.pdf"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "Hardware and on-prem products keep data with the customer; for the LMC no export/termination terms found."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-rohde-schwarz-networks-cybersecurity",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/rohde-schwarz-networks-cybersecurity.json"

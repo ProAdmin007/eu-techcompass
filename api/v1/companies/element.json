@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "element",
   "name": "Element",
@@ -66,6 +66,35 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022 badge on element.io linking to a Blockmark registry certificate (registry page could not be loaded; scope not verified)",
+     "source": "https://element.io/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://static.element.io/legal/data-processing-agreement.pdf"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA s.8: SCCs 2021/914 Module 2 (and the UK IDTA) for countries without adequacy.",
+    "source": "https://static.element.io/legal/data-processing-agreement.pdf"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://static.element.io/legal/data-processing-agreement.pdf"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "On termination Element deletes, destroys or returns personal data at the customer's written direction and confirms this on request (DPA s.5.9); no export format or period is stated. Self-hosted deployments keep data with the customer.",
+    "source": "https://static.element.io/legal/data-processing-agreement.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-element",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/element.json"

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "exoscale",
   "name": "Exoscale",
@@ -43,7 +43,7 @@
    "https://a1.com/wp-content/uploads/sites/6/2026/05/A1-Group-Corporate-Governance-Report-2025.pdf",
    "https://www.exoscale.com/datacenters/"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -54,10 +54,10 @@
    },
    "control": {
     "result": "Partly",
-    "basis": "Exoscale belongs to A1 Digital (A1 Group/Telekom Austria). A1 Group names América Movil (Mexico) as controlling shareholder, under a syndicate agreement with the Austrian state holding ÖBAG.",
+    "basis": "Exoscale belongs to A1 Digital, part of A1 Group (Telekom Austria, Vienna). A1 Group names América Movil (Mexico) as its controlling shareholder; under the shareholder agreement renewed in 2023, América Movil nominates the majority of the Supervisory Board and the CEO, while the Austrian state holding ÖBAG holds about 28%. Exoscale's management and infrastructure are European.",
     "source": "https://a1.com/wp-content/uploads/sites/6/2026/05/A1-Group-Corporate-Governance-Report-2025.pdf",
     "sourceType": "annual-report",
-    "checked": "2026-12-18"
+    "checked": "2026-12-30"
    },
    "hosting": {
     "result": "Yes",
@@ -66,6 +66,59 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISMS of Exoscale (ISO/IEC 27001:2022 per compliance page); certified since 2018; certificates in the Compliance Center (login/NDA)",
+     "source": "https://www.exoscale.com/compliance/",
+     "sourceType": "company"
+    },
+    {
+     "name": "BSI C5",
+     "scope": "C5:2020 attestation (October 2024), all zones and products",
+     "source": "https://changelog.exoscale.com/exoscale-obtains-bsi-c5-attestation/",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "Exoscale services; report in Compliance Center",
+     "source": "https://www.exoscale.com/compliance/",
+     "sourceType": "company"
+    },
+    {
+     "name": "ISO/IEC 27017 / 27018",
+     "scope": "Cloud security controls and PII protection in the cloud",
+     "source": "https://www.exoscale.com/compliance/",
+     "sourceType": "company"
+    },
+    {
+     "name": "HDS",
+     "scope": "French health data hosting certification",
+     "source": "https://www.exoscale.com/compliance/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.exoscale.com/dpa/"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA §11.2: transfers limited to CH/EU/EEA/adequacy countries; otherwise Swiss/EU-approved SCCs. All zones are in Europe (AT, BG, CH, DE, ES, HR), so SCCs are a fallback rather than routine.",
+    "source": "https://www.exoscale.com/dpa/"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://www.exoscale.com/dpa/"
+   },
+   "exit": {
+    "result": "Yes",
+    "basis": "DPA §9: customer can request its data in original format (30 days' notice before termination, before account deletion); data deleted within 10 business days after cessation.",
+    "source": "https://www.exoscale.com/dpa/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-exoscale",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/exoscale.json"

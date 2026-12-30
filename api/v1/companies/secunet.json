@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "secunet",
   "name": "secunet Security Networks",
@@ -70,6 +70,23 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "N/A"
+   },
+   "sccs": {
+    "result": "N/A"
+   },
+   "subprocessors": {
+    "result": "N/A"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "SINA, konnektor, easygate and SecuStack are operated by the customer (on-prem/private cloud); data stays with the customer."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-secunet",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/secunet.json"

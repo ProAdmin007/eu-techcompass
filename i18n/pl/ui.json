@@ -263,7 +263,31 @@
       "products": "produkty",
       "sources": "źródła",
       "website": "strona internetowa",
-      "headquarters": "siedziba"
+      "headquarters": "siedziba",
+      "checks": "trzy weryfikacje",
+      "description": "opis",
+      "cloud": "chmura",
+      "procurement": "dane zakupowe"
+    },
+    "procurement": "Dodano dane zakupowe dla wszystkich {n} firm: certyfikaty, umowę powierzenia przetwarzania danych, standardowe klauzule umowne, listę podmiotów przetwarzających i warunki wyjścia."
+  },
+  "procurement": {
+    "title": "Zakupy",
+    "how": "co to oznacza",
+    "certifications": "Certyfikaty",
+    "noCerts": "nie znaleziono w publicznych źródłach",
+    "dpa": "Umowa powierzenia przetwarzania danych",
+    "sccs": "Standardowe klauzule umowne",
+    "subprocessors": "Publiczna lista podmiotów przetwarzających",
+    "exit": "Wyjście i eksport danych",
+    "results": {
+      "Yes": "Tak",
+      "Partly": "Częściowo",
+      "No": "Nie",
+      "Unknown": "Nieznane",
+      "N/A": "Nie dotyczy",
+      "Not needed": "Niepotrzebne",
+      "On request": "Na żądanie"
     }
   }
 }

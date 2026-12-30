@@ -1,0 +1,35 @@
+{
+  "_comment": "Facts checked automatically by the weekly review (tools/review.py). type: contains (fires when 'text' is missing from the page), absent (fires when 'text' appears) or json (fires when the value at the dotted 'path' differs from 'equals'). When a watch fires, the weekly summary reports 'task'. After handling it, update or remove the watch. Use only URLs that answer plain automated requests.",
+  "watches": [
+    {
+      "id": "elastic-dpf-status",
+      "type": "json",
+      "url": "https://dpfapi.azurewebsites.net/api/participants/9330",
+      "path": "EUCert.PublicStatus",
+      "equals": "Active",
+      "task": "Elasticsearch, Inc. is no longer Active on the EU-US Data Privacy Framework list. Rewrite the DPF paragraph in elastic-sovereignty.html (all languages) and the source dpf-list-elastic."
+    },
+    {
+      "id": "elastic-dpf-renewal",
+      "type": "json",
+      "url": "https://dpfapi.azurewebsites.net/api/participants/9330",
+      "path": "EUCert.UsageEndDate",
+      "equals": "2027-12-17T12:00:00+00:00",
+      "task": "The next DPF recertification date of Elasticsearch, Inc. changed (renewed or lapsed). Update the date in elastic-sovereignty.html (all languages) and the source dpf-list-elastic, then update 'equals' here."
+    },
+    {
+      "id": "fudo-parent-krs",
+      "type": "contains",
+      "url": "https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000224900?rejestr=P&format=json",
+      "text": "FUDO SECURITY INC",
+      "task": "The Polish court register no longer lists Fudo Security Inc. (US) as shareholder of Fudo Security sp. z o.o. Check the new owner and update the control check and classification of fudo-security."
+    },
+    {
+      "id": "rhebo-everfield-closing",
+      "type": "absent",
+      "url": "https://everfield.com/our-ecosystem",
+      "text": "Rhebo",
+      "task": "Everfield now lists Rhebo in its group: the sale by Landis+Gyr has probably closed. Confirm the closing, then update rhebo (owner Everfield, controlled by US private equity firm Aquiline: control Partly, classification mixed) and remove this watch."
+    }
+  ]
+}

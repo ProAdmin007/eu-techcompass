@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "bareos",
   "name": "Bareos",
@@ -64,6 +64,24 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "N/A"
+   },
+   "sccs": {
+    "result": "N/A"
+   },
+   "subprocessors": {
+    "result": "N/A"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "Self-hosted open-source backup software with subscription support; data stays with the customer. Storage format is publicly documented.",
+    "source": "https://www.bareos.com/bareos-security-compliance/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-bareos",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/bareos.json"

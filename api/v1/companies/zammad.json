@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "zammad",
   "name": "Zammad",
@@ -60,6 +60,24 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Yes",
+    "basis": "On request, and at the latest on termination, Zammad provides a copy of stored data in its usual backup format; remaining data is deleted 14 days after transfer (T&C 6).",
+    "source": "https://zammad.com/en/company/terms"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-zammad",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/zammad.json"

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "opendesk",
   "name": "openDesk (ZenDiS)",
@@ -63,6 +63,25 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "N/A",
+    "note": "ZenDiS provides the software; SaaS is run by Approved Sovereign Service Providers (first: STACKIT, productive start planned early 2027) who must hold BSI C5 Type 2 (or comparable) and conclude their own DPAs."
+   },
+   "sccs": {
+    "result": "N/A"
+   },
+   "subprocessors": {
+    "result": "N/A"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "Self-hosted / customer-operated; data stays with the customer. SaaS via approved partners.",
+    "source": "https://www.cloudmagazin.com/en/2026/09/27/opening-desk-for-private-cloud-providers/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-opendesk",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/opendesk.json"

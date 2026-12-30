@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "westermo",
   "name": "Westermo",
@@ -64,6 +64,36 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "IEC 62443-4-1",
+     "scope": "Westermo Security Development Lifecycle process (ISASecure SDLA 3.0.0, exida, cert. WES 2303144 C001; applies to process versions from 24 July 2024; maturity level 2)",
+     "source": "https://isasecure.org/hubfs/WES%202303144%20C001%20V1R1%20SDLA%20Process%20Certificate.pdf?hsLang=en",
+     "sourceType": "register"
+    },
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Development, manufacturing, marketing, sales and support of industrial data communication equipment in Sweden (DNV; announced May 2022 under the 2013 version; transition to 2022 not verified)",
+     "source": "https://www.westermo.com/news-and-events/news/2022-05-11-westermo-achieves-iso-27001-certification",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "Switches and routers (WeOS) are customer-operated hardware; data stays with the customer (the optional cloud/remote-access service was not checked)."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-westermo",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/westermo.json"

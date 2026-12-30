@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "upcloud",
   "name": "UpCloud",
@@ -64,6 +64,36 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, UpCloud Oy: cloud service (servers, storage, platform services, network), Helsinki office; co-location data centres NOT in scope. Kiwa cert 13851-03, valid to 20 Oct 2029",
+     "validUntil": "2029-10-20",
+     "source": "https://upcloud.com/media/upcloud_iso27001_2026.pdf",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://upcloud.com/terms-of-service#data-processing-agreement"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA s.10: customer chooses data centre (some outside EEA); transfers to sub-processors in non-adequate countries under SCCs (processor-to-processor module).",
+    "source": "https://upcloud.com/terms-of-service/"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://upcloud.com/terms-of-service/"
+   },
+   "exit": {
+    "result": "Yes",
+    "basis": "ToS s.24: Data Act switching process with assistance for porting exportable data; s.16: all customer data deleted within a reasonable time after termination.",
+    "source": "https://upcloud.com/terms-of-service/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-upcloud",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/upcloud.json"

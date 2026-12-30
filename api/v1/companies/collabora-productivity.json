@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "collabora-productivity",
   "name": "Collabora Productivity",
@@ -63,6 +63,31 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Collabora Productivity, ISO 27001:2022 (scope not stated; alongside ISO 9001 and ISO 14001)",
+     "source": "https://www.collaboraoffice.com/security/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "Collabora Online keeps no persistent document storage: documents are processed in memory and stored in the integrating platform. Self-hosted deployments keep data with the customer.",
+    "source": "https://www.collaboraoffice.com/security/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-collabora-productivity",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/collabora-productivity.json"

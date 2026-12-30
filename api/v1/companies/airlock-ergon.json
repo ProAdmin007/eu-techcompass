@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "airlock-ergon",
   "name": "Airlock (Ergon Informatik)",
@@ -70,6 +70,32 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Ergon Informatik AG (company behind Airlock); scope not stated",
+     "source": "https://www.airlock.com/en/secure-access-hub/components/iam/airlock-iam-as-a-service",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "Airlock IAM as a Service is hosted in Switzerland (adequacy decision), so SCCs are likely not needed, but no transfer statement was found.",
+    "source": "https://www.airlock.com/en/secure-access-hub/components/iam/airlock-iam-as-a-service"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "Nothing public on export or deletion for IAM as a Service; the on-premises products keep data with the customer."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-airlock-ergon",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/airlock-ergon.json"

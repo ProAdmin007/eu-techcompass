@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "deepl",
   "name": "DeepL",
@@ -64,6 +64,40 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Shown as a badge on the data security page (scope not stated)",
+     "source": "https://www.deepl.com/en/pro-data-security",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "Security, availability, confidentiality (audit verdict published)",
+     "source": "https://assets.ctfassets.net/pplyeawnfzc7/6ME8nhfxNMIx54UhI88rNg/aa65dbf11f0a6979750babccb8f2336d/Audit_Verdict_DeepL_SOC_2_Type_2.pdf",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "note": "The DeepL Pro terms (section 8.1.5) make the data processing agreement part of the contract.",
+    "source": "https://www.deepl.com/en/pro-license"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "The DPA is in the SafeBase trust centre, which could not be loaded. Terms s.3.1.3 let DeepL choose where data is processed and use third-party cloud providers."
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "Texts are not stored; saved content is deleted 90 days after the agreement ends (s.3.1.2) and debugging copies after 72 hours. There is no export function (DeepL offers no data storage).",
+    "source": "https://www.deepl.com/en/pro-license"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-deepl",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/deepl.json"

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "guardsix",
   "name": "guardsix (formerly Logpoint)",
@@ -71,6 +71,39 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "SOC 2 Type II",
+     "scope": "Logpoint/guardsix organisation and SaaS. Audit completed 2023; the March 2026 rebrand release says the attestation is maintained.",
+     "source": "https://www.mynewsdesk.com/guardsix/pressreleases/logpoint-becomes-guardsix-as-europe-reassesses-sovereign-security-operations-3436974",
+     "sourceType": "company"
+    },
+    {
+     "name": "CCN product certification (Spain)",
+     "scope": "Announced April 2025. The release does not say which product or which CCN scheme (likely CPSTIC catalogue, not ENS). Not verified in the CCN register.",
+     "source": "https://www.mynewsdesk.com/guardsix/pressreleases/logpoint-achieves-ccn-certification-reinforcing-its-commitment-to-safeguarding-european-critical-infrastructure-3382788",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://guardsix.com/master-terms-of-service"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "The DPA document could not be loaded (both the linked PDF and guardsix.com/en/dpa return 404), so the SCC wording is unchecked. Customers choose between two SaaS regions, EU (Ireland) and US (Oregon)."
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "Master ToS cl. 8.5: during the term, guardsix will endeavour to make customer data available in a guardsix standard format. Cl. 8.4: on termination, data is deleted on request, with no period stated.",
+    "source": "https://guardsix.com/master-terms-of-service"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-guardsix",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/guardsix.json"

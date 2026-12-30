@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "mikrotik",
   "name": "MikroTik",
@@ -43,7 +43,7 @@
    "https://www.servethehome.com/touring-mikrotik-in-latvia-to-see-how-they-make-networking-gear/",
    "https://www.lsm.lv/raksts/zinas/ekonomika/pern-visvairak-nopelnija-mikrotikla-lidzipasnieks-riekstins-3015-miljonus-eiro.a197904/"
   ],
-  "lastVerified": "2026-12-11",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -54,10 +54,10 @@
    },
    "control": {
     "result": "Yes",
-    "basis": "Privately held Latvian SIA; co-founder Arnis Riekstiņš is named as co-owner, with co-founder John Tully reportedly holding the other half. No corporate or non-European investor found.",
-    "source": "https://www.lsm.lv/raksts/zinas/ekonomika/pern-visvairak-nopelnija-mikrotikla-lidzipasnieks-riekstins-3015-miljonus-eiro.a197904/",
-    "sourceType": "press",
-    "checked": "2026-12-18"
+    "basis": "Privately held Latvian company with two individual shareholders holding 50% each since 2015, both Latvian citizens resident in Latvia, according to Register of Enterprises data (Lursoft). Press names the co-founders John Tully and Arnis Riekstins as the owners. No corporate or non-European investor.",
+    "source": "https://company.lursoft.lv/en/mikrotikls/40003286799",
+    "sourceType": "third-party",
+    "checked": "2026-12-30"
    },
    "hosting": {
     "result": "Customer",
@@ -66,6 +66,23 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "N/A"
+   },
+   "sccs": {
+    "result": "N/A"
+   },
+   "subprocessors": {
+    "result": "N/A"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "RouterOS devices are operated by the customer; data stays with the customer."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-mikrotik",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/mikrotik.json"

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "murena",
   "name": "Murena (/e/OS)",
@@ -63,6 +63,26 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "Terms say personal data is stored in EU data centres; Workspace page says servers in Finland (host Hetzner per legal notice).",
+    "source": "https://murena.com/terms-conditions/"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "Terms cover cancellation/billing only; no export or deletion period for Workspace data.",
+    "source": "https://murena.com/terms-conditions/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-murena",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/murena.json"

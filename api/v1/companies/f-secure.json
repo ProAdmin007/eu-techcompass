@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "f-secure",
   "name": "F-Secure",
@@ -63,6 +63,33 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "All company operations (Product, Technology, Services, support functions); offices Helsinki, Oulu, Bratislava, Kuala Lumpur, Bengaluru, Hilversum; certificate FI241106-169 by KPMG IT Certification Ltd (ISO/IEC 27001:2022)",
+     "source": "https://company.f-secure.com/en/about-us/trust",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "N/A"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "Consumer privacy notice (F-Secure Total): sensitive data stored in Finland/EEA; non-EEA transfers under EU SCCs; also certified under the EU-U.S. Data Privacy Framework. Not a DPA.",
+    "source": "https://www.f-secure.com/en/legal/privacy/total"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "Personal data deleted or anonymised after the subscription plus a six-month grace period; export only via GDPR access/portability rights, no documented export tool.",
+    "source": "https://www.f-secure.com/en/legal/privacy/total"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-f-secure",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/f-secure.json"

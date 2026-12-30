@@ -263,7 +263,31 @@
       "products": "Produkte",
       "sources": "Quellen",
       "website": "Website",
-      "headquarters": "Hauptsitz"
+      "headquarters": "Hauptsitz",
+      "checks": "drei Prüfungen",
+      "description": "Beschreibung",
+      "cloud": "Cloud",
+      "procurement": "Beschaffungsangaben"
+    },
+    "procurement": "Beschaffungsangaben für alle {n} Unternehmen ergänzt: Zertifizierungen, Auftragsverarbeitungsvertrag, Standardvertragsklauseln, Liste der Unterauftragsverarbeiter und Exit-Bedingungen."
+  },
+  "procurement": {
+    "title": "Beschaffung",
+    "how": "was das bedeutet",
+    "certifications": "Zertifizierungen",
+    "noCerts": "in öffentlichen Quellen keine gefunden",
+    "dpa": "Auftragsverarbeitungsvertrag",
+    "sccs": "Standardvertragsklauseln",
+    "subprocessors": "Öffentliche Liste der Unterauftragsverarbeiter",
+    "exit": "Exit und Datenexport",
+    "results": {
+      "Yes": "Ja",
+      "Partly": "Teilweise",
+      "No": "Nein",
+      "Unknown": "Unbekannt",
+      "N/A": "Nicht zutreffend",
+      "Not needed": "Nicht nötig",
+      "On request": "Auf Anfrage"
     }
   }
 }

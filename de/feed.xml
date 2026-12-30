@@ -7,6 +7,13 @@
   <description>Eine unabhängige Informationsquelle zur Beschaffung europäischer IT und Cybersicherheit und zur digitalen Souveränität, finanziert durch Werbung und Spenden.</description>
   <language>de</language>
   <item>
+    <title>Beschaffungsangaben für jedes Unternehmen</title>
+    <link>https://eu-techcompass.eu/de/updates.html#u-2026-12-30</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#de-u-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Jeder Eintrag in der Datenbank zeigt jetzt, was Einkäufer in einer Ausschreibung abfragen: Zertifizierungen (ISO/IEC 27001, BSI C5, SecNumCloud, ENS und weitere), ob ein Auftragsverarbeitungsvertrag und die Standardvertragsklauseln verfügbar sind, ob die Liste der Unterauftragsverarbeiter öffentlich ist und was die Exit-Bedingungen besagen. Jede Angabe hat eine Quelle und ein Datum. Siehe &lt;a href=&quot;https://eu-techcompass.eu/de/alternatives.html#procurement&quot;&gt;was die Beschaffungsangaben bedeuten&lt;/a&gt;. Außerdem wurden mehrere Angaben zu Eigentümern korrigiert, und u-blox ist wieder in der Datenbank: Unternehmen mit europäischem Management, die einer Private-Equity-Firma außerhalb Europas gehören, bleiben als gemischt gelistet.</description>
+  </item>
+  <item>
     <title>Leitfäden erweitert: Mobile Threat Defense, Fernwartung und E-Mail-Sicherheit</title>
     <link>https://eu-techcompass.eu/de/updates.html#u-2026-12-22</link>
     <guid isPermaLink="false">https://eu-techcompass.eu/#de-u-2026-12-22</guid>

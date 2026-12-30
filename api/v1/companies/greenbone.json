@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "greenbone",
   "name": "Greenbone (OpenVAS)",
@@ -19,21 +19,19 @@
    "Open Source",
    "Monitoring"
   ],
-  "description": "German developer of the OpenVAS vulnerability scanner. Offers a free community edition and commercial appliances and cloud services with an enterprise vulnerability feed.",
+  "description": "German developer of the OpenVAS vulnerability scanner. Offers a free community edition and commercial hardware and virtual appliances with an enterprise vulnerability feed.",
   "products": [
    "OPENVAS SCAN",
-   "Greenbone Enterprise Appliance",
-   "Greenbone Cloud Service",
+   "OPENVAS BASIC",
    "Greenbone Community Edition"
   ],
   "deployment": [
    "On-premises",
-   "Appliance",
-   "Public cloud / SaaS"
+   "Appliance"
   ],
   "openSource": "Partly",
   "onPremises": "Yes",
-  "cloud": "Optional",
+  "cloud": "No",
   "website": "https://www.greenbone.net",
   "evaluating": [
    "Vulnerability scanners",
@@ -43,7 +41,7 @@
    "https://www.greenbone.net/en/about-greenbone/",
    "https://www.greenbone.net/en/imprint/"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -66,6 +64,39 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, Greenbone AG Osnabrück: production, maintenance and support of vulnerability management solutions; DQS cert. no. 31602179 ISMS22, valid until 2027-11-26",
+     "validUntil": "2027-11-26",
+     "source": "https://www.greenbone.net/wp-content/uploads/31602179-greenbone-ag-certificate-en-2024-11-27-isms22.pdf",
+     "sourceType": "company"
+    },
+    {
+     "name": "TISAX",
+     "scope": "Scope ID S3LW9L, Assessment ID A1P7V9 (audit started 2025, passed; level not stated)",
+     "source": "https://www.greenbone.net/en/tisax-certification",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "Greenbone states that Greenbone Cloud Service data is processed exclusively in German data centres and that transfers to the USA or other third countries are excluded.",
+    "source": "https://www.greenbone.net/en/gdpr-compliant-greenbone-cloud-services/"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "No export or deletion terms found for Greenbone Cloud Service (SLA covers support only); appliances and Community Edition are self-hosted, so data stays with the customer there."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-greenbone",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/greenbone.json"

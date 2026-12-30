@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "wago",
   "name": "WAGO",
@@ -63,6 +63,39 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "WAGO Group divisions SOLUTIONS and AUTOMATION plus CORPORATE FUNCTION IT (announced 5 Jan 2026; certifier not named; 3-year validity)",
+     "source": "https://www.wago.com/global/iso-iec-27001-certificates",
+     "sourceType": "company"
+    },
+    {
+     "name": "IEC 62443-4-1",
+     "scope": "Hardware and software development processes, certified by TÜV NORD (DAkkS and IECEE), announced Feb 2023",
+     "source": "https://www.wago.com/global/open-automation/cybersecurity/iec",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "WAGO Cloud Terms of Use v2.1: 'best efforts' to process and store EEA data on Microsoft servers in the EEA. No SCCs or DPA referenced.",
+    "source": "https://www.wago.com/es/download/public/wago-cloud-terms-of-use/WAGO%20Cloud%20ToU_EN.pdf"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "WAGO Cloud data can be exported via REST API or CSV (ToU v2.1). After blocking or suspension, data is kept 30 days and may then be deleted; no explicit post-termination return or deletion clause.",
+    "source": "https://www.wago.com/es/download/public/wago-cloud-terms-of-use/WAGO%20Cloud%20ToU_EN.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-wago",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/wago.json"

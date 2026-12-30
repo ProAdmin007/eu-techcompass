@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "open-xchange",
   "name": "Open-Xchange (OX)",
@@ -67,6 +67,29 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://ox.io/annex-e-data-controller-to-processor-agreement"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "Annex E §3.2: transfers outside EU/EEA rely on the applicable EU SCCs (version not named). Storage in Germany (OX GmbH) or USA (Open-Xchange Inc.); access also from e.g. Japan.",
+    "source": "https://ox.io/annex-e-data-controller-to-processor-agreement"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "note": "Exhibit 1 §5 lists subcontractors (e.g. audriga, Vade Secure, Scality, OX group entities); page last modified 2021.",
+    "source": "https://ox.io/annex-e-data-controller-to-processor-agreement"
+   },
+   "exit": {
+    "result": "Yes",
+    "basis": "Annex E §10.2: after termination data is deleted irrevocably, or returned in a standardised machine-readable format (may be charged); no fixed period.",
+    "source": "https://ox.io/annex-e-data-controller-to-processor-agreement"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-open-xchange",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/open-xchange.json"

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "leaseweb",
   "name": "Leaseweb",
@@ -68,6 +68,35 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022 (EY CertifyPoint), corporate infrastructure, bare metal, VPS, private/hybrid cloud, colocation, web hosting, domains; Leaseweb Global, Netherlands, Deutschland, UK, USA, Singapore, Canada, Network entities",
+     "source": "https://kb.leaseweb.com/?p=10274",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://a.storyblok.com/f/294754123306010/4a3d889a01/sales-terms-and-conditions-leaseweb-netherlands-b-v.pdf"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "Sales T&C clause 8.5 only says transfers outside the EEA happen with 'sufficient safeguards in accordance with GDPR'; SCCs not named. Affiliate sub-processors are in NL; CDN third parties (CacheFly, Fastly, CDNetworks) location depends on customer use.",
+    "source": "https://a.storyblok.com/f/294754123306010/4a3d889a01/sales-terms-and-conditions-leaseweb-netherlands-b-v.pdf"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://a.storyblok.com/f/294754123306010/b87891dafa/policies-leaseweb-netherlands-b-v.pdf"
+   },
+   "exit": {
+    "result": "Yes",
+    "basis": "Data Act switching: 30-day transitional period with switching assistance plus optional 30-day data retrieval period for the customer to port or erase exportable data; otherwise Leaseweb may erase data from the termination date (Sales T&C cl. 21-22; unmanaged IaaS, customer exports itself).",
+    "source": "https://a.storyblok.com/f/294754123306010/4a3d889a01/sales-terms-and-conditions-leaseweb-netherlands-b-v.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-leaseweb",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/leaseweb.json"

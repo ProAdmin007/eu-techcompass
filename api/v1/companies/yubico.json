@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "yubico",
   "name": "Yubico",
@@ -67,6 +67,33 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "SOC 2 Type II",
+     "scope": "Yubico (2026 SOC 2 Type 2 report listed in Trust Center; audit period not shown)",
+     "source": "https://trust.yubico.com/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://trust.yubico.com/"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "Most listed sub-processors are US entities. No SCC reference found in the enterprise agreement."
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://www.yubico.com/support/terms-conditions/yubico-subprocessors/"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "Hardware security keys and HSMs; secrets stay on the customer's devices. The YubiKey-as-a-Service portal holds only order and shipping data."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-yubico",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/yubico.json"

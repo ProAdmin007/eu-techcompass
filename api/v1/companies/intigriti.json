@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "intigriti",
   "name": "Intigriti",
@@ -64,6 +64,41 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Information security management system of Intigriti; certified by ISOQAR; 2026 surveillance audit passed with no non-conformities (June 2026)",
+     "source": "https://trust.intigriti.com/",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "Report period March 2025 to March 2026, no exceptions (published April 2026)",
+     "source": "https://trust.intigriti.com/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.intigriti.com/resources/1706629010-intigriti-s-legal.pdf"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "The trust centre says infrastructure is hosted solely in EU regions, but we found no statement on transfers or SCCs. The Data Schedule is not public.",
+    "source": "https://trust.intigriti.com/"
+   },
+   "subprocessors": {
+    "result": "On request",
+    "source": "https://trust.intigriti.com/"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "The trust centre states customer data is deleted when a customer leaves and that retention procedures exist, but gives no timeframe. We found no documented export.",
+    "source": "https://trust.intigriti.com/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-intigriti",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/intigriti.json"

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "proton",
   "name": "Proton",
@@ -71,6 +71,35 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Proton AG (Mail, Drive, VPN etc.); certified 2 May 2024 per Proton; certifier and detailed scope not published",
+     "source": "https://proton.me/business/iso-27001-certification",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://proton.me/legal/dpa"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA s.11 relies on then-current EU/Swiss/UK-approved SCCs (Decision 2021/914 not named); US processors (Zendesk, Stripe, Chargebee, PayPal, Atlassian) for support/payment data.",
+    "source": "https://proton.me/legal/dpa"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://proton.me/legal/privacy"
+   },
+   "exit": {
+    "result": "Yes",
+    "basis": "Mail can be exported as EML + JSON metadata with the Mail Export Tool; DPA s.9: personal data deleted when the service ends, copy available on request before account deletion (no fixed period).",
+    "source": "https://proton.me/legal/dpa"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-proton",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/proton.json"

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "vivavis",
   "name": "VIVAVIS (formerly IDS GmbH)",
@@ -66,6 +66,31 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, TÜV SÜD cert. 12 310 21928 TMS, valid 2025-03-24 to 2027-03-16. Covers VIVAVIS AG (Ettlingen, Bochum, Koblenz), VIVASECUR GmbH, CAIGOS GmbH and others: R&D, QA, service, sales and installation of information systems and data analyses for energy and water supply, aEMT, public sector, BOS and industry. Separate certificates exist for VIVAVIS Schweiz AG and VIVAVIS Österreich GmbH (Vienna site only).",
+     "validUntil": "2027-03-16",
+     "source": "https://www.vivavis.com/wp-content/uploads/2025/04/VIVAVIS_MainCertificate_21928ms27001_en00.pdf",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "Core products (HIGH-LEIT SCADA, ACOS RTUs) are installed and run by the customer; data stays with the customer."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-vivavis",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/vivavis.json"

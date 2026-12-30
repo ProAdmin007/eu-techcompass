@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "insys-icom",
   "name": "INSYS icom",
@@ -11,7 +11,7 @@
   "countryCode": "DE",
   "headquarters": "Regensburg, Germany",
   "parentCompany": "INSYS MICROELECTRONICS GmbH (Germany)",
-  "ownership": "Business of INSYS MICROELECTRONICS GmbH, founded and managed by Eduard B. Wagner; privately held.",
+  "ownership": "INSYS icom GmbH (Regensburg, HRB 20197, registered 2023) runs the industrial communication business that grew out of INSYS MICROELECTRONICS GmbH, founded by Eduard B. Wagner, who is managing director together with Florian Froschermeier. Privately held; shareholdings not published.",
   "classification": "eu-hq",
   "classificationNote": "German owner-managed company; development and manufacturing in Germany.",
   "categories": [
@@ -41,7 +41,7 @@
    "https://www.insys-icom.com/en/",
    "https://www.insys-icom.com/en/company/about-us/"
   ],
-  "lastVerified": "2026-12-11",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -64,6 +64,31 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "IEC 62443-4-1",
+     "scope": "INSYS icom GmbH secure product development process (Maturity Level 2)",
+     "source": "https://www.insys-icom.com/en/quality/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "The routers and the Server/Data Center editions of icom Router Management run on customer infrastructure. For the Cloud edition we found no documented export or deletion terms.",
+    "source": "https://docs.insys-icom.de/ms/en/ProductDescription_icomRouterManagement-Cloud.html"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-insys-icom",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/insys-icom.json"

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "mailbox-org",
   "name": "mailbox (mailbox.org)",
@@ -66,6 +66,40 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, mailbox email/groupware service (scope and certifier not published on the page)",
+     "source": "https://mailbox.org/en/certified-quality/",
+     "sourceType": "company"
+    },
+    {
+     "name": "BSI C5",
+     "scope": "Type 1 attestation (announced Jan 2026)",
+     "source": "https://mailbox.org/en/press/bsi-c5-certification-mailbox-full-compliance-bsi-criteria-cloud-security-confirmed/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://mailbox.org/en/business-mail"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "Heinlein's data processing agreement (2022 version) states that the service is provided exclusively in the EU/EEA.",
+    "source": "https://www.heinlein-support.de/sites/default/files/media/documents/2022-06/Heinlein-AVV_0.pdf"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "Business accounts: data erased 30 days after termination; customer must back up/download its data before the contract ends (T&Cs business §8); no export tool or format specified.",
+    "source": "https://mailbox.org/en/t-cs-cancellation-policy/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-mailbox-org",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/mailbox-org.json"

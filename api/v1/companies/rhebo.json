@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "rhebo",
   "name": "Rhebo",
@@ -41,7 +41,7 @@
    "https://cms.law/en/deu/news-information/cms-advises-everfield-on-the-proposed-acquisition-of-ot-security-specialist-rhebo",
    "https://www.aquiline.com/portfolio/everfield"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -52,10 +52,10 @@
    },
    "control": {
     "result": "Partly",
-    "basis": "Owned by Swiss-listed Landis+Gyr since 2021. On 30 April 2026 Landis+Gyr agreed to sell Rhebo to Everfield Germany GmbH, part of a holding formed by US private equity firm Aquiline. Closing was subject to regulatory approvals, and no completion was found as of the check date.",
+    "basis": "Owned by Swiss-listed Landis+Gyr since 2021. On 30 April 2026 Landis+Gyr agreed to sell Rhebo to Everfield Germany GmbH, part of a holding formed by US private equity firm Aquiline. Closing was subject to regulatory approvals, and no completion was found as of the check date. Landis+Gyr's half-year report to 30 September 2026 does not mention Rhebo, and Everfield does not list it as part of its group.",
     "source": "https://www.aap.com.au/aapreleases/cision20260430ae46762/",
     "sourceType": "press",
-    "checked": "2026-12-18"
+    "checked": "2026-12-30"
    },
    "hosting": {
     "result": "Customer",
@@ -64,6 +64,23 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "N/A"
+   },
+   "sccs": {
+    "result": "N/A"
+   },
+   "subprocessors": {
+    "result": "N/A"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "On-premises OT monitoring appliances/software; data stays with the customer."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-rhebo",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/rhebo.json"

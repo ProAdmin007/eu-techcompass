@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "ncp-engineering",
   "name": "NCP engineering",
@@ -68,6 +68,31 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, NCP engineering GmbH, Nuremberg: software development, production, sales and support of remote access, endpoint security and Industrie 4.0 solutions; TUEV Rheinland 01 153 1800567, valid 11 Mar 2026 to 10 Mar 2029",
+     "validUntil": "2029-03-10",
+     "source": "https://www.ncp-e.com/fileadmin/_NCP/pdf/company/01_153_1800567_Main_EN.pdf",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "VPN clients, gateways and management server are run by the customer; data stays with the customer. No NCP-hosted service found."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-ncp-engineering",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/ncp-engineering.json"

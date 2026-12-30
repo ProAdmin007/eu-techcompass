@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "withsecure",
   "name": "WithSecure",
@@ -70,6 +70,47 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, cloud-delivered business products and security services (certifier not named)",
+     "source": "https://www.withsecure.com/en/about-us/achievements-certification/",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "ISAE 3000 / SOC 2 Type II on WithSecure security controls, processes and operations; report on request via Trust Center",
+     "source": "https://www.withsecure.com/en/about-us/achievements-certification/",
+     "sourceType": "company"
+    },
+    {
+     "name": "BSI qualified APT response service provider",
+     "scope": "Incident response / APT response services (BSI)",
+     "source": "https://www.withsecure.com/en/about-us/achievements-certification/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.withsecure.com/wp-content/uploads/2026/05/2025_WithSecure_DPA_Online-Version_Final.pdf"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "Annex A contains SCCs (Decision 2021/914, Modules 2 and 3) with WithSecure Inc. (USA) as data importer. UK Addendum in Annex B.",
+    "source": "https://www.withsecure.com/wp-content/uploads/2026/05/2025_WithSecure_DPA_Online-Version_Final.pdf"
+   },
+   "subprocessors": {
+    "result": "On request",
+    "source": "https://www.withsecure.com/wp-content/uploads/2026/05/2025_WithSecure_DPA_Online-Version_Final.pdf"
+   },
+   "exit": {
+    "result": "Yes",
+    "basis": "Customer can get a copy of personal data in a format it reasonably specifies (DPA 10.1); on termination WithSecure deletes or returns the data (10.2), keeping one audit copy.",
+    "source": "https://www.withsecure.com/wp-content/uploads/2026/05/2025_WithSecure_DPA_Online-Version_Final.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-withsecure",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/withsecure.json"

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "harfanglab",
   "name": "HarfangLab",
@@ -67,6 +67,45 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO 27001:2022 ISMS, certified by Cybeval, reported September 2026. Scope not published.",
+     "source": "https://trust.harfanglab.io/",
+     "sourceType": "company"
+    },
+    {
+     "name": "CSPN",
+     "scope": "HarfangLab EDR (agent and manager), report ANSSI-CSPN-2024/07, version 3.0.4, August 2024. The EDR also has an ANSSI qualification (December 2024/January 2025).",
+     "source": "https://harfanglab.io/edr/anssi-certification/",
+     "sourceType": "company"
+    },
+    {
+     "name": "BSI-zertifiziert (BSZ)",
+     "scope": "HarfangLab EDR, BSI Beschleunigte Sicherheitszertifizierung, announced January 2026, valid 2 years",
+     "source": "https://harfanglab.io/blog/product/harfanglab-certified-by-the-bsi/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://trust.harfanglab.io/"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "The DPA is listed as a document in the trust center, but its content was not accessible."
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "The trust center lists a control saying customer data is deleted when the customer leaves, with no period stated. No documented export procedure was found.",
+    "source": "https://trust.harfanglab.io/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-harfanglab",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/harfanglab.json"

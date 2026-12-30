@@ -139,6 +139,11 @@ CLASSIFICATIONS = ["eu-hq", "european-hq", "european-subsidiary", "european-open
 CHECK_KEYS = ("seat", "control", "hosting")
 CHECK_RESULTS = ("Yes", "Partly", "No", "Unknown", "Customer")
 SOURCE_TYPES = ("register", "annual-report", "filing", "regulator", "company", "press", "third-party")
+# Procurement fields per company (optional): certifications, data processing agreement, standard contractual
+# clauses, public sub-processor list and exit terms, each with a source and one checked date.
+PROC_KEYS = ("dpa", "sccs", "subprocessors", "exit")
+PROC_RESULTS = {"dpa": ("Yes", "No", "Unknown", "N/A"), "sccs": ("Yes", "Not needed", "No", "Unknown", "N/A"),
+                "subprocessors": ("Yes", "On request", "No", "Unknown", "N/A"), "exit": ("Yes", "Partly", "No", "Unknown", "N/A")}
 TRISTATE = {"openSource": {"Yes", "No", "Partly"}, "onPremises": {"Yes", "No", "Optional"}, "cloud": {"Yes", "No", "Optional"}}
 COMPANY_KEYS = [
     "id", "name", "country", "countryCode", "headquarters", "parentCompany", "ownership", "classification",
@@ -450,6 +455,19 @@ def validate_companies(data) -> list[dict]:
                     errors.append(f"companies.json: '{cid}' checks.{k}.checked must be YYYY-MM-DD")
             for k in set(c["checks"]) - set(CHECK_KEYS):
                 errors.append(f"companies.json: '{cid}' unknown check '{k}'")
+        if "procurement" in c:
+            pr = c["procurement"]
+            for cert in pr.get("certifications", []):
+                if not cert.get("name") or not str(cert.get("source", "")).startswith("https://") or cert.get("sourceType") not in SOURCE_TYPES:
+                    errors.append(f"companies.json: '{cid}' procurement certification needs name, https:// source and sourceType")
+            for k in PROC_KEYS:
+                f = pr.get(k)
+                if not isinstance(f, dict) or f.get("result") not in PROC_RESULTS[k]:
+                    errors.append(f"companies.json: '{cid}' procurement.{k}.result must be one of {PROC_RESULTS[k]}")
+                elif f.get("source") and not str(f["source"]).startswith("https://"):
+                    errors.append(f"companies.json: '{cid}' procurement.{k}.source must be an https:// URL")
+            if not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(pr.get("checked", ""))):
+                errors.append(f"companies.json: '{cid}' procurement.checked must be YYYY-MM-DD")
     return sorted(companies, key=lambda c: c.get("name", "").lower())
 
 
@@ -532,6 +550,46 @@ def render_checks(c: dict, ui: dict, lang: str) -> tuple[str, str]:
     return head, fold
 
 
+def render_procurement(c: dict, ui: dict, lang: str) -> tuple[str, str]:
+    """Procurement fields: certification names on the card, the details with sources in the fold-out."""
+    pr = c.get("procurement")
+    if not pr:
+        return "", ""
+    P = ui["procurement"]
+    en = ' lang="en"' if lang != DEFAULT_LANG else ""
+
+    def link(u: str | None) -> str:
+        if not u:
+            return ""
+        label = re.sub(r"^https?://(www\.)?", "", u)[:60]
+        return f' <a href="{esc(u)}" rel="noopener noreferrer">{esc(label)}</a>'
+
+    certs = pr.get("certifications", [])
+    row = ""
+    if certs:
+        names = ", ".join(dict.fromkeys(x["name"] for x in certs))
+        row = f'<p class="cert-row"><strong>{esc(P["certifications"])}:</strong> {esc(names)}</p>'
+    items = []
+    if certs:
+        lis = ""
+        for x in certs:
+            scope = f' <span{en}>({esc(x["scope"])})</span>' if x.get("scope") else ""
+            lis += f'<li>{esc(x["name"])}{scope}{link(x["source"])} ({esc(ui["checks"]["sourceTypes"][x["sourceType"]])})</li>'
+        items.append(f'<li><strong>{esc(P["certifications"])}:</strong><ul>{lis}</ul></li>')
+    else:
+        items.append(f'<li><strong>{esc(P["certifications"])}:</strong> {esc(P["noCerts"])}</li>')
+    for k in PROC_KEYS:
+        f = pr[k]
+        extra = f.get("basis") or f.get("note") or ""
+        items.append(f'<li><strong>{esc(P[k])}:</strong> {esc(P["results"][f["result"]])}.'
+                     f'{f" <span{en}>{esc(extra)}</span>" if extra else ""}{link(f.get("source"))}</li>')
+    f = ROOT / page_path(lang, "alternatives.html")
+    href = "alternatives.html#procurement" if lang == DEFAULT_LANG or (f.exists() and 'id="procurement"' in f.read_text(encoding="utf-8")) else "../alternatives.html#procurement"
+    fold = (f'<p><strong>{esc(P["title"])}</strong> ({esc(fmt(ui["checks"]["checkedOn"], date=pr["checked"]))}, '
+            f'<a href="{href}">{esc(P["how"])}</a>)</p><ul class="ck-details">{"".join(items)}</ul>')
+    return row, fold
+
+
 def render_company(c: dict, ui: dict, lang: str) -> str:
     T = ui["companies"]
     en = ' lang="en"' if lang != DEFAULT_LANG else ""  # data text is English on every language version
@@ -551,6 +609,7 @@ def render_company(c: dict, ui: dict, lang: str) -> str:
     evaluating = "".join(f"<li>{esc(e)}</li>" for e in c.get("evaluating", []))
     V = ui["values"]
     checks_row, checks_fold = render_checks(c, ui, lang)
+    proc_row, proc_fold = render_procurement(c, ui, lang)
     return f"""<article class="card company" id="c-{esc(c['id'])}" data-categories="{esc('|'.join(cats))}" data-country="{esc(c.get('country', ''))}" data-class="{esc(cls)}" data-opensource="{esc(c.get('openSource'))}" data-onprem="{esc(c.get('onPremises'))}" data-search="{esc(search)}">
   <div class="company-head">
     <div>
@@ -571,11 +630,13 @@ def render_company(c: dict, ui: dict, lang: str) -> str:
     <dt>{esc(T['cloud'])}</dt><dd>{esc(V[c.get('cloud')])}</dd>
   </dl>
   {checks_row}
+  {proc_row}
   <details>
     <summary>{esc(T['detailsSummary'])}</summary>
     <p><strong>{esc(T['ownership'])}</strong> <span{en}>{esc(c.get('ownership', ''))}</span></p>
     <p><strong>{esc(T['classification'])}</strong> <span{en}>{esc(c.get('classificationNote', ''))}</span></p>
     {checks_fold}
+    {proc_fold}
     <p><strong>{esc(T['evaluating'])}</strong></p>
     <ul{en}>{evaluating}</ul>
     <p><strong>{esc(T['verifiedAgainst'])}</strong></p>
@@ -737,7 +798,7 @@ def render_changes(ui: dict, lang: str) -> str:
                               for i in c.get("companies", []))
         if typ == "correction":
             line = f"<strong>{esc(t['correction'])}</strong> "
-        elif typ in ("review", "launch"):
+        elif typ in ("review", "launch", "procurement"):
             line = esc(fmt(t[typ], n=c.get("count", ""), w=c.get("watchlist", "")))
         elif typ == "updated":
             fields = ", ".join(t["fields"].get(f, f) for f in c.get("fields", []))
@@ -1460,7 +1521,7 @@ def main() -> int:
     COMPANIES = companies
     known = {c["id"] for c in companies}
     for ch in CHANGES:
-        if ch.get("type") not in ("added", "removed", "updated", "classification", "watchlist", "review", "correction", "launch"):
+        if ch.get("type") not in ("added", "removed", "updated", "classification", "watchlist", "review", "procurement", "correction", "launch"):
             errors.append(f"data/changes.json: unknown type '{ch.get('type')}' ({ch.get('date')})")
         if ch.get("type") in ("added", "updated", "classification"):
             for i in ch.get("companies", []):

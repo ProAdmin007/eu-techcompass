@@ -1,15 +1,15 @@
 {
  "about.html": {
-  "hash": "91997b741fca863f",
+  "hash": "d544edac283b37b0",
   "date": "2026-12-30"
  },
  "alternatives.html": {
-  "hash": "4d14e406e8a1c751",
-  "date": "2026-12-22"
+  "hash": "685dcab59fb1c250",
+  "date": "2026-12-30"
  },
  "changes.html": {
-  "hash": "e12f6c2383a154b7",
-  "date": "2026-12-22"
+  "hash": "2983bf9a024baca2",
+  "date": "2026-12-30"
  },
  "cloud-exit-plan.html": {
   "hash": "ae1f83bed7322477",
@@ -24,16 +24,16 @@
   "date": "2026-11-12"
  },
  "de/about.html": {
-  "hash": "feee96dc86f0d030",
+  "hash": "f058082573d28b88",
   "date": "2026-12-30"
  },
  "de/alternatives.html": {
-  "hash": "6582e2e690641c82",
-  "date": "2026-12-22"
+  "hash": "6a59e444060e8e9c",
+  "date": "2026-12-30"
  },
  "de/changes.html": {
-  "hash": "89cd4c2276ad13ac",
-  "date": "2026-12-22"
+  "hash": "d4840bb9d88ce690",
+  "date": "2026-12-30"
  },
  "de/cloud-exit-plan.html": {
   "hash": "afcd6c4d9b24e128",
@@ -96,8 +96,8 @@
   "date": "2026-12-22"
  },
  "de/guide-identity-pam.html": {
-  "hash": "a28de16b2b194fa6",
-  "date": "2026-12-22"
+  "hash": "d4ac94b9b12e6674",
+  "date": "2026-12-30"
  },
  "de/guide-microsoft-365.html": {
   "hash": "bdd3fdd44d62f328",
@@ -108,8 +108,8 @@
   "date": "2026-12-22"
  },
  "de/guide-ot-scada.html": {
-  "hash": "3f7fc32424956475",
-  "date": "2026-12-22"
+  "hash": "781907256456e21a",
+  "date": "2026-12-30"
  },
  "de/guide-routers-modems.html": {
   "hash": "ce2b5eba04402852",
@@ -132,16 +132,16 @@
   "date": "2026-12-22"
  },
  "de/index.html": {
-  "hash": "4fd662823e770b39",
-  "date": "2026-12-22"
+  "hash": "8661f8f2fccd3bfa",
+  "date": "2026-12-30"
  },
  "de/netherlands-public-sector.html": {
   "hash": "050ee018f526e1f5",
   "date": "2026-12-14"
  },
  "de/open-data.html": {
-  "hash": "1b6df1581f027f1b",
-  "date": "2026-12-22"
+  "hash": "6fb8c161c5a93b98",
+  "date": "2026-12-30"
  },
  "de/procurement.html": {
   "hash": "c8ba6f2ed4a355d9",
@@ -152,7 +152,7 @@
   "date": "2026-12-11"
  },
  "de/sources.html": {
-  "hash": "f80f91c3757216c6",
+  "hash": "398d7f39d958aa3f",
   "date": "2026-12-30"
  },
  "de/sovereignty.html": {
@@ -160,8 +160,8 @@
   "date": "2026-12-14"
  },
  "de/updates.html": {
-  "hash": "a28e313933c72a60",
-  "date": "2026-12-22"
+  "hash": "2d01a323eebf4a69",
+  "date": "2026-12-30"
  },
  "de/why-europe.html": {
   "hash": "7e16b0fd07cae5bd",
@@ -176,16 +176,16 @@
   "date": "2026-12-30"
  },
  "es/about.html": {
-  "hash": "60b675a4db35f055",
+  "hash": "72d2d62d5f3ef4af",
   "date": "2026-12-30"
  },
  "es/alternatives.html": {
-  "hash": "59f2cf9fd0ad8cc7",
-  "date": "2026-12-22"
+  "hash": "f89b84554a2fccb0",
+  "date": "2026-12-30"
  },
  "es/changes.html": {
-  "hash": "dcae1680d2bc2ec4",
-  "date": "2026-12-22"
+  "hash": "503a7f2d781bac66",
+  "date": "2026-12-30"
  },
  "es/cloud-exit-plan.html": {
   "hash": "f213a72fdb6d42bc",
@@ -248,8 +248,8 @@
   "date": "2026-12-18"
  },
  "es/guide-identity-pam.html": {
-  "hash": "115220855697459e",
-  "date": "2026-12-18"
+  "hash": "cf6e8f25de01e305",
+  "date": "2026-12-30"
  },
  "es/guide-microsoft-365.html": {
   "hash": "a483cb353024d89a",
@@ -260,8 +260,8 @@
   "date": "2026-12-22"
  },
  "es/guide-ot-scada.html": {
-  "hash": "6dcc27b0de65c52d",
-  "date": "2026-12-18"
+  "hash": "9d1c461dfc469610",
+  "date": "2026-12-30"
  },
  "es/guide-routers-modems.html": {
   "hash": "cba86576a4c29093",
@@ -284,16 +284,16 @@
   "date": "2026-12-22"
  },
  "es/index.html": {
-  "hash": "bd642894e879f25a",
-  "date": "2026-12-22"
+  "hash": "054b9d40bc67925a",
+  "date": "2026-12-30"
  },
  "es/netherlands-public-sector.html": {
   "hash": "a02e80dd2cae9ee2",
   "date": "2026-12-14"
  },
  "es/open-data.html": {
-  "hash": "10da3619a19d2c3a",
-  "date": "2026-12-22"
+  "hash": "94c6a4c2c93f2aa6",
+  "date": "2026-12-30"
  },
  "es/procurement.html": {
   "hash": "abef871164316349",
@@ -304,7 +304,7 @@
   "date": "2026-12-11"
  },
  "es/sources.html": {
-  "hash": "6c7be5c9f6cda8d6",
+  "hash": "261fc30eaf8ba33e",
   "date": "2026-12-30"
  },
  "es/sovereignty.html": {
@@ -312,8 +312,8 @@
   "date": "2026-12-14"
  },
  "es/updates.html": {
-  "hash": "4843d04847961998",
-  "date": "2026-12-22"
+  "hash": "570efe8e1f283319",
+  "date": "2026-12-30"
  },
  "es/why-europe.html": {
   "hash": "965648500f72354b",
@@ -328,16 +328,16 @@
   "date": "2026-11-13"
  },
  "fr/about.html": {
-  "hash": "f947fa3f5ddc869c",
+  "hash": "8b2ba0b7846e2ec0",
   "date": "2026-12-30"
  },
  "fr/alternatives.html": {
-  "hash": "cafb0842638c2956",
-  "date": "2026-12-22"
+  "hash": "c96d962018b1c229",
+  "date": "2026-12-30"
  },
  "fr/changes.html": {
-  "hash": "b2678b2a9cb85f37",
-  "date": "2026-12-22"
+  "hash": "246c63ffd162b666",
+  "date": "2026-12-30"
  },
  "fr/cloud-exit-plan.html": {
   "hash": "a6530bb90c40c5d9",
@@ -400,8 +400,8 @@
   "date": "2026-12-18"
  },
  "fr/guide-identity-pam.html": {
-  "hash": "08df38df1c9478f4",
-  "date": "2026-12-18"
+  "hash": "07e4f27d114003c5",
+  "date": "2026-12-30"
  },
  "fr/guide-microsoft-365.html": {
   "hash": "6af946d4ee0c072d",
@@ -412,8 +412,8 @@
   "date": "2026-12-22"
  },
  "fr/guide-ot-scada.html": {
-  "hash": "6e7a0e82f376b43f",
-  "date": "2026-12-18"
+  "hash": "61e82f3f8eabed7f",
+  "date": "2026-12-30"
  },
  "fr/guide-routers-modems.html": {
   "hash": "d1c697e1717403a4",
@@ -436,16 +436,16 @@
   "date": "2026-12-22"
  },
  "fr/index.html": {
-  "hash": "e1349718eb8d3603",
-  "date": "2026-12-22"
+  "hash": "cce104d6654d7e30",
+  "date": "2026-12-30"
  },
  "fr/netherlands-public-sector.html": {
   "hash": "2b46abb408fab795",
   "date": "2026-12-14"
  },
  "fr/open-data.html": {
-  "hash": "ea0416c2fb130e67",
-  "date": "2026-12-22"
+  "hash": "a419bce823e6f3e3",
+  "date": "2026-12-30"
  },
  "fr/procurement.html": {
   "hash": "dfac63c2d0a3a515",
@@ -456,7 +456,7 @@
   "date": "2026-12-11"
  },
  "fr/sources.html": {
-  "hash": "6f492dc2256e4258",
+  "hash": "30642a2ed0762c7b",
   "date": "2026-12-30"
  },
  "fr/sovereignty.html": {
@@ -464,8 +464,8 @@
   "date": "2026-12-14"
  },
  "fr/updates.html": {
-  "hash": "9f6789fc5ad991b7",
-  "date": "2026-12-22"
+  "hash": "24e0bb87f540f545",
+  "date": "2026-12-30"
  },
  "fr/why-europe.html": {
   "hash": "c497f29d3c340e45",
@@ -504,8 +504,8 @@
   "date": "2026-12-17"
  },
  "guide-identity-pam.html": {
-  "hash": "ecf2699a4a4d956a",
-  "date": "2026-12-17"
+  "hash": "06cdefd316a7c8b6",
+  "date": "2026-12-30"
  },
  "guide-microsoft-365.html": {
   "hash": "7bcb39ee5f3516c6",
@@ -516,8 +516,8 @@
   "date": "2026-12-21"
  },
  "guide-ot-scada.html": {
-  "hash": "cddaccb97adeb2a6",
-  "date": "2026-12-18"
+  "hash": "0c5d33de78e437e3",
+  "date": "2026-12-30"
  },
  "guide-routers-modems.html": {
   "hash": "033ae471ac3260f1",
@@ -540,20 +540,20 @@
   "date": "2026-12-21"
  },
  "index.html": {
-  "hash": "a35c5ef232a9f3f6",
-  "date": "2026-12-22"
+  "hash": "5a44356b6cbe3177",
+  "date": "2026-12-30"
  },
  "it/about.html": {
-  "hash": "38a93aa6503b0a28",
+  "hash": "351ab69d773e02d9",
   "date": "2026-12-30"
  },
  "it/alternatives.html": {
-  "hash": "e8a21273444dea29",
-  "date": "2026-12-22"
+  "hash": "da27130b46dbc0da",
+  "date": "2026-12-30"
  },
  "it/changes.html": {
-  "hash": "ce6c13d6e66c78b1",
-  "date": "2026-12-22"
+  "hash": "85c6e1f983966b58",
+  "date": "2026-12-30"
  },
  "it/cloud-exit-plan.html": {
   "hash": "2cd32c4c18e1979f",
@@ -616,8 +616,8 @@
   "date": "2026-12-18"
  },
  "it/guide-identity-pam.html": {
-  "hash": "4963c17af73f5df7",
-  "date": "2026-12-18"
+  "hash": "751dfea42c7d902f",
+  "date": "2026-12-30"
  },
  "it/guide-microsoft-365.html": {
   "hash": "43a85452c6829281",
@@ -628,8 +628,8 @@
   "date": "2026-12-22"
  },
  "it/guide-ot-scada.html": {
-  "hash": "0459d474c4ae7fc7",
-  "date": "2026-12-18"
+  "hash": "b21358ecd0300ce9",
+  "date": "2026-12-30"
  },
  "it/guide-routers-modems.html": {
   "hash": "23c5fd3130ca8758",
@@ -652,16 +652,16 @@
   "date": "2026-12-22"
  },
  "it/index.html": {
-  "hash": "1c603f9bcedbb9e4",
-  "date": "2026-12-22"
+  "hash": "240dfa4ce3ed0dd5",
+  "date": "2026-12-30"
  },
  "it/netherlands-public-sector.html": {
   "hash": "c4b7fa16485c65b8",
   "date": "2026-12-14"
  },
  "it/open-data.html": {
-  "hash": "e3181267bf179864",
-  "date": "2026-12-22"
+  "hash": "adf9adbf1a6d2891",
+  "date": "2026-12-30"
  },
  "it/procurement.html": {
   "hash": "6cf27fd3f7906483",
@@ -672,7 +672,7 @@
   "date": "2026-12-11"
  },
  "it/sources.html": {
-  "hash": "353d0b8fd356528d",
+  "hash": "c4fa57c47a0742f1",
   "date": "2026-12-30"
  },
  "it/sovereignty.html": {
@@ -680,8 +680,8 @@
   "date": "2026-12-14"
  },
  "it/updates.html": {
-  "hash": "972c2a193e08ad6c",
-  "date": "2026-12-22"
+  "hash": "f864f6d0765de56d",
+  "date": "2026-12-30"
  },
  "it/why-europe.html": {
   "hash": "eb7dce89f7e7ca6d",
@@ -692,16 +692,16 @@
   "date": "2026-12-13"
  },
  "nl/about.html": {
-  "hash": "f9109bbd1aa6b7ab",
+  "hash": "e40be3449f5bc98f",
   "date": "2026-12-30"
  },
  "nl/alternatives.html": {
-  "hash": "7492761b4082422a",
-  "date": "2026-12-22"
+  "hash": "e019d5282144ff8a",
+  "date": "2026-12-30"
  },
  "nl/changes.html": {
-  "hash": "9e9f9cafddab2bb1",
-  "date": "2026-12-22"
+  "hash": "4ef32df0a928152f",
+  "date": "2026-12-30"
  },
  "nl/cloud-exit-plan.html": {
   "hash": "07ad47a5da8f1865",
@@ -764,8 +764,8 @@
   "date": "2026-12-18"
  },
  "nl/guide-identity-pam.html": {
-  "hash": "b43bf98f11f851c7",
-  "date": "2026-12-18"
+  "hash": "b6c936820bd439d6",
+  "date": "2026-12-30"
  },
  "nl/guide-microsoft-365.html": {
   "hash": "c3185da94b1a2e2a",
@@ -776,8 +776,8 @@
   "date": "2026-12-22"
  },
  "nl/guide-ot-scada.html": {
-  "hash": "8596f1519ed21184",
-  "date": "2026-12-18"
+  "hash": "7c504867599638b5",
+  "date": "2026-12-30"
  },
  "nl/guide-routers-modems.html": {
   "hash": "2c1a75168ea99a29",
@@ -800,16 +800,16 @@
   "date": "2026-12-22"
  },
  "nl/index.html": {
-  "hash": "74d4c5d6e4b2b85b",
-  "date": "2026-12-22"
+  "hash": "9991b71c957ecbf8",
+  "date": "2026-12-30"
  },
  "nl/netherlands-public-sector.html": {
   "hash": "2c644ff1bf8e50e0",
   "date": "2026-12-14"
  },
  "nl/open-data.html": {
-  "hash": "f877282bca25d3aa",
-  "date": "2026-12-22"
+  "hash": "df96a3a4005ef276",
+  "date": "2026-12-30"
  },
  "nl/procurement.html": {
   "hash": "11fc53035c679a74",
@@ -820,7 +820,7 @@
   "date": "2026-12-11"
  },
  "nl/sources.html": {
-  "hash": "bf09caa905693cea",
+  "hash": "ada29ba35f349f0d",
   "date": "2026-12-30"
  },
  "nl/sovereignty.html": {
@@ -828,28 +828,28 @@
   "date": "2026-12-14"
  },
  "nl/updates.html": {
-  "hash": "b3d64088a1cea703",
-  "date": "2026-12-22"
+  "hash": "6c43504bb274c93a",
+  "date": "2026-12-30"
  },
  "nl/why-europe.html": {
   "hash": "4ae7b0cd06738c6c",
   "date": "2026-12-22"
  },
  "open-data.html": {
-  "hash": "d5f09c43a535e0ba",
-  "date": "2026-12-22"
+  "hash": "06f66d0a87db75d6",
+  "date": "2026-12-30"
  },
  "pl/about.html": {
-  "hash": "a46567fa59e76b48",
+  "hash": "3e7f661d5c33adb8",
   "date": "2026-12-30"
  },
  "pl/alternatives.html": {
-  "hash": "f6188cc3cddb802b",
-  "date": "2026-12-22"
+  "hash": "0f3395b5608b2782",
+  "date": "2026-12-30"
  },
  "pl/changes.html": {
-  "hash": "f0995b281ca42c72",
-  "date": "2026-12-22"
+  "hash": "ef7865eb85967695",
+  "date": "2026-12-30"
  },
  "pl/cloud-exit-plan.html": {
   "hash": "2d17a45a586d5b3a",
@@ -912,8 +912,8 @@
   "date": "2026-12-18"
  },
  "pl/guide-identity-pam.html": {
-  "hash": "6000f7d9073bc6fc",
-  "date": "2026-12-18"
+  "hash": "b8efec8e87ccf0c5",
+  "date": "2026-12-30"
  },
  "pl/guide-microsoft-365.html": {
   "hash": "53b47cb770627cf7",
@@ -924,8 +924,8 @@
   "date": "2026-12-22"
  },
  "pl/guide-ot-scada.html": {
-  "hash": "be33ab9d8f0cc056",
-  "date": "2026-12-18"
+  "hash": "9f0633287e51a364",
+  "date": "2026-12-30"
  },
  "pl/guide-routers-modems.html": {
   "hash": "c193d09801883a3a",
@@ -948,16 +948,16 @@
   "date": "2026-12-22"
  },
  "pl/index.html": {
-  "hash": "ef0a472c04d86b49",
-  "date": "2026-12-22"
+  "hash": "c7569e696732f619",
+  "date": "2026-12-30"
  },
  "pl/netherlands-public-sector.html": {
   "hash": "aad86f9ce6a8da72",
   "date": "2026-12-14"
  },
  "pl/open-data.html": {
-  "hash": "d2ebbd0c80f06780",
-  "date": "2026-12-22"
+  "hash": "360bebeed5eb5435",
+  "date": "2026-12-30"
  },
  "pl/procurement.html": {
   "hash": "e9115440f5cf651c",
@@ -968,7 +968,7 @@
   "date": "2026-12-11"
  },
  "pl/sources.html": {
-  "hash": "e7738d8a1621e787",
+  "hash": "c8659c97d86733b6",
   "date": "2026-12-30"
  },
  "pl/sovereignty.html": {
@@ -976,8 +976,8 @@
   "date": "2026-12-14"
  },
  "pl/updates.html": {
-  "hash": "bbc9584dfb3566cf",
-  "date": "2026-12-22"
+  "hash": "6979a5471f5486e4",
+  "date": "2026-12-30"
  },
  "pl/why-europe.html": {
   "hash": "2e3defeb26cee746",
@@ -992,7 +992,7 @@
   "date": "2026-12-11"
  },
  "sources.html": {
-  "hash": "eb7fa4e4d352875c",
+  "hash": "46c8a12f42eca495",
   "date": "2026-12-30"
  },
  "sovereignty.html": {
@@ -1000,8 +1000,8 @@
   "date": "2026-12-13"
  },
  "updates.html": {
-  "hash": "990f9540d1b5b18f",
-  "date": "2026-12-22"
+  "hash": "d6e48a3656df79e2",
+  "date": "2026-12-30"
  },
  "why-europe.html": {
   "hash": "bcc67acdf810b4e0",

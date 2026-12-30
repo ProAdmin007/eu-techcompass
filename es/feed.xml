@@ -7,6 +7,13 @@
   <description>Un recurso informativo independiente sobre la contratación europea de TI y ciberseguridad y sobre la soberanía digital, financiado mediante publicidad y donaciones.</description>
   <language>es</language>
   <item>
+    <title>Datos de contratación para cada empresa</title>
+    <link>https://eu-techcompass.eu/es/updates.html#u-2026-12-30</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#es-u-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Cada entrada de la base de datos muestra ahora lo que los compradores piden en una licitación: certificaciones (ISO/IEC 27001, BSI C5, SecNumCloud, ENS y otras), si hay un contrato de encargo del tratamiento y cláusulas contractuales tipo, si la lista de subencargados es pública y qué dicen las condiciones de salida. Cada dato tiene una fuente y una fecha. Consulte &lt;a href=&quot;https://eu-techcompass.eu/es/alternatives.html#procurement&quot;&gt;qué significan los datos de contratación&lt;/a&gt;. También se han corregido varios datos de propiedad, y u-blox vuelve a la base de datos: las empresas con dirección europea que pertenecen a una firma de capital privado de fuera de Europa siguen en la lista como mixtas.</description>
+  </item>
+  <item>
     <title>Guías ampliadas: defensa frente a amenazas móviles, mantenimiento remoto y seguridad del correo</title>
     <link>https://eu-techcompass.eu/es/updates.html#u-2026-12-22</link>
     <guid isPermaLink="false">https://eu-techcompass.eu/#es-u-2026-12-22</guid>

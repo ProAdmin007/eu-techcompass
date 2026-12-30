@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "aveva",
   "name": "AVEVA",
@@ -66,6 +66,41 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "AVEVA cloud offerings (security statement; certificate scope not shown)",
+     "source": "https://www.aveva.com/en/legal/trust/security/",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2",
+     "scope": "AVEVA cloud offerings (type not stated on the page)",
+     "source": "https://www.aveva.com/en/legal/trust/security/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.aveva.com/content/dam/aveva/documents/legal/policies/AVEVA-Customer-Data-Processing-Addendum_19-March-2026-01042026.pdf"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA (19 March 2026) references SCCs under Decision 2021/914; Module 1 and Module 2 SCCs and a UK addendum are published separately on the legal page.",
+    "source": "https://www.aveva.com/en/legal/"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://www.aveva.com/en/legal/trust/data-processing/"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "DPA s.11: user accounts deactivated and customer personal data deleted within 60 days after expiry or termination; no export procedure stated in the DPA. On-premises products keep data with the customer.",
+    "source": "https://www.aveva.com/content/dam/aveva/documents/legal/policies/AVEVA-Customer-Data-Processing-Addendum_19-March-2026-01042026.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-aveva",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/aveva.json"

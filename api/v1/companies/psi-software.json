@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "psi-software",
   "name": "PSI Software",
@@ -11,7 +11,7 @@
   "countryCode": "DE",
   "headquarters": "Berlin, Germany",
   "parentCompany": "Warburg Pincus (USA), via Zest Bidco GmbH",
-  "ownership": "Funds managed by US private equity firm Warburg Pincus took control through a takeover offer announced in October 2025 and settled in July 2026; PSI reports Warburg Pincus/Zest Bidco at 83.03% (WpHG notifications, 16 Nov 2026), and a November 2026 adviser release reports 95.49% after a delisting offer and the purchase of Briarwood Chase's 9.49%. E.ON (17.8% at announcement) agreed not to tender and acts jointly with the bidder.",
+  "ownership": "Funds managed by US private equity firm Warburg Pincus took control through a takeover offer announced in October 2025 and settled in July 2026; PSI reports Warburg Pincus/Zest Bidco at 83.03% (WpHG notifications, 16 Nov 2026), and a November 2026 adviser release reports 95.49% after a delisting offer and the purchase of Briarwood Chase's 9.49%. E.ON (17.8% at announcement) agreed not to tender and acts jointly with the bidder. After a delisting offer (acceptance period ended 17 November 2026), PSI shares are no longer traded on the regulated market; they remain tradable over the counter in Hamburg.",
   "classification": "mixed",
   "classificationNote": "Headquarters and development remain in Berlin, but a non-European private equity investor holds the controlling majority.",
   "categories": [
@@ -39,7 +39,7 @@
    "https://www.psi.de/en/company/investor-relations/share",
    "https://www.kirkland.com/news/press-release/2026/11/kirkland-advises-warburg-pincus-on-psi-software-delisting-offer-and-briarwood-reinvestment"
   ],
-  "lastVerified": "2026-12-17",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -50,10 +50,10 @@
    },
    "control": {
     "result": "Partly",
-    "basis": "Funds managed by US private equity firm Warburg Pincus (via Zest Bidco) hold 83.03% according to WpHG voting rights notifications (16 Nov 2026); an adviser release reports 95.49% after the delisting offer. Management remains in Germany.",
+    "basis": "Funds managed by US private equity firm Warburg Pincus (via Zest Bidco) hold 83.03% according to WpHG voting rights notifications (16 Nov 2026); an adviser release reports 95.49% after the delisting offer. Management remains in Germany. Delisted from the regulated market in November 2026.",
     "source": "https://www.psi.de/en/company/investor-relations/share",
     "sourceType": "company",
-    "checked": "2026-12-18"
+    "checked": "2026-12-30"
    },
    "hosting": {
     "result": "Customer",
@@ -62,6 +62,30 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, PSI Software SE group ISMS (registration no. 12 310 4336 per 2025 certificate); detailed scope and validity not shown on page",
+     "source": "https://www.psi.de/en/company/sustainability/certificates",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "N/A"
+   },
+   "sccs": {
+    "result": "N/A"
+   },
+   "subprocessors": {
+    "result": "N/A"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "On-premises grid/energy software run by the customer; data stays with the customer."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-psi-software",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/psi-software.json"

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "paessler",
   "name": "Paessler (PRTG)",
@@ -63,6 +63,44 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, DQS cert. 31603886 ISMS22, Paessler GmbH: information security in development, operation and protection of software solutions, services and PII processing; valid 2026-02-16 to 2029-02-15",
+     "validUntil": "2029-02-15",
+     "source": "https://www.paessler.com/trust-center",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "Report available on request via trust center",
+     "source": "https://www.paessler.com/trust-center",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "note": "DPA PDF dated 2026-03-02 linked from the terms page.",
+    "source": "https://www.paessler.com/terms-conditions"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA clause 10: SCCs 2021/914 (appropriate module) plus UK Addendum and TIAs for transfers. Sub-processors include US-located Anthropic, Twilio SendGrid, Splunk and a Philippines BPO.",
+    "source": "https://www.paessler.com/terms-conditions"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "note": "List effective 8 Oct 2026; email notification of updates available.",
+    "source": "https://paessler.canto.global/direct/document/sc0gbn3fst0md24l33kpkcmv3l/sjfoV4ckBg1SW0pJn1x39UEUsQ0/original?content-type=application%2Fpdf&name=2026-10-08-Paessler-SubProcessors-List.pdf"
+   },
+   "exit": {
+    "result": "Yes",
+    "basis": "Hosted terms §5.2: exportable data available in machine-readable format for 30 days after the transitional period, switching free of charge; DPA: deletion or return within 90 days of termination.",
+    "source": "https://www.paessler.com/terms-conditions"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-paessler",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/paessler.json"

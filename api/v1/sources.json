@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "count": 305,
  "sources": [
   {
@@ -465,9 +465,9 @@
    "id": "france-doctrine-cloud-au-centre",
    "title": "Les règles de la doctrine (doctrine « cloud au centre »)",
    "organisation": "DINUM - Direction interministérielle du numérique (French Government)",
-   "url": "https://www.numerique.gouv.fr/services/cloud/doctrine/",
+   "url": "https://web.archive.org/web/20250130155956/https://www.numerique.gouv.fr/services/cloud/doctrine/",
    "published": null,
-   "accessed": "2026-11-12",
+   "accessed": "2026-12-30",
    "type": "Official policy",
    "topics": [
     "Cloud",
@@ -475,7 +475,7 @@
     "Jurisdiction",
     "Sovereignty"
    ],
-   "summary": "French state rule 9: commercial cloud for particularly sensitive data must hold SecNumCloud (or an equivalent European) qualification and be immune to unauthorised access by third-country public authorities."
+   "summary": "French state rule 9: commercial cloud for particularly sensitive data must hold SecNumCloud (or an equivalent European) qualification and be immune to unauthorised access by third-country public authorities. The DINUM website was reorganised in 2026; the link points to an archived copy of the page (January 2025)."
   },
   {
    "id": "anssi-secnumcloud",

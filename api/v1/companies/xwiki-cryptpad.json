@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "xwiki-cryptpad",
   "name": "XWiki SAS (XWiki and CryptPad)",
@@ -64,6 +64,35 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Cloud hosting and support services by XWiki SAS for XWiki and CryptPad (certificate on request; certifier/date not stated)",
+     "source": "https://xwiki.com/en/security-and-compliance-iso",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://xwiki.com/legal/Data-Protection-Agreement-2023-1-EN-signed.pdf"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "XWiki Cloud is hosted in France (OVHcloud; Scaleway backups) with no third-country transfers. The DPA 11 forbids transfers outside the EU/EEA without consent and falls back on EU SCCs if one is agreed.",
+    "source": "https://xwiki.com/en/security-and-compliance-iso"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://xwiki.com/en/security-and-compliance-iso"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "Personal data deleted within 10 business days of cessation of services (DPA 9.1); no export format stated in the terms.",
+    "source": "https://xwiki.com/legal/Data-Protection-Agreement-2023-1-EN-signed.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-xwiki-cryptpad",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/xwiki-cryptpad.json"

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "nokia-fixed-networks-cpe",
   "name": "Nokia (fixed networks home devices)",
@@ -59,6 +59,24 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Unknown",
+    "note": "No data processing agreement found for the Beacon and WiFi cloud services."
+   },
+   "sccs": {
+    "result": "Unknown"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "Hardware (ONTs, gateways) deployed by operators/customers; optional Nokia WiFi cloud management not assessed."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nokia-fixed-networks-cpe",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nokia-fixed-networks-cpe.json"

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "siemens-automation-grid",
   "name": "Siemens (industrial and grid automation)",
@@ -70,6 +70,44 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "IEC 62443-4-1",
+     "scope": "Secure product lifecycle process (Lean Product Lifecycle@SI EA), Siemens AG SI EA (SICAM / Spectrum Power unit), multisite, TUV Nord; validity not listed",
+     "source": "https://www.siemens.com/de-ch/system-certificates/si-ea/",
+     "sourceType": "company"
+    },
+    {
+     "name": "IEC 62443-4-1",
+     "scope": "Secure Product Development Lifecycle, Siemens AG DI FA (SIMATIC), multisite, TUV Sud, valid until 2029-09-07",
+     "validUntil": "2029-09-07",
+     "source": "https://www.siemens.com/en-gb/system-certificates/di-fa",
+     "sourceType": "company"
+    },
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Siemens AG SI EA (grid automation), Berlin, Erlangen, Nuernberg, TUV Nord, valid until 2029-01-20",
+     "validUntil": "2029-01-20",
+     "source": "https://www.siemens.com/de-ch/system-certificates/si-ea/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "N/A"
+   },
+   "sccs": {
+    "result": "N/A"
+   },
+   "subprocessors": {
+    "result": "N/A"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "SICAM RTUs, Spectrum Power and SIMATIC/WinCC run on the customer's premises; data stays with the customer."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-siemens-automation-grid",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/siemens-automation-grid.json"

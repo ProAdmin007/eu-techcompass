@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "g-data",
   "name": "G DATA CyberDefense",
@@ -69,6 +69,35 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022 ISMS of G DATA CyberDefense AG (certified by TÜV Austria, Oct 2024); separate certificate for G DATA Advanced Analytics GmbH. Scope text is not machine-readable in the certificate PDF.",
+     "source": "https://www.gdata.de/en/trust-center",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown",
+    "note": "The Cyber Trust page refers to 'our data processing agreements', but no DPA is published and no offer for customers is visible; the business privacy policy only mentions Art. 28 contracts with its own recipients.",
+    "source": "https://www.gdata.de/en/cybervertrauen"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "Services said to be developed and hosted in Germany; the business privacy policy names one US recipient (Data443 Risk Mitigation Inc., spam filter) on the basis of Art. 46(2) GDPR safeguards, SCCs not named.",
+    "source": "https://www.gdata.de/en/privacy/business"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "Business privacy policy: registration/user data deleted no later than three months after the licence ends, spam-filter data after 90 days; no documented export for the managed/MXDR services.",
+    "source": "https://www.gdata.de/en/privacy/business"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-g-data",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/g-data.json"

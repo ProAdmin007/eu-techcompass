@@ -2,16 +2,16 @@
   "_comment": "Time-bound checks for the weekly review (tools/review.py): from the 'due' date on, the task is reported until the entry is removed here. Remove an entry once it is done.",
   "reminders": [
     {
-      "due": "2026-12-28",
-      "task": "Elastic: on 18 Dec 2026 Elasticsearch, Inc. was still Active on the EU-US DPF list but the re-certification date (17 Dec 2026) had not moved. Check https://www.dataprivacyframework.gov/participant/9330 (or the API https://dpfapi.azurewebsites.net/api/participants/9330, EUCert.PublicStatus / UsageEndDate). If renewed: update the date in elastic-sovereignty.html (all languages) and source dpf-list-elastic. If Inactive: rewrite the DPF paragraph."
-    },
-    {
       "due": "2027-01-15",
       "task": "CrateDB (held back 18 Dec 2026): new holding Crate.io AG in Vaduz, Liechtenstein bought the assets of the US Crate.io Inc. in Oct 2026; investors not disclosed. Check the Liechtenstein commercial register (oera.li) for owners; add as eu-hq if European control is verifiable, otherwise mixed."
     },
     {
       "due": "2027-03-01",
-      "task": "Efacec: Mutares said it is evaluating a sale or IPO, at the latest in 2027. A non-European buyer moves Efacec to the watchlist. Also confirm PSI Software's delisting."
+      "task": "Efacec: Mutares said in November 2026 that it is evaluating strategic exit options, earliest in 2027. Check for a sale; a buyer outside Europe that absorbs Efacec moves it to the watchlist, a private equity buyer makes it mixed."
+    },
+    {
+      "due": "2027-03-01",
+      "task": "Procurement fields: re-check the companies whose sites blocked the automated research in December 2026 (baramundi, Outpost24, Thales/Imperva, Teldat, Phoenix Contact, Orange Cyberdefense, AnyDesk, Scaleway and Sophos certifications) and fill in the Unknown fields."
     }
   ]
 }

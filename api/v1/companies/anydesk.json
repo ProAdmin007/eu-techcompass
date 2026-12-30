@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "anydesk",
   "name": "AnyDesk",
@@ -62,6 +62,26 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://anydesk.com/data-processing-agreement"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "DPA page behind Cloudflare challenge; could not read the transfer clause."
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "DORA supplementary terms say access, recovery and return of customer data are governed by the GTC and DPA; terms not readable.",
+    "source": "https://anydesk.com/fr/dora"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-anydesk",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/anydesk.json"

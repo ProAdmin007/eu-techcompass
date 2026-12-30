@@ -1,0 +1,108 @@
+{
+ "licence": "CC BY 4.0",
+ "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
+ "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
+ "documentation": "https://eu-techcompass.eu/open-data.html",
+ "lastUpdated": "2026-12-30",
+ "company": {
+  "id": "u-blox",
+  "name": "u-blox",
+  "country": "Switzerland",
+  "countryCode": "CH",
+  "headquarters": "Thalwil, Switzerland",
+  "parentCompany": "Advent International (USA), via ZI Zenith S.à r.l. (Luxembourg)",
+  "ownership": "Funds managed or advised by US private equity firm Advent International took u-blox private: the public tender offer at CHF 135 per share was settled on 26 November 2025, giving Advent's vehicle ZI Zenith S.à r.l. more than 98%. A court then approved the cancellation of the remaining publicly held shares (squeeze-out), and u-blox Holding AG was delisted from the SIX Swiss Exchange on 18 May 2026 (last trading day 15 May 2026). Advent therefore indirectly holds all of the shares.",
+  "classification": "mixed",
+  "classificationNote": "Swiss headquarters, management and GNSS development (Thalwil, with sites in Finland, Germany and Sweden), but a US private equity investor owns the company outright.",
+  "categories": [
+   "Networking Hardware",
+   "Infrastructure"
+  ],
+  "description": "Swiss fabless maker of GNSS positioning and timing chips and modules (e.g. the X20, F11 and M10 platforms, dead reckoning and timing modules for base stations) and Bluetooth LE / Wi-Fi short-range radio modules for automotive, industrial and IoT devices. It also sells GNSS correction services (PointPerfect), delivered through its Thingstream platform on AWS. Production is outsourced to third-party manufacturers. u-blox announced in January 2025 that it would leave the cellular IoT market: it sold the cellular module business in March 2025 and the dual-mode cellular/satellite business to Trident IoT (USA) in April 2025, so it no longer sells cellular modules.",
+  "products": [
+   "GNSS chips and modules (X20 high precision, F11, M10, dead reckoning, timing)",
+   "Bluetooth LE and Wi-Fi modules (NORA, NINA, ANNA, ALMA, JODY series)",
+   "PointPerfect GNSS correction services (PPP-RTK)",
+   "Thingstream IoT service platform"
+  ],
+  "deployment": [
+   "Public cloud / SaaS"
+  ],
+  "openSource": "Partly",
+  "onPremises": "No",
+  "cloud": "Optional",
+  "website": "https://www.u-blox.com",
+  "evaluating": [
+   "GNSS positioning and timing modules",
+   "Bluetooth and Wi-Fi modules",
+   "GNSS correction services (PPP-RTK)"
+  ],
+  "sources": [
+   "https://www.zefix.ch/ZefixREST/api/v1/firm/884850.json",
+   "https://adventinternational.com/news/advent-completes-acquisition-of-u-blox",
+   "https://live.deutsche-boerse.com/news/Cancellation-of-remaining-publicly-held-registered-shares-of-u-blox-Holding-AG-and-delisting-from-the-SIX-Swiss-Exchange-as-of-18-May-2026-88d1c127-ae8f-401f-a54f-ce842762cdbb",
+   "https://www.u-blox.com/en/new-leadership-structure",
+   "https://www.u-blox.com/en/u-blox-announces-strategic-decision",
+   "https://www.u-blox.com/en/u-blox-divests-dual-mode-cellular",
+   "https://www.u-blox.com/en/short-range-radio-modules",
+   "https://www.u-blox.com/en/positioning-chips-and-modules"
+  ],
+  "lastVerified": "2026-12-30",
+  "checks": {
+   "seat": {
+    "result": "Yes",
+    "basis": "u-blox Holding AG (CHE-113.826.961) and the operating company u-blox AG (CHE-108.684.750) are both registered at Zürcherstrasse 68, 8800 Thalwil, Switzerland (Commercial Register of the Canton of Zurich, status active). The CEO and CFO registered in the latest SHAB entries live in Switzerland.",
+    "source": "https://www.zefix.ch/ZefixREST/api/v1/firm/884850.json",
+    "sourceType": "register",
+    "checked": "2026-12-30"
+   },
+   "control": {
+    "result": "Partly",
+    "basis": "Advent International (USA) took control through ZI Zenith S.à r.l., a European indirect subsidiary of its funds: more than 98% after the tender offer settled on 26 November 2025, then the remaining shares were cancelled by court order and the company was delisted from SIX on 18 May 2026. Management sits in Switzerland: since 27 May 2026 Matthias Poppel is CEO, Andreas Thiel CTO and Christian Spörri CFO. An Advent managing partner (Ronald Ayles) sits on the board.",
+    "source": "https://live.deutsche-boerse.com/news/Cancellation-of-remaining-publicly-held-registered-shares-of-u-blox-Holding-AG-and-delisting-from-the-SIX-Swiss-Exchange-as-of-18-May-2026-88d1c127-ae8f-401f-a54f-ce842762cdbb",
+    "sourceType": "filing",
+    "checked": "2026-12-30"
+   },
+   "hosting": {
+    "result": "Customer",
+    "basis": "Sells chips and modules that customers build into their own devices. The optional PointPerfect correction service runs on AWS (AWS IoT Core, Lambda, IoT Events and SQS, according to an AWS case study).",
+    "source": "https://aws.amazon.com/solutions/case-studies/u-blox-case-study/",
+    "sourceType": "third-party",
+    "checked": "2026-12-30"
+   }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, u-blox AG Thalwil plus u-blox Espoo Oy (Espoo and Tampere). Scope: corporate security management and IT operations for GNSS product development, production, logistics, marketing, sales, customer support and business operations. Issued by SQS, reg. no. H61232, valid 23 Dec 2024 to 22 Dec 2027 (certificate issued 9 Jan 2026).",
+     "validUntil": "2027-12-22",
+     "source": "https://content.u-blox.com/sites/default/files/documents/u-blox_ISMS_ISO27001_Certification.pdf",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "note": "The Service Terms for the Thingstream/PointPerfect services include processor terms (clause 11): the customer is controller and u-blox is processor. u-blox processes only on instructions and engages sub-processors only with the customer's prior consent. The only copy found is dated July 2021 and hosted by a distributor; u-blox's own portal (portal.thingstream.io/terms) renders the terms only in its web app.",
+    "source": "https://core-electronics.com.au/attachments/localcontent/Service_Terms_2538808c631.pdf"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "The Service Terms allow transfers outside the EEA only to countries with an adequacy decision or with appropriate safeguards; SCCs are not named. The privacy policy likewise refers only to 'appropriate safeguards'.",
+    "source": "https://www.u-blox.com/en/info/u-blox-privacy-policy"
+   },
+   "subprocessors": {
+    "result": "No",
+    "note": "No public sub-processor list was found. The Service Terms require the customer's prior consent before third-party processors are engaged; AWS is the known hosting provider."
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "Under the Service Terms (clauses 11.4.7 and 14.4), on termination u-blox deletes or returns all personal data, at the customer's choice and cost, and deletes account data on request. No export format or deadline is specified. This applies only to the hosted services; chips and modules involve no lock-in to u-blox infrastructure.",
+    "source": "https://core-electronics.com.au/attachments/localcontent/Service_Terms_2538808c631.pdf"
+   },
+   "checked": "2026-12-30"
+  },
+  "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-u-blox",
+  "apiUrl": "https://eu-techcompass.eu/api/v1/companies/u-blox.json"
+ }
+}

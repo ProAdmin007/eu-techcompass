@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "lighton",
   "name": "LightOn",
@@ -66,6 +66,28 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://developers.lighton.ai/legal/privacy-policy"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "Privacy policy says some data may go outside the EU and SCCs apply to Sentry Inc.; the DPA itself (on request) was not seen.",
+    "source": "https://developers.lighton.ai/legal/privacy-policy"
+   },
+   "subprocessors": {
+    "result": "On request",
+    "source": "https://developers.lighton.ai/legal/privacy-policy"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "Retention of customer content is set by the client; no export or post-termination deletion period published. On-premises Paradigm: data stays with the customer.",
+    "source": "https://developers.lighton.ai/legal/privacy-policy"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-lighton",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/lighton.json"

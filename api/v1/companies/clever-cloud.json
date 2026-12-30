@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "clever-cloud",
   "name": "Clever Cloud",
@@ -63,6 +63,41 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, whole infrastructure and platform (per Clever Cloud)",
+     "source": "https://www.clever.cloud/compliance/",
+     "sourceType": "company"
+    },
+    {
+     "name": "HDS",
+     "scope": "Health data hosting certificate (HDS v2, six activities); HDS zones at OVH Gravelines and Roubaix",
+     "source": "https://www.clever.cloud/compliance/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.clever.cloud/general-terms-and-conditions-of-use/clever-cloud-data-processing-agreement/"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "The DPA states that Clever Cloud relies on the European Commission's SCCs. Some sub-processors are in the US (Twilio, Pipedrive), and regions outside the EU are available (UK, UAE, Canada, Australia, Singapore).",
+    "source": "https://www.clever.cloud/general-terms-and-conditions-of-use/clever-cloud-data-processing-agreement/"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://cdn.clever-cloud.com/uploads/2026/09/clever-clouds-sub-processors.pdf"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "On termination the controller chooses deletion (with certification) or return of the data (DPA clause 10(4)); no deletion period or export format is stated.",
+    "source": "https://www.clever.cloud/general-terms-and-conditions-of-use/clever-cloud-data-processing-agreement/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-clever-cloud",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/clever-cloud.json"

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "olvid",
   "name": "Olvid",
@@ -63,6 +63,35 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "CSPN",
+     "scope": "Product certifications: Olvid 0.8.2 for iOS (report 2020-09-18) and 0.9.2 for Android (2021-05-26). CSPN certificates are version-specific and time-limited; current validity to verify on the ANSSI list.",
+     "source": "https://www.olvid.io/technology/en",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown",
+    "note": "Privacy policy and terms mention no DPA; terms say the server is hosted by AWS."
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "No transfer terms; AWS server location not stated.",
+    "source": "https://www.olvid.io/privacy/en"
+   },
+   "subprocessors": {
+    "result": "Unknown",
+    "note": "Only AWS named."
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "Data is stored on users' devices; copy/portability on request to contact@olvid.io; no termination terms for business customers.",
+    "source": "https://www.olvid.io/privacy/en"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-olvid",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/olvid.json"

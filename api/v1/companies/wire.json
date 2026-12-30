@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "wire",
   "name": "Wire",
@@ -65,6 +65,35 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Wire (scope not stated on page); also ISO/IEC 27701",
+     "source": "https://wire.com/en/security",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://wire.com/en/data-processing-addendum"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "Processing generally on servers in EU member states (DPA 2(3)). The only listed third-country transfer is Stripe (USA, under SCCs). 2021/914 is not cited explicitly.",
+    "source": "https://wire.com/en/data-processing-addendum"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://wire.com/en/data-processing-addendum"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "Personal data returned or erased at the latest on completion of the services (DPA 10(1)); deleted data may persist for a limited time in encrypted backups. No export format or fixed period stated.",
+    "source": "https://wire.com/en/data-processing-addendum"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-wire",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/wire.json"

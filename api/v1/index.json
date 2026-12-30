@@ -5,12 +5,12 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "counts": {
-  "companies": 157,
-  "watchlist": 26,
+  "companies": 158,
+  "watchlist": 25,
   "sources": 305,
-  "changes": 24
+  "changes": 30
  },
  "endpoints": {
   "companies": "https://eu-techcompass.eu/api/v1/companies.json",

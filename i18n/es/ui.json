@@ -263,7 +263,31 @@
       "products": "productos",
       "sources": "fuentes",
       "website": "sitio web",
-      "headquarters": "sede"
+      "headquarters": "sede",
+      "checks": "tres comprobaciones",
+      "description": "descripción",
+      "cloud": "nube",
+      "procurement": "datos de contratación"
+    },
+    "procurement": "Datos de contratación añadidos para las {n} empresas: certificaciones, contrato de encargo del tratamiento, cláusulas contractuales tipo, lista de subencargados y condiciones de salida."
+  },
+  "procurement": {
+    "title": "Contratación",
+    "how": "qué significa",
+    "certifications": "Certificaciones",
+    "noCerts": "no se ha encontrado ninguna en fuentes públicas",
+    "dpa": "Contrato de encargo del tratamiento",
+    "sccs": "Cláusulas contractuales tipo",
+    "subprocessors": "Lista pública de subencargados",
+    "exit": "Salida y exportación de datos",
+    "results": {
+      "Yes": "Sí",
+      "Partly": "En parte",
+      "No": "No",
+      "Unknown": "Desconocido",
+      "N/A": "No aplicable",
+      "Not needed": "No necesario",
+      "On request": "Bajo petición"
     }
   }
 }

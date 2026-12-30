@@ -7,6 +7,13 @@
   <description>Une ressource d’information indépendante sur les achats informatiques et de cybersécurité européens et sur la souveraineté numérique, financée par la publicité et les dons.</description>
   <language>fr</language>
   <item>
+    <title>Informations d’achat pour chaque entreprise</title>
+    <link>https://eu-techcompass.eu/fr/updates.html#u-2026-12-30</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#fr-u-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Chaque fiche de la base indique désormais ce que les acheteurs demandent dans un appel d’offres : certifications (ISO/IEC 27001, BSI C5, SecNumCloud, ENS et autres), disponibilité d’un accord de sous-traitance des données et des clauses contractuelles types, publication de la liste des sous-traitants ultérieurs et conditions de réversibilité. Chaque information a une source et une date. Voir &lt;a href=&quot;https://eu-techcompass.eu/fr/alternatives.html#procurement&quot;&gt;ce que signifient les informations d’achat&lt;/a&gt;. Plusieurs informations sur l’actionnariat ont aussi été corrigées, et u-blox revient dans la base : les entreprises dirigées en Europe et détenues par un fonds de capital-investissement non européen restent listées comme mixtes.</description>
+  </item>
+  <item>
     <title>Guides enrichis : défense contre les menaces mobiles, télémaintenance et sécurité de la messagerie</title>
     <link>https://eu-techcompass.eu/fr/updates.html#u-2026-12-22</link>
     <guid isPermaLink="false">https://eu-techcompass.eu/#fr-u-2026-12-22</guid>

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "teamviewer",
   "name": "TeamViewer",
@@ -68,6 +68,47 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "TeamViewer company and product portfolio; renewed 2025",
+     "source": "https://www.teamviewer.com/en-cis/insights/qa-security-certifications-2025/",
+     "sourceType": "company"
+    },
+    {
+     "name": "BSI C5",
+     "scope": "TeamViewer Tensor; achieved 2025, type not stated",
+     "source": "https://www.teamviewer.com/en-cis/insights/qa-security-certifications-2025/",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "SOC 2/SOC 3, company and portfolio, renewed 2025 (type not stated on page)",
+     "source": "https://www.teamviewer.com/en-cis/insights/qa-security-certifications-2025/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.teamviewer.com/en/eula/#dpa"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "DPA s.2.13 allows third-country sub-processors 'insofar the requirements of Art. 44 GDPR are met' without naming SCCs; sub-processors in EEA except separately ordered features.",
+    "source": "https://www.teamviewer.com/en/eula/"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://tvg-p-001.sitecorecontenthub.cloud/api/public/content/dam%2Fteamviewer%2Fcentral-image-hub%2Fpdf%2Fen%2Fteamviewer-dpa-annex-3-subprocessor-list-en.pdf?v=ee527e35"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "EULA B.5.5: customer solely responsible for exporting data before termination; data then deleted per DPA s.2.8 (no period stated).",
+    "source": "https://www.teamviewer.com/en/eula/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-teamviewer",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/teamviewer.json"

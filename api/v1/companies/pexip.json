@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "pexip",
   "name": "Pexip",
@@ -63,6 +63,41 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022 (Intercert) incl. ISO 27017/27018 controls; also ISO/IEC 27701 as PII processor: collaboration software and collaboration-as-a-service",
+     "source": "https://www.pexip.com/trust-center/compliance",
+     "sourceType": "company"
+    },
+    {
+     "name": "CSPN",
+     "scope": "Product: Pexip Infinity (on-premises, version 30)",
+     "source": "https://www.pexip.com/trust-center/compliance",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.pexip.com/dpa"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA §1.4.11/§6: EU SCCs (Decision 2021/914) Modules 1-3, plus UK/Swiss variants.",
+    "source": "https://www.pexip.com/dpa"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://help.pexip.com/service/subprocessors.htm"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "DPA §9.1: controller chooses deletion, anonymisation or return of personal data at termination; no export format or deletion period stated.",
+    "source": "https://www.pexip.com/dpa"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-pexip",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/pexip.json"

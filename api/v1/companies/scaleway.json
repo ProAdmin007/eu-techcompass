@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "scaleway",
   "name": "Scaleway",
@@ -67,6 +67,27 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.scaleway.com/en/docs/account/how-to/download-scaleway-contracts/"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA: for any transfer outside the EU or to a non-adequate country Scaleway signs the Standard Contractual Clauses (2021 DPA copy).",
+    "source": "https://sofus.dk/wp-content/uploads/2024/04/Scaleway-DPA.pdf"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://www.scaleway.com/en/subprocessorlist/"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "Termination/return terms not verified."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-scaleway",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/scaleway.json"

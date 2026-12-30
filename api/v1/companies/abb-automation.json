@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "abb-automation",
   "name": "ABB (process and industrial automation)",
@@ -65,6 +65,30 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "IEC 62443-4-1",
+     "scope": "Secure development lifecycle of the System 800xA product organisation (exida/ISASecure); 800xA 6.1.1 also ISASecure SSA Level 1 (IEC 62443-3-3)",
+     "source": "https://new.abb.com/control-systems/system-800xa/cyber-security/isa-iss-secure",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "N/A"
+   },
+   "sccs": {
+    "result": "N/A"
+   },
+   "subprocessors": {
+    "result": "N/A"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "On-premises control systems; data stays with the customer."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-abb-automation",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/abb-automation.json"

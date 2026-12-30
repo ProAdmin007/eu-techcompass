@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "nordic-semiconductor",
   "name": "Nordic Semiconductor",
@@ -59,6 +59,35 @@
     "sourceType": "third-party",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Company-wide ISMS, certified since 2018 (DNV); scope per certificate: development, sales and delivery of integrated circuits and related products and services. Current validity not verified (certificate is an image PDF).",
+     "source": "https://www.nordicsemi.com/Quality-Management/Information-Security-Management",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown",
+    "note": "nRF Cloud is hosted by Nordic on AWS; privacy policy names Nordic as controller for covered services; no customer DPA found."
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "Privacy policy says SCCs are used for transfers outside the EEA in general; not specific to nRF Cloud.",
+    "source": "https://www.nordicsemi.com/Privacy/Privacy-Policy"
+   },
+   "subprocessors": {
+    "result": "Unknown",
+    "note": "Only AWS named as recipient in the privacy policy; no sub-processor list."
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "nRF Cloud terms prohibit exporting data for account migration/service duplication; no deletion period after termination (accounts may be deleted after 90 days of inactivity).",
+    "source": "https://terms.nrfcloud.com/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nordic-semiconductor",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nordic-semiconductor.json"

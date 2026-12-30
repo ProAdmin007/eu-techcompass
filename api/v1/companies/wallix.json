@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "wallix",
   "name": "WALLIX",
@@ -70,6 +70,36 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022 by Certi-Trust (Jan 2025): corporate IT systems, product development environments, customer support; WALLIX One SaaS managed within the ISMS",
+     "source": "https://webdisclosure.com/press-release/wallix-epa-allix-wallix-achieves-isoiec-270012022-certification-to-maintain-the-highest-level-of-security-for-sensitive-digital-access-lrYRZaj1Azk",
+     "sourceType": "company"
+    },
+    {
+     "name": "BSI BSZ (product)",
+     "scope": "WALLIX PAM (Bastion), BSI Beschleunigte Sicherheitszertifizierung, recognised by ANSSI under BSZ/CSPN mutual recognition (announced 8 Oct 2025; version not stated in release)",
+     "source": "https://www.abcbourse.com/marches/wallix-obtient-la-double-certification-de-securite-en-allemagne-et-en-france-et_676771",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "No public WALLIX One SaaS terms found. On-premises Bastion data stays with the customer."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-wallix",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/wallix.json"

@@ -7,6 +7,13 @@
   <description>An independent information resource on European IT and cybersecurity procurement and digital sovereignty, funded by advertising and donations.</description>
   <language>en</language>
   <item>
+    <title>Procurement fields for every company</title>
+    <link>https://eu-techcompass.eu/updates.html#u-2026-12-30</link>
+    <guid isPermaLink="false">https://eu-techcompass.eu/#en-u-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 09:00:00 +0000</pubDate>
+    <description>Every entry in the database now shows what buyers ask for in a tender: certifications (ISO/IEC 27001, BSI C5, SecNumCloud, ENS and others), whether a data processing agreement and the standard contractual clauses are available, whether the sub-processor list is public, and what the exit terms say. Each field has a source and a date. See &lt;a href=&quot;https://eu-techcompass.eu/alternatives.html#procurement&quot;&gt;what the procurement fields mean&lt;/a&gt;. Several ownership details were also corrected, and u-blox is back in the database: companies with European management owned by a private equity firm outside Europe stay listed as mixed.</description>
+  </item>
+  <item>
     <title>Guides extended: mobile threat defence, remote maintenance and email security</title>
     <link>https://eu-techcompass.eu/updates.html#u-2026-12-22</link>
     <guid isPermaLink="false">https://eu-techcompass.eu/#en-u-2026-12-22</guid>

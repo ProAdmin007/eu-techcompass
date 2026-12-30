@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "sophos",
   "name": "Sophos",
@@ -11,7 +11,7 @@
   "countryCode": "GB",
   "headquarters": "Abingdon (Oxfordshire), United Kingdom",
   "parentCompany": "Thoma Bravo (United States)",
-  "ownership": "Owned by funds of US private equity firm Thoma Bravo since the 2020 take-private",
+  "ownership": "Owned by funds of US private equity firm Thoma Bravo since the 2020 take-private; acquired US-based Secureworks (Taegis XDR) in February 2025",
   "classification": "mixed",
   "classificationNote": "UK headquarters and engineering, but ultimate control by a US private equity firm.",
   "categories": [
@@ -47,7 +47,7 @@
    "https://www.thomabravo.com/companies/sophos",
    "https://www.channelweb.co.uk/news/4011635/thoma-bravo%E2%80%99-sophos-acquisition-crosses-line-following-cycle-blip"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -70,6 +70,35 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, Sophos Limited (UK), ISMS for Sophos Central, SophosLabs Intelix, Cloud Optix, MDR and Taegis XDR; SoA extends to ISO 27017/27018 for Central, Intelix, Cloud Optix, MDR. Coalfire Certification, cert 2024-020601, valid to 6 Feb 2027",
+     "validUntil": "2027-02-06",
+     "source": "https://assets.sophos.com/X24WTUEQ/at/8fkq6frnhncbzqz6h2smfc4/sophos-iso-27001-certificate-award.pdf",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.sophos.com/en-us/legal/data-processing-addendum"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "The data processing addendum reportedly includes the EU standard contractual clauses; the page could not be checked.",
+    "source": "https://www.sophos.com/en-us/legal/data-processing-addendum"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://www.sophos.com/en-us/legal/product-privacy-information/sophos-sub-processor-list"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "DPA reportedly requires deletion within a reasonable period after termination; no export/exit terms verified (site blocks automated fetch)."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-sophos",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/sophos.json"

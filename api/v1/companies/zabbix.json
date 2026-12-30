@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "zabbix",
   "name": "Zabbix",
@@ -61,6 +61,32 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022 with ISO 27017:2015 guidelines (Type 2, CSP and CSC), SIA Zabbix (Riga): design, development, maintenance, sales of Zabbix and Zabbix Cloud, provisioning of Zabbix Cloud, training, appliances, support, integration. BM Certification cert. MSC-27-849, valid to 2028-12-27",
+     "validUntil": "2028-12-27",
+     "source": "https://assets.zabbix.com/img/security/ISO_27001_and_ISO_27017_Certificate_EN_2026.pdf",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "Zabbix Cloud node deleted right after the end of the paid period; Zabbix states there is currently no way to export a Zabbix Cloud node backup.",
+    "source": "https://www.zabbix.com/cloud"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-zabbix",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/zabbix.json"

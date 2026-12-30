@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "bitdefender",
   "name": "Bitdefender",
@@ -69,6 +69,47 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Listed among Bitdefender's certifications; scope not stated on the page",
+     "source": "https://www.bitdefender.com/en-us/partners/certifications/iso-27001-information-security-management",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "Listed among Bitdefender's certifications; scope not stated on the page",
+     "source": "https://www.bitdefender.com/en-us/partners/certifications/soc2-tyoe2-compliant",
+     "sourceType": "company"
+    },
+    {
+     "name": "ISO/IEC 27017",
+     "scope": "Cloud security controls; scope not stated",
+     "source": "https://www.bitdefender.com/en-us/partners/certifications/iso-27017-code-of-practice-for-cloud-security-controls",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.bitdefender.com/en-us/site/view/data-processing-agreement"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA: SCCs (Appendix 2) apply to transfers to countries without adequacy; Bitdefender signed SCCs with Bitdefender APAC (Singapore) as sub-processor. Decision 2021/914 not cited by number.",
+    "source": "https://www.bitdefender.com/en-us/site/view/data-processing-agreement"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://www.bitdefender.com/en-us/site/view/data-processing-agreement"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "DPA: personal data and copies deleted when the services are delivered, the term expires or the storage term ends, unless the client requests otherwise; no export procedure stated.",
+    "source": "https://www.bitdefender.com/en-us/site/view/data-processing-agreement"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-bitdefender",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/bitdefender.json"

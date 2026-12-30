@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "hetzner",
   "name": "Hetzner",
@@ -64,6 +64,41 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022, all hosting services and the data centres in Nuremberg, Falkenstein/Vogtland and Helsinki (Tuusula). Certifier: SOCOTEC Certification Deutschland.",
+     "source": "https://docs.hetzner.com/general/others/certificates",
+     "sourceType": "company"
+    },
+    {
+     "name": "BSI C5",
+     "scope": "C5 Type 2 (ISAE 3000, WP Koehler), audit period 1 Feb to 31 Aug 2025, report issued 17 Nov 2025. Covers dedicated/managed servers, Cloud, Storage Box/Share, Object Storage, web hosting, domains and colocation at the Gunzenhausen, Nuremberg, Falkenstein and Helsinki sites.",
+     "source": "https://docs.hetzner.com/general/others/certificates",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.hetzner.com/AV/DPA_en.pdf"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "DPA §3: processing takes place only in the EU/EEA, and any third-country transfer needs the client's prior consent plus Art. 44 et seq. safeguards (SCCs listed as one option). Caveat: Hetzner Cloud also offers US (Ashburn, Hillsboro) and Singapore locations, run by Hetzner US LLC / Hetzner Singapore. If a customer picks those, server data is processed there and SCCs are not explicitly provided.",
+    "source": "https://www.hetzner.com/AV/DPA_en.pdf"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://www.hetzner.com/AV/subcontractors.pdf"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "DPA §11(2): data is returned or deleted at the client's written request after the main contract ends, with no period stated. No export procedure is documented; customers back up and copy their own data from IaaS.",
+    "source": "https://www.hetzner.com/AV/DPA_en.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-hetzner",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/hetzner.json"

@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "canonical",
   "name": "Canonical (Ubuntu)",
@@ -72,6 +72,45 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO 27001:2022, assessed by A-LIGN, published 30 Sep 2025; ISMS scope not stated",
+     "source": "https://trust.canonical.com/",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "2026 reports for Support Services and Managed Services (on request)",
+     "source": "https://trust.canonical.com/",
+     "sourceType": "company"
+    },
+    {
+     "name": "IEC 62443-4-1",
+     "scope": "Secure development process (report on request, published 18 Sep 2025)",
+     "source": "https://trust.canonical.com/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "Privacy policy states information is transferred to and stored outside the EEA (Canonical's own controller data).",
+    "source": "https://canonical.com/legal/data-privacy"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://trust.canonical.com/subprocessors"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "Ubuntu, OpenStack, Kubernetes and MAAS run on customer infrastructure; data stays with the customer (hosted Landscape and managed services not checked)."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-canonical",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/canonical.json"

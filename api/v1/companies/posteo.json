@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "posteo",
   "name": "Posteo",
@@ -58,6 +58,27 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "No",
+    "note": "Posteo states it is not a processor under GDPR (telecom provider for private use) and does not offer DPAs, even for professional use.",
+    "source": "https://posteo.de/en/site/faq"
+   },
+   "sccs": {
+    "result": "N/A",
+    "note": "No DPA; Posteo positions itself as a telecommunications provider."
+   },
+   "subprocessors": {
+    "result": "N/A"
+   },
+   "exit": {
+    "result": "Yes",
+    "basis": "All data (mail, contacts, calendars, notes) can be exported at any time via open standards; data deleted 90 days after termination by Posteo (terms §9.3).",
+    "source": "https://posteo.de/en/site/terms"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-posteo",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/posteo.json"

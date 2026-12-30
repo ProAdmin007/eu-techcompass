@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "efacec",
   "name": "Efacec",
@@ -11,7 +11,7 @@
   "countryCode": "PT",
   "headquarters": "Porto, Portugal",
   "parentCompany": "Mutares SE & Co. KGaA (Germany)",
-  "ownership": "Acquired by the Munich-based listed investment group Mutares from the Portuguese State (Parpública) in a re-privatisation completed on 1 November 2023. Mutares said in November 2026 that it is evaluating exit options (sale or IPO) for Efacec, at the latest in 2027.",
+  "ownership": "Acquired by the Munich-based listed investment group Mutares from the Portuguese State (Parpública) in a re-privatisation completed on 1 November 2023. Mutares said in November 2026 that it is evaluating strategic exit options for Efacec, earliest in 2027; no decision has been made.",
   "classification": "european-subsidiary",
   "classificationNote": "Portuguese operating company owned by the German Mutares group.",
   "categories": [
@@ -42,9 +42,10 @@
   "sources": [
    "https://www.efacec.com/efacec/who-we-are/",
    "https://mutares.com/en/mutares-has-successfully-completed-the-acquisition-of-efacec-from-the-portuguese-state/",
-   "https://www.efacec.com/business/automation-solutions/"
+   "https://www.efacec.com/business/automation-solutions/",
+   "https://mutares.com/en/mutares-portfolio-company-efacec-is-a-critical-enabler-of-the-global-electrification-supercycle-order-backlog-of-eur-c-1-1-billion-strategic-exit-options-under-review/"
   ],
-  "lastVerified": "2026-12-17",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -67,6 +68,23 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "N/A"
+   },
+   "sccs": {
+    "result": "N/A"
+   },
+   "subprocessors": {
+    "result": "N/A"
+   },
+   "exit": {
+    "result": "N/A",
+    "basis": "On-premises SCADA, RTUs and relays run by the customer; data stays with the customer."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-efacec",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/efacec.json"

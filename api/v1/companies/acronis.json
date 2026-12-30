@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "acronis",
   "name": "Acronis",
@@ -69,6 +69,58 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Acronis Cyber Platform services; building and testing of Acronis software products (multiple sites, BSI certificate IS 689002)",
+     "source": "https://www.acronis.com/en/trust-center/compliance.md",
+     "sourceType": "company"
+    },
+    {
+     "name": "ENS",
+     "scope": "Category alta; Cyber Platform services in the Valencia data centre (EMEA VLC1)",
+     "source": "https://www.acronis.com/en/trust-center/compliance.md",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "Acronis Cyber Platform services (report under NDA)",
+     "source": "https://www.acronis.com/en/trust-center/compliance.md",
+     "sourceType": "company"
+    },
+    {
+     "name": "IEC 62443-4-1",
+     "scope": "Secure development lifecycle for Acronis Cyber Protect products",
+     "source": "https://www.acronis.com/en/trust-center/compliance.md",
+     "sourceType": "company"
+    },
+    {
+     "name": "HDS",
+     "scope": "Hosting services in SXB2 and FRA4 data centres (HDS addendum required)",
+     "source": "https://www.acronis.com/en/trust-center/compliance.md",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://acronis.com/compliance/subprocessors"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "Subprocessor list names DPA + SCCs as the transfer safeguard per subprocessor (group entities incl. Singapore); Acronis also self-certified under the EU-US Data Privacy Framework.",
+    "source": "https://acronis.com/compliance/subprocessors"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://acronis.com/compliance/subprocessors"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "No current statement found on export or deletion period after the subscription ends for Acronis Cyber Protect Cloud."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-acronis",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/acronis.json"

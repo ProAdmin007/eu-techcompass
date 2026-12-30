@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "thales-cybersecurity",
   "name": "Thales (Cyber & Digital)",
@@ -74,6 +74,27 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://www.imperva.com/trust-center/gdpr/"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "Imperva GDPR page: EU SCCs incorporated into the Imperva DPA (decision number not cited); executed DPA via privacy@imperva.com.",
+    "source": "https://www.imperva.com/trust-center/gdpr/"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://www.imperva.com/trust-center/sub-processors/"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "No exit/deletion terms found for Imperva or SafeNet Trusted Access. On-prem products (Luna, CipherTrust) are self-hosted."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-thales-cybersecurity",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/thales-cybersecurity.json"

@@ -263,7 +263,31 @@
       "products": "prodotti",
       "sources": "fonti",
       "website": "sito web",
-      "headquarters": "sede"
+      "headquarters": "sede",
+      "checks": "tre verifiche",
+      "description": "descrizione",
+      "cloud": "cloud",
+      "procurement": "dati per gli acquisti"
+    },
+    "procurement": "Dati per gli acquisti aggiunti per tutte le {n} aziende: certificazioni, accordo sul trattamento dei dati, clausole contrattuali tipo, elenco dei sub-responsabili e condizioni di uscita."
+  },
+  "procurement": {
+    "title": "Acquisti",
+    "how": "cosa significa",
+    "certifications": "Certificazioni",
+    "noCerts": "nessuna trovata nelle fonti pubbliche",
+    "dpa": "Accordo sul trattamento dei dati",
+    "sccs": "Clausole contrattuali tipo",
+    "subprocessors": "Elenco pubblico dei sub-responsabili",
+    "exit": "Uscita ed esportazione dei dati",
+    "results": {
+      "Yes": "Sì",
+      "Partly": "In parte",
+      "No": "No",
+      "Unknown": "Sconosciuto",
+      "N/A": "Non applicabile",
+      "Not needed": "Non necessario",
+      "On request": "Su richiesta"
     }
   }
 }

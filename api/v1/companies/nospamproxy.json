@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "nospamproxy",
   "name": "NoSpamProxy (Net at Work)",
@@ -11,7 +11,7 @@
   "countryCode": "DE",
   "headquarters": "Paderborn, Germany",
   "parentCompany": "None (independent)",
-  "ownership": "Developed by Net at Work GmbH, an independent, owner-managed company",
+  "ownership": "NoSpamProxy GmbH (Paderborn, HRB 2663) is the former Net at Work GmbH. In 2026 its IT services business was split off into Net at Work Nova GmbH, leaving NoSpamProxy as a separate, owner-managed company led by managing director Uwe Ulbrich. Shareholders are not published.",
   "classification": "eu-hq",
   "classificationNote": "German owner-managed company.",
   "categories": [
@@ -43,7 +43,7 @@
    "https://www.nospamproxy.de/en/digital-sovereignty-from-europe-why-nospam-proxy-is-more-than-just-email-security/",
    "https://www.channelpartner.de/article/4224252/nospamproxy-jetzt-organisatorisch-eigenstandig.html"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -54,10 +54,10 @@
    },
    "control": {
     "result": "Yes",
-    "basis": "Described as developed by an independent, owner-managed company from Paderborn (Net at Work); in September 2026 the NoSpamProxy business was split into its own GmbH. Exact shareholders not published.",
+    "basis": "NoSpamProxy GmbH (Paderborn) is the former Net at Work GmbH, an owner-managed company; in 2026 its IT services business was split off into Net at Work Nova GmbH. Shareholders are not published; no outside or non-European owner is visible.",
     "source": "https://www.channelpartner.de/article/4224252/nospamproxy-jetzt-organisatorisch-eigenstandig.html",
     "sourceType": "press",
-    "checked": "2026-12-18"
+    "checked": "2026-12-30"
    },
    "hosting": {
     "result": "Partly",
@@ -66,6 +66,30 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Yes",
+    "note": "AVV for NoSpamProxy Cloud with Net at Work GmbH (document dated 2020).",
+    "source": "https://nospamproxy.de/wp-content/uploads/NoSpamProxy_Cloud_AVV.pdf"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "AVV §6: services are provided in the EU; any future third-country processing must comply with GDPR. Cloud runs on servers in Germany per the Quick Start Guide.",
+    "source": "https://nospamproxy.de/wp-content/uploads/NoSpamProxy_Cloud_AVV.pdf"
+   },
+   "subprocessors": {
+    "result": "On request",
+    "note": "AVV §10: service runs on 'an internationally recognised hyperscaler'; current list provided on request (Annex 1).",
+    "source": "https://nospamproxy.de/wp-content/uploads/NoSpamProxy_Cloud_AVV.pdf"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "The AVV contains no return/deletion clause after termination; no export terms found.",
+    "source": "https://nospamproxy.de/wp-content/uploads/NoSpamProxy_Cloud_AVV.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nospamproxy",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nospamproxy.json"

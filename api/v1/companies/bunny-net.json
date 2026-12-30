@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "bunny-net",
   "name": "bunny.net (BunnyWay)",
@@ -70,6 +70,34 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "BunnyWay ISMS; scope not stated (certificate available on request in the trust center)",
+     "source": "https://trust.bunny.net/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://bunny.net/gdpr/"
+   },
+   "sccs": {
+    "result": "Unknown",
+    "note": "DPA is signed in the customer dashboard (dash.bunny.net/account/dpa) and was not readable; public sub-processor list includes US-resident providers (Zendesk, Google Workspace, MailChannels, OpenAI)."
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://bunny.net/gdpr/sub-processors/"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "Terms of service only say data may be deleted after account termination without option to restore; no return period stated.",
+    "source": "https://bunny.net/tos/"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-bunny-net",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/bunny-net.json"

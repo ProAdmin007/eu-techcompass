@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "aiven",
   "name": "Aiven",
@@ -67,6 +67,41 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Aiven ISMS (scope not stated on pages checked)",
+     "source": "https://aiven.io/solutions/data/sovereignty",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "Security, availability, confidentiality; report under NDA",
+     "source": "https://aiven.io/solutions/data/sovereignty",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://aiven.io/dpa"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA s.9: SCCs (Decision 2021/914, module processor-to-processor) for transfers outside the EEA; UK via IDTA. Data stays in the EEA if EEA hosting is chosen.",
+    "source": "https://aiven.io/dpa"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://aiven.io/subprocessors"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "DPA s.12: personal data deleted at the latest 90 days after termination; return at customer's cost; no export procedure stated in the DPA (managed open-source databases can be dumped with standard tools).",
+    "source": "https://aiven.io/dpa"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-aiven",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/aiven.json"

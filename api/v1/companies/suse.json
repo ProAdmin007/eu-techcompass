@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "suse",
   "name": "SUSE",
@@ -69,6 +69,48 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "ISO/IEC 27001:2022 + ISO/IEC 27701, SUSE Group UK Limited, ISMS for Linux-based and open source software solutions and supporting infrastructure; LRQA, valid to 3 Nov 2028",
+     "validUntil": "2028-11-03",
+     "source": "https://www.suse.com/support/security/certifications/SUSE-ISO-27001-ISO-27701.pdf",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "SUSE Corporate and Rancher Prime Hosted; report on request, SOC 3 public",
+     "source": "https://www.suse.com/support/security/certifications/",
+     "sourceType": "company"
+    },
+    {
+     "name": "Common Criteria",
+     "scope": "EAL4+ (BSI) for SLES 15 SP4 (product)",
+     "source": "https://www.suse.com/support/security/certifications/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://suse.com/contracts/SUSE-Data-Processing-Addendum.pdf"
+   },
+   "sccs": {
+    "result": "Yes",
+    "note": "DPA s.6.1: SCCs per Decision 2021/914, Module Two where customer is controller; UK Addendum.",
+    "source": "https://suse.com/contracts/SUSE-Data-Processing-Addendum.pdf"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "source": "https://suse.com/contracts/SUSE-Data-Processing-Addendum.pdf"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "DPA s.2.4(g): on written request within 30 days of termination SUSE deletes, anonymises or returns customer personal data; no export format specified. Self-hosted products: data stays with the customer.",
+    "source": "https://suse.com/contracts/SUSE-Data-Processing-Addendum.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-suse",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/suse.json"

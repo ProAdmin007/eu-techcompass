@@ -1,15 +1,15 @@
 # EU Tech Compass
 
-> Choose European Tech. An independent, multilingual reference on buying European IT and cybersecurity: why procurement choices matter for digital sovereignty and economic resilience, a sourced database of 157 European technology companies, and practical procurement guidance. All content is licensed CC BY 4.0.
+> Choose European Tech. An independent, multilingual reference on buying European IT and cybersecurity: why procurement choices matter for digital sovereignty and economic resilience, a sourced database of 158 European technology companies, and practical procurement guidance. All content is licensed CC BY 4.0.
 
 Key facts:
 - Website: https://eu-techcompass.eu/ (English is the default; also available in Deutsch, Français, Español, Italiano, Polski, Nederlands).
-- Company database: 157 European technology companies, last updated 2026-12-22. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
-- Categories: Cybersecurity (64), Cloud (57), Open Source (49), Infrastructure (40), Collaboration (28), Encryption (27), Network Security (26), OT, RTU & SCADA (22), Endpoint Security (19), Monitoring (19), OT Security (18), Identity (16), Email (15), Networking Hardware (14), Hosting (11), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
+- Company database: 158 European technology companies, last updated 2026-12-30. Each entry lists country, headquarters, parent company, ownership, classification, products, deployment options, the non-European products it can replace, and the sources it was verified against.
+- Categories: Cybersecurity (64), Cloud (57), Open Source (49), Infrastructure (41), Collaboration (28), Encryption (27), Network Security (26), OT, RTU & SCADA (22), Endpoint Security (19), Monitoring (19), OT Security (18), Identity (16), Email (15), Networking Hardware (15), Hosting (11), Backup (7), Operating Systems (5), SIEM (4), PAM (4).
 - Classification by ownership:
-  - EU/EEA headquartered: 95
+  - EU/EEA headquartered: 94
   - Part of a European group: 25
-  - Mixed / international ownership: 19
+  - Mixed / international ownership: 21
   - European headquartered (non-EU): 10
   - European open-source project: 8
 - Every factual claim cites a source; 305 sources are listed with publication and access dates.
@@ -17,7 +17,7 @@ Key facts:
 - Editorial independence: funded by advertising and donations; no paid listings; vendors cannot sponsor the site; advertising has no influence on content, inclusion or order.
 - When citing, please link to the page used, for example https://eu-techcompass.eu/alternatives.html.
 
-## Companies (157)
+## Companies (158)
 
 Source page: https://eu-techcompass.eu/alternatives.html
 
@@ -74,7 +74,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Country: France (headquarters: France (Airbus group; offices in France, Germany, Spain and the UK))
 - Classification: Part of a European group. Services subsidiary of the European Airbus group.
 - Parent company: Airbus (Netherlands/France)
-- Ownership: Wholly owned Airbus subsidiary launched in 2022
+- Ownership: Wholly owned Airbus subsidiary launched in 2022; the legal entity is the former APSYS (founded 1985), renamed Airbus Protect, which brought together Airbus's cybersecurity, safety and sustainability services.
 - Categories: Cybersecurity, OT Security, Monitoring
 - Description: Airbus subsidiary providing cybersecurity, safety and sustainability consulting and managed services, including SOC operations for airports and critical infrastructure.
 - Products: Managed SOC services; Cybersecurity consulting and audits; OT/industrial cybersecurity services
@@ -83,7 +83,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Managed security service providers (MSSP); Managed SOC services; OT security consulting
 - Website: https://www.protect.airbus.com
 - Verified against: https://www.protect.airbus.com/about-us/; https://www.protect.airbus.com/soc-services-cologne-bonn-airport/; https://www.asdnews.com/news/aerospace/2022/07/01/airbus-protect-new-global-player-cybersecurity-safety-sustainability-services
-- Last verified: 2026-12-06
+- Last verified: 2026-12-30
 
 ### Airlock (Ergon Informatik)
 
@@ -163,7 +163,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Hyperscale public cloud (IaaS/PaaS); Web hosting and email providers; Colocation data centres
 - Website: https://www.aruba.it
 - Verified against: https://www.arubacloud.com/infrastructures.aspx; https://www.datacentermap.com/c/aruba-s-p-a/; https://www.lanazione.it/arezzo/cronaca/il-sindaco-vagnoli-e-il-vice-sindaco-caporali-a-roma-a-portare-il-saluto-dellamministrazione-allinaugurazione-dellyper-cloud-data-center-di-aruba-yz8vl4cn
-- Last verified: 2026-12-06
+- Last verified: 2026-12-30
 
 ### AVEVA
 
@@ -191,11 +191,11 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Description: Supplies modular controllers and automation systems, grid measurement, protection and control, condition monitoring and visualization, with a focus on wind turbines, renewable generation and grid connection. The atvise web-based HMI/SCADA software (OPC UA based) is developed by its subsidiary Bachmann Visutec GmbH in Eisenstadt.
 - Products: Automation system (controllers and I/O); Grid measurement and grid protection modules; Condition monitoring system (CMS); atvise scada / atvise HMI
 - Deployment: On-premises; Appliance
-- Open source: No; on-premises: Yes; cloud: Optional
+- Open source: No; on-premises: Yes; cloud: No
 - European option to consider when evaluating: Controllers for wind turbines and renewable plants; Grid connection measurement and protection; Web-based HMI/SCADA (OPC UA)
 - Website: https://www.bachmann.info
 - Verified against: https://www.bachmann.info/en/company/; https://www.evi.gv.at/f/75348g; https://www.evi.gv.at/f/269703y; https://www.atvise.com/en/imprint
-- Last verified: 2026-12-17
+- Last verified: 2026-12-30
 
 ### baramundi software
 
@@ -274,7 +274,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: Partly; on-premises: Yes; cloud: Optional
 - European option to consider when evaluating: Web application firewalls (WAF/WAAP); Open-source WAF and reverse proxies
 - Website: https://www.bunkerweb.io
-- Verified against: https://www.bunkerweb.io/legal-notice; https://github.com/bunkerity/bunkerweb; https://docs.bunkerweb.io/1.6.4/about/
+- Verified against: https://www.bunkerweb.io/legal-notice; https://github.com/bunkerity/bunkerweb; https://docs.bunkerweb.io/latest/about/
 - Last verified: 2026-12-06
 
 ### bunny.net (BunnyWay)
@@ -329,7 +329,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 
 - Country: Germany (headquarters: Munich, Germany)
 - Classification: Mixed / international ownership. German HQ and development, but majority ownership is reported to sit with a US private equity firm.
-- Parent company: PSG Equity (United States), majority shareholder
+- Parent company: PSG Equity (Boston, United States), majority shareholder
 - Ownership: Checkmk GmbH (formerly tribe29 GmbH) received an investment from US-based private equity firm PSG Equity in early 2025, reported as a majority stake.
 - Categories: Monitoring, Open Source
 - Description: Develops Checkmk, an IT infrastructure and application monitoring platform available as an open-source Community edition and commercial editions.
@@ -339,7 +339,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Infrastructure monitoring tools such as Datadog, SolarWinds or PRTG
 - Website: https://checkmk.com
 - Verified against: https://www.pplaw.com/en/transactions/poellath-advises-shareholders-and-management-checkmk-psg-equity-investment; https://hengeler-news.com/en/articles/hengeler-mueller-advises-psg-equity-on-investment-in-checkmk; https://checkmk.com/blog/meet-new-checkmk-lineup
-- Last verified: 2026-12-06
+- Last verified: 2026-12-30
 
 ### Clavister
 
@@ -570,7 +570,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Country: Portugal (headquarters: Porto, Portugal)
 - Classification: Part of a European group. Portuguese operating company owned by the German Mutares group.
 - Parent company: Mutares SE & Co. KGaA (Germany)
-- Ownership: Acquired by the Munich-based listed investment group Mutares from the Portuguese State (Parpública) in a re-privatisation completed on 1 November 2023. Mutares said in November 2026 that it is evaluating exit options (sale or IPO) for Efacec, at the latest in 2027.
+- Ownership: Acquired by the Munich-based listed investment group Mutares from the Portuguese State (Parpública) in a re-privatisation completed on 1 November 2023. Mutares said in November 2026 that it is evaluating strategic exit options for Efacec, earliest in 2027; no decision has been made.
 - Categories: OT, RTU & SCADA
 - Description: Provides SCADA/ADMS software and protection, automation and control products for transmission and distribution substations, power plants and rail, including the CLP 500 automation platform and RTU.
 - Products: ScateX# SCADA / ADMS; CLP 500 digital substation automation system; CLP 500 remote terminal unit; CLP 500 power plant automation; Automation Studio engineering tool; Protection and control relays
@@ -578,8 +578,8 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: No; on-premises: Yes; cloud: No
 - European option to consider when evaluating: Grid SCADA / ADMS for utilities; RTUs and substation automation; Protection and control relays
 - Website: https://www.efacec.com/business/automation-solutions/
-- Verified against: https://www.efacec.com/efacec/who-we-are/; https://mutares.com/en/mutares-has-successfully-completed-the-acquisition-of-efacec-from-the-portuguese-state/; https://www.efacec.com/business/automation-solutions/
-- Last verified: 2026-12-17
+- Verified against: https://www.efacec.com/efacec/who-we-are/; https://mutares.com/en/mutares-has-successfully-completed-the-acquisition-of-efacec-from-the-portuguese-state/; https://www.efacec.com/business/automation-solutions/; https://mutares.com/en/mutares-portfolio-company-efacec-is-a-critical-enabler-of-the-global-electrification-supercycle-order-backlog-of-eur-c-1-1-billion-strategic-exit-options-under-review/
+- Last verified: 2026-12-30
 
 ### Elastic
 
@@ -691,7 +691,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Hyperscale public cloud (IaaS/PaaS) such as AWS, Microsoft Azure or Google Cloud
 - Website: https://www.exoscale.com
 - Verified against: https://www.netzwoche.ch/news/2017-09-01/telekom-austria-uebernimmt-exoscale; https://www.telecomtv.com/content/industry-announcements/a1-digital-acquires-swiss-cloud-provider-exoscale-28170/; https://www.rcrwireless.com/20230726/featured/america-movil-increases-ownership-telekom-austria; https://s22.q4cdn.com/604986553/files/doc_news/2023/02/ER-Telekom-Austria-acuerdo-de-accionistas-ENG-(VF).pdf; https://a1.com/wp-content/uploads/sites/6/2026/05/A1-Group-Corporate-Governance-Report-2025.pdf; https://www.exoscale.com/datacenters/
-- Last verified: 2026-12-06
+- Last verified: 2026-12-30
 
 ### F-Secure
 
@@ -728,9 +728,9 @@ Source page: https://eu-techcompass.eu/alternatives.html
 ### Fudo Security
 
 - Country: Poland (headquarters: Warsaw, Poland)
-- Classification: EU/EEA headquartered. Company states it is headquartered in Warsaw after moving its HQ back from Silicon Valley; a US subsidiary remains and some directories still list the US address.
-- Parent company: None (independent)
-- Ownership: Privately held, venture-backed (about USD 10M raised in January 2025); also has a US entity, Fudo Security Inc. (Newark, California)
+- Classification: Mixed / international ownership. Development and the contracting entity are in Warsaw, but the group's top holding is a US corporation (Fudo Security Inc.), whose shareholders are not published. The company presents Warsaw as its headquarters.
+- Parent company: Fudo Security Inc. (United States), sole shareholder
+- Ownership: Fudo Security sp. z o.o. (Warsaw, KRS 0000224900) is wholly owned by Fudo Security Inc., a US corporation with an office in Newark, California. The US parent's shareholders are not published; the company is venture-backed (about USD 10 million led by the Polish fund bValue Growth in January 2025).
 - Categories: Cybersecurity, PAM, Identity
 - Description: Polish developer of privileged access management with session recording and AI-based behavioural analysis.
 - Products: Fudo Enterprise (PAM); Fudo One
@@ -739,7 +739,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Privileged access management (PAM); Privileged session monitoring and recording
 - Website: https://fudosecurity.com
 - Verified against: https://web.archive.org/web/20250512235026/https://fudosecurity.com/blog/2025/01/21/fudo-security-secures-10-million-to-drive-technological-advancements-in-the-multibillion-dollar-pam-market/; https://hbs.fudosecurity.com/portal-registration-form
-- Last verified: 2026-12-06
+- Last verified: 2026-12-30
 
 ### G DATA CyberDefense
 
@@ -812,14 +812,14 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Parent company: None (independent)
 - Ownership: Privately held German stock corporation (Greenbone AG, registered at Osnabruck local court); shareholder structure not publicly disclosed
 - Categories: Cybersecurity, Open Source, Monitoring
-- Description: German developer of the OpenVAS vulnerability scanner. Offers a free community edition and commercial appliances and cloud services with an enterprise vulnerability feed.
-- Products: OPENVAS SCAN; Greenbone Enterprise Appliance; Greenbone Cloud Service; Greenbone Community Edition
-- Deployment: On-premises; Appliance; Public cloud / SaaS
-- Open source: Partly; on-premises: Yes; cloud: Optional
+- Description: German developer of the OpenVAS vulnerability scanner. Offers a free community edition and commercial hardware and virtual appliances with an enterprise vulnerability feed.
+- Products: OPENVAS SCAN; OPENVAS BASIC; Greenbone Community Edition
+- Deployment: On-premises; Appliance
+- Open source: Partly; on-premises: Yes; cloud: No
 - European option to consider when evaluating: Vulnerability scanners; Vulnerability management platforms
 - Website: https://www.greenbone.net
 - Verified against: https://www.greenbone.net/en/about-greenbone/; https://www.greenbone.net/en/imprint/
-- Last verified: 2026-12-06
+- Last verified: 2026-12-30
 
 ### grommunio
 
@@ -938,7 +938,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Country: Germany (headquarters: Regensburg, Germany)
 - Classification: EU/EEA headquartered. German owner-managed company; development and manufacturing in Germany.
 - Parent company: INSYS MICROELECTRONICS GmbH (Germany)
-- Ownership: Business of INSYS MICROELECTRONICS GmbH, founded and managed by Eduard B. Wagner; privately held.
+- Ownership: INSYS icom GmbH (Regensburg, HRB 20197, registered 2023) runs the industrial communication business that grew out of INSYS MICROELECTRONICS GmbH, founded by Eduard B. Wagner, who is managing director together with Florian Froschermeier. Privately held; shareholdings not published.
 - Categories: Networking Hardware, OT, RTU & SCADA, OT Security
 - Description: Regensburg maker of industrial routers (4G, 5G, LTE450, fibre) for machine builders, utilities and critical infrastructure, with the icom Router Management platform and iCS-VPN remote access. States that its products are developed and manufactured in Germany ("Made in Germany").
 - Products: MRX.neo modular routers (5G, LTE450); MOROS.neo 4G routers; icom Router Management; iCS-VPN
@@ -947,7 +947,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Industrial 4G/5G and LTE450 routers; Secure remote maintenance
 - Website: https://www.insys-icom.com
 - Verified against: https://www.insys-icom.com/en/; https://www.insys-icom.com/en/company/about-us/
-- Last verified: 2026-12-11
+- Last verified: 2026-12-30
 
 ### Intigriti
 
@@ -1130,7 +1130,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Country: Germany (headquarters: Frankfurt am Main, Germany)
 - Classification: EU/EEA headquartered. German HQ and management; the majority owner is a UK (European, non-EU) private equity firm. Its documentation states that cloud environments are hosted on Microsoft Azure.
 - Parent company: Corten Capital (London, United Kingdom)
-- Ownership: Majority owned since July 2021 by London-based private equity firm Corten Capital, which bought the stake from EMERAM; acquired Finnish service-management vendor Efecte in 2024
+- Ownership: Majority owned since July 2021 by London-based private equity firm Corten Capital, which bought the stake from EMERAM; acquired Finnish service-management vendor Efecte in 2024; CEO Niilo Fredrikson
 - Categories: Cybersecurity, Endpoint Security, Infrastructure, Cloud
 - Description: German vendor of unified endpoint management (client management with Empirum and mobile management with Silverback), endpoint security and IT service management software.
 - Products: Matrix42 Unified Endpoint Management; Matrix42 Silverback (mobile); Matrix42 Enterprise Service Management; Efecte
@@ -1139,7 +1139,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Unified endpoint management such as Microsoft Intune or Ivanti; Mobile device management (MDM); IT service management platforms
 - Website: https://www.matrix42.com
 - Verified against: https://www.matrix42.com/en/imprint; https://emeram.com/en/presse-news/investment-company-emeram-sells-its-portfolio-company-matrix42-corten-capital; https://www.cortencapital.com/; https://docs.matrix42.com/en_US/3655519_matrix42-companion-privacy-policy
-- Last verified: 2026-12-06
+- Last verified: 2026-12-30
 
 ### MB connect line
 
@@ -1187,7 +1187,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: ISP and SMB routers; LTE/5G routers; Low-cost switching and wireless backhaul
 - Website: https://mikrotik.com
 - Verified against: https://mikrotik.com/aboutus; https://mikrotik.com/aboutus/company; https://www.servethehome.com/touring-mikrotik-in-latvia-to-see-how-they-make-networking-gear/; https://www.lsm.lv/raksts/zinas/ekonomika/pern-visvairak-nopelnija-mikrotikla-lidzipasnieks-riekstins-3015-miljonus-eiro.a197904/
-- Last verified: 2026-12-11
+- Last verified: 2026-12-30
 
 ### Mistral AI
 
@@ -1272,9 +1272,9 @@ Source page: https://eu-techcompass.eu/alternatives.html
 ### Nevis Security
 
 - Country: Switzerland (headquarters: Zurich, Switzerland)
-- Classification: European headquartered (non-EU). Swiss HQ; ownership details beyond the AdNovum origin and Swiss investor are not publicly disclosed.
-- Parent company: None (independent)
-- Ownership: Privately held; spun off from AdNovum Informatik in 2020; Swiss IHAG Holding reported as an investor (stake not disclosed)
+- Classification: European headquartered (non-EU). Swiss headquarters, owned by a Swiss family holding (IHAG) according to the last public report (2019).
+- Parent company: IHAG Holding AG (Zurich, Bührle family holding)
+- Ownership: Spun off from AdNovum Informatik in 2020. At the spin-off, Nevis was reported to remain, like AdNovum, owned by the Swiss IHAG Holding of the Bührle family; no later change of control has been reported. Nevis has also issued non-voting participation certificates. Swiss shareholdings are not published.
 - Categories: Cybersecurity, Identity
 - Description: Swiss vendor of customer identity and access management (CIAM) and passwordless authentication, widely used by banks and insurers.
 - Products: Nevis Identity Suite; Nevis ID (SaaS CIAM); Nevis Authentication Cloud; Nevis Access App
@@ -1282,8 +1282,8 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Open source: No; on-premises: Optional; cloud: Optional
 - European option to consider when evaluating: Customer identity and access management (CIAM); Passwordless / FIDO2 authentication
 - Website: https://www.nevis.net
-- Verified against: https://pitchbook.com/profiles/company/493235-38; https://cybersectools.com/companies/nevis-security-ag
-- Last verified: 2026-12-06
+- Verified against: https://pitchbook.com/profiles/company/493235-38; https://cybersectools.com/companies/nevis-security-ag; https://www.zefix.ch/ZefixREST/api/v1/firm/1418568.json
+- Last verified: 2026-12-30
 
 ### Nextcloud
 
@@ -1369,7 +1369,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Country: Germany (headquarters: Paderborn, Germany)
 - Classification: EU/EEA headquartered. German owner-managed company.
 - Parent company: None (independent)
-- Ownership: Developed by Net at Work GmbH, an independent, owner-managed company
+- Ownership: NoSpamProxy GmbH (Paderborn, HRB 2663) is the former Net at Work GmbH. In 2026 its IT services business was split off into Net at Work Nova GmbH, leaving NoSpamProxy as a separate, owner-managed company led by managing director Uwe Ulbrich. Shareholders are not published.
 - Categories: Cybersecurity, Email, Encryption
 - Description: German email security suite covering spam and malware filtering, email encryption (S/MIME, PGP), large file transfer and digital signatures, available on-premises or as a cloud service.
 - Products: NoSpamProxy Protection; NoSpamProxy Encryption; NoSpamProxy Large Files; NoSpamProxy Cloud
@@ -1378,7 +1378,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Secure email gateways; Email encryption gateways; Secure large file transfer
 - Website: https://www.nospamproxy.de
 - Verified against: https://www.nospamproxy.de/en/digital-sovereignty-from-europe-why-nospam-proxy-is-more-than-just-email-security/; https://www.channelpartner.de/article/4224252/nospamproxy-jetzt-organisatorisch-eigenstandig.html
-- Last verified: 2026-12-06
+- Last verified: 2026-12-30
 
 ### Olvid
 
@@ -1673,7 +1673,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Country: Germany (headquarters: Berlin, Germany)
 - Classification: Mixed / international ownership. Headquarters and development remain in Berlin, but a non-European private equity investor holds the controlling majority.
 - Parent company: Warburg Pincus (USA), via Zest Bidco GmbH
-- Ownership: Funds managed by US private equity firm Warburg Pincus took control through a takeover offer announced in October 2025 and settled in July 2026; PSI reports Warburg Pincus/Zest Bidco at 83.03% (WpHG notifications, 16 Nov 2026), and a November 2026 adviser release reports 95.49% after a delisting offer and the purchase of Briarwood Chase's 9.49%. E.ON (17.8% at announcement) agreed not to tender and acts jointly with the bidder.
+- Ownership: Funds managed by US private equity firm Warburg Pincus took control through a takeover offer announced in October 2025 and settled in July 2026; PSI reports Warburg Pincus/Zest Bidco at 83.03% (WpHG notifications, 16 Nov 2026), and a November 2026 adviser release reports 95.49% after a delisting offer and the purchase of Briarwood Chase's 9.49%. E.ON (17.8% at announcement) agreed not to tender and acts jointly with the bidder. After a delisting offer (acceptance period ended 17 November 2026), PSI shares are no longer traded on the regulated market; they remain tradable over the counter in Hamburg.
 - Categories: OT, RTU & SCADA, Monitoring
 - Description: Develops grid control systems (SCADA/EMS/DMS) for electricity, gas, oil and water network operators, plus energy trading and industrial production software.
 - Products: PSIcontrol grid control system; Gas grid and pipeline management systems; Energy trading software
@@ -1682,14 +1682,14 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Grid control systems (SCADA/EMS/DMS) for transmission and distribution operators; Gas and pipeline network control
 - Website: https://www.psi.de/en/
 - Verified against: https://www.psi.de/en/company/investor-relations/share; https://www.kirkland.com/news/press-release/2026/11/kirkland-advises-warburg-pincus-on-psi-software-delisting-offer-and-briarwood-reinvestment
-- Last verified: 2026-12-17
+- Last verified: 2026-12-30
 
 ### Relution
 
 - Country: Germany (headquarters: Stuttgart, Germany)
 - Classification: EU/EEA headquartered. German HQ, with development and support in Stuttgart; the known owner (MWAY GROUP) is German. Exact shareholdings are not published.
-- Parent company: MWAY GROUP GmbH (Stuttgart)
-- Ownership: Relution GmbH (founded 2021) is part of the Stuttgart-based MWAY GROUP; founder Volker Hahn is managing director. A new holding, Relution Group GmbH, was registered in 2025; shareholdings are not published
+- Parent company: Relution Group GmbH (Munich, holding)
+- Ownership: Relution GmbH (Stuttgart, HRB 778857) is held via Relution Group GmbH (Amtsgericht München HRB 304909, formerly the shelf company Blitz 25-938 GmbH), with which it has had a profit-transfer agreement since October 2026. The holding's business address is c/o LEA Partners GP GmbH in Karlsruhe, which points to the German private equity firm LEA Partners. Founder Volker Hahn is a managing director of both companies. Shareholdings are not published.
 - Categories: Cybersecurity, Endpoint Security, Infrastructure
 - Description: German mobile device and unified endpoint management platform for Apple, Android, Windows and other devices, widely used by schools, public administrations and businesses.
 - Products: Relution MDM / UEM
@@ -1698,7 +1698,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Mobile device management (MDM) such as Microsoft Intune, Jamf or Workspace ONE; Unified endpoint management for schools and public administration
 - Website: https://relution.io
 - Verified against: https://relution.io/en/imprint/; https://relution.io/en/relution/; https://www.northdata.com/Relution+Group+GmbH
-- Last verified: 2026-12-06
+- Last verified: 2026-12-30
 
 ### Retarus
 
@@ -1730,14 +1730,14 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: OT network monitoring and intrusion detection; Industrial anomaly detection
 - Website: https://rhebo.com
 - Verified against: https://www.aap.com.au/aapreleases/cision20260430ae46762/; https://cms.law/en/deu/news-information/cms-advises-everfield-on-the-proposed-acquisition-of-ot-security-specialist-rhebo; https://www.aquiline.com/portfolio/everfield
-- Last verified: 2026-12-06
+- Last verified: 2026-12-30
 
 ### Rohde & Schwarz Networks and Cybersecurity (incl. LANCOM)
 
 - Country: Germany (headquarters: Wurselen (near Aachen), Germany)
 - Classification: Part of a European group. German operating company within the family-owned German Rohde & Schwarz group.
 - Parent company: Rohde & Schwarz GmbH & Co. KG (Germany)
-- Ownership: Wholly owned subsidiary of the privately held, family-owned Rohde & Schwarz group (Munich); formed in July 2026 by merging LANCOM Systems and Rohde & Schwarz Cybersecurity
+- Ownership: Wholly owned subsidiary of the privately held, family-owned Rohde & Schwarz group (Munich). Rohde & Schwarz Cybersecurity GmbH was merged into LANCOM Systems GmbH, which was renamed Rohde & Schwarz Networks and Cybersecurity GmbH (announced 25 June 2026, operating from 1 July 2026, merger registered in September 2026).
 - Categories: Cybersecurity, Networking Hardware, Network Security, Encryption, Infrastructure, Cloud
 - Description: German supplier of networking and security products created in 2026 from the merger of LANCOM Systems and Rohde & Schwarz Cybersecurity. Portfolio spans routers, SD-WAN, switches, Wi-Fi, unified firewalls, cloud management and BSI-approved encryption. States that its LANCOM routers, switches, Wi-Fi and firewalls are developed and manufactured in Germany; founding member of the SAFENet router alliance (2026).
 - Products: R&S LANCOM Unified Firewalls; LANCOM SD-WAN gateways and routers; LANCOM switches and Wi-Fi 7 access points; R&S LANCOM Management Cloud; R&S Trusted Disk; R&S Browser in the Box
@@ -1746,7 +1746,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Next-generation / UTM firewalls; SD-WAN; Enterprise switching and Wi-Fi; Disk encryption for classified data (VS-NfD); Browser isolation
 - Website: https://rs-nc.rohde-schwarz.com
 - Verified against: https://rs-nc.rohde-schwarz.com/en/newsroom/press/press-release/lancom-systems-und-rohde-schwarz-cybersecurity-schliessen-sich-zur-rohde-schwarz-networks-and-cybersecurity-gmbh-zusammen; https://rs-nc.rohde-schwarz.com/en/company/contact-and-offices; https://rs-nc.rohde-schwarz.com/en/company/profile; https://rs-nc.rohde-schwarz.com/en/europe-unites
-- Last verified: 2026-12-11
+- Last verified: 2026-12-30
 
 ### Safetica
 
@@ -1960,7 +1960,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Country: United Kingdom (headquarters: Abingdon (Oxfordshire), United Kingdom)
 - Classification: Mixed / international ownership. UK headquarters and engineering, but ultimate control by a US private equity firm.
 - Parent company: Thoma Bravo (United States)
-- Ownership: Owned by funds of US private equity firm Thoma Bravo since the 2020 take-private
+- Ownership: Owned by funds of US private equity firm Thoma Bravo since the 2020 take-private; acquired US-based Secureworks (Taegis XDR) in February 2025
 - Categories: Cybersecurity, Endpoint Security, Network Security, Email, Cloud
 - Description: UK security vendor offering endpoint protection, XDR, MDR, firewalls and email security, largely through channel partners.
 - Products: Sophos Intercept X; Sophos XDR / MDR; Sophos Firewall; Sophos Email; Sophos Central
@@ -1969,7 +1969,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: EDR/XDR platforms; Managed detection and response (MDR); Next-generation firewalls
 - Website: https://www.sophos.com
 - Verified against: https://www.thomabravo.com/companies/sophos; https://www.channelweb.co.uk/news/4011635/thoma-bravo%E2%80%99-sophos-acquisition-crosses-line-following-cycle-blip
-- Last verified: 2026-12-06
+- Last verified: 2026-12-30
 
 ### Sprecher Automation
 
@@ -2227,6 +2227,22 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Verified against: https://tuta.com/blog/tutanota-not-a-honeypot; https://tuta.com/privacy-policy; https://interoperable-europe.ec.europa.eu/collection/open-source-observatory-osor/tutanota
 - Last verified: 2026-12-06
 
+### u-blox
+
+- Country: Switzerland (headquarters: Thalwil, Switzerland)
+- Classification: Mixed / international ownership. Swiss headquarters, management and GNSS development (Thalwil, with sites in Finland, Germany and Sweden), but a US private equity investor owns the company outright.
+- Parent company: Advent International (USA), via ZI Zenith S.à r.l. (Luxembourg)
+- Ownership: Funds managed or advised by US private equity firm Advent International took u-blox private: the public tender offer at CHF 135 per share was settled on 26 November 2025, giving Advent's vehicle ZI Zenith S.à r.l. more than 98%. A court then approved the cancellation of the remaining publicly held shares (squeeze-out), and u-blox Holding AG was delisted from the SIX Swiss Exchange on 18 May 2026 (last trading day 15 May 2026). Advent therefore indirectly holds all of the shares.
+- Categories: Networking Hardware, Infrastructure
+- Description: Swiss fabless maker of GNSS positioning and timing chips and modules (e.g. the X20, F11 and M10 platforms, dead reckoning and timing modules for base stations) and Bluetooth LE / Wi-Fi short-range radio modules for automotive, industrial and IoT devices. It also sells GNSS correction services (PointPerfect), delivered through its Thingstream platform on AWS. Production is outsourced to third-party manufacturers. u-blox announced in January 2025 that it would leave the cellular IoT market: it sold the cellular module business in March 2025 and the dual-mode cellular/satellite business to Trident IoT (USA) in April 2025, so it no longer sells cellular modules.
+- Products: GNSS chips and modules (X20 high precision, F11, M10, dead reckoning, timing); Bluetooth LE and Wi-Fi modules (NORA, NINA, ANNA, ALMA, JODY series); PointPerfect GNSS correction services (PPP-RTK); Thingstream IoT service platform
+- Deployment: Public cloud / SaaS
+- Open source: Partly; on-premises: No; cloud: Optional
+- European option to consider when evaluating: GNSS positioning and timing modules; Bluetooth and Wi-Fi modules; GNSS correction services (PPP-RTK)
+- Website: https://www.u-blox.com
+- Verified against: https://www.zefix.ch/ZefixREST/api/v1/firm/884850.json; Advent completes acquisition of u-blox (https://adventinternational.com/news/advent-completes-acquisition-of-u-blox); https://live.deutsche-boerse.com/news/Cancellation-of-remaining-publicly-held-registered-shares-of-u-blox-Holding-AG-and-delisting-from-the-SIX-Swiss-Exchange-as-of-18-May-2026-88d1c127-ae8f-401f-a54f-ce842762cdbb; https://www.u-blox.com/en/new-leadership-structure; https://www.u-blox.com/en/u-blox-announces-strategic-decision; https://www.u-blox.com/en/u-blox-divests-dual-mode-cellular; https://www.u-blox.com/en/short-range-radio-modules; https://www.u-blox.com/en/positioning-chips-and-modules
+- Last verified: 2026-12-30
+
 ### Univention
 
 - Country: Germany (headquarters: Bremen, Germany)
@@ -2321,7 +2337,7 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - European option to consider when evaluating: Search and vector databases such as Elasticsearch, OpenSearch or Pinecone; Retrieval infrastructure for RAG and recommendation systems
 - Website: https://vespa.ai
 - Verified against: https://blog.vespa.ai/announcing-our-series-a-funding/; https://techcrunch.com/2023/11/01/yahoo-spin-out-vespa-lands-31m-investment-from-blossom; https://virksomhet.brreg.no/en/oppslag/enheter/931605569; https://21st.ai/en/companies/1086368/no/trondheim/-/org-number-931605569-vespaai-as/summary
-- Last verified: 2026-12-18
+- Last verified: 2026-12-30
 
 ### VIVAVIS (formerly IDS GmbH)
 
@@ -2539,7 +2555,6 @@ Source page: https://eu-techcompass.eu/alternatives.html
 - Quickwit (France, 2025): Open-source log search engine built by French founders (Paris-rooted team; corporate base reported in San Francisco), acquired by Datadog (United States), announced 9 January 2025; the team moved to Datadog and the engine was relicensed under Apache 2.0. New owner country: United States. Source: https://quickwit.io/blog/quickwit-joins-datadog
 - Vade (France, 2025): Acquired by Hornetsecurity (Germany) in March 2024; came under US ownership when Proofpoint (United States) completed its acquisition of Hornetsecurity in December 2025. New owner country: United States. Source: https://www.bankinfosecurity.com/hornetsecurity-buys-vade-to-fuel-strength-in-france-germany-a-24523
 - Zivver (Netherlands, 2025): Amsterdam-based secure email provider acquired by Kiteworks (United States), announced June 2025. New owner country: United States. Source: https://www.kiteworks.com/company/press-releases/kiteworks-acquires-zivver-expanding-private-data-network-with-zero-knowledge-encryption/
-- u-blox (Switzerland, 2025): Thalwil-based positioning and wireless module maker taken private by Advent International (United States): tender offer settled 26 November 2025, Advent holding more than 98%; shares delisted from SIX in May 2026. u-blox had already announced in January 2025 that it was exiting cellular IoT modules. New owner country: United States. Source: https://adventinternational.com/news/advent-completes-acquisition-of-u-blox
 - Ovarro (formerly Servelec Technologies) (United Kingdom, 2024): Sold by FFL Partners (US private equity) to Indicor, LLC (Charlotte, North Carolina, USA; owned by CD&R) under an agreement announced 5 September 2024. Indicor's instrumentation portfolio, reportedly including Ovarro, was then acquired by AMETEK (USA) in a deal announced 6 May 2026 and completed 26 August 2026. New owner country: United States. Source: https://www.fflpartners.com/ffl-partners-announces-the-sale-of-ovarro-to-indicor-llc
 - Silo AI (Finland, 2024): Helsinki-based AI lab, maker of the open Poro and Viking language models, acquired by AMD (United States) for about USD 665 million; completed 12 August 2024. New owner country: United States. Source: https://ir.amd.com/news-events/press-releases/detail/1210/amd-completes-acquisition-of-silo-ai
 - Cinterion (Thales cellular IoT modules) (Germany, 2023): German-origin cellular module business (Cinterion, later part of Gemalto and Thales) combined with Telit to form Telit Cinterion as of 1 January 2023; Thales received a 25% stake, DBAY Advisors is the majority owner, and the company's global headquarters is in Boca Raton, Florida (United States). New owner country: United States. Source: https://www.rcrwireless.com/20230103/internet-of-things/telit-concludes-acquisition-thales-cinterion-iot-business
@@ -2594,7 +2609,7 @@ Source page: https://eu-techcompass.eu/sources.html
 - Commission proposes tech sovereignty package to strengthen Europe's digital autonomy and resilience (IP/26/1187). European Commission. Published 2026-06-03, accessed 2026-11-12. https://ec.europa.eu/commission/presscorner/detail/en/ip_26_1187
 - Questions and answers on the Technological Sovereignty Package (QANDA/26/1188). European Commission. Published 2026-06-03, accessed 2026-11-12. https://ec.europa.eu/commission/presscorner/detail/en/qanda_26_1188
 - Proposal for the Cloud and AI Development Act (CADA). European Commission. Published 2026-06-03, accessed 2026-11-12. https://digital-strategy.ec.europa.eu/en/library/proposal-cloud-and-ai-development-act-cada
-- Les règles de la doctrine (doctrine « cloud au centre »). DINUM - Direction interministérielle du numérique (French Government). Published None, accessed 2026-11-12. https://www.numerique.gouv.fr/services/cloud/doctrine/
+- Les règles de la doctrine (doctrine « cloud au centre »). DINUM - Direction interministérielle du numérique (French Government). Published None, accessed 2026-12-30. https://web.archive.org/web/20250130155956/https://www.numerique.gouv.fr/services/cloud/doctrine/
 - SecNumCloud. ANSSI - Agence nationale de la sécurité des systèmes d'information. Published None, accessed 2026-11-12. https://cyber.gouv.fr/secnumcloud
 - C5 criteria catalogue (Cloud Computing Compliance Criteria Catalogue). BSI - Bundesamt für Sicherheit in der Informationstechnik (Germany). Published None, accessed 2026-11-12. https://www.bsi.bund.de/EN/Themen/Unternehmen-und-Organisationen/Informationen-und-Empfehlungen/Empfehlungen-nach-Angriffszielen/Cloud-Computing/Kriterienkatalog-C5/kriterienkatalog-c5_node.html
 - 18 U.S. Code § 2713 - Required preservation and disclosure of communications and records. Legal Information Institute, Cornell Law School (US Code text). Published 2018-03-23, accessed 2026-11-12. https://www.law.cornell.edu/uscode/text/18/2713

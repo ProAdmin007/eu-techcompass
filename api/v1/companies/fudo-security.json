@@ -3,17 +3,17 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "fudo-security",
   "name": "Fudo Security",
   "country": "Poland",
   "countryCode": "PL",
   "headquarters": "Warsaw, Poland",
-  "parentCompany": "None (independent)",
-  "ownership": "Privately held, venture-backed (about USD 10M raised in January 2025); also has a US entity, Fudo Security Inc. (Newark, California)",
-  "classification": "eu-hq",
-  "classificationNote": "Company states it is headquartered in Warsaw after moving its HQ back from Silicon Valley; a US subsidiary remains and some directories still list the US address.",
+  "parentCompany": "Fudo Security Inc. (United States), sole shareholder",
+  "ownership": "Fudo Security sp. z o.o. (Warsaw, KRS 0000224900) is wholly owned by Fudo Security Inc., a US corporation with an office in Newark, California. The US parent's shareholders are not published; the company is venture-backed (about USD 10 million led by the Polish fund bValue Growth in January 2025).",
+  "classification": "mixed",
+  "classificationNote": "Development and the contracting entity are in Warsaw, but the group's top holding is a US corporation (Fudo Security Inc.), whose shareholders are not published. The company presents Warsaw as its headquarters.",
   "categories": [
    "Cybersecurity",
    "PAM",
@@ -42,7 +42,7 @@
    "https://web.archive.org/web/20250512235026/https://fudosecurity.com/blog/2025/01/21/fudo-security-secures-10-million-to-drive-technological-advancements-in-the-multibillion-dollar-pam-market/",
    "https://hbs.fudosecurity.com/portal-registration-form"
   ],
-  "lastVerified": "2026-12-06",
+  "lastVerified": "2026-12-30",
   "checks": {
    "seat": {
     "result": "Yes",
@@ -52,11 +52,11 @@
     "checked": "2026-12-18"
    },
    "control": {
-    "result": "Yes",
-    "basis": "Privately held; the January 2025 round of about USD 10M came from the Polish bValue Growth fund. Shareholder stakes are not disclosed.",
-    "source": "https://web.archive.org/web/20250512235026/https://fudosecurity.com/blog/2025/01/21/fudo-security-secures-10-million-to-drive-technological-advancements-in-the-multibillion-dollar-pam-market/",
-    "sourceType": "company",
-    "checked": "2026-12-18"
+    "result": "Partly",
+    "basis": "The Polish operating company Fudo Security sp. z o.o. is wholly owned by the US corporation Fudo Security Inc. (Newark, California), according to the Polish court register. The shareholders of the US parent are not published; the founders are Polish and the 2025 funding round was led by the Polish fund bValue Growth.",
+    "source": "https://api-krs.ms.gov.pl/api/krs/OdpisAktualny/0000224900?rejestr=P&format=json",
+    "sourceType": "register",
+    "checked": "2026-12-30"
    },
    "hosting": {
     "result": "Customer",
@@ -65,6 +65,23 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [],
+   "dpa": {
+    "result": "Unknown"
+   },
+   "sccs": {
+    "result": "Unknown"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Unknown",
+    "basis": "Fudo Enterprise is self-hosted (data stays with the customer); no public terms found for the cloud offering Fudo Connect."
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-fudo-security",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/fudo-security.json"

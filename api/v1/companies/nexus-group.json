@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "nexus-group",
   "name": "Nexus Group",
@@ -67,6 +67,42 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "TISAX",
+     "scope": "Nexus (IN Groupe brand); obtained 2019, renewed 2024",
+     "source": "https://ingroupe.com/integrity-and-compliance/",
+     "sourceType": "company"
+    },
+    {
+     "name": "Common Criteria (EAL4+)",
+     "scope": "Product: Nexus Certificate Manager (PKI core)",
+     "source": "https://nexus.ingroupe.com/nexus-elevates-trust-through-compliance-for-future-ready-solutions/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://nexus.ingroupe.com/wp-content/uploads/2026/06/20260529-nexus-data-processing-agreement.pdf"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "DPA (v.20260529) is built on the Art. 28 controller-processor SCCs (Decision 2021/915), not the transfer SCCs; Annex IV lists no third-country transfers (sub-processors Cleura SE, Microsoft Azure NL/IE, Redbridge SE, Sotera NO).",
+    "source": "https://nexus.ingroupe.com/wp-content/uploads/2026/06/20260529-nexus-data-processing-agreement.pdf"
+   },
+   "subprocessors": {
+    "result": "Yes",
+    "note": "Full list in Annex IV of the public DPA; 30 days' notice of changes.",
+    "source": "https://nexus.ingroupe.com/wp-content/uploads/2026/06/20260529-nexus-data-processing-agreement.pdf"
+   },
+   "exit": {
+    "result": "Partly",
+    "basis": "After termination the processor deletes or returns all personal data at the controller's choice (DPA clause 7.1(d)); no export format or deletion period stated.",
+    "source": "https://nexus.ingroupe.com/wp-content/uploads/2026/06/20260529-nexus-data-processing-agreement.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-nexus-group",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/nexus-group.json"

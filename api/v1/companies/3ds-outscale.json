@@ -3,7 +3,7 @@
  "licenceUrl": "https://creativecommons.org/licenses/by/4.0/",
  "attribution": "EU Tech Compass (https://eu-techcompass.eu/)",
  "documentation": "https://eu-techcompass.eu/open-data.html",
- "lastUpdated": "2026-12-22",
+ "lastUpdated": "2026-12-30",
  "company": {
   "id": "3ds-outscale",
   "name": "3DS OUTSCALE",
@@ -63,6 +63,58 @@
     "sourceType": "company",
     "checked": "2026-12-18"
    }
+  },
+  "procurement": {
+   "certifications": [
+    {
+     "name": "SecNumCloud",
+     "scope": "OUTSCALE IaaS cloud, SecNumCloud region",
+     "source": "https://en.outscale.com/our-certifications/",
+     "sourceType": "company"
+    },
+    {
+     "name": "ISO/IEC 27001",
+     "scope": "Whole company and cloud infrastructure (ISO 27001:2022)",
+     "source": "https://en.outscale.com/our-certifications/",
+     "sourceType": "company"
+    },
+    {
+     "name": "HDS",
+     "scope": "Health data hosting",
+     "source": "https://en.outscale.com/our-certifications/",
+     "sourceType": "company"
+    },
+    {
+     "name": "SOC 2 Type II",
+     "scope": "Public and sovereign cloud offerings (Deloitte; availability, integrity, confidentiality)",
+     "source": "https://www.3ds.com/newsroom/press-releases/outscale-achieves-soc-2-type-2-attestation-strengthening-transparency-and-confidence-its-security-controls",
+     "sourceType": "company"
+    },
+    {
+     "name": "TISAX",
+     "scope": "Automotive information security assessment",
+     "source": "https://en.outscale.com/our-certifications/",
+     "sourceType": "company"
+    }
+   ],
+   "dpa": {
+    "result": "Yes",
+    "source": "https://fr.outscale.com/wp-content/uploads/2026/04/GTC-OUTSCALE-2025-12-15.pdf"
+   },
+   "sccs": {
+    "result": "Not needed",
+    "note": "DPA (Appendix 2, s.10): customer data can be stored and processed exclusively within the EEA and is never transferred out of its Region unless the customer instructs; SCCs only mentioned for Outscale's own controller data with non-EU providers.",
+    "source": "https://fr.outscale.com/wp-content/uploads/2026/04/GTC-OUTSCALE-2025-12-15.pdf"
+   },
+   "subprocessors": {
+    "result": "Unknown"
+   },
+   "exit": {
+    "result": "Yes",
+    "basis": "Open APIs and a documented reversibility procedure; up to two months for data reversibility after termination notice, data deleted within 90 days after account closure (GTC art. 7).",
+    "source": "https://fr.outscale.com/wp-content/uploads/2026/04/GTC-OUTSCALE-2025-12-15.pdf"
+   },
+   "checked": "2026-12-30"
   },
   "profileUrl": "https://eu-techcompass.eu/alternatives.html#c-3ds-outscale",
   "apiUrl": "https://eu-techcompass.eu/api/v1/companies/3ds-outscale.json"

@@ -1,6 +1,82 @@
 {
-  "_comment": "Database log for changes.html and api/v1/changes.json, newest first. type: added | removed | updated | classification | watchlist | review | correction | launch. 'companies' are ids from data/companies.json (for watchlist: names as in the watchlist). 'fields' (updated): which facts changed. 'text' (correction, optional elsewhere): note per language code, English used when missing. Add an entry whenever companies.json changes.",
+  "_comment": "Database log for changes.html and api/v1/changes.json, newest first. type: added | removed | updated | classification | watchlist | review | procurement | correction | launch. 'companies' are ids from data/companies.json (for watchlist: names as in the watchlist). 'fields' (updated): which facts changed. 'text' (correction, optional elsewhere): note per language code, English used when missing. Add an entry whenever companies.json changes.",
   "changes": [
+    {
+      "date": "2026-12-30",
+      "type": "procurement",
+      "count": 157
+    },
+    {
+      "date": "2026-12-30",
+      "type": "added",
+      "companies": [
+        "u-blox"
+      ],
+      "text": {
+        "en": "Back from the ownership changes to watch: companies with European management that are owned by a private equity firm outside Europe stay in the database, classified as mixed.",
+        "de": "Zurück aus den zu beobachtenden Eigentümerwechseln: Unternehmen mit europäischem Management, die einer Private-Equity-Firma außerhalb Europas gehören, bleiben in der Datenbank und werden als gemischt eingestuft.",
+        "fr": "Retour depuis les changements de propriétaire à surveiller : les entreprises dirigées en Europe et détenues par un fonds de capital-investissement non européen restent dans la base, classées comme mixtes.",
+        "es": "Vuelve desde los cambios de propiedad a vigilar: las empresas con dirección europea que pertenecen a una firma de capital privado de fuera de Europa permanecen en la base de datos, clasificadas como mixtas.",
+        "it": "Torna dai cambi di proprietà da monitorare: le aziende con direzione europea possedute da un fondo di private equity extraeuropeo restano nel database, classificate come miste.",
+        "pl": "Powrót z listy zmian właścicielskich do obserwacji: firmy z europejskim zarządem, należące do funduszu private equity spoza Europy, pozostają w bazie z klasyfikacją mieszaną.",
+        "nl": "Terug van de eigendomswijzigingen om in de gaten te houden: bedrijven met Europees management die eigendom zijn van een private-equityfirma buiten Europa blijven in de database, geclassificeerd als gemengd."
+      }
+    },
+    {
+      "date": "2026-12-30",
+      "type": "classification",
+      "companies": [
+        "fudo-security"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "type": "updated",
+      "fields": [
+        "ownership",
+        "checks"
+      ],
+      "companies": [
+        "checkmk",
+        "efacec",
+        "exoscale",
+        "insys-icom",
+        "matrix42",
+        "mikrotik",
+        "nevis-security",
+        "nospamproxy",
+        "psi-software",
+        "relution",
+        "rhebo",
+        "rohde-schwarz-networks-cybersecurity",
+        "sophos",
+        "airbus-protect"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "type": "updated",
+      "fields": [
+        "checks"
+      ],
+      "companies": [
+        "aruba",
+        "vespa"
+      ]
+    },
+    {
+      "date": "2026-12-30",
+      "type": "updated",
+      "fields": [
+        "description",
+        "products",
+        "cloud"
+      ],
+      "companies": [
+        "greenbone",
+        "bachmann-electronic"
+      ]
+    },
     {
       "date": "2026-12-22",
       "type": "added",
