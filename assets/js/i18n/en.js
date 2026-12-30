@@ -7,6 +7,8 @@
 window.EveryItEuroStringsEn = {
   copied: 'Copied to clipboard.',
   copyFailed: 'Copying failed. Please select and copy the text manually.',
+  /* Sticky "on this page" contents (all pages with three or more sections) */
+  toc: { title: 'On this page', top: 'Back to top' },
 
   /* €100,000 explorer (index.html) */
   explorer: {

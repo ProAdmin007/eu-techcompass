@@ -5,6 +5,8 @@
 window.EveryItEuroStrings = {
   copied: 'In die Zwischenablage kopiert.',
   copyFailed: 'Kopieren fehlgeschlagen. Bitte markieren und kopieren Sie den Text manuell.',
+  /* Sticky "on this page" contents (all pages with three or more sections) */
+  toc: { title: 'Auf dieser Seite', top: 'Nach oben' },
 
   /* €100,000 explorer (index.html) */
   explorer: {

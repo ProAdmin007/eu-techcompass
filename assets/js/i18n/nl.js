@@ -5,6 +5,8 @@
 window.EveryItEuroStrings = {
   copied: 'Gekopieerd naar het klembord.',
   copyFailed: 'Kopiëren is mislukt. Selecteer en kopieer de tekst handmatig.',
+  /* Sticky "on this page" contents (all pages with three or more sections) */
+  toc: { title: 'Op deze pagina', top: 'Naar boven' },
 
   /* €100,000 explorer (index.html) */
   explorer: {

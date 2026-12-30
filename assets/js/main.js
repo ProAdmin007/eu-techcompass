@@ -444,6 +444,128 @@ var LANG_KEY = 'every-it-euro-lang';
     });
   }
 
+  /* ---------- "On this page": table of contents beside the content ----------
+   * Built from the page's own .toc list (curated, translated labels) or, without one, from the h2 headings.
+   * On wide screens (1200px and up) it is an always-open column to the right of the content, which makes
+   * room for it, and it follows while scrolling. On smaller screens it is a button at the bottom right that
+   * opens the list. The current section is highlighted. Pages with fewer than three sections get none. */
+  function initPageToc() {
+    var T = S.toc || {};
+    var entries = [];
+    var heroToc = document.querySelector('ul.toc');
+    var title = (heroToc && heroToc.getAttribute('aria-label')) || T.title || 'On this page';
+    if (heroToc) {
+      heroToc.querySelectorAll('a[href^="#"]').forEach(function (a) {
+        var target = document.getElementById(decodeURIComponent(a.getAttribute('href').slice(1)));
+        if (target) entries.push({ label: a.textContent.trim(), target: target, id: target.id });
+      });
+    } else {
+      document.querySelectorAll('main h2').forEach(function (h) {
+        var section = h.closest('section[id]');
+        var anchor = section || (h.id ? h : null);
+        if (!anchor || !anchor.id || !h.textContent.trim()) return;
+        entries.push({ label: h.textContent.trim(), target: anchor, id: anchor.id });
+      });
+    }
+    if (entries.length < 3) return;
+
+    var box = document.createElement('nav');
+    box.className = 'page-toc';
+    box.setAttribute('aria-label', title);
+    var listId = 'page-toc-list';
+    box.innerHTML =
+      '<p class="page-toc-heading" aria-hidden="true">' + escapeHtml(title) + '</p>' +
+      '<button type="button" class="page-toc-toggle" aria-expanded="false" aria-controls="' + listId + '">' +
+      '<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" focusable="false"><path d="M4 6h16M4 12h16M4 18h10" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>' +
+      '<span class="page-toc-title">' + escapeHtml(title) + '</span>' +
+      '<span class="page-toc-current"></span></button>' +
+      '<ol class="page-toc-list" id="' + listId + '">' +
+      entries.map(function (e, i) {
+        return '<li><a href="#' + escapeHtml(e.id) + '" data-i="' + i + '">' + escapeHtml(e.label) + '</a></li>';
+      }).join('') +
+      '<li class="page-toc-top"><a href="#top">' + escapeHtml(T.top || 'Back to top') + ' ↑</a></li></ol>';
+    var main = document.querySelector('main') || document.body;
+    main.insertBefore(box, main.firstChild);
+
+    var toggle = box.querySelector('.page-toc-toggle');
+    var list = box.querySelector('.page-toc-list');
+    var current = box.querySelector('.page-toc-current');
+    var links = list.querySelectorAll('a[data-i]');
+    var heroBand = document.querySelector('main .hero, main .page-hero');
+    var wideQuery = window.matchMedia('(min-width: 1200px)');
+    var hero = heroToc || document.querySelector('main .hero, main .page-hero');
+
+    function isWide() { return wideQuery.matches; }
+    function setOpen(open) {
+      toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+      list.hidden = !open;
+      box.classList.toggle('is-open', open);
+    }
+    function applyMode() {
+      document.body.classList.toggle('has-side-toc', isWide());
+      if (isWide()) { list.hidden = false; box.classList.remove('is-open'); } else { setOpen(false); }
+      onScroll();
+    }
+
+    toggle.addEventListener('click', function () { setOpen(list.hidden); });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !isWide() && !list.hidden) { setOpen(false); toggle.focus(); }
+    });
+    document.addEventListener('click', function (e) { if (!isWide() && !box.contains(e.target)) setOpen(false); });
+    list.addEventListener('click', function (e) {
+      var a = e.target.closest('a');
+      if (!a) return;
+      if (a.getAttribute('href') === '#top') {
+        e.preventDefault();
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      }
+      if (!isWide()) setOpen(false);
+    });
+
+    function updatePosition() {
+      if (isWide()) {
+        box.hidden = false;
+        // Start below the page's coloured hero, then stay just below the sticky header while scrolling.
+        var top = 84;
+        if (heroBand) top = Math.max(top, heroBand.getBoundingClientRect().bottom + 32);
+        box.style.top = top + 'px';
+        box.style.maxHeight = Math.max(160, window.innerHeight - top - 20) + 'px';
+        // At the end of the page, move up with the content instead of covering the footer.
+        var overlap = top + box.offsetHeight - (main.getBoundingClientRect().bottom - 24);
+        box.style.transform = overlap > 0 ? 'translateY(' + (-overlap) + 'px)' : '';
+      } else {
+        box.style.top = box.style.maxHeight = box.style.transform = '';
+        var show = (hero ? hero.getBoundingClientRect().bottom : 200) < 70;
+        if (box.hidden === show) box.hidden = !show;
+        if (!show) setOpen(false);
+      }
+    }
+    // The current section: the last one whose top has passed below the sticky header.
+    var active = -1;
+    function updateActive() {
+      var idx = -1;
+      for (var i = 0; i < entries.length; i++) {
+        if (entries[i].target.getBoundingClientRect().top <= 130) idx = i; else break;
+      }
+      if (idx === active) return;
+      active = idx;
+      links.forEach(function (a, i) {
+        if (i === idx) a.setAttribute('aria-current', 'location'); else a.removeAttribute('aria-current');
+      });
+      current.textContent = idx >= 0 ? entries[idx].label : '';
+    }
+    var ticking = false;
+    function onScroll() {
+      if (ticking) return;
+      ticking = true;
+      window.requestAnimationFrame(function () { updatePosition(); updateActive(); ticking = false; });
+    }
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll);
+    if (wideQuery.addEventListener) wideQuery.addEventListener('change', applyMode); else wideQuery.addListener(applyMode);
+    applyMode();
+  }
+
   document.addEventListener('DOMContentLoaded', function () {
     initHeaderShadow();
     initHero();
@@ -454,5 +576,6 @@ var LANG_KEY = 'every-it-euro-lang';
     initPrint();
     initExplorer();
     initChecklist();
+    initPageToc();
   });
 })();
