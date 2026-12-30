@@ -434,6 +434,22 @@ var LANG_KEY = 'every-it-euro-lang';
       });
     }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
 
+    /* Jumping to a section (contents, "back to top", any in-page link) scrolls past many blocks at once;
+       animating them in after the jump makes the page look as if it shakes. Show them all at once instead. */
+    function revealAll() {
+      items.forEach(function (el) {
+        observer.unobserve(el);
+        el.classList.remove('reveal', 'is-visible');
+        el.style.removeProperty('--reveal-delay');
+      });
+      items = [];
+    }
+    document.addEventListener('click', function (e) {
+      var a = e.target.closest && e.target.closest('a[href^="#"]');
+      if (a && items.length) revealAll();
+    }, true);
+    window.addEventListener('hashchange', function () { if (items.length) revealAll(); });
+
     items.forEach(function (el) {
       /* Siblings in the same grid appear one after the other. */
       var parent = el.parentElement;
